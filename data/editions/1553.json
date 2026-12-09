@@ -1,0 +1,91 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=20&orderBy=1",
+  "listing_page": 20,
+  "listing_position": 388,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1553&orderBy=1&page=1",
+  "gallery_image_count": 4
+ },
+ "edition_id": "1553",
+ "fields": {
+  "Year": "1843-C",
+  "Place": "Madrid",
+  "Publisher": "Colegio de Sordo-Mudos",
+  "Title": "Las dos doncellas",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Ex libris Thomas F. Collison and one illustration as frontispiece.",
+  "Description": "Part of the Thomas F. Collison and Elizabeth Mason Collison Cervantes Collection donated by Bob and Malinda Wolter."
+ },
+ "fields_html": {
+  "Year": "<b>1843-C</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1553/1843-C-Madrid-Colegio-01-003-t.jpg\" target=\"_blank\">\n<i>Las dos doncellas</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1553/1843-C-Madrid-Colegio-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1553&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1553.gif"
+ },
+ "edition_key": "1553",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1843-C-Madrid-Colegio-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1553/1843-C-Madrid-Colegio-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1553/1843-C-Madrid-Colegio-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1553/1843-C-Madrid-Colegio-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1553&image=1843-C-Madrid-Colegio-01-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1843-C-Madrid-Colegio-01-002-a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1553/1843-C-Madrid-Colegio-01-002-a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1553/1843-C-Madrid-Colegio-01-002-a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1553/1843-C-Madrid-Colegio-01-002-a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1553&image=1843-C-Madrid-Colegio-01-002-a.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1843-C-Madrid-Colegio-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1553/1843-C-Madrid-Colegio-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1553/1843-C-Madrid-Colegio-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1553/1843-C-Madrid-Colegio-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1553&image=1843-C-Madrid-Colegio-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1843-C-Madrid-Colegio-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1553/1843-C-Madrid-Colegio-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1553/1843-C-Madrid-Colegio-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1553/1843-C-Madrid-Colegio-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1553&image=1843-C-Madrid-Colegio-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

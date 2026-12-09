@@ -1,0 +1,3432 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=40&orderBy=1",
+  "listing_page": 40,
+  "listing_position": 783,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1379&orderBy=1&page=1",
+  "gallery_image_count": 87
+ },
+ "edition_id": "1379",
+ "fields": {
+  "Year": "1923",
+  "Place": "Wien",
+  "Publisher": "Kunstverlag Anton Schroll",
+  "Title": "Leben und Taten des schrfsinnigen Edlen Don Quixote von la Mancha",
+  "Author": "",
+  "Translator": "L. Tieck",
+  "Editor": "",
+  "Lang.": "GER",
+  "Vol.": "3",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "P53116",
+  "Library": "TAMU",
+  "Illustrations": "81 vignettes designed and wood-engraved by Hans Alexander Mueller (or Müller).",
+  "Description": ""
+ },
+ "fields_html": {
+  "Year": "<b>1923</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-001-t.jpg\" target=\"_blank\">\n<i>Leben und Taten des schrfsinnigen Edlen Don Quixote von la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1379&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1379.gif"
+ },
+ "edition_key": "1379",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1923-Wien-Schroll-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1923-Wien-Schroll-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1923-Wien-Schroll-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote testing his helmet",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "40",
+    "Image Dimension": "85 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote testing his helmet at his library.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote testing his helmet at his library. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1923-Wien-Schroll-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote leaves his house",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "43",
+    "Image Dimension": "40 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Early in the morning, don Quixote leaves his home mounted on Rocinante.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Early in the morning, don Quixote leaves his home mounted on Rocinante. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1923-Wien-Schroll-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Vigil of arms",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.2 Vigil of arms",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "57",
+    "Image Dimension": "105 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote's night vigil at the inn court; his arms placed on a well.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.2 Vigil of arms<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote's night vigil at the inn court; his arms placed on a well. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1923-Wien-Schroll-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "61",
+    "Image Dimension": "40 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper; also in the scene, both party girls (doña Tolosa and doña Molinera) and the boy holding a candle.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper; also in the scene, both party girls (doña Tolosa and doña Molinera) and the boy holding a candle. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1923-Wien-Schroll-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Juan Haldudo whipping Andrés",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "65",
+    "Image Dimension": "105 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Juan Haldudo whipping Andrés, tied half-naked to a tree.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Juan Haldudo whipping Andrés, tied half-naked to a tree. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1923-Wien-Schroll-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.4 Adventure of the merchants from Toledo",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "73",
+    "Image Dimension": "60 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote falls defeated (by the groom of the silk merchants), breaking his lance.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.4 Adventure of the merchants from Toledo<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote falls defeated (by the groom of the silk merchants), breaking his lance. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1923-Wien-Schroll-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho; second sally",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 DQ’s second sally with Sancho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "99",
+    "Image Dimension": "123 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Canonical image of don Quixote mounted on Rocinante and followed by Sancho on his donkey.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 DQ’s second sally with Sancho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Canonical image of don Quixote mounted on Rocinante and followed by Sancho on his donkey. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1923-Wien-Schroll-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated by the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "103",
+    "Image Dimension": "125 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Rocinante fall defeated by the windmill sail; Dutch windmills, not Spanish.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Rocinante fall defeated by the windmill sail; Dutch windmills, not Spanish. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1923-Wien-Schroll-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Benedictine monks and the carriage of the Basque lady",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.3 Episode with friars of St. Benedict\n8.4 Adventure with the Basque",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "109",
+    "Image Dimension": "60 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Two Benedictine monks followed by the carriage of a Basque lady.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.3 Episode with friars of St. Benedict<br/>8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Two Benedictine monks followed by the carriage of a Basque lady. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1923-Wien-Schroll-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the Basque",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 9",
+    "Subject": "9.2 Conclusion of adventure with Basque",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "124",
+    "Image Dimension": "60 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote orders the Basque (defeated on the ground) to go to El Toboso to prostrate himself before Dulcinea.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "9.2 Conclusion of adventure with Basque<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote orders the Basque (defeated on the ground) to go to El Toboso to prostrate himself before Dulcinea. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1923-Wien-Schroll-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the shepherds",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Encounter with shepherds, real and pretended",
+    "Illustration Type": "Head vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "134",
+    "Image Dimension": "67 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho eating with the shepherds.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Encounter with shepherds, real and pretended<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho eating with the shepherds. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1923-Wien-Schroll-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rocinante and the mares",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.1 Episode of Rocinante and the mares",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "185",
+    "Image Dimension": "85 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Rocinante and one of the mares.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.1 Episode of Rocinante and the mares<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Rocinante and one of the mares. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1923-Wien-Schroll-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote taken to the inn by Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.4 DQ and SP arrive at the second inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "195",
+    "Image Dimension": "56 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Sancho takes don Quixote on his donkey to a near inn; Rocinante follows them.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.4 DQ and SP arrive at the second inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho takes don Quixote on his donkey to a near inn; Rocinante follows them. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1923-Wien-Schroll-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the innkeeper's daughter",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.1 DQ and SP arrival at second inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "197",
+    "Image Dimension": "60 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "At the inn, don Quixote's wounds are treated by the innkeeper's daughter; also the innkeeper's wife and Maritornes.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.1 DQ and SP arrival at second inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At the inn, don Quixote's wounds are treated by the innkeeper's daughter; also the innkeeper's wife and Maritornes. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1923-Wien-Schroll-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Maritornes",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.2 Episode of Maritornes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "204",
+    "Image Dimension": "122 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "At night, don Quixote mistakes Maritornes for the lady of the castle; in the background, the muleteer.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.2 Episode of Maritornes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At night, don Quixote mistakes Maritornes for the lady of the castle; in the background, the muleteer. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1923-Wien-Schroll-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's blanketing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "220",
+    "Image Dimension": "90 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Sancho's blanketing at the inn court of Juan Palomeque's inn; don Quixote observes the scene from behind the inn wall.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho's blanketing at the inn court of Juan Palomeque's inn; don Quixote observes the scene from behind the inn wall. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1923-Wien-Schroll-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "233",
+    "Image Dimension": "70 x 60",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a flock of sheep; in the background, a shepherd or Sancho.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a flock of sheep; in the background, a shepherd or Sancho. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1923-Wien-Schroll-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho vomiting",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.2 SP counting DQ’s teeth",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "236",
+    "Image Dimension": "66 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Counting don Quixote's teeth, the knight vomits, causing Sancho's vomit too.\nCrude humour.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.2 SP counting DQ’s teeth<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Counting don Quixote's teeth, the knight vomits, causing Sancho's vomit too. <br/>Crude humour. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1923-Wien-Schroll-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote charging against Alonso López",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "245",
+    "Image Dimension": "66 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "At night, don Quixote, mounted on Rocinante, charges against one of the ecclesiastics, Alonso López, defeating him.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At night, don Quixote, mounted on Rocinante, charges against one of the ecclesiastics, Alonso López, defeating him. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1923-Wien-Schroll-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's mishap",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.4 SP’s mishap (cagada)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "265",
+    "Image Dimension": "105 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Sancho, frightened by a great noise, relieves himself beside don Quixote, who smells it.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.4 SP’s mishap (cagada)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho, frightened by a great noise, relieves himself beside don Quixote, who smells it. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1923-Wien-Schroll-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The galley-slaves",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Head vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "294",
+    "Image Dimension": "35 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "The galley slaves escorted by guards.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The galley slaves escorted by guards. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1923-Wien-Schroll-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Cardenio fighting with don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.3 Cardenio attacks DQ and SP",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "343",
+    "Image Dimension": "70 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "In Sierra Morena, Cardenio attacking don Quixote.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.3 Cardenio attacks DQ and SP<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In Sierra Morena, Cardenio attacking don Quixote. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1923-Wien-Schroll-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's love penance",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea\n25.4 SP’s embassy to Dulcinea;\n25.5 DQ performs mad acts",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "371",
+    "Image Dimension": "123 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "In Sierra Morena, don Quixote begins his love penance (halfnaked, somersaults), before Sancho leaves for El Toboso mounted on Rocinante.\nCrude details.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>25.4 SP’s embassy to Dulcinea;<br/>25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In Sierra Morena, don Quixote begins his love penance (halfnaked, somersaults), before Sancho leaves for El Toboso mounted on Rocinante. <br/>Crude details. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1923-Wien-Schroll-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dorotea",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "412",
+    "Image Dimension": "123 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "In Sierra Morena, Dorotea washing her feet in a brook; in the background, the barber or the priest.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In Sierra Morena, Dorotea washing her feet in a brook; in the background, the barber or the priest. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1923-Wien-Schroll-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-01-027.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Princess Micomicona",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "445",
+    "Image Dimension": "106 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "In Sierra Morena, Princess Micomicona (Dorotea) kneels before don Quixote asking for his help; also, Sancho and the barber (disguised as Micomicona's squire with a fake beard).\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In Sierra Morena, Princess Micomicona (Dorotea) kneels before don Quixote asking for his help; also, Sancho and the barber (disguised as Micomicona's squire with a fake beard). <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1923-Wien-Schroll-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 29,
+   "filename": "1923-Wien-Schroll-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 30,
+   "filename": "1923-Wien-Schroll-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the wineskins",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "80",
+    "Image Dimension": "122 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "At the inn, don Quixote attacking several wineskins (asleep, in shirt, with a blanket around his arm...).\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At the inn, don Quixote attacking several wineskins (asleep, in shirt, with a blanket around his arm...). <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1923-Wien-Schroll-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's arms and letters speech",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 37",
+    "Subject": "37.3 DQ speech of arms and letters",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "120",
+    "Image Dimension": "122 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "At the inn, don Quixote begins his speech about arms and letters; listening to him, Sancho, don Fernando and Dorotea, Cardenio and Luscinda, and others.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "37.3 DQ speech of arms and letters<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At the inn, don Quixote begins his speech about arms and letters; listening to him, Sancho, don Fernando and Dorotea, Cardenio and Luscinda, and others. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1923-Wien-Schroll-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's vigil",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "208",
+    "Image Dimension": "40 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote's vigil outside the inn.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote's vigil outside the inn. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "1923-Wien-Schroll-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote hanging by his hand",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "223",
+    "Image Dimension": "123 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote remains hanging by his hand tied to an inn window when Rocinante moves away to smell one of the mares.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote remains hanging by his hand tied to an inn window when Rocinante moves away to smell one of the mares. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "1923-Wien-Schroll-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Agramant's camp",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "244",
+    "Image Dimension": "90 x 73",
+    "Page Dimension": "165 x 103",
+    "Commentary": "At the inn, don Quixote tries to calm down all the people fighting (Sancho, barber, officers, don Fernando, don Luis, innkeeper...).\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At the inn, don Quixote tries to calm down all the people fighting (Sancho, barber, officers, don Fernando, don Luis, innkeeper...). <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1923-Wien-Schroll-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote taken into a cage",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 46",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "261",
+    "Image Dimension": "60 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote is taken into a cage by enchanters (don Fernando, innkeeper... all disguised).\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote is taken into a cage by enchanters (don Fernando, innkeeper... all disguised). <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1923-Wien-Schroll-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-009.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-009",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote taken back home",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "269",
+    "Image Dimension": "63 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote is taken back home into a cage on an ox-cart; escorted by Holy Brotherhood officers, and followed by Sancho, the priest and barber.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote is taken back home into a cage on an ox-cart; escorted by Holy Brotherhood officers, and followed by Sancho, the priest and barber. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "1923-Wien-Schroll-02-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-010.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-010",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho relieving themselves",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 49",
+    "Subject": "49.1 SP and DQ dialogue about his enchantment",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "297",
+    "Image Dimension": "67 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho relieving themselves.\nGood drawing and engraving.\nCrude humour.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "49.1 SP and DQ dialogue about his enchantment<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho relieving themselves. <br/>Good drawing and engraving. <br/>Crude humour."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "1923-Wien-Schroll-02-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-011.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-011",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the goatherd Eugenio",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 50",
+    "Subject": "50.2 Encounter with goatherd (cabrero)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "315",
+    "Image Dimension": "30 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote, the priest and the barber with the goatherd Eugenio.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "50.2 Encounter with goatherd (cabrero)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, the priest and the barber with the goatherd Eugenio. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "1923-Wien-Schroll-02-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-012.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-012",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote fighting with the goatherd",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.1 Fight with the goatherd",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "326",
+    "Image Dimension": "60 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and the goatherd fighting; also in the scene, Sancho (running to help his master), the priest, and barber.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.1 Fight with the goatherd<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and the goatherd fighting; also in the scene, Sancho (running to help his master), the priest, and barber. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "1923-Wien-Schroll-02-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-013.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-013",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote returns to his village",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "335",
+    "Image Dimension": "122 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote, enchanted into a cage on an ox-cart, arrives to his village.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, enchanted into a cage on an ox-cart, arrives to his village. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "1923-Wien-Schroll-02-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-014.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-014",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quioxote in bed",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 1",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "362",
+    "Image Dimension": "92 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote resting in bed after the second sally.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote resting in bed after the second sally. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "1923-Wien-Schroll-02-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-015.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-015",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho enter El Toboso",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 9",
+    "Subject": "9.1 DQ and SP arrive to El Toboso",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "456",
+    "Image Dimension": "104 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote, mounted on Rocinante and accompanied by Sancho on his donkey, enters El Toboso at night.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "9.1 DQ and SP arrive to El Toboso<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante and accompanied by Sancho on his donkey, enters El Toboso at night. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "1923-Wien-Schroll-02-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-016.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-016",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The enchanted Dulcinea",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "474",
+    "Image Dimension": "123 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho observe how the enchanted Dulcinea and her maidens (peasant girls from El Toboso) ride away on their donkeys.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho observe how the enchanted Dulcinea and her maidens (peasant girls from El Toboso) ride away on their donkeys. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 44,
+   "filename": "1923-Wien-Schroll-02-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-017.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-017",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The bojiganga",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "483",
+    "Image Dimension": "84 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "The bojiganga frightening Rocinante (and don Quixote) with three blown bladders.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "The <i>bojiganga</i>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The <i>bojiganga</i> frightening Rocinante (and don Quixote) with three blown bladders. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 45,
+   "filename": "1923-Wien-Schroll-02-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-018.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-018",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and the squire sleeping",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 13",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire",
+    "Illustration Type": "Head vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "508",
+    "Image Dimension": "43 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Sancho and the Knight of the Mirrors' squire fall asleep after eating and drinking.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho and the Knight of the Mirrors' squire fall asleep after eating and drinking. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 46,
+   "filename": "1923-Wien-Schroll-02-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-019.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-019",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeats the Knight of the Mirrors",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "522",
+    "Image Dimension": "62 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote defeats the Knight of the Mirrors (Sansón Carrasco); Sancho observes the scene from a tree.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote defeats the Knight of the Mirrors (Sansón Carrasco); Sancho observes the scene from a tree. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 47,
+   "filename": "1923-Wien-Schroll-02-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-020.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-020",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the curds in his helmet",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.1 The cheese in DQ’s helmet",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "546",
+    "Image Dimension": "82 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote squeezes the curds that Sancho had placed inside when he gets ready to fight a lion.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.1 The cheese in DQ’s helmet<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote squeezes the curds that Sancho had placed inside when he gets ready to fight a lion. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 48,
+   "filename": "1923-Wien-Schroll-02-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-02-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-02-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-02-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-02-021.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-02-021",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "555",
+    "Image Dimension": "123 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote stands ready to fight a lion, but the animal remains into its cage; in the background, Sancho, don Diego and the carter.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote stands ready to fight a lion, but the animal remains into its cage; in the background, Sancho, don Diego and the carter. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 49,
+   "filename": "1923-Wien-Schroll-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 50,
+   "filename": "1923-Wien-Schroll-03-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 51,
+   "filename": "1923-Wien-Schroll-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho wake up",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 20",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "33",
+    "Image Dimension": "50 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Beginning of chapter: \"...cuando don Quijote, sacudiendo la pereza de sus miembros, se puso en pie y llamó a su escudero Sancho, que aún todavía roncaba\" (20:2).\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Beginning of chapter: \"...cuando don Quijote, sacudiendo la pereza de sus miembros, se puso en pie y llamó a su escudero Sancho, que aún todavía roncaba\" (20:2). <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 52,
+   "filename": "1923-Wien-Schroll-03-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-004.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-004",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Camacho's wedding",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Wedding of Camacho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "37",
+    "Image Dimension": "122 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Preparations for Camacho's wedding.\nDetailed setting accurate to Cervantes' description.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Wedding of Camacho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Preparations for Camacho's wedding. <br/>Detailed setting accurate to Cervantes' description. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 53,
+   "filename": "1923-Wien-Schroll-03-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-005.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-005",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Basilio's pretended death",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 21",
+    "Subject": "21.1 Basilio’s deception",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "51",
+    "Image Dimension": "82 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote holding Basilio, who has pretended to stab himself; around, Quiteria, Camacho, the priest, and others.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.1 Basilio’s deception<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote holding Basilio, who has pretended to stab himself; around, Quiteria, Camacho, the priest, and others. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 54,
+   "filename": "1923-Wien-Schroll-03-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-006.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-006",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote prays before descending into Montesinos' cave",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "68",
+    "Image Dimension": "90 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote, knelt, prays before descending into Montesinos' cave; Sancho holds the rope tied to don Quixote.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, knelt, prays before descending into Montesinos' cave; Sancho holds the rope tied to don Quixote. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 55,
+   "filename": "1923-Wien-Schroll-03-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-007.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-007",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and the cousin holding the rope",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "70",
+    "Image Dimension": "82 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Sancho and the cousin holding a rope (to which don Quixote is tied) at the mouth of Montesinos' cave.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho and the cousin holding a rope (to which don Quixote is tied) at the mouth of Montesinos' cave. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 56,
+   "filename": "1923-Wien-Schroll-03-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-008.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-008",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote telling his adventure",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ’s tale of his experience in the cave",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "73",
+    "Image Dimension": "63 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote tells his adventure into Montesinos' cave to Sancho and the cousin.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ’s tale of his experience in the cave<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote tells his adventure into Montesinos' cave to Sancho and the cousin. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 57,
+   "filename": "1923-Wien-Schroll-03-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-009.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-009",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Maese Pedro's theater",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.2 Representation of Melisendra’s puppet show",
+    "Illustration Type": "Head vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "115",
+    "Image Dimension": "40 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and others attend Maese Pedro's puppet representation.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.2 Representation of Melisendra’s puppet show<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and others attend Maese Pedro's puppet representation. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 58,
+   "filename": "1923-Wien-Schroll-03-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-010.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-010",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking Maese Pedro's theater",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "122",
+    "Image Dimension": "123 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote attacking and destroying Maese Pedro's theater and puppets; around, guests and Maese Pedro's ape.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote attacking and destroying Maese Pedro's theater and puppets; around, guests and Maese Pedro's ape. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 59,
+   "filename": "1923-Wien-Schroll-03-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-011.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-011",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho in the enchanted boat",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "152",
+    "Image Dimension": "122 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho sail away in the enchanted boat in the Ebro river, while Rocinante and Sancho's donkey remain on shore.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho sail away in the enchanted boat in the Ebro river, while Rocinante and Sancho's donkey remain on shore. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 60,
+   "filename": "1923-Wien-Schroll-03-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-012.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-012",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho falling into the river",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "158",
+    "Image Dimension": "82 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho fall into the Ebro river when the boat crashes against the mill-wheel .\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho fall into the Ebro river when the boat crashes against the mill-wheel . <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 61,
+   "filename": "1923-Wien-Schroll-03-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-013.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-013",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho falling before the Duchess",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "166",
+    "Image Dimension": "102 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho fallen from their mounts before the Duchess.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho fallen from their mounts before the Duchess. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 62,
+   "filename": "1923-Wien-Schroll-03-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-014.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-014",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's arrival to the Duke's palace",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "171",
+    "Image Dimension": "122 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote is welcome to the Duke's palace.\nDetailed scene accurate to Cervantes' description.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote is welcome to the Duke's palace. <br/>Detailed scene accurate to Cervantes' description. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 63,
+   "filename": "1923-Wien-Schroll-03-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-015.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-015",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote getting dressed for dinner",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "175",
+    "Image Dimension": "82 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote, helped by Sancho, gets dressed for dinner with the Dukes.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, helped by Sancho, gets dressed for dinner with the Dukes. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 64,
+   "filename": "1923-Wien-Schroll-03-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-016.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-016",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho talking to the Dukes, don Quixote and the ecclesiastic",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "178",
+    "Image Dimension": "52 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Sancho telling a tale to the Dukes; also, don Quixote and the ecclesiastic; \"Convidó el duque a don Quijote con la cabecera de la mesa, y aunque él lo rehusó, las importunaciones del duque fueron tantas, que la hubo de tomar. El eclesiástico se sentó frontero, y el duque y la duquesa, a los dos lados. A todo estaba presente Sancho, embobado y atónito de ver la honra que a su señor aquellos príncipes le hacían\" (31:2).\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho telling a tale to the Dukes; also, don Quixote and the ecclesiastic; \"Convidó el duque a don Quijote con la cabecera de la mesa, y aunque él lo rehusó, las importunaciones del duque fueron tantas, que la hubo de tomar. El eclesiástico se sentó frontero, y el duque y la duquesa, a los dos lados. A todo estaba presente Sancho, embobado y atónito de ver la honra que a su señor aquellos príncipes le hacían\" (31:2). <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 65,
+   "filename": "1923-Wien-Schroll-03-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-017.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-017",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's beard soaped",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.3 Washing of beards episode",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "192",
+    "Image Dimension": "123 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote seated with his beard soaped, waiting for the Duchess' maidens.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.3 Washing of beards episode<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote seated with his beard soaped, waiting for the Duchess' maidens. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 66,
+   "filename": "1923-Wien-Schroll-03-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-018.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-018",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and the Duchess",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 33",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "208",
+    "Image Dimension": "44 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Sancho talking to the Duchess about Dulcinea's pretended enchantment; also dueñas and maidens.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho talking to the Duchess about Dulcinea's pretended enchantment; also dueñas and maidens. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 67,
+   "filename": "1923-Wien-Schroll-03-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-019.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-019",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote helps Sancho to get down from the tree",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "224",
+    "Image Dimension": "75 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "After the wild boar hunt, don Quixote helps Sancho to get down from the tree.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "After the wild boar hunt, don Quixote helps Sancho to get down from the tree. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 68,
+   "filename": "1923-Wien-Schroll-03-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-020.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-020",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The enchanter's cart",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "231",
+    "Image Dimension": "45 x 73",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Arrival of one of the enchanters' carts.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Arrival of one of the enchanters' carts. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 69,
+   "filename": "1923-Wien-Schroll-03-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-021.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-021",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Trifaldín",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 36",
+    "Subject": "36.1 Arrival of Trifaldín",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "250",
+    "Image Dimension": "75 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Arrival of white-bearded giant Trifaldín, with a huge scimitar; followed by drummers and a fife player.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "36.1 Arrival of Trifaldín<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Arrival of white-bearded giant Trifaldín, with a huge scimitar; followed by drummers and a fife player. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 70,
+   "filename": "1923-Wien-Schroll-03-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-022.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-022",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Clavileño",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "287",
+    "Image Dimension": "75 x 73",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho get ready to mount on wooden horse Clavileño; Countess Dolorida blindfolds don Quixote: \"Y sacando un pañuelo de la faldriquera, pidió a la Dolorida que le cubriese muy bien los ojos\" (41:2).\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho get ready to mount on wooden horse Clavileño; Countess Dolorida blindfolds don Quixote: \"Y sacando un pañuelo de la faldriquera, pidió a la Dolorida que le cubriese muy bien los ojos\" (41:2). <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 71,
+   "filename": "1923-Wien-Schroll-03-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-023.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-023",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote alone at the castle",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 44",
+    "Subject": "44.2 DQ misses SP\n44.3 DQ alone at palace is accosted by Altisidora",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "324",
+    "Image Dimension": "125 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote alone at the Duke's castle.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.2 DQ misses SP<br/>44.3 DQ alone at palace is accosted by Altisidora<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote alone at the Duke's castle. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 72,
+   "filename": "1923-Wien-Schroll-03-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-024.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-024",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's arrival at Barataria Island",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 SP arrives to Barataria",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "333",
+    "Image Dimension": "77 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Sancho arrives to Barataria Island, where he is welcome by the city authorities.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 SP arrives to Barataria<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho arrives to Barataria Island, where he is welcome by the city authorities. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 73,
+   "filename": "1923-Wien-Schroll-03-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-025.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-025",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote bandaged",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "366",
+    "Image Dimension": "125 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote, as seen by doña Rodríguez at night: standing, wrapped with a blanket, bandaged...\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, as seen by doña Rodríguez at night: standing, wrapped with a blanket, bandaged... <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 74,
+   "filename": "1923-Wien-Schroll-03-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-026.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-026",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho alarmed",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.1 Invasion of Barataria",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "440",
+    "Image Dimension": "72 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "In Barataria Island, Sancho is awaked by the noises of the invasion.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.1 Invasion of Barataria<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In Barataria Island, Sancho is awaked by the noises of the invasion. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 75,
+   "filename": "1923-Wien-Schroll-03-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-027.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-027",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote leaves the Duke's castle",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 57",
+    "Subject": "57.1 DQ leaves duke’s palace",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "482",
+    "Image Dimension": "76 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho get ready to leave the Dukes' castle.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "57.1 DQ leaves duke’s palace<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho get ready to leave the Dukes' castle. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 76,
+   "filename": "1923-Wien-Schroll-03-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-028.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-028",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho eating",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 59",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "506",
+    "Image Dimension": "55 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and sancho eating: \"Al polvo y al cansancio que don Quijote y Sancho sacaron del descomedimiento de los toros socorrió una fuente clara y limpia que entre una fresca arboleda hallaron, en el margen de la cual, dejando libres sin jáquima y freno1 al rucio y a Rocinante, los dos asendereados amo y mozo se sentaron\" (59:2).\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and sancho eating: \"Al polvo y al cansancio que don Quijote y Sancho sacaron del descomedimiento de los toros socorrió una fuente clara y limpia que entre una fresca arboleda hallaron, en el margen de la cual, dejando libres sin jáquima y freno1 al rucio y a Rocinante, los dos asendereados amo y mozo se sentaron\" (59:2). <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 77,
+   "filename": "1923-Wien-Schroll-03-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-029.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-029",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho fighting",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 60",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "521",
+    "Image Dimension": "75 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho fighting because the knight had tried to whip the squire while sleeping.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho fighting because the knight had tried to whip the squire while sleeping. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 78,
+   "filename": "1923-Wien-Schroll-03-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-030.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-030",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho arrive to the sea shore",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 61",
+    "Subject": "61.1 DQ arrives in Barcelona",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "541",
+    "Image Dimension": "112 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho arrive to the sea shore.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "61.1 DQ arrives in Barcelona<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho arrive to the sea shore. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 79,
+   "filename": "1923-Wien-Schroll-03-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-031.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-031",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rocinante and Sancho's donkey kicking",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 61",
+    "Subject": "61.1 DQ arrives in Barcelona",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "544",
+    "Image Dimension": "60 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "At the entry of Barcelona, when some children place a bunch of furze under the tails of Rocinante and the donkey, the animals begin to kick, throwing don Quixote and Sancho to the ground.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "61.1 DQ arrives in Barcelona<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At the entry of Barcelona, when some children place a bunch of furze under the tails of Rocinante and the donkey, the animals begin to kick, throwing don Quixote and Sancho to the ground. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 80,
+   "filename": "1923-Wien-Schroll-03-032.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-032.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-032.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-032.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-032.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-032",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote dancing",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "553",
+    "Image Dimension": "100 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote dancing at don Antonio Moreno's house.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote dancing at don Antonio Moreno's house. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 81,
+   "filename": "1923-Wien-Schroll-03-033.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-033.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-033.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-033.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-033.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-033",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote getting in the galley",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 63",
+    "Subject": "63.1 Episode of galleys at sea",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "566",
+    "Image Dimension": "80 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote gets into the galley with don Antonio Moreno and Sancho.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "63.1 Episode of galleys at sea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote gets into the galley with don Antonio Moreno and Sancho. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 82,
+   "filename": "1923-Wien-Schroll-03-034.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-034.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-034.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-034.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-034.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-034",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 65",
+    "Subject": "",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "597",
+    "Image Dimension": "50 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho leave Barcelona.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho leave Barcelona. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 83,
+   "filename": "1923-Wien-Schroll-03-035.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-035.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-035.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-035.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-035.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-035",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Altisidora's pretended death",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 69",
+    "Subject": "69.1 DQ and SP back the Dukes´ palace\n69.2 Altisidora’s mock death and resurrection",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "626",
+    "Image Dimension": "90 x 73",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho are taken back to the Duke's castle, where they encounter a catafalque.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "69.1 DQ and SP back the Dukes´ palace<br/>69.2 Altisidora’s mock death and resurrection<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho are taken back to the Duke's castle, where they encounter a catafalque. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 84,
+   "filename": "1923-Wien-Schroll-03-036.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-036.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-036.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-036.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-036.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-036",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho whipping himself",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 71",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "651",
+    "Image Dimension": "85 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Sancho starts to whip himself while don Quixote counts the lashes; after a while, Sancho begins to whip the trees.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho starts to whip himself while don Quixote counts the lashes; after a while, Sancho begins to whip the trees. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 85,
+   "filename": "1923-Wien-Schroll-03-037.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-037.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-037.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-037.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-037.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-037",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote encounters the priest",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 73",
+    "Subject": "73.3 DQ and SP returns to their houses",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "667",
+    "Image Dimension": "112 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho arrive to their village, where they encounter the priest.\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "73.3 DQ and SP returns to their houses<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho arrive to their village, where they encounter the priest. <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 86,
+   "filename": "1923-Wien-Schroll-03-038.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-038.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-038.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-038.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-038.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-038",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's death",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "681",
+    "Image Dimension": "64 x 72",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote (Alonso Quijano) dies sane in his bed; in the foreground, Sancho, housekeeper or niece, and others (silhouettes).\nVery original and expressive use of wood-engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote (Alonso Quijano) dies sane in his bed; in the foreground, Sancho, housekeeper or niece, and others (silhouettes). <br/>Very original and expressive use of wood-engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 87,
+   "filename": "1923-Wien-Schroll-03-039.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1379/1923-Wien-Schroll-03-039.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1379/1923-Wien-Schroll-03-039.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1379/1923-Wien-Schroll-03-039.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1379&image=1923-Wien-Schroll-03-039.jpg"
+   },
+   "fields": {
+    "Image": "1923-Wien-Schroll-03-039",
+    "Illustration No.": "1",
+    "Illustrator": "Hans Alexander Mueller",
+    "Engraver": "Hans Alexander Mueller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Farewell",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "683",
+    "Image Dimension": "15 x 54",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Ornamental tailpiece; a branch with the word \"LEBEWOHL\" (farewell).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#406\">Hans Alexander Mueller</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#406\">Hans Alexander Mueller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  }
+ ]
+}

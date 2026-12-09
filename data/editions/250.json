@@ -1,0 +1,2001 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=49&orderBy=1",
+  "listing_page": 49,
+  "listing_position": 976,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=250&orderBy=1&page=1",
+  "gallery_image_count": 50
+ },
+ "edition_id": "250",
+ "fields": {
+  "Year": "1950",
+  "Place": "New York",
+  "Publisher": "Heritage Press",
+  "Title": "Don Quixote, the Ingenious Gentleman of La Mancha",
+  "Author": "",
+  "Translator": "John Ormsby",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "",
+  "Library": "EU",
+  "Illustrations": "1 frontispiece and 47 chapter illustrations by Edy Legrand.",
+  "Description": "Introduction by Irwin Edman"
+ },
+ "fields_html": {
+  "Year": "<b>1950</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-003-t.jpg\" target=\"_blank\">\n<i>Don Quixote, the Ingenious Gentleman of La Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=250&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/250.gif"
+ },
+ "edition_key": "250",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1950-NY-Heritage-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-001-c.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1950-NY-Heritage-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote de la Mancha",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.2 Quixote illustration",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote de la Mancha; excellent portrait, with good expression.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.2 Quixote illustration<br/>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1950-NY-Heritage-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1950-NY-Heritage-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1950-NY-Heritage-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote reading chivalry books at his library",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels\n1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p 20",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote at his library imagining the characters from the chivalry books (maidens, knights, serpents, enchanters...).\nOutstanding illustration, with a very personal style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote at his library imagining the characters from the chivalry books (maidens, knights, serpents, enchanters...). <br/>Outstanding illustration, with a very personal style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1950-NY-Heritage-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE INN SEEMS A CASTLE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.2. DQ arrives at inn (castle)\n2.3. DQ received by ”ladies”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 57",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote, mounted on Rocinante, arrives at the first inn; around, the innkeeper, both party girls, and others.\nDetailed and accurate setting.\nOutstanding illustration, with a very personal style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.2. DQ arrives at inn (castle)<br/>2.3. DQ received by ”ladies”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, arrives at the first inn; around, the innkeeper, both party girls, and others. <br/>Detailed and accurate setting. <br/>Outstanding illustration, with a very personal style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1950-NY-Heritage-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "QUIXOTE AND SANCHO SALLY FORTH UNSEEN",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 80",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote, mounted on Rocinante, and followed by Sancho on his donkey leaving their village in search of adventures; canonical image of the second sally.\nOutstanding illustration, with a very personal style; detailed setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, and followed by Sancho on his donkey leaving their village in search of adventures; canonical image of the second sally. <br/>Outstanding illustration, with a very personal style; detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1950-NY-Heritage-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "QUIXOTE ATTACKS THE GIANT-WITH-LONG-ARMS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 88",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against several windmills (Legrand has represented both the real windmills and the imaginary giants); aside, Sancho on his donkey.\nOutstanding illustration, with a very personal style; detailed setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against several windmills (Legrand has represented both the real windmills and the imaginary giants); aside, Sancho on his donkey. <br/>Outstanding illustration, with a very personal style; detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1950-NY-Heritage-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "QUIXOTE SPEAKS TO THE GOATHERDS OF CHIVALRY",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Encounter with shepherds, real and pretended\n11.2 Golden Age speech",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 96",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote delivering his speech about the Golden Age; around, several shepherds, goatherds, and Sancho.\nOutstanding illustration, with a very personal style; detailed setting (although the scene shouldn't be set indoors).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Encounter with shepherds, real and pretended<br/>11.2 Golden Age speech<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote delivering his speech about the Golden Age; around, several shepherds, goatherds, and Sancho. <br/>Outstanding illustration, with a very personal style; detailed setting (although the scene shouldn't be set indoors)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1950-NY-Heritage-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "HE FALLS OUT WITH CERTAIN HEARTLESS YANGUESANS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p.113",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote, Sancho, and Rocinante beaten up by a group of Yangüeses; in the background, Sancho's donkey and the mares.\nOutstanding illustration, with a very personal and expressive style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, Sancho, and Rocinante beaten up by a group of Yangüeses; in the background, Sancho's donkey and the mares. <br/>Outstanding illustration, with a very personal and expressive style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1950-NY-Heritage-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "ALL THE INNS HE LODGED IN WERE CASTLES IN HIS EYES",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.1 DQ and SP arrival at second inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 120",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote taken by the innkeeper's wife, her daughter and Sancho inside the inn.\nOutstanding illustration, with a very personal style; detailed setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.1 DQ and SP arrival at second inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote taken by the innkeeper's wife, her daughter and Sancho inside the inn. <br/>Outstanding illustration, with a very personal style; detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1950-NY-Heritage-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'THE HELMET OF THE GOD OF BATTLES SHALL NOT SURPASS IT'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 153",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote showing the helmet of Mambrino (barber basin) to Sancho; in the background, the barber running away.\nOutstanding illustration, with a very personal style; good gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote showing the helmet of Mambrino (barber basin) to Sancho; in the background, the barber running away. <br/>Outstanding illustration, with a very personal style; good gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1950-NY-Heritage-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'SOME DOZEN MEN STRUNG TOGETHER LIKE BEADS'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)\n22.2 Dialogue with galeotes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 160",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote, mounted on Rocinante, asking the galley-slaves about their crimes.\nOutstanding illustration, with a very personal style; good gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>22.2 Dialogue with galeotes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, asking the galley-slaves about their crimes. <br/>Outstanding illustration, with a very personal style; good gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1950-NY-Heritage-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE PLACE FOR THE PERFORMANCE OF HIS PENANCE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 177",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote, mounted on Rocinante, and Sancho, on foot, crossing Sierra Morena.\nOutstanding illustration, with a very personal style; expressive landscape.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, and Sancho, on foot, crossing Sierra Morena. <br/>Outstanding illustration, with a very personal style; expressive landscape."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1950-NY-Heritage-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'ALL I CAN SAY IS THAT I DID PERCEIVE A LITTLE ODOUR'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 216",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Sancho telling don Quixote his (fake) embassy to El Toboso; in the background, Princess Micomicona (Dorotea), the priest, and the barber.\nOutstanding illustration, with a very personal style; excellent gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho telling don Quixote his (fake) embassy to El Toboso; in the background, Princess Micomicona (Dorotea), the priest, and the barber. <br/>Outstanding illustration, with a very personal style; excellent gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1950-NY-Heritage-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "CAMILLA STAINS THE STRANGE FARCE WITH HER BLOOD",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Reading of El curioso impertinente continues",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 249",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Camilla pretends to stab herself before Leonela and Lotario; aside, hidden behind the curtains, Anselmo.\nOutstanding illustration, with a very personal style; detailed setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Reading of El curioso impertinente continues<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Camilla pretends to stab herself before Leonela and Lotario; aside, hidden behind the curtains, Anselmo. <br/>Outstanding illustration, with a very personal style; detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1950-NY-Heritage-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE MEETING WITH THE VEILED LADY",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 36",
+    "Subject": "36.1 Arrival of Luscinda, Don Fernando at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 256",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Fernando, his companions, and Luscinda, all on horseback and wearing masks, arrive to the inn; the innkeeper Juan Palomeque welcomes them.\nOutstanding illustration, with a very personal style; excellent composition and variety of figures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "36.1 Arrival of Luscinda, Don Fernando at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Fernando, his companions, and Luscinda, all on horseback and wearing masks, arrive to the inn; the innkeeper Juan Palomeque welcomes them. <br/>Outstanding illustration, with a very personal style; excellent composition and variety of figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1950-NY-Heritage-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE TURKS HAD TO WIN THE FORT INCH BY INCH",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 39",
+    "Subject": "39.1 Episode of the captive\n39.2 Captive’s tale",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 273",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "The Turks conquer the Goletta and the fort.\nOutstanding and very expressive illustration, with a very personal style; detailed setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "39.1 Episode of the captive<br/>39.2 Captive’s tale<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The Turks conquer the Goletta and the fort. <br/>Outstanding and very expressive illustration, with a very personal style; detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1950-NY-Heritage-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE LOVELY ZORAÏDA FAINTS IN HIS ARMS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato\n41.2 The captive and Zoraida’s escape in boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 289",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "The captive carrying Zoraida, fainted in his arms, to the boat while other Christians take her father Agi Morato with his hands bounds and a napkin tied over his mouth.\nOutstanding illustration, with a very personal style; good variety of gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato<br/>41.2 The captive and Zoraida’s escape in boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The captive carrying Zoraida, fainted in his arms, to the boat while other Christians take her father Agi Morato with his hands bounds and a napkin tied over his mouth. <br/>Outstanding illustration, with a very personal style; good variety of gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1950-NY-Heritage-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'HE CURSED HIS WANT OF SENSE AND JUDGMENT'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 304",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Four travelers (servants of don Luis' father) arrive to the inn while don Quixote remains standing on Rocinante with his hand tied to the inn window.\nOutstanding illustration, with a very personal style; detailed setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Four travelers (servants of don Luis' father) arrive to the inn while don Quixote remains standing on Rocinante with his hand tied to the inn window. <br/>Outstanding illustration, with a very personal style; detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1950-NY-Heritage-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'THE WHOLE IN WAS CHAOS, COMPLICATION, AND GENERAL ENTANGLEMENT'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 312",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Agramant's Camp; in the inn courtyard, fight among don Fernando, the officers of the Holly Brotherhood, the innkeeper, don Quixote, Sancho, the barber, don Luis, servants...; in the background, the priest and the female characters (Dorotea, Luscinda, the innkeeper's wife...) yelling.\nOutstanding illustration, with a very personal style; excellent variety of figures, gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Agramant's Camp; in the inn courtyard, fight among don Fernando, the officers of the Holly Brotherhood, the innkeeper, don Quixote, Sancho, the barber, don Luis, servants...; in the background, the priest and the female characters (Dorotea, Luscinda, the innkeeper's wife...) yelling. <br/>Outstanding illustration, with a very personal style; excellent variety of figures, gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1950-NY-Heritage-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE STRANGE MANNER IN WHICH QUIXOTE WAS ENCHANTED",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 321",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote leaves the inn enchanted in a cage on a oxcart; followed by Rocinante and Sancho, and escorted by officers, the priest, and the barber.\nOutstanding illustration, with a very personal style; good composition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote leaves the inn enchanted in a cage on a oxcart; followed by Rocinante and Sancho, and escorted by officers, the priest, and the barber. <br/>Outstanding illustration, with a very personal style; good composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1950-NY-Heritage-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE CANON ASTONISHED AT QUIXOTE'S METHODICAL NONSENSE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 50",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 336",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote and the canon from Toledo talking about chivalry books; aside, the priest, the barber, Sancho, officers, and servants; all seated in the shade of some trees and making their repast.\nOutstanding illustration, with a very personal style; excellent and very complete composition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and the canon from Toledo talking about chivalry books; aside, the priest, the barber, Sancho, officers, and servants; all seated in the shade of some trees and making their repast. <br/>Outstanding illustration, with a very personal style; excellent and very complete composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1950-NY-Heritage-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "QUIXOTE CHALLENGES THE PENITENTS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 345",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders a procession of penitents to release the princess (an image of the Virgin Mary) that they carry captive.\nOutstanding illustration, with a very personal style; good composition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders a procession of penitents to release the princess (an image of the Virgin Mary) that they carry captive. <br/>Outstanding illustration, with a very personal style; good composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1950-NY-Heritage-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote in bed",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 353",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote resting in bed.\nOutstanding illustration, with a very personal style; excellent portrait.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote resting in bed. <br/>Outstanding illustration, with a very personal style; excellent portrait."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1950-NY-Heritage-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'THE AUTHOR OF OUR STORY WILL BE SOME SAGE ENCHANTER'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 2",
+    "Subject": "2.2 News about publication of DQ Part I",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 368",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote, in bed, is informed by Sancho about the publication of the first part of his adventures.\nOutstanding illustration, with a very personal style; good portraits.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.2 News about publication of DQ Part I<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, in bed, is informed by Sancho about the publication of the first part of his adventures. <br/>Outstanding illustration, with a very personal style; good portraits."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1950-NY-Heritage-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-027.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "SANCHO COMES HOME IN HIGH SPIRITS",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 377",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Sancho talking to his wife Teresa about the new sally.\nOutstanding illustration, with a very personal style; good gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho talking to his wife Teresa about the new sally. <br/>Outstanding illustration, with a very personal style; good gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1950-NY-Heritage-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-028.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE KNIGHT OF THE GROVE QUERIES QUIXOTE ABOUT LOVE",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 12",
+    "Subject": "12.1 Encounter and adventure with the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 408",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "At night in a forest, don Quixote and Sancho encounter the Knight of the Mirrors (Sansón Carrasco) and his squire (Tomé Cecial).\nOutstanding illustration, with a very personal style; good setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "12.1 Encounter and adventure with the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At night in a forest, don Quixote and Sancho encounter the Knight of the Mirrors (Sansón Carrasco) and his squire (Tomé Cecial). <br/>Outstanding illustration, with a very personal style; good setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1950-NY-Heritage-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-029.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "TRANQUIL COLLOQUY BETWEEN TWO SQUIRES",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 13",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 417",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Sancho and the Knight of the Mirrors' squire (Tomé Cecial with a fake ugly nose) spend the night talking, eating, and drinking.\nOutstanding illustration, with a very personal style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho and the Knight of the Mirrors' squire (Tomé Cecial with a fake ugly nose) spend the night talking, eating, and drinking. <br/>Outstanding illustration, with a very personal style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1950-NY-Heritage-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-030.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "QUIXOTE AT CLOSE QUARTERS WITH THE LION",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 432",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote gets ready to fight against a lion, but the animal remains into its cage.\nOutstanding illustration, with a very personal style; basic composition for this scene.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote gets ready to fight against a lion, but the animal remains into its cage. <br/>Outstanding illustration, with a very personal style; basic composition for this scene."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1950-NY-Heritage-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-031.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-031",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "QUIXOTE DIRECTS THE FENCING",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Encounter with shepherds and two students",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 441",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote acting as judge during a fencing duel between two students/priests (Corchuelo); aside, the laborers, and Sancho.\nOutstanding illustration, with a very personal style; good setting and composition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Encounter with shepherds and two students<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote acting as judge during a fencing duel between two students/priests (Corchuelo); aside, the laborers, and Sancho. <br/>Outstanding illustration, with a very personal style; good setting and composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1950-NY-Heritage-01-032.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-032.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-032.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-032.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-032.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-032",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'ALL THE DISTINGUISHED PEOPLE OF THE VILLAGE'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Wedding of Camacho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 449",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Arrival of Camacho and Quiteria; around, people cheering and yelling.\nOutstanding illustration, with a very personal style; excellent variety of figures, gestures, and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Wedding of Camacho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Arrival of Camacho and Quiteria; around, people cheering and yelling. <br/>Outstanding illustration, with a very personal style; excellent variety of figures, gestures, and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "1950-NY-Heritage-01-033.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-033.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-033.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-033.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-033.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-033",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "QUIXOTE CALLS FOR MORE ROPE",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 464",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote, tied to a rope held by Sancho and the bachelor's cousin, descends inside Montesinos' cave.\nOutstanding illustration, with a very personal style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, tied to a rope held by Sancho and the bachelor's cousin, descends inside Montesinos' cave. <br/>Outstanding illustration, with a very personal style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "1950-NY-Heritage-01-034.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-034.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-034.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-034.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-034.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-034",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'A BOY THAT EXPLAIN THE MYSTERIES'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.2 Representation of Melisendra’s puppet show",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 472",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote and Sancho (and other inn guests) watching the representation of don Gaiferos and Melisendra's puppet show, told by a boy.\nOutstanding illustration, with a very personal style; good variety of figures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.2 Representation of Melisendra’s puppet show<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho (and other inn guests) watching the representation of don Gaiferos and Melisendra's puppet show, told by a boy. <br/>Outstanding illustration, with a very personal style; good variety of figures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1950-NY-Heritage-01-035.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-035.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-035.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-035.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-035.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-035",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'HE TAUGHT THE APE TO WHISPER IN HIS EAR'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 27",
+    "Subject": "27.1 Identity of Maese Pedro revealed (Ginés de Pasamonte)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 480",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Maese Pedro (Ginés de Pasamonte) with the ape whispering in his ear.\nOutstanding illustration, with a very personal style; good portrait.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "27.1 Identity of Maese Pedro revealed (Ginés de Pasamonte)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Maese Pedro (Ginés de Pasamonte) with the ape whispering in his ear. <br/>Outstanding illustration, with a very personal style; good portrait."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1950-NY-Heritage-01-036.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-036.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-036.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-036.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-036.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-036",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "QUIXOTE IS RECEIVED WITH POMP AND STATELINESS",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 497",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote, wearing a scarlet mantle and followed by Sancho, enters the Dukes' dinning room; around, the Dukes, the ecclesiastic, and servants.\nOutstanding illustration, with a very personal style; good variety of figures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, wearing a scarlet mantle and followed by Sancho, enters the Dukes' dinning room; around, the Dukes, the ecclesiastic, and servants. <br/>Outstanding illustration, with a very personal style; good variety of figures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "1950-NY-Heritage-01-037.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-037.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-037.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-037.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-037.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-037",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE AUDACITY OF THE BARBER DAMSELS",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.3 Washing of beards episode",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 505",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Several Duchess' maidens washing and soaping don Quixote's face.\nOutstanding illustration, with a very personal style; good variety of figures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.3 Washing of beards episode<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Several Duchess' maidens washing and soaping don Quixote's face. <br/>Outstanding illustration, with a very personal style; good variety of figures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "1950-NY-Heritage-01-038.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-038.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-038.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-038.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-038.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-038",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'AS GREAT A RETINUE AS A CROWNED KING'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 512",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "At night, the Dukes and don Quixote observe the arrival of a cart drawn by oxen, led by hideous demons, and with a venerable man in black (sage Lirgandeo); notice the Dukes looking at the reader.\nOutstanding illustration, with a very personal style; good variety of figures and expressions; very accurate representation.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At night, the Dukes and don Quixote observe the arrival of a cart drawn by oxen, led by hideous demons, and with a venerable man in black (sage Lirgandeo); notice the Dukes looking at the reader. <br/>Outstanding illustration, with a very personal style; good variety of figures and expressions; very accurate representation."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "1950-NY-Heritage-01-039.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-039.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-039.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-039.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-039.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-039",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE ADVENTURE OF THE DISTRESSED DUENNA",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 38",
+    "Subject": "38.1 Trifaldi’s story\n38.2 Arrival of Countess Trifaldi",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 529",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Arrival of Countess Trifaldi, accompanied by her squire, the white-bearded giant Trifaldín, and a group of veiled dueñas, and followed by three pages holding the points of her skirt.\nOutstanding illustration, with a very personal style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "38.1 Trifaldi’s story<br/>38.2 Arrival of Countess Trifaldi<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Arrival of Countess Trifaldi, accompanied by her squire, the white-bearded giant Trifaldín, and a group of veiled dueñas, and followed by three pages holding the points of her skirt. <br/>Outstanding illustration, with a very personal style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "1950-NY-Heritage-01-040.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-040.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-040.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-040.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-040.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-040",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE UNSHAVED LADIES OF THE DUENNA",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 39",
+    "Subject": "39.1 Trifaldi’s story continues\n39.2 The “dueñas” showing their beards",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 536",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "The dueñas showing their beards.\nOutstanding illustration, with a very personal style; good variety of figures and expressions, excellent caricatures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "39.1 Trifaldi’s story continues<br/>39.2 The “dueñas” showing their beards<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The dueñas showing their beards. <br/>Outstanding illustration, with a very personal style; good variety of figures and expressions, excellent caricatures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "1950-NY-Heritage-01-041.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-041.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-041.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-041.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-041.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-041",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE TERRIFIED QUIXOTE AND THE TERRIFIED PHANTOM",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 569",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "At night, doña Rodríguez enters don Quixote's room wearing spectacles and holding a candle; she encounters don Quixote standing on his bed, bandaged and wrapped in a blanket, frightening each other.\nBy the door, Altisidora and the Duchess spying.\nOutstanding illustration, with a very personal style; good expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At night, doña Rodríguez enters don Quixote's room wearing spectacles and holding a candle; she encounters don Quixote standing on his bed, bandaged and wrapped in a blanket, frightening each other. <br/>By the door, Altisidora and the Duchess spying. <br/>Outstanding illustration, with a very personal style; good expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "1950-NY-Heritage-01-042.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-042.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-042.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-042.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-042.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-042",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'SENOR GOVERNOR, THIS PERSON IS NOT A MAN'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 49",
+    "Subject": "49.1 SP in Barataria\n49.3 SP discovers a lady disguised as a man",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 577",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "During the night rounds in Barataria Island, Sancho discovers don Diego de la Llana's daughter in man clothes.\nOutstanding illustration, with a very personal style; good variety of figures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "49.1 SP in Barataria<br/>49.3 SP discovers a lady disguised as a man<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "During the night rounds in Barataria Island, Sancho discovers don Diego de la Llana's daughter in man clothes. <br/>Outstanding illustration, with a very personal style; good variety of figures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "1950-NY-Heritage-01-043.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-043.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-043.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-043.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-043.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-043",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "SENOR THE GOVERNOR SANCHO PANZA",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 51",
+    "Subject": "51.1 Exchange of letters between DQ and SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 592",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Governor Sancho in Barataria Island.\nOutstanding illustration, with a very personal style; good variety of figures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "51.1 Exchange of letters between DQ and SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Governor Sancho in Barataria Island. <br/>Outstanding illustration, with a very personal style; good variety of figures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 44,
+   "filename": "1950-NY-Heritage-01-044.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-044.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-044.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-044.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-044.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-044",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'SANCHO LEFT THEM FILLED WITH ADMIRATION'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.2 End of SP’s government\n53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 600",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Sancho, mounted on his donkey, leaves Barataria Island.\nOutstanding illustration, with a very personal style; detailed setting and good variety of figures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.2 End of SP’s government<br/>53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho, mounted on his donkey, leaves Barataria Island. <br/>Outstanding illustration, with a very personal style; detailed setting and good variety of figures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 45,
+   "filename": "1950-NY-Heritage-01-045.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-045.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-045.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-045.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-045.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-045",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE PRODIGIOUS AND UNPARALLED BATTLE WITH THE LACQUEY",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 56",
+    "Subject": "56.1 DQ agrees to fight Tosilos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 608",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote and Tosilos get ready for their combat.\nOutstanding illustration, with a very personal style; detailed setting and good variety of figures and expressions; excellent composition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "56.1 DQ agrees to fight Tosilos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Tosilos get ready for their combat. <br/>Outstanding illustration, with a very personal style; detailed setting and good variety of figures and expressions; excellent composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 46,
+   "filename": "1950-NY-Heritage-01-046.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-046.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-046.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-046.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-046.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-046",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'THIS AFFAIR OF THE NETS WILL PROVE ONE OF THE STRANGEST'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 625",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote and Sancho get entangled in the nets used by two shepherdesses to catch birds; in the background, the tents of the pretended shepherds.\nOutstanding illustration, with a very personal style; detailed setting and good variety of expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho get entangled in the nets used by two shepherdesses to catch birds; in the background, the tents of the pretended shepherds. <br/>Outstanding illustration, with a very personal style; detailed setting and good variety of expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 47,
+   "filename": "1950-NY-Heritage-01-047.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-047.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-047.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-047.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-047.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-047",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'WHEN A PERSON OF DISTINCTION COMES ON BOARD A GALLEY'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 63",
+    "Subject": "63.1 Episode of galleys at sea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 641",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "The general of the galley welcomes don Quixote on board.\nOutstanding illustration, with a very personal style; detailed setting and good variety of figures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "63.1 Episode of galleys at sea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The general of the galley welcomes don Quixote on board. <br/>Outstanding illustration, with a very personal style; detailed setting and good variety of figures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 48,
+   "filename": "1950-NY-Heritage-01-048.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-048.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-048.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-048.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-048.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-048",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'DEJECTED, MELANCHOLY, MOODY AND OUT OF SORTS'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 65",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 648",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Don Quixote, in bed, dejected, moody and out of sorts; aside, Sancho trying to comfort him.\nOutstanding illustration, with a very personal style; good expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, in bed, dejected, moody and out of sorts; aside, Sancho trying to comfort him. <br/>Outstanding illustration, with a very personal style; good expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 49,
+   "filename": "1950-NY-Heritage-01-049.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-049.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-049.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-049.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-049.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-049",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'BY HER BEAUTY SHE MADE DEATH ITSELF LOOK BEAUTIFUL'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 69",
+    "Subject": "69.1 DQ and SP back the Dukes´ palace\n69.2 Altisidora’s mock death and resurrection",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 665",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Altisidora pretending to be dead on a catafalque; beside it, a fair youth playing the harp (represented as a lyre) and singing; in the background, a stage with the Dukes and the kings Rhadamanthus and Minos.\nOutstanding illustration, with a very personal style; detailed setting and good variety of figures and expressions; great composition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "69.1 DQ and SP back the Dukes´ palace<br/>69.2 Altisidora’s mock death and resurrection<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Altisidora pretending to be dead on a catafalque; beside it, a fair youth playing the harp (represented as a lyre) and singing; in the background, a stage with the Dukes and the kings Rhadamanthus and Minos. <br/>Outstanding illustration, with a very personal style; detailed setting and good variety of figures and expressions; great composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 50,
+   "filename": "1950-NY-Heritage-01-050.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/250/1950-NY-Heritage-01-050.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/250/1950-NY-Heritage-01-050.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/250/1950-NY-Heritage-01-050.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=250&image=1950-NY-Heritage-01-050.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Heritage-01-050",
+    "Illustration No.": "1",
+    "Illustrator": "Edy Legrand",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'SUCH WAS THE END OF THE INGENIOUS GENTLEMAN OF LA MANCHA'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 680",
+    "Image Dimension": "210 x 165",
+    "Page Dimension": "285 x 205",
+    "Commentary": "Alonso Quijano's burial (scene imagined by the illustrator himself, not in Cervantes' text).\nOutstanding illustration, with a very personal style; detailed setting and good variety of figures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#709\">Edy Legrand</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Alonso Quijano's burial (scene imagined by the illustrator himself, not in Cervantes' text). <br/>Outstanding illustration, with a very personal style; detailed setting and good variety of figures and expressions."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

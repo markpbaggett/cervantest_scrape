@@ -1,0 +1,1050 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=49&orderBy=1",
+  "listing_page": 49,
+  "listing_position": 974,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1425&orderBy=1&page=1",
+  "gallery_image_count": 26
+ },
+ "edition_id": "1425",
+ "fields": {
+  "Year": "1950",
+  "Place": "New York",
+  "Publisher": "The Viking Press",
+  "Title": "Three Exemplary Novels",
+  "Author": "",
+  "Translator": "Samuel Putnam",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "1 Cervantes' portrait in title page, 3 headpieces, and 20 chapter illustrations by Luis Quintanilla Isasi, including illustrated front cover.",
+  "Description": "First edition, limited to 3000 copies. Rinconete and Cortadillo, Man of Glass, and The Colloquy of the Dogs."
+ },
+ "fields_html": {
+  "Year": "<b>1950</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-002-t.jpg\" target=\"_blank\">\n<i>Three Exemplary Novels</i></a>",
+  "Description": "First edition, limited to 3000 copies. <i>Rinconete and Cortadillo</i>, <i>Man of Glass</i>, and <i>The Colloquy of the Dogs</i>."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1425&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1425.gif"
+ },
+ "edition_key": "1425",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1950-NY-Viking-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rinconete and Cortadillo",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Front cover",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "100 x 90",
+    "Page Dimension": "240 x 155",
+    "Commentary": "Rinconete and Cortadillo.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Rinconete and Cortadillo</i>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Rinconete and Cortadillo</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1950-NY-Viking-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi (after Juan de Jáuregui)",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Cervantes",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait\nTitle page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "103 x 83",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Cervantes' bust, based on the portrait by Juan de Jáuregui.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1950-NY-Viking-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1950-NY-Viking-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rinconete and Cortadillo",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "9",
+    "Image Dimension": "40 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Rinconete and Cortadillo.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Rinconete and Cortadillo</i>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Rinconete and Cortadillo</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1950-NY-Viking-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rinconete and Cortadillo",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "11",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Rinconete and Cortadillo.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Rinconete and Cortadillo</i>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Rinconete and Cortadillo</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1950-NY-Viking-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rinconete and Cortadillo",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "23",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Rinconete and Cortadillo.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Rinconete and Cortadillo</i>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Rinconete and Cortadillo</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1950-NY-Viking-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rinconete and Cortadillo",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "32",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Rinconete and Cortadillo: Monipodio.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Rinconete and Cortadillo</i>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Rinconete and Cortadillo</i>: Monipodio."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1950-NY-Viking-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rinconete and Cortadillo",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "41",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Rinconete and Cortadillo: two girls with painted faces, rouged lips, and bosoms whitened with ceruse.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Rinconete and Cortadillo</i>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Rinconete and Cortadillo</i>: two girls with painted faces, rouged lips, and bosoms whitened with ceruse."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1950-NY-Viking-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rinconete and Cortadillo",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "47",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Rinconete and Cortadillo: Juliana sobbing loudly.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Rinconete and Cortadillo</i>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Rinconete and Cortadillo</i>: Juliana sobbing loudly."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1950-NY-Viking-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rinconete and Cortadillo",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "55",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Rinconete and Cortadillo: Chiquiznaque, Maniferro, and Repolido.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Rinconete and Cortadillo</i>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Rinconete and Cortadillo</i>: Chiquiznaque, Maniferro, and Repolido."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1950-NY-Viking-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rinconete and Cortadillo",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "69",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Rinconete and Cortadillo.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Rinconete and Cortadillo</i>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Rinconete and Cortadillo</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1950-NY-Viking-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Man of Glass (El licenciado vidriera)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "75",
+    "Image Dimension": "40 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Man of Glass (El licenciado vidriera): a lad sleeping beneath a tree.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Man of Glass</i> (El licenciado vidriera)",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Man of Glass</i> (El licenciado vidriera): a lad sleeping beneath a tree."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1950-NY-Viking-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Man of Glass (El licenciado vidriera)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "77",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Man of Glass (El licenciado vidriera): two gentlemen/students encounter Tomás Rodaja.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Man of Glass</i> (El licenciado vidriera)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Man of Glass</i> (El licenciado vidriera): two gentlemen/students encounter Tomás Rodaja."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1950-NY-Viking-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Man of Glass (El licenciado vidriera)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "83",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Man of Glass (El licenciado vidriera): getting familiarized with a great variety of wine.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Man of Glass</i> (El licenciado vidriera)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Man of Glass</i> (El licenciado vidriera): getting familiarized with a great variety of wine."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1950-NY-Viking-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Man of Glass (El licenciado vidriera)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "91",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Man of Glass (El licenciado vidriera).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Man of Glass</i> (El licenciado vidriera)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Man of Glass</i> (El licenciado vidriera)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1950-NY-Viking-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Man of Glass (El licenciado vidriera)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "97",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Man of Glass (El licenciado vidriera): the licentiate placed in a straw pannier of the sort that are used for carrying glass.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Man of Glass</i> (El licenciado vidriera)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Man of Glass</i> (El licenciado vidriera): the licentiate placed in a straw pannier of the sort that are used for carrying glass."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1950-NY-Viking-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Man of Glass (El licenciado vidriera)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "115",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Man of Glass (El licenciado vidriera): a wasp stings the licentiate on the back of his neck.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Man of Glass</i> (El licenciado vidriera)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Man of Glass</i> (El licenciado vidriera): a wasp stings the licentiate on the back of his neck."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1950-NY-Viking-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Man of Glass (El licenciado vidriera)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "119",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "Man of Glass (El licenciado vidriera): the licentiate, already sane, on the verge of starvation.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Man of Glass</i> (El licenciado vidriera)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Man of Glass</i> (El licenciado vidriera): the licentiate, already sane, on the verge of starvation."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1950-NY-Viking-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "125",
+    "Image Dimension": "40 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza)",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1950-NY-Viking-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "127",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1950-NY-Viking-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "135",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza): Berganza returns with the basket and with an old shoe in.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza): Berganza returns with the basket and with an old shoe in."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1950-NY-Viking-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "143",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza): the shepherds kill the sheep and the owner punishes the dogs.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza): the shepherds kill the sheep and the owner punishes the dogs."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1950-NY-Viking-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "153",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza): Berganza having nothing to do but play with the students.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza): Berganza having nothing to do but play with the students."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1950-NY-Viking-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "165",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza): a Breton and a wench arrested.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza): a Breton and a wench arrested."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1950-NY-Viking-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "193",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza): Berganza and Cañizares.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza): Berganza and Cañizares."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1950-NY-Viking-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1425/1950-NY-Viking-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1425/1950-NY-Viking-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1425/1950-NY-Viking-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1425&image=1950-NY-Viking-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1950-NY-Viking-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Quintanilla Isasi",
+    "Engraver": "Luis Quintanilla Isasi (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "215",
+    "Image Dimension": "170 x 105",
+    "Page Dimension": "233 x 152",
+    "Commentary": "The Colloquy of the Dogs (El coloquio de los perros, Cipión y Berganza): Berganza and the small dog (lapdog) barking.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#708\">Luis Quintanilla Isasi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>The Colloquy of the Dogs</i> (El coloquio de los perros, Cipión y Berganza): Berganza and the small dog (lapdog) barking."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

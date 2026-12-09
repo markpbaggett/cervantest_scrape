@@ -1,0 +1,651 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=39&orderBy=1",
+  "listing_page": 39,
+  "listing_position": 770,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1409&orderBy=1&page=1",
+  "gallery_image_count": 19
+ },
+ "edition_id": "1409",
+ "fields": {
+  "Year": "1922",
+  "Place": "Berlin",
+  "Publisher": "Brandussche Verlagsbuchhandlung",
+  "Title": "Don Quixote",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "GER",
+  "Vol.": "2",
+  "Size": "16vo",
+  "Index": "b. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains 16 chapter illustrations drawn by Rudi Lesser (2 placed as frontis).",
+  "Description": "Not in Palau"
+ },
+ "fields_html": {
+  "Year": "<b>1922</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-01-003-t.jpg\" target=\"_blank\">\n<i>Don Quixote</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1409&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1409.gif"
+ },
+ "edition_key": "1409",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1922-Berlin-Brandussche-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-01-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1922-Berlin-Brandussche-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1922-Berlin-Brandussche-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Rudi Lesser",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 DQ’s second sally with Sancho",
+    "Illustration Type": "Chapter illustration\nFrontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "92 x 60",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Canonical image of don Quixote mounted on Rocinante and accompanied by Sancho on his donkey.\nOriginal and very expressive drawing style, as quick sketching.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#618\">Rudi Lesser</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 DQ’s second sally with Sancho<br/>",
+    "Illustration Type": "Chapter illustration<br/>Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Canonical image of don Quixote mounted on Rocinante and accompanied by Sancho on his donkey. <br/>Original and very expressive drawing style, as quick sketching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1922-Berlin-Brandussche-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1922-Berlin-Brandussche-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1922-Berlin-Brandussche-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1922-Berlin-Brandussche-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Rudi Lesser",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted by the innkeeper",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "25",
+    "Image Dimension": "92 x 60",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper; in the background, two muleteers carry away the one defeated by don Quixote.\nOriginal and very expressive drawing style, as quick sketching.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#618\">Rudi Lesser</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper; in the background, two muleteers carry away the one defeated by don Quixote. <br/>Original and very expressive drawing style, as quick sketching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1922-Berlin-Brandussche-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1922-Berlin-Brandussche-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Rudi Lesser",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote enchanted",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 46",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "297",
+    "Image Dimension": "95 x 60",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Don Quixoye is placed (enchanted) into a cage on an oxcart by the innkeeper, don Fernando, and others, all disguised; also in the scene, Sancho.\nOriginal and very expressive drawing style, as quick sketching.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#618\">Rudi Lesser</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixoye is placed (enchanted) into a cage on an oxcart by the innkeeper, don Fernando, and others, all disguised; also in the scene, Sancho. <br/>Original and very expressive drawing style, as quick sketching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1922-Berlin-Brandussche-02-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-02-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-02-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-02-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-02-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 8,
+   "filename": "1922-Berlin-Brandussche-02-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-02-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-02-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-02-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-02-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1922-Berlin-Brandussche-02-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Rudi Lesser",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote reading Amadis",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f. title page",
+    "Image Dimension": "92 x 60",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Alonso Quijano/don Quixote reading Amadis at his library.\nOriginal and very expressive drawing style, as quick sketching.",
+    "Notes": "1 - Placed as frontis in vol. 2."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#618\">Rudi Lesser</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "Don Quixote reading <i>Amadis</i>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Alonso Quijano/don Quixote reading <i>Amadis</i> at his library. <br/>Original and very expressive drawing style, as quick sketching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1922-Berlin-Brandussche-02-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-02-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-02-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-02-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-02-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 10,
+   "filename": "1922-Berlin-Brandussche-02-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-02-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-02-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-02-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-02-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1922-Berlin-Brandussche-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1922-Berlin-Brandussche-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Rudi Lesser",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The enchanted Dulcinea running away",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "391",
+    "Image Dimension": "92 x 60",
+    "Page Dimension": "115 x 83",
+    "Commentary": "The enchanted Dulcinea and her \"damsels\" (three peasant girls) ride away from don Quixote and Sancho.\nOriginal and very expressive drawing style, as quick sketching.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#618\">Rudi Lesser</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The enchanted Dulcinea and her \"damsels\" (three peasant girls) ride away from don Quixote and Sancho. <br/>Original and very expressive drawing style, as quick sketching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1922-Berlin-Brandussche-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1922-Berlin-Brandussche-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Rudi Lesser",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and the Knight of the Mirrors' squire",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 13",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "419",
+    "Image Dimension": "92 x 60",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Sancho talking with the Knight of the Mirrors' squire (Tomé Cecial disguised with a fake nose), while don Quixote talks to the Knight of the Mirrors (Sansón Carrasco).\nOriginal and very expressive drawing style, as quick sketching.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#618\">Rudi Lesser</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho talking with the Knight of the Mirrors' squire (Tomé Cecial disguised with a fake nose), while don Quixote talks to the Knight of the Mirrors (Sansón Carrasco). <br/>Original and very expressive drawing style, as quick sketching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1922-Berlin-Brandussche-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1922-Berlin-Brandussche-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Rudi Lesser",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "467",
+    "Image Dimension": "92 x 60",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Don Quixote standing before the opened cage of the lion.\nOriginal and very expressive drawing style, as quick sketching.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#618\">Rudi Lesser</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote standing before the opened cage of the lion. <br/>Original and very expressive drawing style, as quick sketching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1922-Berlin-Brandussche-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1922-Berlin-Brandussche-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Rudi Lesser",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho eating at Camacho's wedding",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Wedding of Camacho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "495",
+    "Image Dimension": "92 x 60",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Sancho eating at Camacho´s wedding; don Quixote observes him.\nOriginal and very expressive drawing style, as quick sketching.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#618\">Rudi Lesser</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Wedding of Camacho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho eating at Camacho´s wedding; don Quixote observes him. <br/>Original and very expressive drawing style, as quick sketching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1922-Berlin-Brandussche-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-02-009.jpg"
+   },
+   "fields": {
+    "Image": "1922-Berlin-Brandussche-02-009",
+    "Illustration No.": "1",
+    "Illustrator": "Rudi Lesser",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking Maese Pedro's theater",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "537",
+    "Image Dimension": "92 x 60",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Don Quixote attacks and destroys Maese Pedro's theater and puppets.\nOriginal and very expressive drawing style, as quick sketching.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#618\">Rudi Lesser</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote attacks and destroys Maese Pedro's theater and puppets. <br/>Original and very expressive drawing style, as quick sketching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1922-Berlin-Brandussche-02-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-02-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-02-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-02-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-02-010.jpg"
+   },
+   "fields": {
+    "Image": "1922-Berlin-Brandussche-02-010",
+    "Illustration No.": "1",
+    "Illustrator": "Rudi Lesser",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the ecclesiastic",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.1 DQ and the ecclesiastic",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "593",
+    "Image Dimension": "92 x 60",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Don Quixote stands up to answer the ecclesiastic; also in the scene, Sancho and the Duke.\nOriginal and very expressive drawing style, as quick sketching.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#618\">Rudi Lesser</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.1 DQ and the ecclesiastic<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote stands up to answer the ecclesiastic; also in the scene, Sancho and the Duke. <br/>Original and very expressive drawing style, as quick sketching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1922-Berlin-Brandussche-02-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-02-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-02-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-02-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-02-011.jpg"
+   },
+   "fields": {
+    "Image": "1922-Berlin-Brandussche-02-011",
+    "Illustration No.": "1",
+    "Illustrator": "Rudi Lesser",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho arrives to Barataria Island",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 SP arrives to Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "633",
+    "Image Dimension": "60 x 93",
+    "Page Dimension": "83 x 115",
+    "Commentary": "Sancho, mounted on a mule and followed by his donkey, arrives to Barataria Island, a walled city, where he is welcome by the authorities.\nOriginal and very expressive drawing style, as quick sketching.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#618\">Rudi Lesser</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 SP arrives to Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho, mounted on a mule and followed by his donkey, arrives to Barataria Island, a walled city, where he is welcome by the authorities. <br/>Original and very expressive drawing style, as quick sketching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1922-Berlin-Brandussche-02-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-02-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-02-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-02-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-02-012.jpg"
+   },
+   "fields": {
+    "Image": "1922-Berlin-Brandussche-02-012",
+    "Illustration No.": "1",
+    "Illustrator": "Rudi Lesser",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote playing the lute",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 46",
+    "Subject": "46.2 Altisidora pretends to be in love with DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "647",
+    "Image Dimension": "92 x 60",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Don Quixote playing the lute and singing.\nOriginal and very expressive drawing style, as quick sketching.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#618\">Rudi Lesser</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.2 Altisidora pretends to be in love with DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote playing the lute and singing. <br/>Original and very expressive drawing style, as quick sketching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1922-Berlin-Brandussche-02-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1409/1922-Berlin-Brandussche-02-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1409/1922-Berlin-Brandussche-02-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1409/1922-Berlin-Brandussche-02-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1409&image=1922-Berlin-Brandussche-02-013.jpg"
+   },
+   "fields": {
+    "Image": "1922-Berlin-Brandussche-02-013",
+    "Illustration No.": "1",
+    "Illustrator": "Rudi Lesser",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's confession",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.1 DQ falls ill and recovers his sanity",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "831",
+    "Image Dimension": "92 x 60",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Don Quixote/Alonso Quijano confessed by the priest; also in the scene, the housekeeper and Sancho.\nOriginal and very expressive drawing style, as quick sketching.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#618\">Rudi Lesser</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.1 DQ falls ill and recovers his sanity<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote/Alonso Quijano confessed by the priest; also in the scene, the housekeeper and Sancho. <br/>Original and very expressive drawing style, as quick sketching."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

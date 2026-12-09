@@ -1,0 +1,515 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=26&orderBy=1",
+  "listing_page": 26,
+  "listing_position": 503,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=771&orderBy=1&page=1",
+  "gallery_image_count": 13
+ },
+ "edition_id": "771",
+ "fields": {
+  "Year": "1873",
+  "Place": "Madrid",
+  "Publisher": "Imprenta de Fermín Martínez García",
+  "Title": "El Quijote de los niños, abreviado por un entusiasta de su autor Miguel de Cervantes Saavedra",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Fernando de Castro",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "RR173; S181; BN766; A260; GG245",
+  "Library": "TAMU",
+  "Illustrations": "Contains a portrait of Cervantes and 10 vignettes designed by Vicente Urrabieta Ortiz and here engraved on wood by Sierra.",
+  "Description": "Fifth edition, with engravings; after first edition published in 1856 without illustrations; the fourth edition of this adaptation was published in Madrid: F. Martínez García, already with illustrations;\n\"declarado de texto para las escuelas,por el Consejo de Instrucción Pública.\""
+ },
+ "fields_html": {
+  "Year": "<b>1873</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-001-t.jpg\" target=\"_blank\">\n<i>El Quijote de los niños, abreviado por un entusiasta de su autor Miguel de Cervantes Saavedra</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=771&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/771.gif"
+ },
+ "edition_key": "771",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1873-Madrid-Garcia-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/771/1873-Madrid-Garcia-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/771/1873-Madrid-Garcia-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=771&image=1873-Madrid-Garcia-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1873-Madrid-Garcia-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/771/1873-Madrid-Garcia-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/771/1873-Madrid-Garcia-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=771&image=1873-Madrid-Garcia-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1873-Madrid-Garcia-01-003-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-003-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/771/1873-Madrid-Garcia-01-003-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/771/1873-Madrid-Garcia-01-003-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=771&image=1873-Madrid-Garcia-01-003-p.jpg"
+   },
+   "fields": {
+    "Image": "1873-Madrid-Garcia-01-003-p",
+    "Illustration No.": "1",
+    "Illustrator": "Vicente Urrabieta Ortiz",
+    "Engraver": "Sierra",
+    "Lithographer": "",
+    "Title Caption": "MIGUEL DE CERVANTES SAAVEDRA",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "5",
+    "Image Dimension": "95 x 75",
+    "Page Dimension": "150 x 105",
+    "Commentary": "Cervantes' portrait, based on José del Castillo´s illustration for Madrid: Ibarra, 1780.\nGood drawing and good engraving.",
+    "Notes": "1 - MIGUEL DE CERVANTES SAAVEDRA, español oriundo de Galicia, estudiante en Salamanca, soldado en Italia, herido en la para siempre célebre y memorable de lepanto [...]."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#373\">Vicente Urrabieta Ortiz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#379\">Sierra</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Cervantes' portrait, based on José del Castillo´s illustration for Madrid: Ibarra, 1780. <br/>Good drawing and good engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1873-Madrid-Garcia-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/771/1873-Madrid-Garcia-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/771/1873-Madrid-Garcia-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=771&image=1873-Madrid-Garcia-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1873-Madrid-Garcia-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Vicente Urrabieta Ortiz",
+    "Engraver": "Sierra",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted at the inn by the innkeeper",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "25",
+    "Image Dimension": "101 x 83",
+    "Page Dimension": "150 x 105",
+    "Commentary": "Don Quixote, knelt, is knighted by the innkeeper at the inn; also in the scene, both party girls (doña Tolosa and doña Molinera) and a boy holding a candle.\nGood drawing and good engraving; style quite influenced by Tony Johannot's illustrations.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#373\">Vicente Urrabieta Ortiz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#379\">Sierra</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, knelt, is knighted by the innkeeper at the inn; also in the scene, both party girls (doña Tolosa and doña Molinera) and a boy holding a candle. <br/>Good drawing and good engraving; style quite influenced by Tony Johannot's illustrations."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1873-Madrid-Garcia-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/771/1873-Madrid-Garcia-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/771/1873-Madrid-Garcia-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=771&image=1873-Madrid-Garcia-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1873-Madrid-Garcia-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Vicente Urrabieta Ortiz",
+    "Engraver": "Sierra",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated by the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "45",
+    "Image Dimension": "55 x 84",
+    "Page Dimension": "150 x 105",
+    "Commentary": "In the foreground, don Quixote and Rocinante lying on the ground after being hit by the windmill sail (pierced by his lance); from the background, Sancho runs to help his master.\nGood drawing and good engraving; style quite influenced by Tony Johannot's illustrations.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#373\">Vicente Urrabieta Ortiz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#379\">Sierra</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In the foreground, don Quixote and Rocinante lying on the ground after being hit by the windmill sail (pierced by his lance); from the background, Sancho runs to help his master. <br/>Good drawing and good engraving; style quite influenced by Tony Johannot's illustrations."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1873-Madrid-Garcia-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/771/1873-Madrid-Garcia-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/771/1873-Madrid-Garcia-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=771&image=1873-Madrid-Garcia-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1873-Madrid-Garcia-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Vicente Urrabieta Ortiz",
+    "Engraver": "Sierra",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's blanketing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "74",
+    "Image Dimension": "53 x 85",
+    "Page Dimension": "150 x 105",
+    "Commentary": "Sancho is blanketed by Juan Palomeque and several inn guests in the inn courtyard; don Quixote observes the scene from behind the inn wall unable to help his squire.\nWell-known scene.\nAcceptable drawing and good engraving; style quite influenced by Tony Johannot's illustrations.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#373\">Vicente Urrabieta Ortiz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#379\">Sierra</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho is blanketed by Juan Palomeque and several inn guests in the inn courtyard; don Quixote observes the scene from behind the inn wall unable to help his squire. <br/>Well-known scene. <br/>Acceptable drawing and good engraving; style quite influenced by Tony Johannot's illustrations."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1873-Madrid-Garcia-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/771/1873-Madrid-Garcia-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/771/1873-Madrid-Garcia-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=771&image=1873-Madrid-Garcia-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1873-Madrid-Garcia-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Vicente Urrabieta Ortiz",
+    "Engraver": "Sierra",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho recovers his donkey",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.2 Recovery of Sancho´s donkey",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "158",
+    "Image Dimension": "52 x 87",
+    "Page Dimension": "150 x 105",
+    "Commentary": "Sancho embraces and kisses his donkey after recovering it while Ginés de Pasamonte runs away; also in the scene, don Quixote, Dorotea, the priest, the barber and Cardenio.\nAcceptable drawing and engraving; style quite influenced by Tony Johannot's illustrations.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#373\">Vicente Urrabieta Ortiz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#379\">Sierra</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.2 Recovery of Sancho´s donkey<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho embraces and kisses his donkey after recovering it while Ginés de Pasamonte runs away; also in the scene, don Quixote, Dorotea, the priest, the barber and Cardenio. <br/>Acceptable drawing and engraving; style quite influenced by Tony Johannot's illustrations."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1873-Madrid-Garcia-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/771/1873-Madrid-Garcia-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/771/1873-Madrid-Garcia-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=771&image=1873-Madrid-Garcia-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1873-Madrid-Garcia-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Vicente Urrabieta Ortiz",
+    "Engraver": "Sierra",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote hung by his hand tied to a window",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "190",
+    "Image Dimension": "97 x 83",
+    "Page Dimension": "150 x 105",
+    "Commentary": "Rocinante moves to smell one of the mares when four travelers (three in the illustration; servants of don Luis' father) arrive to Juan Palomeque's inn, leaving don Quixote hung by his hand tied to an inn window.\nWell-known scene.\nGood drawing and good engraving; style quite influenced by Tony Johannot's illustrations.",
+    "Notes": "1 - Don Quixote's figure (alone) is the same but turned designed by Tony Johannot for Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#373\">Vicente Urrabieta Ortiz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#379\">Sierra</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Rocinante moves to smell one of the mares when four travelers (three in the illustration; servants of don Luis' father) arrive to Juan Palomeque's inn, leaving don Quixote hung by his hand tied to an inn window. <br/>Well-known scene. <br/>Good drawing and good engraving; style quite influenced by Tony Johannot's illustrations."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1873-Madrid-Garcia-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/771/1873-Madrid-Garcia-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/771/1873-Madrid-Garcia-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=771&image=1873-Madrid-Garcia-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1873-Madrid-Garcia-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Vicente Urrabieta Ortiz",
+    "Engraver": "Sierra",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote leaves the inn enchanted into a cage",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "215",
+    "Image Dimension": "53 x 90",
+    "Page Dimension": "150 x 105",
+    "Commentary": "Don Quixote leaves the inn \"enchanted\" into a cage, escorted by officers of the Holy Brotherhood, and followed by Sancho, the priest and the barber (still disguised as enchanters).\nGood drawing and good engraving; style quite influenced by Tony Johannot's illustrations.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#373\">Vicente Urrabieta Ortiz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#379\">Sierra</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote leaves the inn \"enchanted\" into a cage, escorted by officers of the Holy Brotherhood, and followed by Sancho, the priest and the barber (still disguised as enchanters). <br/>Good drawing and good engraving; style quite influenced by Tony Johannot's illustrations."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1873-Madrid-Garcia-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/771/1873-Madrid-Garcia-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/771/1873-Madrid-Garcia-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=771&image=1873-Madrid-Garcia-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1873-Madrid-Garcia-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Vicente Urrabieta Ortiz",
+    "Engraver": "Sierra",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho talking to his wife about a new sally",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "261",
+    "Image Dimension": "56 x 92",
+    "Page Dimension": "150 x 105",
+    "Commentary": "Sancho talking to his wife Teresa Panza about a new sally.\nGood drawing and good engraving; style quite influenced by Tony Johannot's illustrations; picturesque setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#373\">Vicente Urrabieta Ortiz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#379\">Sierra</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho talking to his wife Teresa Panza about a new sally. <br/>Good drawing and good engraving; style quite influenced by Tony Johannot's illustrations; picturesque setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1873-Madrid-Garcia-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/771/1873-Madrid-Garcia-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/771/1873-Madrid-Garcia-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=771&image=1873-Madrid-Garcia-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1873-Madrid-Garcia-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Vicente Urrabieta Ortiz",
+    "Engraver": "Sierra",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote meets the enchanted Dulcinea",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "296",
+    "Image Dimension": "97 x 78",
+    "Page Dimension": "150 x 105",
+    "Commentary": "Don Quixote and Sancho kneel before three peasant girls on donkeys while Sancho introduces one of them to don Quixote as the enchanted Dulcinea.\nWell-known scene.\nGood drawing and good engraving; style quite influenced by Tony Johannot's illustrations (Paris: Dubochet, 1836-37).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#373\">Vicente Urrabieta Ortiz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#379\">Sierra</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho kneel before three peasant girls on donkeys while Sancho introduces one of them to don Quixote as the enchanted Dulcinea. <br/>Well-known scene. <br/>Good drawing and good engraving; style quite influenced by Tony Johannot's illustrations (Paris: Dubochet, 1836-37)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1873-Madrid-Garcia-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/771/1873-Madrid-Garcia-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/771/1873-Madrid-Garcia-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=771&image=1873-Madrid-Garcia-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1873-Madrid-Garcia-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Vicente Urrabieta Ortiz",
+    "Engraver": "Sierra",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacks Maese Pedro's theater",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "390",
+    "Image Dimension": "100 x 80",
+    "Page Dimension": "150 x 105",
+    "Commentary": "Don Quixote charges against Maese Pedro's theater; Sancho, Maese Pedro's servant (holding a wand) and other inn guests observe the scene astonished; Maese Pedro (Ginés de Pasamonte disguised with a patch on his eye) appears from inside the theater.\nGood drawing and good engraving; style quite influenced by Tony Johannot's illustrations (Paris: Dubochet, 1836-37).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#373\">Vicente Urrabieta Ortiz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#379\">Sierra</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote charges against Maese Pedro's theater; Sancho, Maese Pedro's servant (holding a wand) and other inn guests observe the scene astonished; Maese Pedro (Ginés de Pasamonte disguised with a patch on his eye) appears from inside the theater. <br/>Good drawing and good engraving; style quite influenced by Tony Johannot's illustrations (Paris: Dubochet, 1836-37)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1873-Madrid-Garcia-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/771/1873-Madrid-Garcia-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/771/1873-Madrid-Garcia-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/771/1873-Madrid-Garcia-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=771&image=1873-Madrid-Garcia-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1873-Madrid-Garcia-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Vicente Urrabieta Ortiz",
+    "Engraver": "Sierra",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho in the enchanted boat",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "418",
+    "Image Dimension": "98 x 78",
+    "Page Dimension": "150 x 105",
+    "Commentary": "Don Quixote and Sancho approach a mill in the Ebro river; the millers try to keep the boat out of the mill wheel but don Quixote, taking them for ghosts, begins to brandish his sword against them; meanwhile, Sancho prays scared.\nGood drawing and good engraving; style quite influenced by Tony Johannot's illustrations (Paris: Dubochet, 1836-37).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#373\">Vicente Urrabieta Ortiz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#379\">Sierra</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho approach a mill in the Ebro river; the millers try to keep the boat out of the mill wheel but don Quixote, taking them for ghosts, begins to brandish his sword against them; meanwhile, Sancho prays scared. <br/>Good drawing and good engraving; style quite influenced by Tony Johannot's illustrations (Paris: Dubochet, 1836-37)."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=22&orderBy=1",
+  "listing_page": 22,
+  "listing_position": 434,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=830&orderBy=1&page=1",
+  "gallery_image_count": 6
+ },
+ "edition_id": "830",
+ "fields": {
+  "Year": "1855",
+  "Place": "Syracuse, NY",
+  "Publisher": "Hall and Hopkins",
+  "Title": "The Little Don Quixote: a Story for Youth",
+  "Author": "",
+  "Translator": "Robert R. Raymond",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "12mo",
+  "Index": "d. Children's Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Illustrated with four engravings by J. W. Orr.",
+  "Description": "Details the adventures of a young orphan named Henry de Clerval and his faithful companion Jacquot, written for children and in the spirit of Cervantes \"against aimless and extravagant efforts to do good.\" The Nutwood Library, number 1. Translated from the German."
+ },
+ "fields_html": {
+  "Year": "<b>1855</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/830/1855-Syracuse-Hall-01-002-t.jpg\" target=\"_blank\">\n<i>The Little Don Quixote: a Story for Youth</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/830/1855-Syracuse-Hall-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=830&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/830.gif"
+ },
+ "edition_key": "830",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1855-Syracuse-Hall-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/830/1855-Syracuse-Hall-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/830/1855-Syracuse-Hall-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/830/1855-Syracuse-Hall-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=830&image=1855-Syracuse-Hall-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1855-Syracuse-Hall-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Frontispiece",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Frontispiece<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1855-Syracuse-Hall-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/830/1855-Syracuse-Hall-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/830/1855-Syracuse-Hall-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/830/1855-Syracuse-Hall-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=830&image=1855-Syracuse-Hall-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1855-Syracuse-Hall-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/830/1855-Syracuse-Hall-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/830/1855-Syracuse-Hall-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/830/1855-Syracuse-Hall-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=830&image=1855-Syracuse-Hall-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1855-Syracuse-Hall-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/830/1855-Syracuse-Hall-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/830/1855-Syracuse-Hall-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/830/1855-Syracuse-Hall-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=830&image=1855-Syracuse-Hall-01-004.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1855-Syracuse-Hall-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/830/1855-Syracuse-Hall-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/830/1855-Syracuse-Hall-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/830/1855-Syracuse-Hall-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=830&image=1855-Syracuse-Hall-01-005.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1855-Syracuse-Hall-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/830/1855-Syracuse-Hall-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/830/1855-Syracuse-Hall-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/830/1855-Syracuse-Hall-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=830&image=1855-Syracuse-Hall-01-006.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=33&orderBy=1",
+  "listing_page": 33,
+  "listing_position": 641,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=199&orderBy=1&page=1",
+  "gallery_image_count": 12
+ },
+ "edition_id": "199",
+ "fields": {
+  "Year": "1901",
+  "Place": "New York",
+  "Publisher": "Thomas Y. Crowell & Co.",
+  "Title": "The Child’s Don Quixote: Being the Adventures of Don Quixote Retold for Young People",
+  "Author": "Calvin Dill Wilson",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo small",
+  "Index": "d. Children's Editions",
+  "References": "LC540",
+  "Library": "TAMU",
+  "Illustrations": "The edition contains nine chapter illustrations (one in color as the frontispiece, and eight black and white) newly drawn by Charles Copeland after Adolphe Lalauze's illustrations for Edinburgh: Paterson, 1879-84, and an illustrated title page by Copeland. Pictorial front cover.",
+  "Description": "Adaptation for young readers.\nThe book is dedicated by the author, Calvin Dill Wilson, to his eight-year-old son, Maurice Webster Wilson, who was born in 1892."
+ },
+ "fields_html": {
+  "Year": "<b>1901</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-003-t.jpg\" target=\"_blank\">\n<i>The Child’s Don Quixote: Being the Adventures of Don Quixote Retold for Young People </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=199&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/199.gif"
+ },
+ "edition_key": "199",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1901-New-York-Crowell-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/199/1901-New-York-Crowell-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/199/1901-New-York-Crowell-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=199&image=1901-New-York-Crowell-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1901-New-York-Crowell-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Front cover",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "166 x 108",
+    "Page Dimension": "166 x 108",
+    "Commentary": "Canonical image of don Quixote, mounted on Rocinante and holding his lance; some windmills in the background.",
+    "Notes": "1 - Same illustration repeated in back cover."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1901-New-York-Crowell-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/199/1901-New-York-Crowell-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/199/1901-New-York-Crowell-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=199&image=1901-New-York-Crowell-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1901-New-York-Crowell-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Charles Copeland (after Adolphe Lalauze)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated by the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration\nFrontispiece",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "125 x 84",
+    "Page Dimension": "166 x 108",
+    "Commentary": "Sancho arrives on his donkey (quite calmly) to help don Quixote, lying on the ground defeated by a windmill; on the background, Rocinante lying at the foot of one of the windmills.\nAlthough Lalauze visited Spain, these windmills are not from La Mancha (more Dutch).",
+    "Notes": "1 - Placed as frontispiece.\n2 - Newly-drawn by Copeland after Adolphe Lalauze's illustration for Edinburgh: Paterson, 1879-84."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>Frontispiece<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho arrives on his donkey (quite calmly) to help don Quixote, lying on the ground defeated by a windmill; on the background, Rocinante lying at the foot of one of the windmills. <br/>Although Lalauze visited Spain, these windmills are not from La Mancha (more Dutch).",
+    "Notes": "1 - Placed as frontispiece. <br/>2 - Newly-drawn by Copeland after Adolphe Lalauze's illustration for Edinburgh: Paterson, 1879-84."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1901-New-York-Crowell-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/199/1901-New-York-Crowell-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/199/1901-New-York-Crowell-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=199&image=1901-New-York-Crowell-01-003-t.jpg"
+   },
+   "fields": {
+    "Image": "1901-New-York-Crowell-01-003-t",
+    "Illustration No.": "1",
+    "Illustrator": "Charles Copeland",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The Child's Don Quixote",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "105 x 70",
+    "Page Dimension": "166 x 108",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against several windmills.\nGood drawing; well-known image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#555\">Charles Copeland</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against several windmills. <br/>Good drawing; well-known image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1901-New-York-Crowell-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/199/1901-New-York-Crowell-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/199/1901-New-York-Crowell-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=199&image=1901-New-York-Crowell-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1901-New-York-Crowell-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/199/1901-New-York-Crowell-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/199/1901-New-York-Crowell-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=199&image=1901-New-York-Crowell-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1901-New-York-Crowell-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Charles Copeland (after Adolphe Lalauze)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "HE TOLD ONE OF THE GIRLS TO TIE THE SWORD ABOUT THE DON'S WAIST, AND THE OTHER GIRL TO PUT ON HIS SPURS.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 6",
+    "Image Dimension": "120 x 77",
+    "Page Dimension": "166 x 108",
+    "Commentary": "Don Quixote, standing, while the innkeeper knights him, doña Tolosa girds on his sword and doña Molinera buckles on his spurs; also in the scene, accurate to Cervantes' text, a boy holding a candle.",
+    "Notes": "1 - Newly-drawn by Copeland after Adolphe Lalauze's illustration for Edinburgh: Paterson, 1879-84."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1901-New-York-Crowell-01-006.jpg ",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-006.jpg%20",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/199/1901-New-York-Crowell-01-006.jpg%20",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/199/1901-New-York-Crowell-01-006.jpg%20",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=199&image=1901-New-York-Crowell-01-006.jpg%20"
+   },
+   "fields": {
+    "Image": "1901-New-York-Crowell-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Charles Copeland (after Adolphe Lalauze)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE DON ATTACKS A FLOCK OF SHEEP.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 24",
+    "Image Dimension": "120 x 76",
+    "Page Dimension": "166 x 108",
+    "Commentary": "Don Quixote describes the different knights of two armies (flocks of sheep) to Sancho from the top of a hill.\nNotice Sancho's gesture, trying to perceive if they really are two armies or two flocks of sheep.",
+    "Notes": "1 - Newly-drawn by Copeland after Adolphe Lalauze's illustration for Edinburgh: Paterson, 1879-84."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote describes the different knights of two armies (flocks of sheep) to Sancho from the top of a hill. <br/>Notice Sancho's gesture, trying to perceive if they really are two armies or two flocks of sheep."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1901-New-York-Crowell-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/199/1901-New-York-Crowell-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/199/1901-New-York-Crowell-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=199&image=1901-New-York-Crowell-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1901-New-York-Crowell-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Charles Copeland",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "WITH HIS SWORD IN HIS RIGHT HAND HE WAS LAYING ABOUT HIM RIGHT AND LEFT, AND SHOUTING AS IF HE WERE FIGHTING A GIANT.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 68",
+    "Image Dimension": "120 x 76",
+    "Page Dimension": "166 x 108",
+    "Commentary": "The innkeeper and the priest enter don Quixote's room and discover the knight in shirt, with a night cap on his head and a blanket around his arm and attacking asleep several wine-skins with his sword.\nWell-known scene, resolved with little novelty, but good drawing.",
+    "Notes": "1 - This scene is the only one in this edition not totaly copied after Adolphe Lalauze's illustrations for Edinburgh: Paterson, 1879-84."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#555\">Charles Copeland</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "The innkeeper and the priest enter don Quixote's room and discover the knight in shirt, with a night cap on his head and a blanket around his arm and attacking asleep several wine-skins with his sword. <br/>Well-known scene, resolved with little novelty, but good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1901-New-York-Crowell-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/199/1901-New-York-Crowell-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/199/1901-New-York-Crowell-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=199&image=1901-New-York-Crowell-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1901-New-York-Crowell-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Charles Copeland (after Adolphe Lalauze)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE GREAT BATTLE BETWEEN THE KNIGHTS.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 108",
+    "Image Dimension": "123 x 77",
+    "Page Dimension": "166 x 108",
+    "Commentary": "Well-known scene, but Lalauze's illustration is especially remarkable.\nScene resolved with great force and violence; perfectly-resolved action only with the main characters (don Quixote and the Knight of the Mirrors/Sansón Carrasco), without anecdotal or secondary characters (Sancho and the Knight of the Mirrors' squire/Tomé Cecial).",
+    "Notes": "1 - Newly-drawn by Copeland after Adolphe Lalauze's illustration for Edinburgh: Paterson, 1879-84."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Well-known scene, but Lalauze's illustration is especially remarkable. <br/>Scene resolved with great force and violence; perfectly-resolved action only with the main characters (don Quixote and the Knight of the Mirrors/Sansón Carrasco), without anecdotal or secondary characters (Sancho and the Knight of the Mirrors' squire/Tomé Cecial)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1901-New-York-Crowell-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/199/1901-New-York-Crowell-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/199/1901-New-York-Crowell-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=199&image=1901-New-York-Crowell-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1901-New-York-Crowell-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Charles Copeland (after Adolphe Lalauze)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE ENCHANTED BOAT.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 140",
+    "Image Dimension": "12 x 78",
+    "Page Dimension": "166 x 108",
+    "Commentary": "Don Quixote and Sancho in a boat in river Ebro; the knight standing with great dignity while Sancho dozes peacefully (not too accurate to Cervantes' text); Rocinante and the donkey remain on the river bank.\nCalm and bucolic scene.",
+    "Notes": "1 - Newly-drawn by Copeland after Adolphe Lalauze's illustration for Edinburgh: Paterson, 1879-84."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho in a boat in river Ebro; the knight standing with great dignity while Sancho dozes peacefully (not too accurate to Cervantes' text); Rocinante and the donkey remain on the river bank. <br/>Calm and bucolic scene."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1901-New-York-Crowell-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/199/1901-New-York-Crowell-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/199/1901-New-York-Crowell-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=199&image=1901-New-York-Crowell-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1901-New-York-Crowell-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Charles Copeland (after Adolphe Lalauze)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "HE EMBRACED THAT FAITHFUL CREATURE, AND KISSED IT, WITH TEARS IN HIS EYES.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.2 End of SP’s government\n53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 206",
+    "Image Dimension": "120 x 76",
+    "Page Dimension": "166 x 108",
+    "Commentary": "Sancho reunites with his donkey, kissing and embracing him, before leaving Barataria Island; witnessing the scene, doctor Pedro Recio, the majordomo, the secretary and others.\nRemarkable setting, picturesque and realistic.",
+    "Notes": "1 - Newly-drawn by Copeland after Adolphe Lalauze's illustration for Edinburgh: Paterson, 1879-84."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.2 End of SP’s government<br/>53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho reunites with his donkey, kissing and embracing him, before leaving Barataria Island; witnessing the scene, doctor Pedro Recio, the majordomo, the secretary and others. <br/>Remarkable setting, picturesque and realistic."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1901-New-York-Crowell-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/199/1901-New-York-Crowell-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/199/1901-New-York-Crowell-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=199&image=1901-New-York-Crowell-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1901-New-York-Crowell-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Charles Copeland (after Adolphe Lalauze)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "TWO MOST BEAUTIFUL SHEPHERDESSES SPRANG FROM BEHIND THE TREES.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 218",
+    "Image Dimension": "120 x 76",
+    "Page Dimension": "166 x 108",
+    "Commentary": "Dialogue among don Quixote, Sancho and two shepherdesses; bucolic and calm scene.\nBoth female figures, of great beauty, are especially remarkable.",
+    "Notes": "1 - Newly-drawn by Copeland after Adolphe Lalauze's illustration for Edinburgh: Paterson, 1879-84."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Dialogue among don Quixote, Sancho and two shepherdesses; bucolic and calm scene. <br/>Both female figures, of great beauty, are especially remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1901-New-York-Crowell-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/199/1901-New-York-Crowell-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/199/1901-New-York-Crowell-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/199/1901-New-York-Crowell-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=199&image=1901-New-York-Crowell-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1901-New-York-Crowell-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Charles Copeland (after Adolphe Lalauze)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE DON FIGHTS WITH THE KNIGHT OF THE WHITE MOON AND IS OVERTHROWN.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 234",
+    "Image Dimension": "120 x 76",
+    "Page Dimension": "166 x 108",
+    "Commentary": "Well-known scene, but now resolved with remarkable composition only with the main characters: don Quixote and the Knight of the White Moon (Sansón Carrasco).\nImage with great expressive force; the scene suggests melancholy, sadness...",
+    "Notes": "1 - Newly-drawn by Copeland after Adolphe Lalauze's illustration for Edinburgh: Paterson, 1879-84."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Well-known scene, but now resolved with remarkable composition only with the main characters: don Quixote and the Knight of the White Moon (Sansón Carrasco). <br/>Image with great expressive force; the scene suggests melancholy, sadness..."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

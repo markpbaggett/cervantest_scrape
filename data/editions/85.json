@@ -1,0 +1,183 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=16&orderBy=1",
+  "listing_page": 16,
+  "listing_position": 303,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=85&orderBy=1&page=1",
+  "gallery_image_count": 9
+ },
+ "edition_id": "85",
+ "fields": {
+  "Year": "1821",
+  "Place": "Paris",
+  "Publisher": "Chez Méquignon-Marvis",
+  "Title": "Oeuvres complètes; Le Don Quichotte",
+  "Author": "",
+  "Translator": "H. Bouchon Dubournial",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "4",
+  "Size": "8vo",
+  "Index": "I. Complete Works",
+  "References": "A138; S596; RR348; LC34",
+  "Library": "TAMU",
+  "Illustrations": "Edition contains 12 chapter illustrations designed by Eugène Louis Lami (8) and Emile Jean Horace Vernet (4) and engraved by Etienne Frédéric Lignon (7), Jean Louis Toussaint Caron (2), Prevost (1), Leroux (1) and Augustin Burdet (1) and one map engraved by Ambroise Tardieu after the observations of Jean-Baptiste Bory de Saint-Vincent.\nCushing's copy only contains the map.\nThe same text was re-printed for Paris: Mequignon, 1822.",
+  "Description": "Part of Oeuvres complètes, vols. 6-9; beautiful edition identical to the second ed. printed in 1822, also at the Cushing."
+ },
+ "fields_html": {
+  "Year": "<b>1821</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/85/1821-Paris-01-001-t.jpg\" target=\"_blank\">\n<i><i>Oeuvres complètes</i>; Le Don Quichotte</i></a>",
+  "Description": "Part of <i>Oeuvres complètes</i>, vols. 6-9; beautiful edition identical to the second ed. printed in 1822, also at the Cushing."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/85/1821-Paris-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=85&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/85.gif"
+ },
+ "edition_key": "85",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1821-Paris-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/85/1821-Paris-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/85/1821-Paris-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/85/1821-Paris-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=85&image=1821-Paris-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1821-Paris-01-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/85/1821-Paris-01-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/85/1821-Paris-01-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/85/1821-Paris-01-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=85&image=1821-Paris-01-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1821-Paris-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/85/1821-Paris-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/85/1821-Paris-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/85/1821-Paris-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=85&image=1821-Paris-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1821-Paris-02-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/85/1821-Paris-02-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/85/1821-Paris-02-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/85/1821-Paris-02-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=85&image=1821-Paris-02-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1821-Paris-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/85/1821-Paris-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/85/1821-Paris-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/85/1821-Paris-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=85&image=1821-Paris-03-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1821-Paris-03-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/85/1821-Paris-03-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/85/1821-Paris-03-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/85/1821-Paris-03-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=85&image=1821-Paris-03-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1821-Paris-04-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/85/1821-Paris-04-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/85/1821-Paris-04-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/85/1821-Paris-04-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=85&image=1821-Paris-04-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 8,
+   "filename": "1821-Paris-04-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/85/1821-Paris-04-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/85/1821-Paris-04-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/85/1821-Paris-04-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=85&image=1821-Paris-04-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1821-Paris-04-002-m.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/85/1821-Paris-04-002-m.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/85/1821-Paris-04-002-m.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/85/1821-Paris-04-002-m.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=85&image=1821-Paris-04-002-m.jpg"
+   },
+   "fields": {
+    "Image": "1821-Paris-04-002-m",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown (after the observations of Jean-Baptiste Bory de Saint-Vincent)",
+    "Engraver": "Ambroise Tardieu",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "CARTE ITINERAIRE DE DON QUICHOTTE DE LA MANCHE, Chevalier de la Triste Figure et des Lions.",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Map",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 589",
+    "Image Dimension": "213 x 267",
+    "Page Dimension": "268 x 323 (folded)",
+    "Commentary": "Map of central and East Spain with don Quixote's route.\nFirst sally colored in green (1-5); second sally colored in red (6-17); third sally colored in yellow (18-40); and return colored in blue (41-44).",
+    "Notes": "1 - Accompanied by an explanation of the map in pp. 577-594."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#288\">Ambroise Tardieu</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Map<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Map of central and East Spain with don Quixote's route. <br/>First sally colored in green (1-5); second sally colored in red (6-17); third sally colored in yellow (18-40); and return colored in blue (41-44)."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

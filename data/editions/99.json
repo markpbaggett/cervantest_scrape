@@ -1,0 +1,131 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=18&orderBy=1",
+  "listing_page": 18,
+  "listing_position": 343,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=99&orderBy=1&page=1",
+  "gallery_image_count": 7
+ },
+ "edition_id": "99",
+ "fields": {
+  "Year": "1832",
+  "Place": "London",
+  "Publisher": "James Cochrane and Co.",
+  "Title": "The Adventures of Sir Launcelot Greaves",
+  "Author": "Tobias Smollett",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "e. Continuations and Imitations",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains four illustrations by George Cruikshank, and a portrait of Oliver Goldsmith engraved by Freeman, from an original painting by Sir Joshua Reynolds",
+  "Description": "Part of T. Roscoe's Novelist's Library; 2 vols. in 1, bound together with The Vicar of Wakefield by Oliver Goldsmith."
+ },
+ "fields_html": {
+  "Year": "<b>1832</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/99/1832 London Cochrane-01-002-t.jpg\" target=\"_blank\">\n<i>The Adventures of Sir Launcelot Greaves</i></a>",
+  "Description": "Part of T. Roscoe's <i>Novelist's Library</i>; 2 vols. in 1, bound together with <i>The Vicar of Wakefield</i> by Oliver Goldsmith."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/99/1832 London Cochrane-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=99&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/99.gif"
+ },
+ "edition_key": "99",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1832 London Cochrane-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/99/1832%20London%20Cochrane-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/99/1832%20London%20Cochrane-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/99/1832%20London%20Cochrane-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=99&image=1832%20London%20Cochrane-01-001-f.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1832 London Cochrane-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/99/1832%20London%20Cochrane-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/99/1832%20London%20Cochrane-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/99/1832%20London%20Cochrane-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=99&image=1832%20London%20Cochrane-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1832 London Cochrane-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/99/1832%20London%20Cochrane-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/99/1832%20London%20Cochrane-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/99/1832%20London%20Cochrane-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=99&image=1832%20London%20Cochrane-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1832 London Cochrane-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/99/1832%20London%20Cochrane-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/99/1832%20London%20Cochrane-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/99/1832%20London%20Cochrane-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=99&image=1832%20London%20Cochrane-01-004.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1832 London Cochrane-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/99/1832%20London%20Cochrane-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/99/1832%20London%20Cochrane-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/99/1832%20London%20Cochrane-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=99&image=1832%20London%20Cochrane-01-005.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1832 London Cochrane-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/99/1832%20London%20Cochrane-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/99/1832%20London%20Cochrane-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/99/1832%20London%20Cochrane-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=99&image=1832%20London%20Cochrane-01-006.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1832 London Cochrane-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/99/1832%20London%20Cochrane-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/99/1832%20London%20Cochrane-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/99/1832%20London%20Cochrane-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=99&image=1832%20London%20Cochrane-01-007.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

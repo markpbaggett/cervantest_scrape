@@ -1,0 +1,91 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=2&orderBy=1",
+  "listing_page": 2,
+  "listing_position": 33,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=588&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "588",
+ "fields": {
+  "Year": "1629",
+  "Place": "Venetia",
+  "Publisher": "Presso il Barezzi",
+  "Title": "Il Novelliere Castigliano di Michiel di Cervantes Saavedra",
+  "Author": "",
+  "Translator": "Gvglielmo Alessandro de Nouiliere, Clauelli",
+  "Editor": "",
+  "Lang.": "ITA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Editions",
+  "References": "P53548",
+  "Library": "TAMU",
+  "Illustrations": "Includes ornamental initials and tailpieces.",
+  "Description": "Second edition of first Italian translation of the Novelas ejemplares, with some textual variants and marginal notes; first edition published in 1626. It has modern binding in vellum."
+ },
+ "fields_html": {
+  "Year": "<b>1629</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/588/1629-Venetia-Barezzi-01-001-t.jpg\" target=\"_blank\">\n<i>Il Novelliere Castigliano di Michiel di Cervantes Saavedra</i></a>",
+  "Description": "Second edition of first Italian translation of the <i>Novelas ejemplares</i>, with some textual variants and marginal notes; first edition published in 1626. It has modern binding in vellum."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/588/1629-Venetia-Barezzi-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=588&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/588.gif"
+ },
+ "edition_key": "588",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1629-Venetia-Barezzi-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/588/1629-Venetia-Barezzi-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/588/1629-Venetia-Barezzi-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/588/1629-Venetia-Barezzi-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=588&image=1629-Venetia-Barezzi-01-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1629-Venetia-Barezzi-01-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1629-Venetia-Barezzi-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/588/1629-Venetia-Barezzi-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/588/1629-Venetia-Barezzi-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/588/1629-Venetia-Barezzi-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=588&image=1629-Venetia-Barezzi-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

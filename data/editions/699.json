@@ -1,0 +1,706 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=36&orderBy=1",
+  "listing_page": 36,
+  "listing_position": 715,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=699&orderBy=1&page=1",
+  "gallery_image_count": 19
+ },
+ "edition_id": "699",
+ "fields": {
+  "Year": "1911",
+  "Place": "Barcelona",
+  "Publisher": "Casa Editorial Maucci",
+  "Title": "El ingenioso hidalgo don Quijote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "2",
+  "Size": "8vo small",
+  "Index": "b. Editions",
+  "References": "P52233; BN327",
+  "Library": "TAMU",
+  "Illustrations": "Contains 15 chapter illustrations copied by F. H. after Eusebio Zarza's designs for Barcelona: La Maravilla, 1863. It has the same illustrations first published in Barcelona: Maucci Hermanos, 1901, plus a Cervantes portrait.",
+  "Description": "Edition is a reprint of the 1909 edition."
+ },
+ "fields_html": {
+  "Year": "<b>1911</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-01-001-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo don Quijote de la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=699&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/699.gif"
+ },
+ "edition_key": "699",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1911-Barcelona-Maucci-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1911-Barcelona-Maucci-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1911-Barcelona-Maucci-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "¡Miente delante de mí, ruin villano!",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés\n4.3 DQ frees Andrés from Juan Haldudo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 40",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "Don Quixote orders Juan Haldudo to release Andrés, tied to a tree.\nIllustration without great novelty; resolved with a simple composition in diagonal.\nPoor drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>4.3 DQ frees Andrés from Juan Haldudo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote orders Juan Haldudo to release Andrés, tied to a tree. <br/>Illustration without great novelty; resolved with a simple composition in diagonal. <br/>Poor drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1911-Barcelona-Maucci-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... al segundo toque dieron con Sancho en el suelo...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 104",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "Don Quixote, Sancho and Rocinante beaten by a group of Yangüeses.\nNotice the faces of the yangüeses, quite grotesque.\nPoor drawing, but acceptable.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, Sancho and Rocinante beaten by a group of Yangüeses. <br/>Notice the faces of the yangüeses, quite grotesque. <br/>Poor drawing, but acceptable.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1911-Barcelona-Maucci-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... y el roto le recibió de tal suerte, que con una puñada dió con él á sus piés.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.1 Story of Cardenio\n24.3 Cardenio attacks DQ and SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 168",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "In Sierra Morena, after defeating don Quixote and Sancho, Cardenio attacks the goatherd.\nAcceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.1 Story of Cardenio<br/>24.3 Cardenio attacks DQ and SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, after defeating don Quixote and Sancho, Cardenio attacks the goatherd. <br/>Acceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1911-Barcelona-Maucci-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... y al movimiento que hicieron de ponerse en pié, la hermosa moza alzó la cabeza...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 232",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "In Sierra Morena, Dorotea, in man clothes, is surprised by the priest, Cardenio and the barber washing her feet and \"combing\" her hair beside a stream.\nBucolic setting.\nWell-known scene and composition, resolved without novelty.\nAcceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, Dorotea, in man clothes, is surprised by the priest, Cardenio and the barber washing her feet and \"combing\" her hair beside a stream. <br/>Bucolic setting. <br/>Well-known scene and composition, resolved without novelty. <br/>Acceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1911-Barcelona-Maucci-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... de aquí no me levantaré, ¡oh esforzado y valeroso caballero!...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 240",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "In Sierra Morena, Princess Micomicona (Dorotea) kneels before don Quixote begging for his help; also in the scene, Sancho and the barber (disguised with a fake beard).\nIn the background, don Quixote's arms still hanged on a tree.\nWell-known scene and composition, resolved with little novelty.\nAcceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, Princess Micomicona (Dorotea) kneels before don Quixote begging for his help; also in the scene, Sancho and the barber (disguised with a fake beard). <br/>In the background, don Quixote's arms still hanged on a tree. <br/>Well-known scene and composition, resolved with little novelty. <br/>Acceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1911-Barcelona-Maucci-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... y á puño cerrado le comenzó á dar tantos golpes...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 312",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "The innkeeper, Juan Palomeque, begins to hit don Quixote when he discovers the knight attacking some wineskins; accurate to Cervantes' text, don Quixote appears asleep, in shirt, with a blanket wrapped around his arm and brandishing his sword.\nAlso in the scene, the priest and Cardenio, who will stop the innkeeper, and the barber, ready to wake up don Quixote with a bucket of cold water.\nIn the background, Dorotea, leaving the room after seeing don Quixote half-naked.\nAcceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The innkeeper, Juan Palomeque, begins to hit don Quixote when he discovers the knight attacking some wineskins; accurate to Cervantes' text, don Quixote appears asleep, in shirt, with a blanket wrapped around his arm and brandishing his sword. <br/>Also in the scene, the priest and Cardenio, who will stop the innkeeper, and the barber, ready to wake up don Quixote with a bucket of cold water. <br/>In the background, Dorotea, leaving the room after seeing don Quixote half-naked. <br/>Acceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1911-Barcelona-Maucci-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... y puso su cabeza sobre mi pecho...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 344",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "Zoraida, discovered with the captive by his father, Agi Morato, pretends to faint.\nNotice some accurate details, such as the captive's basket with some herbs.\nAcceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Zoraida, discovered with the captive by his father, Agi Morato, pretends to faint. <br/>Notice some accurate details, such as the captive's basket with some herbs. <br/>Acceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1911-Barcelona-Maucci-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1911-Barcelona-Maucci-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 12,
+   "filename": "1911-Barcelona-Maucci-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "¿No te dije yo, Sancho, que me habían de sobrar escuderos?",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 7",
+    "Subject": "7.1 Preparations for third sally\n7.2 Sansón Carrasco proposes DQ to be his squire",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 56",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "Don Quixote tells Sancho that the bachelor Sansón Carrasco has proposed him to be his new squire; also int he scene, the housekeeper and the niece, both worried.\nAcceptable drawing, but poor.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.1 Preparations for third sally<br/>7.2 Sansón Carrasco proposes DQ to be his squire<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote tells Sancho that the bachelor Sansón Carrasco has proposed him to be his new squire; also int he scene, the housekeeper and the niece, both worried. <br/>Acceptable drawing, but poor.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1911-Barcelona-Maucci-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote lo miraba atentamente,...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 104",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "In the foreground, don Quixote standing ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it.\nIn the right background, the carter, don Diego de Miranda and Sancho running away.\nAcceptable drawing; illustration with little novelty.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In the foreground, don Quixote standing ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it. <br/>In the right background, the carter, don Diego de Miranda and Sancho running away. <br/>Acceptable drawing; illustration with little novelty.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1911-Barcelona-Maucci-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... me mostró tres labradoras...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ’s tale of his experience in the cave\n23.2 DQ encounter with the enchanted Dulcinea in the cave",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 152",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "During his adventure in Montesinos' cave, don Quixote encounters the enchanted Dulcinea accompanied by two maidens.\nAccurate representation of Montesinos (clothes, bearded...).\nAcceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ’s tale of his experience in the cave<br/>23.2 DQ encounter with the enchanted Dulcinea in the cave<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "During his adventure in Montesinos' cave, don Quixote encounters the enchanted Dulcinea accompanied by two maidens. <br/>Accurate representation of Montesinos (clothes, bearded...). <br/>Acceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1911-Barcelona-Maucci-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... y comenzó á llover cuchilladas sobre la titerera morisma...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 184",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "Don Quixote stands up ready to attack Maese Pedro's theater and puppets; witnessing the scene, Sancho and other guests of the inn.\nMaese Pedro appears from inside the theater to stop don Quixote and his ape runs away.\nWell-known scene and composition, resolved without novelty.\nAcceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote stands up ready to attack Maese Pedro's theater and puppets; witnessing the scene, Sancho and other guests of the inn. <br/>Maese Pedro appears from inside the theater to stop don Quixote and his ape runs away. <br/>Well-known scene and composition, resolved without novelty. <br/>Acceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1911-Barcelona-Maucci-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... puesto ante ella de hinojos la dijo...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 200",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "Sancho kneels before the Duchess and her retinue and introduces himself by order of don Quixote, who waits in the background for her permission to meet her.\nKnown composition, resolved with little novelty.\nAcceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho kneels before the Duchess and her retinue and introduces himself by order of don Quixote, who waits in the background for her permission to meet her. <br/>Known composition, resolved with little novelty. <br/>Acceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1911-Barcelona-Maucci-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... y tomó la bendición de su señor...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 44",
+    "Subject": "44.1 SP departs for Barataria;",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 280",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "Sancho, knelt, receives don Quixote's blessings before leaving for Barataria Island; the Duke and the Duchess witness the scene.\nTheatrical and artificial composition.\nAcceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.1 SP departs for Barataria;<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho, knelt, receives don Quixote's blessings before leaving for Barataria Island; the Duke and the Duchess witness the scene. <br/>Theatrical and artificial composition. <br/>Acceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1911-Barcelona-Maucci-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-02-009.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-02-009",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Salga, madre Teresa, salga, salga...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 50",
+    "Subject": "50.1 Duchess’s page takes letter and presents to SP’s wife",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 320",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "The Duchess' page, led by Sanchica, arrives at Teresa Panza's house.\nAccurate to Cervantes' text, Teresa was spinning a tow ball and Sanchica appears barefoot.\nAcceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "50.1 Duchess’s page takes letter and presents to SP’s wife<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The Duchess' page, led by Sanchica, arrives at Teresa Panza's house. <br/>Accurate to Cervantes' text, Teresa was spinning a tow ball and Sanchica appears barefoot. <br/>Acceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1911-Barcelona-Maucci-02-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/699/1911-Barcelona-Maucci-02-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/699/1911-Barcelona-Maucci-02-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/699/1911-Barcelona-Maucci-02-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=699&image=1911-Barcelona-Maucci-02-010.jpg"
+   },
+   "fields": {
+    "Image": "1911-Barcelona-Maucci-02-010",
+    "Illustration No.": "1",
+    "Illustrator": "F. H. (copied after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Era cosa de ver la figura de don Quijote...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 392",
+    "Image Dimension": "128 x 83",
+    "Page Dimension": "164 x 104",
+    "Commentary": "Don Quixote dancing with two ladies in don Antonio Moreno's house.\nIn the background, don Antonio, his wife and friends.\nQuite acceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863.\n2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote dancing with two ladies in don Antonio Moreno's house. <br/>In the background, don Antonio, his wife and friends. <br/>Quite acceptable drawing.",
+    "Notes": "1 - Illustration copied by F. H. after Eusebio Zarza's design for Barcelona: La Maravilla, 1863. <br/>2 - Same illus. first published in Barcelona: Maucci Hermanos, 1901."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

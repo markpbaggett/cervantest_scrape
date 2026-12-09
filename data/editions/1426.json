@@ -1,0 +1,66 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=23&orderBy=1",
+  "listing_page": 23,
+  "listing_position": 444,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1426&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "1426",
+ "fields": {
+  "Year": "1858",
+  "Place": "Paris",
+  "Publisher": "Librarie de L. Hachette et Cie.",
+  "Title": "Les Nouvelles",
+  "Author": "",
+  "Translator": "Louis Viardot",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "12mo",
+  "Index": "a. Editions",
+  "References": "P53513",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Second edition, after first edition of Viardot's translation published by Dubochet in 1838 including now a translation of El licenciado Vidriera entitled Les petits-fils de Sancho Panza. Printed by Ch. Lahure."
+ },
+ "fields_html": {
+  "Year": "<b>1858</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1426/1858-Paris-Hachette-01-001-t.jpg\" target=\"_blank\">\n<i>Les Nouvelles</i></a>",
+  "Description": "Second edition, after first edition of Viardot's translation published by Dubochet in 1838 including now a translation of <i>El licenciado Vidriera</i> entitled <i>Les petits-fils de Sancho Panza</i>. Printed by Ch. Lahure."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1426/1858-Paris-Hachette-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1426&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1426.gif"
+ },
+ "edition_key": "1426",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1858-Paris-Hachette-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1426/1858-Paris-Hachette-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1426/1858-Paris-Hachette-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1426/1858-Paris-Hachette-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1426&image=1858-Paris-Hachette-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1858-Paris-Hachette-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1426/1858-Paris-Hachette-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1426/1858-Paris-Hachette-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1426/1858-Paris-Hachette-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1426&image=1858-Paris-Hachette-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

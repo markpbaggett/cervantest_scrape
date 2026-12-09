@@ -1,0 +1,762 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=37&orderBy=1",
+  "listing_page": 37,
+  "listing_position": 724,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=219&orderBy=1&page=1",
+  "gallery_image_count": 19
+ },
+ "edition_id": "219",
+ "fields": {
+  "Year": "1913",
+  "Place": "Barcelona",
+  "Publisher": "Ramón de S. N. Araluce",
+  "Title": "Aventuras de Don Quijote",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "12mo",
+  "Index": "d. Children's Editions",
+  "References": "S310; P52285; BN835",
+  "Library": "TAMU",
+  "Illustrations": "Contains 16 chapter illustrations in color designed by Salvador Tusell.\nOne of them has been used to decorate the front cover.",
+  "Description": "Third edition. Abridged and adapted for children."
+ },
+ "fields_html": {
+  "Year": "<b>1913</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-01-002-t.jpg\" target=\"_blank\">\n<i>Aventuras de Don Quijote</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=219&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/219.gif"
+ },
+ "edition_key": "219",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1913-Barcelona-Araluce-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... y poniéndole la lanza sobre la visera, le dijo: -Vencido sois, caballero,...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Front cover",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "104 x 77",
+    "Page Dimension": "143 x 111",
+    "Commentary": "In the foreground, in Barcelona beach, don Quixote fallen from Rocinante and defeated by the Knight of the White Moon (Sansón Carrasco), who aims his lance against him.\nIn the background, Sancho, don Antonio Moreno, the viceroy and others.\nWell-known scene and composition, with little novelty.\nSancho's figure is quite remarkable.\nGood illustration as a whole.",
+    "Notes": "1 - The caption has been taken from the same illustration f.p. 240."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "In the foreground, in Barcelona beach, don Quixote fallen from Rocinante and defeated by the Knight of the White Moon (Sansón Carrasco), who aims his lance against him. <br/>In the background, Sancho, don Antonio Moreno, the viceroy and others. <br/>Well-known scene and composition, with little novelty. <br/>Sancho's figure is quite remarkable. <br/>Good illustration as a whole."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1913-Barcelona-Araluce-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1913-Barcelona-Araluce-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1913-Barcelona-Araluce-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... y tras el con su misma espada un gentil espaldarazo,...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 18",
+    "Image Dimension": "112 x 80",
+    "Page Dimension": "143 x 111",
+    "Commentary": "At the inn, don Quixote is knighted by the innkeeper, who holds a book and a sword.\nAlso in the scene, two party girls (doña Molinera and doña Tolosa) and a boy holding a candle.\nWell-known scene and composition, with little novelty.\nGood picturesque setting details.\nThe figures have been represented with realism, but they look more contemporary of the painter than of don Quixote.\nGood illustration as a whole.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "At the inn, don Quixote is knighted by the innkeeper, who holds a book and a sword. <br/>Also in the scene, two party girls (doña Molinera and doña Tolosa) and a boy holding a candle. <br/>Well-known scene and composition, with little novelty. <br/>Good picturesque setting details. <br/>The figures have been represented with realism, but they look more contemporary of the painter than of don Quixote. <br/>Good illustration as a whole."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1913-Barcelona-Araluce-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... con uno dellos comenzó a dar a nuestro Don Quijote tantos palos,...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.4 Adventure of the merchants from Toledo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 24",
+    "Image Dimension": "112 x 80",
+    "Page Dimension": "143 x 111",
+    "Commentary": "Don Quixote beaten by the groom of a group of silk merchants from Toledo.\nAccurate to Cervantes' text, the silk merchants are mounted on mules and holding parasols.\nScene represented with picturesque realism.\nGood illustration as a whole.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.4 Adventure of the merchants from Toledo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote beaten by the groom of a group of silk merchants from Toledo. <br/>Accurate to Cervantes' text, the silk merchants are mounted on mules and holding parasols. <br/>Scene represented with picturesque realism. <br/>Good illustration as a whole."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1913-Barcelona-Araluce-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... picó a Rocinante y, la lanza baja, arremetió...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.3 Episode with friars of St. Benedict\n8.4 Adventure with the Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 34",
+    "Image Dimension": "80 x 112",
+    "Page Dimension": "111 x 143",
+    "Commentary": "Don Quixote galloping on Rocinante to attack a pair of Benedictine monks; accurate to Cervantes' text, they are mounted on mules and holding parasols.\nBehind the monks, the carriage with the Basque ladies.\nIn the foreground, Sancho mounted on his donkey observing the scene.\nQuite original composition with Sancho in the middle of the foreground and with his back turned on the viewer, dividing the scene: don Quixote on the right and the monks on the left.\nWell-resolved illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.3 Episode with friars of St. Benedict<br/>8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote galloping on Rocinante to attack a pair of Benedictine monks; accurate to Cervantes' text, they are mounted on mules and holding parasols. <br/>Behind the monks, the carriage with the Basque ladies. <br/>In the foreground, Sancho mounted on his donkey observing the scene. <br/>Quite original composition with Sancho in the middle of the foreground and with his back turned on the viewer, dividing the scene: don Quixote on the right and the monks on the left. <br/>Well-resolved illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1913-Barcelona-Araluce-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "-Deteneos, caballeros, o quienquiera que seáis, y dadme cuenta...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 56",
+    "Image Dimension": "112 x 80",
+    "Page Dimension": "143 x 111",
+    "Commentary": "Don Quixote and Sancho encounter a procession of ecclesiastics holding lit tapers and carrying a coffin.\nWell-resolved composition and good coloring (despite some deficiencies iof the offset reproduction).\nGood illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho encounter a procession of ecclesiastics holding lit tapers and carrying a coffin. <br/>Well-resolved composition and good coloring (despite some deficiencies iof the offset reproduction). <br/>Good illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1913-Barcelona-Araluce-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... don Quijote, mohinísimo de verse tan malparado por los mismos a quien tanto bien había hecho.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.4 Liberation of galeotes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 92",
+    "Image Dimension": "115 x 83",
+    "Page Dimension": "143 x 111",
+    "Commentary": "Don Quixote and Sancho after having been stoned by the released galley slaves.\nAlso Rocinante is fallen on the ground; only Sancho's donkey remains up.\nThe gestures and expressions of pain of don Quixote and Sancho are very remarkable.\nGood coloring, near to watercolor style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.4 Liberation of galeotes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho after having been stoned by the released galley slaves. <br/>Also Rocinante is fallen on the ground; only Sancho's donkey remains up. <br/>The gestures and expressions of pain of don Quixote and Sancho are very remarkable. <br/>Good coloring, near to watercolor style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1913-Barcelona-Araluce-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... como si verdaderamente estuviera peleando con algún gigante.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 96",
+    "Image Dimension": "115 x 82",
+    "Page Dimension": "143 x 111",
+    "Commentary": "At Juan Palomeque's inn, the innkeeper, Sancho and others discover don Quixote attacking some wineskins.\nAccurate to Cervantes' text, don Quixote is only wearing his shirt, brandishing his sword and with his arm wrapped in a blanket.\nWell-known scene; with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "At Juan Palomeque's inn, the innkeeper, Sancho and others discover don Quixote attacking some wineskins. <br/>Accurate to Cervantes' text, don Quixote is only wearing his shirt, brandishing his sword and with his arm wrapped in a blanket. <br/>Well-known scene; with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1913-Barcelona-Araluce-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... de piés sobre Rocinante, metido todo el brazo por el agujero",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 104",
+    "Image Dimension": "113 x 80",
+    "Page Dimension": "143 x 111",
+    "Commentary": "Don Quixote standing on Rocinante with his hand tied to a window of the inn.\nScene resolved with comical realism.\nWell-known scene; with little novelty, but remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote standing on Rocinante with his hand tied to a window of the inn. <br/>Scene resolved with comical realism. <br/>Well-known scene; with little novelty, but remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1913-Barcelona-Araluce-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... sólo Sancho Panza se desesperaba, por que no se podía desasir de un criado del Canónigo,...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.1 Fight with the goatherd",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 114",
+    "Image Dimension": "114 x 80",
+    "Page Dimension": "143 x 111",
+    "Commentary": "While don Quixote is fighting with the goatherd Eugenio, a servant of the canon of Toledo seizes Sancho to prevent him from helping his master.\nThe barber, the canon, the priest and a pair of officers of the Holly Brotherhood on horseback observe the scene.\nScene resolved with comical realism; very remarkable figures (notice the canon, the barber, Sancho...).\nRemarkable illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.1 Fight with the goatherd<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "While don Quixote is fighting with the goatherd Eugenio, a servant of the canon of Toledo seizes Sancho to prevent him from helping his master. <br/>The barber, the canon, the priest and a pair of officers of the Holly Brotherhood on horseback observe the scene. <br/>Scene resolved with comical realism; very remarkable figures (notice the canon, the barber, Sancho...). <br/>Remarkable illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1913-Barcelona-Araluce-02-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-02-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-02-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-02-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-02-001.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-02-001",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Las labradoras estaban asimismo atónitas, viendo aquellos dos hombres tan diferentes hincados de rodillas,...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 134",
+    "Image Dimension": "116 x 81",
+    "Page Dimension": "143 x 111",
+    "Commentary": "Don Quixote knelt before three peasant girls mounted on donkeys while Sancho introduces one of them to don Quixote as the enchanted Dulcinea.\nScene resolved with notable comical realism; the three peasant girls are specially ugly (they look more like men in women clothes).\nWell-known scene, with little novelty, but good illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote knelt before three peasant girls mounted on donkeys while Sancho introduces one of them to don Quixote as the enchanted Dulcinea. <br/>Scene resolved with notable comical realism; the three peasant girls are specially ugly (they look more like men in women clothes). <br/>Well-known scene, with little novelty, but good illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1913-Barcelona-Araluce-02-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-02-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-02-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-02-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-02-002.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-02-002",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... llegó Sancho, y viéndole en talle de acometer al bien formado escuadrón...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 144",
+    "Image Dimension": "112 x 80",
+    "Page Dimension": "143 x 111",
+    "Commentary": "When don Quixote decides to avenge the robbery of Sancho's donkey by the bojiganga, the actors of Angulo el Malo's company get ready to stone him picking up some pebbles.\nAccurate to Cervantes' text, the actors are disguised to perform Las Cortes de la Muerte (Death, Emperor, Angel, Soldier...).\nOriginal choice; good illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "When don Quixote decides to avenge the robbery of Sancho's donkey by the <i>bojiganga</i>, the actors of Angulo el Malo's company get ready to stone him picking up some pebbles. <br/>Accurate to Cervantes' text, the actors are disguised to perform <i>Las Cortes de la Muerte</i> (Death, Emperor, Angel, Soldier...). <br/>Original choice; good illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1913-Barcelona-Araluce-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "-Muerto sois, caballero, si no confesáis que la sin par Dulcinea...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 168",
+    "Image Dimension": "112 x 80",
+    "Page Dimension": "143 x 111",
+    "Commentary": "Don Quixote and Sancho discover that the defeated Knight of the Mirrors has the same face that the bachelor Sansón Carrasco.\nAlso in the scene the Knight of the Mirrors' squire (Tomé Cecial) holding his master's body.\nGood illustration, but not specially remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho discover that the defeated Knight of the Mirrors has the same face that the bachelor Sansón Carrasco. <br/>Also in the scene the Knight of the Mirrors' squire (Tomé Cecial) holding his master's body. <br/>Good illustration, but not specially remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1913-Barcelona-Araluce-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... en menos de dos credos dió con todo el retablo en el suelo,...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 192",
+    "Image Dimension": "114 x 80",
+    "Page Dimension": "143 x 111",
+    "Commentary": "Don Quixote attacking and destroying Maese Pedro's theater and puppets for the representation of don Gaiferos and Melisendra's story.\nOn the left, Maese Pedro begging don Quixote to stop (accurate to Cervantes' text, he wears a patch on his eye); on the right, the servant that was telling the story with a wand.\nWell-known scene, with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote attacking and destroying Maese Pedro's theater and puppets for the representation of don Gaiferos and Melisendra's story. <br/>On the left, Maese Pedro begging don Quixote to stop (accurate to Cervantes' text, he wears a patch on his eye); on the right, the servant that was telling the story with a wand. <br/>Well-known scene, with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1913-Barcelona-Araluce-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Y puesto en pie en el barco, con grandes voces comenzó a amenazar a los molineros,...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 206",
+    "Image Dimension": "115 x 80",
+    "Page Dimension": "143 x 111",
+    "Commentary": "Don Quixote and Sancho, both in a boat in river Ebro, approaching a mill.\nDon Quixote standing and brandishing his sword against some millers (believing that they are ghosts) and Sancho knelt and praying.\nAccurate to Cervantes' text, the millers, holding poles to prevent the boat from crashing against the wheel mill, appear covered in flour.\nWell-known scene, but good illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho, both in a boat in river Ebro, approaching a mill. <br/>Don Quixote standing and brandishing his sword against some millers (believing that they are ghosts) and Sancho knelt and praying. <br/>Accurate to Cervantes' text, the millers, holding poles to prevent the boat from crashing against the wheel mill, appear covered in flour. <br/>Well-known scene, but good illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1913-Barcelona-Araluce-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... ni Don Quijote le tuvo de desviarse, aunque quisiera, y así el tropel de los toros bravos...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.3 DQ is trampled by bulls",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 214",
+    "Image Dimension": "113 x 80",
+    "Page Dimension": "143 x 111",
+    "Commentary": "Don Quixote, mounted on Rocinante, and Sancho, on his donkey, are trampled by bulls.\nScene resolved with remarkable realism in a very foreground; good representation of movement and violence in the action.\nExcellent illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.3 DQ is trampled by bulls<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, and Sancho, on his donkey, are trampled by bulls. <br/>Scene resolved with remarkable realism in a very foreground; good representation of movement and violence in the action. <br/>Excellent illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1913-Barcelona-Araluce-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... y poniéndole la lanza sobre la visera, le dijo: -Vencido sois, caballero,...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 240",
+    "Image Dimension": "112 x 80",
+    "Page Dimension": "143 x 111",
+    "Commentary": "In the foreground, in Barcelona beach, don Quixote fallen from Rocinante and defeated by the Knight of the White Moon (Sansón Carrasco), who aims his lance against him.\nIn the background, Sancho, don Antonio Moreno, the viceroy and others.\nWell-known scene and composition, with little novelty.\nSancho's figure is quite remarkable.\nGood illustration as a whole, but the offset reproduction is deficient in detail.",
+    "Notes": "1 - Also used for the front cover."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "In the foreground, in Barcelona beach, don Quixote fallen from Rocinante and defeated by the Knight of the White Moon (Sansón Carrasco), who aims his lance against him. <br/>In the background, Sancho, don Antonio Moreno, the viceroy and others. <br/>Well-known scene and composition, with little novelty. <br/>Sancho's figure is quite remarkable. <br/>Good illustration as a whole, but the offset reproduction is deficient in detail."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1913-Barcelona-Araluce-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/219/1913-Barcelona-Araluce-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/219/1913-Barcelona-Araluce-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/219/1913-Barcelona-Araluce-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=219&image=1913-Barcelona-Araluce-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1913-Barcelona-Araluce-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Tusell",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Pocos días después llegaron a la vista de su pueblo,...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 72",
+    "Subject": "72.2 SP and DQ arrive at their village",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 244",
+    "Image Dimension": "114 x 80",
+    "Page Dimension": "143 x 111",
+    "Commentary": "Don Quixote, disarmed and mounted on Rocinante, and Sancho descry their village from a rising ground; Sancho falls on his knees and exclaims \"Abre los ojos, deseada patria, y mira que vuelve a ti Sancho Panza tu hijo, si no muy rico, muy bien azotado\" (72:2).\nSancho's donkey carries don Quixote's arms and the robes from Altisidora's episode.\nWell-known scene and composition (both characters in the foreground with their backs to the viewer and the village in the background); but remarkable illustration for the use of color, quite impressionist.\nThe whole image is full with an atmosphere of don Quixote's sadness.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#315\">Tusell</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "72.2 SP and DQ arrive at their village<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, disarmed and mounted on Rocinante, and Sancho descry their village from a rising ground; Sancho falls on his knees and exclaims \"Abre los ojos, deseada patria, y mira que vuelve a ti Sancho Panza tu hijo, si no muy rico, muy bien azotado\" (72:2). <br/>Sancho's donkey carries don Quixote's arms and the robes from Altisidora's episode. <br/>Well-known scene and composition (both characters in the foreground with their backs to the viewer and the village in the background); but remarkable illustration for the use of color, quite impressionist. <br/>The whole image is full with an atmosphere of don Quixote's sadness."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

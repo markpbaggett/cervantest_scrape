@@ -1,0 +1,1887 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=22&orderBy=1",
+  "listing_page": 22,
+  "listing_position": 421,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=550&orderBy=1&page=1",
+  "gallery_image_count": 49
+ },
+ "edition_id": "550",
+ "fields": {
+  "Year": "1852-1853",
+  "Place": "México",
+  "Publisher": "Imprenta de la Voz de la Religión",
+  "Title": "El ingenioso hidalgo Don Quijote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Simón Blanquel",
+  "Lang.": "SPA",
+  "Vol.": "2",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "S134; P52091; BN125",
+  "Library": "TAMU",
+  "Illustrations": "A portrait of Cervantes and 44 chapter illustrations (all unsigned) copied and lithographed after Tony Johannot's designs (Paris: Dubochet, 1836-37).\nThe copies were done after Joaquín Heredia's lithographies for Mexico: Ignacio Cumplido, 1842.",
+  "Description": "Second illustrated edition of the Quixote published in Mexico.\nvolume I dated 1852; volume II dated 1853."
+ },
+ "fields_html": {
+  "Year": "<b>1852-1853</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-002-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo Don Quijote de la Mancha</i></a>",
+  "Description": "Second illustrated edition of the <i>Quixote</i> published in Mexico.\nvolume I dated 1852; volume II dated 1853."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=550&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/550.gif"
+ },
+ "edition_key": "550",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1853-Mexico-Imprenta-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "José del Castillo (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "MIGUEL DE CERBANTES",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "114 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Cervantes' portrait based on José del Castillo´s design for Madrid: Ibarra, 1780 (copied and modified in later editions).\nQuite acceptable lithography.",
+    "Notes": "1 - Copied after Joaquín Heredia's lithographs for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Cervantes' portrait based on José del Castillo´s design for Madrid: Ibarra, 1780 (copied and modified in later editions). <br/>Quite acceptable lithography."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1853-Mexico-Imprenta-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1853-Mexico-Imprenta-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1853-Mexico-Imprenta-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Don Quijote probando his armas",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 12",
+    "Image Dimension": "115 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Don Quixote testing his helmet with his sword; also in the room, chivalry book, armour, lance....\nAcceptable drawing.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote testing his helmet with his sword; also in the room, chivalry book, armour, lance.... <br/>Acceptable drawing.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1853-Mexico-Imprenta-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Dulcinea",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 14",
+    "Image Dimension": "115 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Dulcinea or Aldonza Lorenzo.\nAcceptable illustration, but deficient drawing.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Dulcinea or Aldonza Lorenzo. <br/>Acceptable illustration, but deficient drawing.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1853-Mexico-Imprenta-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Sancho y su rucio",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "7.4 Sancho Panza agrees to be his squire",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 45",
+    "Image Dimension": "115 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Sancho Panza leant on his donkey.\nAcceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "7.4 Sancho Panza agrees to be his squire<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Sancho Panza leant on his donkey. <br/>Acceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1853-Mexico-Imprenta-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Despues de la batalla con los yangüeses",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 97",
+    "Image Dimension": "77 x 115",
+    "Page Dimension": "115 x 160",
+    "Commentary": "Don Quixote and Sancho, after being beaten by a group of muleteers, remain on the ground defeated; also Rocinante.\nAcceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577).\n4 - Upper reference to chapter XXXVII is wrong."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote and Sancho, after being beaten by a group of muleteers, remain on the ground defeated; also Rocinante. <br/>Acceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577). <br/>4 - Upper reference to chapter XXXVII is wrong."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1853-Mexico-Imprenta-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Manteamiento de Sancho",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 116",
+    "Image Dimension": "77 x 115",
+    "Page Dimension": "115 x 160",
+    "Commentary": "Don Quixote, from behind the inn wall, observes Sancho being blanketed by the innkeeper Juan Palomeque and others.\nPoor drawing.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote, from behind the inn wall, observes Sancho being blanketed by the innkeeper Juan Palomeque and others. <br/>Poor drawing.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1853-Mexico-Imprenta-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Registro de las muelas",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.2 SP counting DQ’s teeth",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 124",
+    "Image Dimension": "115 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Sancho checks how many teeth remain into don Quixote's mouth.\nQuite acceptable drawing.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "18.2 SP counting DQ’s teeth<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Sancho checks how many teeth remain into don Quixote's mouth. <br/>Quite acceptable drawing.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1853-Mexico-Imprenta-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Miedo de Sancho",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.4 SP’s mishap (cagada)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 141",
+    "Image Dimension": "103 x 73",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Sancho, frightened by the sound of the fulling-mills, relieves himself; don Quixote discovers it by the smell (covering his nose).\nAcceptable drawing despite some bad details.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "20.4 SP’s mishap (cagada)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Sancho, frightened by the sound of the fulling-mills, relieves himself; don Quixote discovers it by the smell (covering his nose). <br/>Acceptable drawing despite some bad details.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1853-Mexico-Imprenta-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Lo que sucedió con los galeotes",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)\n22.4 Liberation of galeotes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 166",
+    "Image Dimension": "77 x 115",
+    "Page Dimension": "115 x 160",
+    "Commentary": "After releasing the galley slaves (Ginés de Pasamonte among them), don Quixote and Sancho are stoned by them.\nAcceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>22.4 Liberation of galeotes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "After releasing the galley slaves (Ginés de Pasamonte among them), don Quixote and Sancho are stoned by them. <br/>Acceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1853-Mexico-Imprenta-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Cardenio",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.5 Encounter with Cardenio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 173",
+    "Image Dimension": "115 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "In Sierra Morena, mad Carnedio jumping from one rock to another.\nAcceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "23.5 Encounter with Cardenio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "In Sierra Morena, mad Carnedio jumping from one rock to another. <br/>Acceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1853-Mexico-Imprenta-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Don Quijote en la sierra",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea\n25.4 SP’s embassy to Dulcinea;\n25.5 DQ performs mad acts",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 202",
+    "Image Dimension": "103 x 74",
+    "Page Dimension": "160 x 115",
+    "Commentary": "In Sierra Morena, Sancho (mounted on Rocinante) observes how don Quixote begins halfnaked his love penance (some sumersaults) before leaving for El Toboso.\nAcceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>25.4 SP’s embassy to Dulcinea;<br/>25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "In Sierra Morena, Sancho (mounted on Rocinante) observes how don Quixote begins halfnaked his love penance (some sumersaults) before leaving for El Toboso. <br/>Acceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1853-Mexico-Imprenta-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Don Fernando y Dorotea",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.2 Dorotea’s story (Don Fernando)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 232",
+    "Image Dimension": "115 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Don Fernando, knelt before Dorotea, promises that he will marry her.\nAcceptable drawing, but poor.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "28.2 Dorotea’s story (Don Fernando)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Fernando, knelt before Dorotea, promises that he will marry her. <br/>Acceptable drawing, but poor.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1853-Mexico-Imprenta-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Dorotea vestida de doncella menesterosa",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.2 Dorotea becomes princess Micomicona",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 244",
+    "Image Dimension": "104 x 74",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Dorotea dressed up as Princess Micomicona.\nPoor drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "29.2 Dorotea becomes princess Micomicona<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Dorotea dressed up as Princess Micomicona. <br/>Poor drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1853-Mexico-Imprenta-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Caida del barbero",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.5 The barber falling from his mule",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 250",
+    "Image Dimension": "73 x 101",
+    "Page Dimension": "115 x 160",
+    "Commentary": "Leaving Sierra Morena, the barber falls from the priest's mule and loses his fake beard; also in the scene, Sancho, don Quixote and Princess Micomicona (Dorotea)",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithography for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "29.5 The barber falling from his mule<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithography for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1853-Mexico-Imprenta-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Los cueros de vino",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 289",
+    "Image Dimension": "115 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Don Quixote, asleep, attacks some wineskins with his sword.\nAcceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote, asleep, attacks some wineskins with his sword. <br/>Acceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1853-Mexico-Imprenta-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Don Quijote atado de una mano",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 309",
+    "Image Dimension": "105 x 74",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Don Quixote, standing on Rocinante, remains with a hand tied to an inn window.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37), but with a new setting and changes in Rocinante.\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote, standing on Rocinante, remains with a hand tied to an inn window. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37), but with a new setting and changes in Rocinante. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1853-Mexico-Imprenta-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Donde golpearon á Sancho",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 44",
+    "Subject": "44.2 DQ’s cowardice to help the innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 318",
+    "Image Dimension": "115 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Despite the title caption, the illustration refers to the moment when the innkeeper's wife and sister ask don Quixote to defend the innkeeper, beaten by two guests.\nAcceptable drawing, but not remarkable. Poor in details.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "44.2 DQ’s cowardice to help the innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Despite the title caption, the illustration refers to the moment when the innkeeper's wife and sister ask don Quixote to defend the innkeeper, beaten by two guests. <br/>Acceptable drawing, but not remarkable. Poor in details.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1853-Mexico-Imprenta-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Don Quijote en la jaula",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 48",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 349",
+    "Image Dimension": "115 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Sancho talks to don Quixote while the knight is taken back home \"enchanted\" into a cage on an ox-cart.\nAcceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); the setting has been completed..\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Sancho talks to don Quixote while the knight is taken back home \"enchanted\" into a cage on an ox-cart. <br/>Acceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); the setting has been completed.. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Title caption taken from \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\" (Vol. II, p. 577)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1853-Mexico-Imprenta-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 22,
+   "filename": "1853-Mexico-Imprenta-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 23,
+   "filename": "1853-Mexico-Imprenta-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote talking to the priest and the barber",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 7",
+    "Image Dimension": "74 x 104",
+    "Page Dimension": "115 x 160",
+    "Commentary": "The priest and the barber visit don Quixote to check if he is still mad.\nAcceptable drawing, but poor.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); the setting has been completed.\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "The priest and the barber visit don Quixote to check if he is still mad. <br/>Acceptable drawing, but poor.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); the setting has been completed. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1853-Mexico-Imprenta-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho sleeping in Sierra Morena",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 SP explains the robbery of his donkey",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 23",
+    "Image Dimension": "104 x 75",
+    "Page Dimension": "160 x 115",
+    "Commentary": "In Sierra Morena, don Quixote sleeps mounted on Rocinante and Sancho on his saddle on four stakes without noticing that Ginés de Pasamonte has stolen his donkey.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been newly added.\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "4.2 SP explains the robbery of his donkey<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "In Sierra Morena, don Quixote sleeps mounted on Rocinante and Sancho on his saddle on four stakes without noticing that Ginés de Pasamonte has stolen his donkey. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been newly added. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1853-Mexico-Imprenta-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's son and daughter",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 28",
+    "Image Dimension": "105 x 72",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Reference to the dialogue between Sancho and Teresa Panza about their son and daughter.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); new added setting.\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Reference to the dialogue between Sancho and Teresa Panza about their son and daughter. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); new added setting. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1853-Mexico-Imprenta-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the three peasant girls",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 56",
+    "Image Dimension": "75 x 103",
+    "Page Dimension": "115 x 160",
+    "Commentary": "Sancho introduces a peasant girl to don Quixote as the enchanted Dulcinea.\nPoor in details and the setting has been completed.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Sancho introduces a peasant girl to don Quixote as the enchanted Dulcinea. <br/>Poor in details and the setting has been completed.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1853-Mexico-Imprenta-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the cart with actors",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 64",
+    "Image Dimension": "104 x 75",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Don Quixote orders a group of actors in a cart to stop (Angulo el Malo's company; all dressed up to perform Las Cortes de la Muerte as Devil, Cupid, Angel, Emperor, Soldier, Death, Queen...).\nAlso in the scene, Sancho.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote orders a group of actors in a cart to stop (Angulo el Malo's company; all dressed up to perform <i>Las Cortes de la Muerte</i> as Devil, Cupid, Angel, Emperor, Soldier, Death, Queen...). <br/>Also in the scene, Sancho. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1853-Mexico-Imprenta-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho discover a knight in the forest",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 12",
+    "Subject": "12.1 Encounter and adventure with the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 70",
+    "Image Dimension": "104 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "At night, don Quixote and Sancho discover a knight (Knight of the Mirrors; Sansón Carrasco) in the forest.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been completed.\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "12.1 Encounter and adventure with the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "At night, don Quixote and Sancho discover a knight (Knight of the Mirrors; Sansón Carrasco) in the forest. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been completed. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1853-Mexico-Imprenta-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-009.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-009",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "The Knight of the Mirrors' squire",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 83",
+    "Image Dimension": "115 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Tomé Cecial disguised as the Knight of the Mirrors' squire with a fake big and ugly nose.\nAcceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Tomé Cecial disguised as the Knight of the Mirrors' squire with a fake big and ugly nose. <br/>Acceptable drawing.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1853-Mexico-Imprenta-02-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-010.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-010",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the Knight of the Mirrors before his duel",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 86",
+    "Image Dimension": "104 x 73",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Don Quixote and the Knight of the Mirrors get ready for their duel.\nObserving the scene, Sancho (climbing onto a tree) and Tomé Cecial (disguised with a fake big nose).\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote and the Knight of the Mirrors get ready for their duel. <br/>Observing the scene, Sancho (climbing onto a tree) and Tomé Cecial (disguised with a fake big nose). <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1853-Mexico-Imprenta-02-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-011.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-011",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 94",
+    "Image Dimension": "103 x 74",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Don Quixote standing before the opened cage of a lion ready to fight with the animal.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been completed.\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - Upper reference to chapter XVIII is wrong."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote standing before the opened cage of a lion ready to fight with the animal. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been completed. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - Upper reference to chapter XVIII is wrong."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1853-Mexico-Imprenta-02-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-012.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-012",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Sancho at Camacho's wedding",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Wedding of Camacho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 128",
+    "Image Dimension": "75 x 103",
+    "Page Dimension": "115 x 160",
+    "Commentary": "At Camacho's wedding, a cook offers to Sancho a spoon with geese and hens.\nIn the foreground, a whole ox spitted on awhole elm trunk.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been enlarged.\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "20.1 Wedding of Camacho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "At Camacho's wedding, a cook offers to Sancho a spoon with geese and hens. <br/>In the foreground, a whole ox spitted on awhole elm trunk. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been enlarged. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "1853-Mexico-Imprenta-02-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-013.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-013",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote at Montesinos' cave",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 143",
+    "Image Dimension": "105 x 76",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Don Quixote tries to get into Montesinos' cave but a flock of birds knocks him down.\nAlso in the scene, sancho and the bachelor's cousin.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been enlarged.\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote tries to get into Montesinos' cave but a flock of birds knocks him down. <br/>Also in the scene, sancho and the bachelor's cousin. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been enlarged. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "1853-Mexico-Imprenta-02-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-014.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-014",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Maese Pedro",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 25",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 166",
+    "Image Dimension": "113 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Maese Pedro (Ginés de Pasamonte disguised with a patch on his eye).\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Maese Pedro (Ginés de Pasamonte disguised with a patch on his eye). <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1853-Mexico-Imprenta-02-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-015.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-015",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking Maese Pedro's theater",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 175",
+    "Image Dimension": "103 x 76",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Don Quixote begins to attack Maese Pedro's theater; also in the scene, Maese Pedro, the servant that was telling Melisendra's story, Sancho and several inn guests; all amazed.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been enlarged.\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote begins to attack Maese Pedro's theater; also in the scene, Maese Pedro, the servant that was telling Melisendra's story, Sancho and several inn guests; all amazed. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been enlarged. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1853-Mexico-Imprenta-02-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-016.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-016",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho in the enchanted boat",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 194",
+    "Image Dimension": "104 x 73",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Don Quixote and Sancho in the \"enchanted\" boat in the Ebro river; Rocinante and the donkey remain on the river bank.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been enlarged.\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote and Sancho in the \"enchanted\" boat in the Ebro river; Rocinante and the donkey remain on the river bank. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); setting has been enlarged. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "1853-Mexico-Imprenta-02-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-017.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-017",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho rescued from the river",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 198",
+    "Image Dimension": "103 x 74",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Don Quixote and Sancho are rescued from the Ebro river by several millers.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); now, the setting has been completed.\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote and Sancho are rescued from the Ebro river by several millers. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); now, the setting has been completed. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "1853-Mexico-Imprenta-02-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-018.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-018",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Sancho knelt before the Duke",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.2 The Duke gives SP the governorship of insula Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 212",
+    "Image Dimension": "103 x 74",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Sancho, following don Quixote's order, kneels before the Duke to thank him the governorship of Barataria Island; also in the scene, the Duchess.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "32.2 The Duke gives SP the governorship of insula Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Sancho, following don Quixote's order, kneels before the Duke to thank him the governorship of Barataria Island; also in the scene, the Duchess. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "1853-Mexico-Imprenta-02-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-019.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-019",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Merlin and Dulcinea",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 35",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 238",
+    "Image Dimension": "105 x 73",
+    "Page Dimension": "160 x 115",
+    "Commentary": "A cart with Merlin (as Death) and the enchanted Dulcinea (a page disguised).\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "A cart with Merlin (as Death) and the enchanted Dulcinea (a page disguised). <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "1853-Mexico-Imprenta-02-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-020.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-020",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Trifaldín with three musicians",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 36",
+    "Subject": "36.1 Arrival of Trifaldín",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 245",
+    "Image Dimension": "105 x 74",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Arrival of the squire Trifaldín (in mourning, veiled, white bearded and with a great scimitar) followed by two drummers and a fife player.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "36.1 Arrival of Trifaldín<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Arrival of the squire Trifaldín (in mourning, veiled, white bearded and with a great scimitar) followed by two drummers and a fife player. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "1853-Mexico-Imprenta-02-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-021.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-021",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote giving advice to Sancho",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 42",
+    "Subject": "42.1 Advice of DQ to SP, as governor of Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 276",
+    "Image Dimension": "107 x 74",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Before leaving for Barataria Island as governor, Sancho listens to don Quixote's advices.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); now, the setting has been completed..\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "42.1 Advice of DQ to SP, as governor of Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Before leaving for Barataria Island as governor, Sancho listens to don Quixote's advices. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); now, the setting has been completed.. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "1853-Mexico-Imprenta-02-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-022.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-022",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Governor Sancho judging in Barataria Island",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 SP’s judgments at Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 295",
+    "Image Dimension": "104 x 74",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Governor Sancho orders to break the walking stick where some coins are hidden.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "45.2 SP’s judgments at Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Governor Sancho orders to break the walking stick where some coins are hidden. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "1853-Mexico-Imprenta-02-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-023.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-023",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Zoraida and the captive",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 37",
+    "Subject": "37.2 Arrival at inn of captive and Moorish woman (Zoraida)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 300",
+    "Image Dimension": "74 x 107",
+    "Page Dimension": "115 x 160",
+    "Commentary": "Zoraida, mounted on a donkey, and the captive (Ruy Pérez de Viedma) arrive to the inn.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Wrongly-placed in chapter 45:2 following indication in \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\".\n2 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n3 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n4 - In this edition, the whole tale of El capitán cautivo has been placed at the end (pp. 533-570)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "37.2 Arrival at inn of captive and Moorish woman (Zoraida)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Zoraida, mounted on a donkey, and the captive (Ruy Pérez de Viedma) arrive to the inn. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Wrongly-placed in chapter 45:2 following indication in \"TABLA DE LA COLOCACION DE LAS ESTAMPAS\". <br/>2 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>3 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>4 - In this edition, the whole tale of <i>El capitán cautivo</i> has been placed at the end (pp. 533-570)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 44,
+   "filename": "1853-Mexico-Imprenta-02-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-024.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-024",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote playing the lute and singing",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 46",
+    "Subject": "46.2 Altisidora pretends to be in love with DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 302",
+    "Image Dimension": "117 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Don Quixote playing the lute and singing for Altisidora.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "46.2 Altisidora pretends to be in love with DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote playing the lute and singing for Altisidora. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 45,
+   "filename": "1853-Mexico-Imprenta-02-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-025.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-025",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote with doña Rodríguez and her daughter",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 52",
+    "Subject": "52.1 Doña Rodríguez tells her story to DQ about her daughter\n52.2 Doña Rodríguez asks for DQ´s help",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 348",
+    "Image Dimension": "106 x 74",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Doña Rodríguez asks don Quixote to help her daughter.\nThe illustration is not accurate to Cervantes' text, since this scene takes place while don Quixote is with the Duke and the Duchess.\nIt has been copied an illustration about don Quixote with his housekeeper and his niece and the meaning has been changed.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "52.1 Doña Rodríguez tells her story to DQ about her daughter<br/>52.2 Doña Rodríguez asks for DQ´s help<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Doña Rodríguez asks don Quixote to help her daughter. <br/>The illustration is not accurate to Cervantes' text, since this scene takes place while don Quixote is with the Duke and the Duchess. <br/>It has been copied an illustration about don Quixote with his housekeeper and his niece and the meaning has been changed. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 46,
+   "filename": "1853-Mexico-Imprenta-02-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-026.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-026",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and his donkey into the pit",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 55",
+    "Subject": "55.1 SP falls into a pit",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 367",
+    "Image Dimension": "107 x 72",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Sancho and his donkey remain trapped into a pit.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "55.1 SP falls into a pit<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Sancho and his donkey remain trapped into a pit. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 47,
+   "filename": "1853-Mexico-Imprenta-02-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-027.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-027",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's death",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 483",
+    "Image Dimension": "105 x 74",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Don Quixote dies sane as Alonso Quijano; around his bed, the priest, the barber, the bachelor Sansón Carrasco, Sancho, the niece and the housekeeper.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37).\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote dies sane as Alonso Quijano; around his bed, the priest, the barber, the bachelor Sansón Carrasco, Sancho, the niece and the housekeeper. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37). <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 48,
+   "filename": "1853-Mexico-Imprenta-02-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-028.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-028",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Camilo and Quiteria",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 33",
+    "Subject": "33.1 Reading at inn of the tale of El curioso impertinente (Anselmo, Lotario and Camila)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 505",
+    "Image Dimension": "105 x 74",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Quiteria and Anselmo having dinner alone.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); now, the setting has been enlarged.\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - In this edition, the whole tale of El Curioso Impertinente has been placed at the end."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "33.1 Reading at inn of the tale of El curioso impertinente (Anselmo, Lotario and Camila)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Quiteria and Anselmo having dinner alone. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Copy after Tony Johannot's design (Paris: Dubochet, 1836-37); now, the setting has been enlarged. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - In this edition, the whole tale of <i>El Curioso Impertinente</i> has been placed at the end."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 49,
+   "filename": "1853-Mexico-Imprenta-02-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/550/1853-Mexico-Imprenta-02-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/550/1853-Mexico-Imprenta-02-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/550/1853-Mexico-Imprenta-02-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=550&image=1853-Mexico-Imprenta-02-029.jpg"
+   },
+   "fields": {
+    "Image": "1853-Mexico-Imprenta-02-029",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Quiteria pretends to stab herself",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Reading of El curioso impertinente continues",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 525",
+    "Image Dimension": "115 x 77",
+    "Page Dimension": "160 x 115",
+    "Commentary": "Quiteria pretends to stab herself before Lotario and Leonela.\nAcceptable drawing, but not remarkable.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37); now, the setting has been enlarged.\n2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842.\n3 - In this edition, the whole tale of El Curioso Impertinente has been placed at the end."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "34.1 Reading of El curioso impertinente continues<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Quiteria pretends to stab herself before Lotario and Leonela. <br/>Acceptable drawing, but not remarkable.",
+    "Notes": "1 - Turned copy after Tony Johannot's design (Paris: Dubochet, 1836-37); now, the setting has been enlarged. <br/>2 - The copy was done after Joaquín Heredia's lithograph for Mexico: Ignacio Cumplido, 1842. <br/>3 - In this edition, the whole tale of <i>El Curioso Impertinente</i> has been placed at the end."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

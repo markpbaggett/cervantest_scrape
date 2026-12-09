@@ -1,0 +1,79 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=38&orderBy=1",
+  "listing_page": 38,
+  "listing_position": 743,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1450&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "1450",
+ "fields": {
+  "Year": "1916",
+  "Place": "Göteborg",
+  "Publisher": "Ernst Bauers Förlag",
+  "Title": "Fyra Noveller",
+  "Author": "",
+  "Translator": "M. L. Wisten",
+  "Editor": "",
+  "Lang.": "SWE",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Editions",
+  "References": "P53598",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "First edition in Swedish, with four of the novels: La española inglesa, El licenciado Vidriera, La señora Cornelia, Historia de las dos doncellas."
+ },
+ "fields_html": {
+  "Year": "<b>1916</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1450/1916-Goteborg-Bauers-01-002-t.jpg\" target=\"_blank\">\n<i>Fyra Noveller</i></a>",
+  "Description": "First edition in Swedish, with four of the novels: <i>La española inglesa, El licenciado Vidriera, La señora Cornelia, Historia de las dos doncellas</i>."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1450/1916-Goteborg-Bauers-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1450&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1450.gif"
+ },
+ "edition_key": "1450",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1916-Goteborg-Bauers-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1450/1916-Goteborg-Bauers-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1450/1916-Goteborg-Bauers-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1450/1916-Goteborg-Bauers-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1450&image=1916-Goteborg-Bauers-01-001-f.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1916-Goteborg-Bauers-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1450/1916-Goteborg-Bauers-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1450/1916-Goteborg-Bauers-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1450/1916-Goteborg-Bauers-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1450&image=1916-Goteborg-Bauers-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1916-Goteborg-Bauers-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1450/1916-Goteborg-Bauers-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1450/1916-Goteborg-Bauers-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1450/1916-Goteborg-Bauers-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1450&image=1916-Goteborg-Bauers-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

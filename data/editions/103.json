@@ -1,0 +1,120 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=18&orderBy=1",
+  "listing_page": 18,
+  "listing_position": 358,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=103&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "103",
+ "fields": {
+  "Year": "1835",
+  "Place": "Paris",
+  "Publisher": "En la librería europea de Baudry",
+  "Title": "El ingenioso hidalgo Don Quijote de la Mancha, compuesto por Miguel de Cervantes Saavedra con el elogio de Cervantes por D. José Mor de Fuentes",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "A183; S101; G670; P52065; RR116; BN98",
+  "Library": "TAMU",
+  "Illustrations": "Contains a portrait of Cervantes engraved by Blanchard after José del Castillo's design (Madrid: Ibarra, 1780) and one vignette in the title page engraved by Henri Désiré Porret.\nAshbee refers to one portrait engraved by Blanchard + one title-vignette + one frontis (\"Don mounted, followed by Sancho; above are the figures of folly and Cupid; to right, Dulcinea; to left, in background, a windmill\") + 12 illustrations engraved by Villerey (only three signed) after J. Rivelles' designs (Madrid: Imprenta Real, 1819).\n\"The engraving is unequal, the signed ones being superior to the others\" (Ashbee).\nRío y Rico only refers to one portrait engraved by Geoffroy + one title-vignette + 12 illustrations engraved by Villerey.\nTitle-vignette and illustrations re-printed for Paris: Baudry, 1840 and 1850; in these editions Cervantes' portrait engraved by Geoffroy.",
+  "Description": "Includes Elogio de Cervantes by José Mor de Fuentes; text after the RAE Madrid 1819 edition; two tomes in one volume."
+ },
+ "fields_html": {
+  "Year": "<b>1835</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/103/1835-Paris-Baudry-01-002-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo Don Quijote de la Mancha, compuesto por Miguel de Cervantes Saavedra con el elogio de Cervantes por D. José Mor de Fuentes</i></a>",
+  "Description": "Includes <i>Elogio de Cervantes</i> by José Mor de Fuentes; text after the RAE Madrid 1819 edition; two tomes in one volume."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/103/1835-Paris-Baudry-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=103&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/103.gif"
+ },
+ "edition_key": "103",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1835-Paris-Baudry-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/103/1835-Paris-Baudry-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/103/1835-Paris-Baudry-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/103/1835-Paris-Baudry-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=103&image=1835-Paris-Baudry-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1835-Paris-Baudry-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "José del Castillo (copied after)",
+    "Engraver": "Blanchard (Auguste Blanchard I?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Portrait",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "90 x 58",
+    "Page Dimension": "210 x 130",
+    "Commentary": "Cervantes' portrait in an oval frame.\nThe quality of drawing and engraving is excellent; remarkable shading.\nWithout any inscription, although the pedestal has an empty space for it.",
+    "Notes": "1 - Copied after Castillo's design (Madrid: Ibarra, 1780).\n2 - Printed on Indian paper (124 x 86) and pasted to the page."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Cervantes' portrait in an oval frame. <br/>The quality of drawing and engraving is excellent; remarkable shading. <br/>Without any inscription, although the pedestal has an empty space for it.",
+    "Notes": "1 - Copied after Castillo's design (Madrid: Ibarra, 1780). <br/>2 - Printed on Indian paper (124 x 86) and pasted to the page."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1835-Paris-Baudry-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/103/1835-Paris-Baudry-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/103/1835-Paris-Baudry-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/103/1835-Paris-Baudry-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=103&image=1835-Paris-Baudry-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1835-Paris-Baudry-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Henri Désiré Porret",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Windmill with full armour",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "55 x 45",
+    "Page Dimension": "210 x 130",
+    "Commentary": "Windmill whose sails are covered with a full armour.\nWell-engraved vignette; original design.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#162\">Henri Désiré Porret</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Windmill whose sails are covered with a full armour. <br/>Well-engraved vignette; original design."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

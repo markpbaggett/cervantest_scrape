@@ -1,0 +1,1741 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=50&orderBy=1",
+  "listing_page": 50,
+  "listing_position": 998,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1372&orderBy=1&page=1",
+  "gallery_image_count": 43
+ },
+ "edition_id": "1372",
+ "fields": {
+  "Year": "1953",
+  "Place": "Moscow",
+  "Publisher": "Gospolitizdat",
+  "Title": "Don Quixote",
+  "Author": "",
+  "Translator": "N. M. Liubimov",
+  "Editor": "",
+  "Lang.": "RUS",
+  "Vol.": "1",
+  "Size": "F",
+  "Index": "b. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Part I: 3 frontispieces (DQ, SP, and DQ & SP), 1 headpiece, 36 chapter illustrations, and 1 tailpiece by Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov). Also with illustrated dust jacket (Cervantes' portrait after Jáuregui's) and illustrated front cover.",
+  "Description": "Cushing has Vol. 1. only"
+ },
+ "fields_html": {
+  "Year": "<b>1953</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-004-t.jpg\" target=\"_blank\">\n<i>Don Quixote</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-004-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1372&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1372.gif"
+ },
+ "edition_key": "1372",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1953-Moscow-Gospolitizdat-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Juan de Jáuregui (photographical reproduction after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Cervantes",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Dust jacket\nPortrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Dust jacket",
+    "Image Dimension": "50 x 50",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Cervantes' portrait after Juan de Jáuregui's.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Dust jacket<br/>Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1953-Moscow-Gospolitizdat-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Prev. to title page",
+    "Image Dimension": "195 x 135",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Alonso Quijano at his library, thoughtful (becoming mad, don Quixote).\nOutstanding portrait, with great personality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Alonso Quijano at his library, thoughtful (becoming mad, don Quixote). <br/>Outstanding portrait, with great personality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1953-Moscow-Gospolitizdat-01-003-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-003-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-003-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-003-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-003-f.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-003-f",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho Panza on his donkey",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Prev. to title page",
+    "Image Dimension": "195 x 135",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Sancho Panza on his donkey.\nOutstanding portrait, with great personality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho Panza on his donkey. <br/>Outstanding portrait, with great personality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1953-Moscow-Gospolitizdat-01-004-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-004-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-004-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-004-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-004-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1953-Moscow-Gospolitizdat-01-005-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-005-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-005-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-005-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-005-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1953-Moscow-Gospolitizdat-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho Panza",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 DQ’s second sally with Sancho",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 6",
+    "Image Dimension": "198 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Canonical image of don Quixote mounted on Rocinante (he should not be wearing the barber basin yet) accompanied by Sancho on his donkey.\nOutstanding representation; notice don Quixote's mad eyes.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 DQ’s second sally with Sancho<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Canonical image of don Quixote mounted on Rocinante (he should not be wearing the barber basin yet) accompanied by Sancho on his donkey. <br/>Outstanding representation; notice don Quixote's mad eyes."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1953-Moscow-Gospolitizdat-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote reading chivalry books at his library",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "27",
+    "Image Dimension": "90 x 150",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote reading a chivalry book and holding his sword at his library.\nOutstanding representation; notice don Quixote's expression.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote reading a chivalry book and holding his sword at his library. <br/>Outstanding representation; notice don Quixote's expression."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1953-Moscow-Gospolitizdat-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote thinking a name for his horse",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 30",
+    "Image Dimension": "198 x 145",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote, seated, thinking a name for his horse (Rocinante).\nOutstanding representation; notice Rocinante's figure.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, seated, thinking a name for his horse (Rocinante). <br/>Outstanding representation; notice Rocinante's figure."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1953-Moscow-Gospolitizdat-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the party grils",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.2. DQ arrives at inn (castle)\n2.3. DQ received by ”ladies”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 34",
+    "Image Dimension": "195 x 145",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote, mounted on Rocinante, talking to both party girls at the entry of the inn; aside, a pair of pigs.\nOutstanding representation.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.2. DQ arrives at inn (castle)<br/>2.3. DQ received by ”ladies”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, talking to both party girls at the entry of the inn; aside, a pair of pigs. <br/>Outstanding representation."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1953-Moscow-Gospolitizdat-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted by the innkeeper",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 40",
+    "Image Dimension": "196 x 137",
+    "Page Dimension": "288 x 220",
+    "Commentary": "At night in the inn courtyard, don Quixote, knelt, is knighted by the innkeeper; at each side, the boy holding a candle (left) and both party girls (right).\nOutstanding representation.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At night in the inn courtyard, don Quixote, knelt, is knighted by the innkeeper; at each side, the boy holding a candle (left) and both party girls (right). <br/>Outstanding representation."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1953-Moscow-Gospolitizdat-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote encounters the silk merchants of Toledo",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.4 Adventure of the merchants from Toledo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 44",
+    "Image Dimension": "195 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote, mounted on Rocinante, encounters a group of silk merchants from Toledo (on mules and holding parasols).\nOutstanding representation; original composition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.4 Adventure of the merchants from Toledo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, encounters a group of silk merchants from Toledo (on mules and holding parasols). <br/>Outstanding representation; original composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1953-Moscow-Gospolitizdat-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote taken back home by Pedro Alonso",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 End of first sally\n5.2 DQ rescued by Pedro Alonso",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 48",
+    "Image Dimension": "200 x 146",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote is taken back home by his neighbor Pedro Alonso on his own mule; aside, Rocinante, carrying don Quixote's broken arms.\nOutstanding representation; notice don Quixote's gesture, talking to himself.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 End of first sally<br/>5.2 DQ rescued by Pedro Alonso<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote is taken back home by his neighbor Pedro Alonso on his own mule; aside, Rocinante, carrying don Quixote's broken arms. <br/>Outstanding representation; notice don Quixote's gesture, talking to himself."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1953-Moscow-Gospolitizdat-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote asking Sancho Panza to be his squire",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "7.4 Sancho Panza agrees to be his squire\n7.5 Promise of an island (insula)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 58",
+    "Image Dimension": "198 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote asking Sancho Panza to be his squire.\nOutstanding representation; notice gestures, expressions, and setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.4 Sancho Panza agrees to be his squire<br/>7.5 Promise of an island (insula)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote asking Sancho Panza to be his squire. <br/>Outstanding representation; notice gestures, expressions, and setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1953-Moscow-Gospolitizdat-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated by the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 60",
+    "Image Dimension": "195 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote and Rocinante thrown away by the windmill sail; in the background, Sancho alarmed observing the scene.\nWell-known scene, but outstanding representation.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Rocinante thrown away by the windmill sail; in the background, Sancho alarmed observing the scene. <br/>Well-known scene, but outstanding representation."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1953-Moscow-Gospolitizdat-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote charging against the Benedictine monks",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.3 Episode with friars of St. Benedict",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 64",
+    "Image Dimension": "198 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against two Benedictine monks (holding parasols and wearing spectacles); in the background, the carriage of the basque lady; aside, Sancho on his donkey observing the scene astonished.\nOutstanding representation; well-resolved composition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.3 Episode with friars of St. Benedict<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against two Benedictine monks (holding parasols and wearing spectacles); in the background, the carriage of the basque lady; aside, Sancho on his donkey observing the scene astonished. <br/>Outstanding representation; well-resolved composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1953-Moscow-Gospolitizdat-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeats the Basque",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 9",
+    "Subject": "9.2 Conclusion of adventure with Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 70",
+    "Image Dimension": "197 x 137",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote standing and aiming his sword at the Basque, lying defeated on the ground; from the background, both Basque ladies approach begging don Quixote not to hurt his squire.\nOutstanding representation; good composition and gestures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "9.2 Conclusion of adventure with Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote standing and aiming his sword at the Basque, lying defeated on the ground; from the background, both Basque ladies approach begging don Quixote not to hurt his squire. <br/>Outstanding representation; good composition and gestures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1953-Moscow-Gospolitizdat-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's speech about the Golden Age",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Encounter with shepherds, real and pretended\n11.2 Golden Age speech",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 76",
+    "Image Dimension": "197 x 135",
+    "Page Dimension": "288 x 220",
+    "Commentary": "At night, don Quixote surrounded by Sancho and several shepherds begins his speech about the Golden Age.\nOutstanding representation; notice light and shadow contrasts.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Encounter with shepherds, real and pretended<br/>11.2 Golden Age speech<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At night, don Quixote surrounded by Sancho and several shepherds begins his speech about the Golden Age. <br/>Outstanding representation; notice light and shadow contrasts."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1953-Moscow-Gospolitizdat-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho defeated by the Yangüeses",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)\n15.3 DQ and SP dialogue about adventures",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p, 100",
+    "Image Dimension": "195 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote, Sancho, and Rocinante lying on the ground unable to stand up after being beaten up by the Yangüeses; in the background, Sancho's donkey.\nOutstanding representation; notice expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>15.3 DQ and SP dialogue about adventures<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, Sancho, and Rocinante lying on the ground unable to stand up after being beaten up by the Yangüeses; in the background, Sancho's donkey. <br/>Outstanding representation; notice expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1953-Moscow-Gospolitizdat-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's night adventure with Maritornes",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.2 Episode of Maritornes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "108",
+    "Image Dimension": "197 x 136",
+    "Page Dimension": "288 x 220",
+    "Commentary": "At night in the inn, don Quixote wrestling with Maritornes while the muleteer gets ready to punch him.\nOutstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.2 Episode of Maritornes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At night in the inn, don Quixote wrestling with Maritornes while the muleteer gets ready to punch him. <br/>Outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1953-Moscow-Gospolitizdat-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's blanketing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 116",
+    "Image Dimension": "200 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "The innkeeper Juan Palomeque and several inn guests blanketing Sancho at the inn courtyard; aside, don Quixote observing the scene from behind the inn wall.\nWell-known scene, but outstanding representation; notice gestures, expressions, and setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The innkeeper Juan Palomeque and several inn guests blanketing Sancho at the inn courtyard; aside, don Quixote observing the scene from behind the inn wall. <br/>Well-known scene, but outstanding representation; notice gestures, expressions, and setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1953-Moscow-Gospolitizdat-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking a flock of sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 122",
+    "Image Dimension": "197 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacking a flock of sheep.\nWell-known scene, but outstanding representation.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacking a flock of sheep. <br/>Well-known scene, but outstanding representation."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1953-Moscow-Gospolitizdat-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho helping don Quixote to dismount",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 130",
+    "Image Dimension": "198 x 145",
+    "Page Dimension": "288 x 220",
+    "Commentary": "After the adventure of the dead body, at night, don Quixote and Sancho arrive to a valley where they rest.\nOutstanding representation.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "After the adventure of the dead body, at night, don Quixote and Sancho arrive to a valley where they rest. <br/>Outstanding representation."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1953-Moscow-Gospolitizdat-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Mambrino's helmet",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 144",
+    "Image Dimension": "197 x 136",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Sancho handing Mambrino's helmet (barber basin) to don Quixote.\nOutstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho handing Mambrino's helmet (barber basin) to don Quixote. <br/>Outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1953-Moscow-Gospolitizdat-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the galley-slaves",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)\n22.2 Dialogue with galeotes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 150",
+    "Image Dimension": "198 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote, mounted on Rocinante, asking the galley-slaves about their crimes; also int he scene, Sancho and the guards.\nOutstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>22.2 Dialogue with galeotes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, asking the galley-slaves about their crimes; also int he scene, Sancho and the guards. <br/>Outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1953-Moscow-Gospolitizdat-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote consoling Sancho for the robbery of his donkey",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.2 SP’s donkey is stolen",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 160",
+    "Image Dimension": "200 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "In Sierra Morena, don Quixote consoling Sancho for the robbery of his donkey.\nOutstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.2 SP’s donkey is stolen<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, don Quixote consoling Sancho for the robbery of his donkey. <br/>Outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1953-Moscow-Gospolitizdat-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Cardenio telling his story",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.1 Story of Cardenio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 168",
+    "Image Dimension": "198 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "In Sierra Morena, Cardenio telling his story to don Quixote, Sancho, and the goatherd.\nOutstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.1 Story of Cardenio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, Cardenio telling his story to don Quixote, Sancho, and the goatherd. <br/>Outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1953-Moscow-Gospolitizdat-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-027.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote begins his love penance",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea\n25.4 SP’s embassy to Dulcinea;\n25.5 DQ performs mad acts",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 186",
+    "Image Dimension": "196 x 137",
+    "Page Dimension": "288 x 220",
+    "Commentary": "In Sierra Morena, don Quixote begins his love penance (somersault) before Sancho leaves for El Toboso mounted on Rocinante.\nWell-known scene, but outstanding representation; notice gestures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>25.4 SP’s embassy to Dulcinea;<br/>25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, don Quixote begins his love penance (somersault) before Sancho leaves for El Toboso mounted on Rocinante. <br/>Well-known scene, but outstanding representation; notice gestures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1953-Moscow-Gospolitizdat-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-028.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Luscinda fainted",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.2 Dorotea’s story (Don Fernando)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 204",
+    "Image Dimension": "198 x 142",
+    "Page Dimension": "288 x 220",
+    "Commentary": "After getting married with don Fernando, Luscinda faints (held by her parents an relatives); aside, don Fernando holding the letter found in Luscinda's dress.\nOutstanding representation; notice gestures and expressions; very theatrical.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.2 Dorotea’s story (Don Fernando)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "After getting married with don Fernando, Luscinda faints (held by her parents an relatives); aside, don Fernando holding the letter found in Luscinda's dress. <br/>Outstanding representation; notice gestures and expressions; very theatrical."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1953-Moscow-Gospolitizdat-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-029.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho encounters don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 220",
+    "Image Dimension": "197 x 137",
+    "Page Dimension": "288 x 220",
+    "Commentary": "In Sierra Morena, Sancho, mounted on Rocinante, returns to the place where he had left don Quixote doing his love penance.\nOutstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, Sancho, mounted on Rocinante, returns to the place where he had left don Quixote doing his love penance. <br/>Outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1953-Moscow-Gospolitizdat-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-030.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho recovers his donkey",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.2 Recovery of Sancho´s donkey",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 234",
+    "Image Dimension": "195 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Leaving Sierra Morena, Sancho recovers and embraces his donkey; in the background, don Quixote, Dorotea, the priest, and others.\nOutstanding representation; tender scene.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.2 Recovery of Sancho´s donkey<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Leaving Sierra Morena, Sancho recovers and embraces his donkey; in the background, don Quixote, Dorotea, the priest, and others. <br/>Outstanding representation; tender scene."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1953-Moscow-Gospolitizdat-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-031.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-031",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote telling Andrés' story",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.2 Reappearance of Andrés",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 242",
+    "Image Dimension": "195 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote explaining to the priest, Dorotea, and Cardenio (or the barber) his adventure with Andrés; in the foreground, Sancho handing a piece of bread to Andrés.\nOutstanding representation; notice",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.2 Reappearance of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote explaining to the priest, Dorotea, and Cardenio (or the barber) his adventure with Andrés; in the foreground, Sancho handing a piece of bread to Andrés. <br/>Outstanding representation; notice"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1953-Moscow-Gospolitizdat-01-032.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-032.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-032.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-032.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-032.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-032",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Lotario and Camila",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 33",
+    "Subject": "33.1 Reading at inn of the tale of El curioso impertinente (Anselmo, Lotario and Camila)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 258",
+    "Image Dimension": "195 x 135",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Lotario asks Camila to leave him alone because he wants to sleep a little; \"lo que hizo fue poner el codo sobre el brazo de la silla y la mano abierta en la mejilla, y, pidiendo perdón a Camila del mal comedimiento, dijo que quería reposar un poco en tanto que Anselmo volvía\" (34:I).\nOutstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "33.1 Reading at inn of the tale of El curioso impertinente (Anselmo, Lotario and Camila)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Lotario asks Camila to leave him alone because he wants to sleep a little; \"lo que hizo fue poner el codo sobre el brazo de la silla y la mano abierta en la mejilla, y, pidiendo perdón a Camila del mal comedimiento, dijo que quería reposar un poco en tanto que Anselmo volvía\" (34:I). <br/>Outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "1953-Moscow-Gospolitizdat-01-033.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-033.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-033.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-033.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-033.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-033",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the wineskins",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 276",
+    "Image Dimension": "197 x 138",
+    "Page Dimension": "288 x 220",
+    "Commentary": "At night in the inn, don Quixote asleep, in shirt, wearing a night cap, and with a blanket around his arms, attacking with his sword several wineskins; in the background, the innkeeper, Sancho, and others entering the room.\nWell-known scene, but outstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At night in the inn, don Quixote asleep, in shirt, wearing a night cap, and with a blanket around his arms, attacking with his sword several wineskins; in the background, the innkeeper, Sancho, and others entering the room. <br/>Well-known scene, but outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "1953-Moscow-Gospolitizdat-01-034.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-034.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-034.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-034.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-034.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-034",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote before Princess Micomicona",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 37",
+    "Subject": "37.1 Princess Micomicona",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 292",
+    "Image Dimension": "200 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "At the inn, don Quixote, completely armed, explains that, despite what Sancho has told him about Dorotea, he still believes that she is a real princess; around, Sancho, the priest, Dorotea, Luscinda, and don Fernando.\nOutstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "37.1 Princess Micomicona<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At the inn, don Quixote, completely armed, explains that, despite what Sancho has told him about Dorotea, he still believes that she is a real princess; around, Sancho, the priest, Dorotea, Luscinda, and don Fernando. <br/>Outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1953-Moscow-Gospolitizdat-01-035.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-035.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-035.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-035.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-035.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-035",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's speech about arms and letters",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 37",
+    "Subject": "37.3 DQ speech of arms and letters",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 298",
+    "Image Dimension": "196 x 136",
+    "Page Dimension": "288 x 220",
+    "Commentary": "At the inn, don Quixote, standing, delivering his speech about arms and letters; around, Dorotea, Luscinda, Zoraida, [the captive], don Fernando, and Cardenio.\nOutstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "37.3 DQ speech of arms and letters<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At the inn, don Quixote, standing, delivering his speech about arms and letters; around, Dorotea, Luscinda, Zoraida, [the captive], don Fernando, and Cardenio. <br/>Outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1953-Moscow-Gospolitizdat-01-036.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-036.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-036.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-036.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-036.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-036",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A sea battle",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 39",
+    "Subject": "39.1 Episode of the captive\n39.2 Captive’s tale",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 304",
+    "Image Dimension": "197 x 135",
+    "Page Dimension": "288 x 220",
+    "Commentary": "A sea battle.\nOutstanding representation; notice light and shadow effects.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "39.1 Episode of the captive<br/>39.2 Captive’s tale<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "A sea battle. <br/>Outstanding representation; notice light and shadow effects."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "1953-Moscow-Gospolitizdat-01-037.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-037.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-037.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-037.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-037.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-037",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The captive catching the cloth",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 40",
+    "Subject": "40.1 Captive’s tale continues",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 310",
+    "Image Dimension": "197 x 137",
+    "Page Dimension": "288 x 220",
+    "Commentary": "In a baño in Algiers, the captive trying to catch a cloth attached to a cane (held by Zoraida's hand).\nOutstanding representation; notice setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "40.1 Captive’s tale continues<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In a <i>baño</i> in Algiers, the captive trying to catch a cloth attached to a cane (held by Zoraida's hand). <br/>Outstanding representation; notice setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "1953-Moscow-Gospolitizdat-01-038.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-038.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-038.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-038.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-038.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-038",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote tied to the inn window",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 340",
+    "Image Dimension": "197 x 137",
+    "Page Dimension": "288 x 220",
+    "Commentary": "The innkeeper's daughter and Maritornes tie don Quixote's hand to the inn window; the knight standing on Rocinante.\nWell-known scene, but outstanding representation.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The innkeeper's daughter and Maritornes tie don Quixote's hand to the inn window; the knight standing on Rocinante. <br/>Well-known scene, but outstanding representation."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "1953-Moscow-Gospolitizdat-01-039.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-039.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-039.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-039.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-039.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-039",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Agramant's Camp",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 352",
+    "Image Dimension": "200 x 135",
+    "Page Dimension": "288 x 220",
+    "Commentary": "At the inn courtyard, don Quixote fighting against one of the officers of the Holy Brotherhood; aside, Sancho fighting with the barber for the packsaddle.\nOutstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At the inn courtyard, don Quixote fighting against one of the officers of the Holy Brotherhood; aside, Sancho fighting with the barber for the packsaddle. <br/>Outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "1953-Moscow-Gospolitizdat-01-040.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-040.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-040.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-040.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-040.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-040",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the enchanters",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 46",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 360",
+    "Image Dimension": "197 x 137",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote wakes up enchanted (tied up) by several enchanters (the priest, don Fernando, and others disguised).\nOutstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote wakes up enchanted (tied up) by several enchanters (the priest, don Fernando, and others disguised). <br/>Outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "1953-Moscow-Gospolitizdat-01-041.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-041.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-041.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-041.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-041.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-041",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Leandra is found in a cave",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 51",
+    "Subject": "51.1 Tale of cabrero (Eugenio) about Leandra’s seduction and abandonment by Vicente de la Rosa",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 386",
+    "Image Dimension": "197 x 137",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Leandra is found in a cave abandoned and robbed by Vicente de la Rosa.\nOutstanding representation.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "51.1 Tale of cabrero (Eugenio) about Leandra’s seduction and abandonment by Vicente de la Rosa<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Leandra is found in a cave abandoned and robbed by Vicente de la Rosa. <br/>Outstanding representation."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "1953-Moscow-Gospolitizdat-01-042.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-042.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-042.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-042.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-042.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-042",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the penitents",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 392",
+    "Image Dimension": "200 x 140",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders a procession of penitents to release the princess (image of the Virgin Mary) that they keep captive.\nOutstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders a procession of penitents to release the princess (image of the Virgin Mary) that they keep captive. <br/>Outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "1953-Moscow-Gospolitizdat-01-043.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1372/1953-Moscow-Gospolitizdat-01-043.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1372/1953-Moscow-Gospolitizdat-01-043.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1372/1953-Moscow-Gospolitizdat-01-043.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1372&image=1953-Moscow-Gospolitizdat-01-043.jpg"
+   },
+   "fields": {
+    "Image": "1953-Moscow-Gospolitizdat-01-043",
+    "Illustration No.": "1",
+    "Illustrator": "Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote taken back home",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 394",
+    "Image Dimension": "195 x 136",
+    "Page Dimension": "288 x 220",
+    "Commentary": "Sancho and the barber(?) help don Quixote to enter his house; aside, the niece (or housekeeper).\nOutstanding representation; notice gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#698\">Kukryniksy (Mikhail Kupriyanov, Porfiri Krylov, and Nikolai Sokolov)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho and the barber(?) help don Quixote to enter his house; aside, the niece (or housekeeper). <br/>Outstanding representation; notice gestures and expressions."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

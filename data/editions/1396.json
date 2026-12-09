@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=40&orderBy=1",
+  "listing_page": 40,
+  "listing_position": 794,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1396&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "1396",
+ "fields": {
+  "Year": "1924",
+  "Place": "Nueva York",
+  "Publisher": "Instituto de las Españas en Estados Unidos",
+  "Title": "¿Hay una filosofía en el Quijote?",
+  "Author": "David Rubio",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Criticism",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": ""
+ },
+ "fields_html": {
+  "Year": "<b>1924</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1396/1924-NY-Espanas-01-001-t.jpg\" target=\"_blank\">\n<i>¿Hay una filosofía en el Quijote?</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1396/1924-NY-Espanas-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1396&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1396.gif"
+ },
+ "edition_key": "1396",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1924-NY-Espanas-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1396/1924-NY-Espanas-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1396/1924-NY-Espanas-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1396/1924-NY-Espanas-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1396&image=1924-NY-Espanas-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1924-NY-Espanas-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1396/1924-NY-Espanas-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1396/1924-NY-Espanas-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1396/1924-NY-Espanas-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1396&image=1924-NY-Espanas-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

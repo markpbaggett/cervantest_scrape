@@ -1,0 +1,513 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=36&orderBy=1",
+  "listing_page": 36,
+  "listing_position": 711,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1601&orderBy=1&page=1",
+  "gallery_image_count": 16
+ },
+ "edition_id": "1601",
+ "fields": {
+  "Year": "c1910",
+  "Place": "Milano",
+  "Publisher": "Istituto Editoriale Italiano",
+  "Title": "Don Chisciotte della Mancia",
+  "Author": "",
+  "Translator": "Bartolomeo Gamba",
+  "Editor": "",
+  "Lang.": "ITA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Includes ten chapter illustrations in color (portraits) by Enrico Sacchetti.",
+  "Description": "Published in Biblioteca dei ragazzi, n. 3."
+ },
+ "fields_html": {
+  "Year": "<b>c1910</b>",
+  "Title": "<i>Don Chisciotte della Mancia</i>"
+ },
+ "links": {
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1601&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1601.gif"
+ },
+ "edition_key": "1601",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1910-Milano-Istituto-01-001-e.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-001-e.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-001-e.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-001-e.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-001-e.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1910-Milano-Istituto-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1910-Milano-Istituto-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1910-Milano-Istituto-01-004-a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-004-a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-004-a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-004-a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-004-a.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1910-Milano-Istituto-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-005.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1910-Milano-Istituto-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1910-Milano-Istituto-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Enrico Sacchetti",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "L'INGEGNOSO IDALGO DON CHISCIOTTE DELLA MANCIA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration\nPortrait",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 52",
+    "Image Dimension": "120 x 90",
+    "Page Dimension": "180 x 117",
+    "Commentary": "Don Quixote's portrait; very remarkable style, image with great personality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#684\">Enrico Sacchetti</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>Portrait<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1910-Milano-Istituto-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-007.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 8,
+   "filename": "1910-Milano-Istituto-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1910-Milano-Istituto-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Enrico Sacchetti",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "SANCIO PANZA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "7.4 Sancho Panza agrees to be his squire",
+    "Illustration Type": "Chapter illustration\nPortrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 68",
+    "Image Dimension": "104 x 90",
+    "Page Dimension": "180 x 117",
+    "Commentary": "Sancho Panza's portrait; very remarkable style, image with great personality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#684\">Enrico Sacchetti</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.4 Sancho Panza agrees to be his squire<br/>",
+    "Illustration Type": "Chapter illustration<br/>Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1910-Milano-Istituto-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1910-Milano-Istituto-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Enrico Sacchetti",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "IL BARBIERE MASTRO NICOLA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 6",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration\nPortrait",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 116",
+    "Image Dimension": "108 x 90",
+    "Page Dimension": "180 x 117",
+    "Commentary": "Barber Nicolás' portrait; very remarkable style, image with great personality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#684\">Enrico Sacchetti</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>Portrait<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1910-Milano-Istituto-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1910-Milano-Istituto-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Enrico Sacchetti",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "IL CURATO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 6",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration\nPortrait",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 132",
+    "Image Dimension": "114 x 90",
+    "Page Dimension": "180 x 117",
+    "Commentary": "Priest's portrait; very remarkable style, image with great personality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#684\">Enrico Sacchetti</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>Portrait<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1910-Milano-Istituto-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1910-Milano-Istituto-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Enrico Sacchetti",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DULCINEA NELLA VISIONE DI DON CHISCIOTTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)",
+    "Illustration Type": "Chapter illustration\nPortrait",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 180",
+    "Image Dimension": "104 x 90",
+    "Page Dimension": "180 x 117",
+    "Commentary": "Dulcinea's portrait as imagined by don Quixote; very remarkable style, image with great personality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#684\">Enrico Sacchetti</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)<br/>",
+    "Illustration Type": "Chapter illustration<br/>Portrait<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1910-Milano-Istituto-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1910-Milano-Istituto-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Enrico Sacchetti",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DULCINEA NELLA REALTÀ",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)",
+    "Illustration Type": "Chapter illustration\nPortrait",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 196",
+    "Image Dimension": "100 x 90",
+    "Page Dimension": "180 x 117",
+    "Commentary": "The real Dulcinea's portrait; very remarkable style, image with great personality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#684\">Enrico Sacchetti</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)<br/>",
+    "Illustration Type": "Chapter illustration<br/>Portrait<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1910-Milano-Istituto-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1910-Milano-Istituto-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Enrico Sacchetti",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "IL CONTADINO SCAMBIATO PER CAVALIERE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés",
+    "Illustration Type": "Chapter illustration\nPortrait",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 244",
+    "Image Dimension": "116 x 90",
+    "Page Dimension": "180 x 117",
+    "Commentary": "Juan Haldudo's portrait; very remarkable style, image with great personality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#684\">Enrico Sacchetti</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>Portrait<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1910-Milano-Istituto-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1910-Milano-Istituto-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Enrico Sacchetti",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "LA CONQUISTA DELL'ELMO DI MAMBRINO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration\nPortrait",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 260",
+    "Image Dimension": "106 x 90",
+    "Page Dimension": "180 x 117",
+    "Commentary": "Don Quixote wearing Mambrino's helmet (barber basin); very remarkable style, image with great personality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#684\">Enrico Sacchetti</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>Portrait<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1910-Milano-Istituto-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1910-Milano-Istituto-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Enrico Sacchetti",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "RONZINANTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)",
+    "Illustration Type": "Chapter illustration\nPortrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 308",
+    "Image Dimension": "112 x 90",
+    "Page Dimension": "180 x 117",
+    "Commentary": "Don Quixote and Rocinante; very remarkable style, image with great personality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#684\">Enrico Sacchetti</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)<br/>",
+    "Illustration Type": "Chapter illustration<br/>Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1910-Milano-Istituto-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1601/1910-Milano-Istituto-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1601/1910-Milano-Istituto-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1601/1910-Milano-Istituto-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1601&image=1910-Milano-Istituto-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1910-Milano-Istituto-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Enrico Sacchetti",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "LA FINE DI DON CHISCIOTTE",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Chapter illustration\nPortrait",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 324",
+    "Image Dimension": "90 x 102",
+    "Page Dimension": "180 x 117",
+    "Commentary": "Don Quixote's death; very remarkable style, image with great personality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#684\">Enrico Sacchetti</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Chapter illustration<br/>Portrait<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  }
+ ]
+}

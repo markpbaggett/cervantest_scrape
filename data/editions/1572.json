@@ -1,0 +1,79 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=27&orderBy=1",
+  "listing_page": 27,
+  "listing_position": 538,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1572&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "1572",
+ "fields": {
+  "Year": "1881-C",
+  "Place": "London",
+  "Publisher": "C. Kegan, Paul",
+  "Title": "Don Quixote, His Critics and Commentators",
+  "Author": "A. J. Duffield",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Criticism",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Ex libris TFC (Thomas F. Collison)",
+  "Description": "A companion volume to the Quixote translation by Duffield, also at the Cushing. Part of the Thomas F. Collison and Elizabeth Mason Collison Cervantes Collection donated by Bob and Malinda Wolter."
+ },
+ "fields_html": {
+  "Year": "<b>1881-C</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1572/1881-C-London-Kegan-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quixote, His Critics and Commentators</i></a>",
+  "Description": "A companion volume to the <i>Quixote</i> translation by Duffield, also at the Cushing. Part of the Thomas F. Collison and Elizabeth Mason Collison Cervantes Collection donated by Bob and Malinda Wolter."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1572/1881-C-London-Kegan-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1572&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1572.gif"
+ },
+ "edition_key": "1572",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1881-C-London-Kegan-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1572/1881-C-London-Kegan-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1572/1881-C-London-Kegan-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1572/1881-C-London-Kegan-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1572&image=1881-C-London-Kegan-01-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1881-C-London-Kegan-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1572/1881-C-London-Kegan-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1572/1881-C-London-Kegan-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1572/1881-C-London-Kegan-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1572&image=1881-C-London-Kegan-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1881-C-London-Kegan-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1572/1881-C-London-Kegan-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1572/1881-C-London-Kegan-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1572/1881-C-London-Kegan-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1572&image=1881-C-London-Kegan-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

@@ -1,0 +1,921 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=24&orderBy=1",
+  "listing_page": 24,
+  "listing_position": 477,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=453&orderBy=1&page=1",
+  "gallery_image_count": 23
+ },
+ "edition_id": "453",
+ "fields": {
+  "Year": "c1866",
+  "Place": "Paris",
+  "Publisher": "Arnauld de Vresse",
+  "Title": "Don Quichotte",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "A217",
+  "Library": "TAMU",
+  "Illustrations": "Contains an illustrated title page and 21 chapter illustrations lithographed in color by Ricard after Edmond Morin's designs (first appearing in Paris: Chez Auber, 1850).",
+  "Description": "Album of 15 numbered pages with brief captions; very rare edition."
+ },
+ "fields_html": {
+  "Year": "<b>c1866</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-001-t.jpg\" target=\"_blank\">\n<i>Don Quichotte</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=453&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/453.gif"
+ },
+ "edition_key": "453",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1866-Paris-Vresse-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "DON QUICHOTTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "113 x 183",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Framing the title, don Quixote (standing, wearing the barber basin on his head and leant on his lance) and Sancho (mounted on his donkey and holding a pigeon).\nIn the center, a book, sword, laurel wreath and a helmet.\nIn the background, some windmills.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Framing the title, don Quixote (standing, wearing the barber basin on his head and leant on his lance) and Sancho (mounted on his donkey and holding a pigeon). <br/>In the center, a book, sword, laurel wreath and a helmet. <br/>In the background, some windmills. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1866-Paris-Vresse-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1866-Paris-Vresse-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-003",
+    "Illustration No.": "1 2",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Don Quichotte se décide á se faire chevalier errant.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 1",
+    "Image Dimension": "112 x 90",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Alonso Quijano reading chivalric books at his library; his arms hung on the wall.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=453&amp;image=1866-Paris-Vresse-01-003.jpg&amp;IllNo=2\">2</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Alonso Quijano reading chivalric books at his library; his arms hung on the wall. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1866-Paris-Vresse-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-003",
+    "Illustration No.": "1 2",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Don Quichotte se décide á se faire chevalier errant.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 1",
+    "Image Dimension": "112 x 90",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Alonso Quijano reading chivalric books at his library; his arms hung on the wall.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=453&amp;image=1866-Paris-Vresse-01-003.jpg&amp;IllNo=2\">2</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Alonso Quijano reading chivalric books at his library; his arms hung on the wall.\n<br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1866-Paris-Vresse-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-004",
+    "Illustration No.": "1 2",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Don Quichotte est ramené chez lui.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 End of first sally\n5.2 DQ rescued by Pedro Alonso\n5.3 DQ returns home",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 2",
+    "Image Dimension": "112 x 90",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote returns to his house on Pedro Alonso's mule; Rocinante follows him carrying his arms and broken lance.\nAlso in the scene, Pedro Alonso talking to the niece and the housekeeper.\nGood details in expresions and gestures.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=453&amp;image=1866-Paris-Vresse-01-004.jpg&amp;IllNo=2\">2</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "5.1 End of first sally<br/>5.2 DQ rescued by Pedro Alonso<br/>5.3 DQ returns home<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote returns to his house on Pedro Alonso's mule; Rocinante follows him carrying his arms and broken lance. <br/>Also in the scene, Pedro Alonso talking to the niece and the housekeeper. <br/>Good details in expresions and gestures. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1866-Paris-Vresse-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-004",
+    "Illustration No.": "1 2",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Don Quichotte est ramené chez lui.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 End of first sally\n5.2 DQ rescued by Pedro Alonso\n5.3 DQ returns home",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 2",
+    "Image Dimension": "112 x 90",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote returns to his house on Pedro Alonso's mule; Rocinante follows him carrying his arms and broken lance.\nAlso in the scene, Pedro Alonso talking to the niece and the housekeeper.\nGood details in expresions and gestures.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=453&amp;image=1866-Paris-Vresse-01-004.jpg&amp;IllNo=2\">2</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "5.1 End of first sally<br/>5.2 DQ rescued by Pedro Alonso<br/>5.3 DQ returns home<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote returns to his house on Pedro Alonso's mule; Rocinante follows him carrying his arms and broken lance.\n<br/>Also in the scene, Pedro Alonso talking to the niece and the housekeeper.\n<br/>Good details in expresions and gestures.\n<br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1866-Paris-Vresse-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-005",
+    "Illustration No.": "1 2",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Don Quichotte et son écuyer Sancho.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 DQ’s second sally with Sancho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 3",
+    "Image Dimension": "112 x 85",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote and Sancho begins the second sally (first together); traditional iconography.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=453&amp;image=1866-Paris-Vresse-01-005.jpg&amp;IllNo=2\">2</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "8.1 DQ’s second sally with Sancho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote and Sancho begins the second sally (first together); traditional iconography. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1866-Paris-Vresse-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-005",
+    "Illustration No.": "1 2",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Don Quichotte et son écuyer Sancho.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 DQ’s second sally with Sancho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 3",
+    "Image Dimension": "112 x 85",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote and Sancho begins the second sally (first together); traditional iconography.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=453&amp;image=1866-Paris-Vresse-01-005.jpg&amp;IllNo=2\">2</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "8.1 DQ’s second sally with Sancho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote and Sancho begins the second sally (first together); traditional iconography.\n<br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1866-Paris-Vresse-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Facheuse position de Don Quichotte pour avoir voulu dèlivrer des forçats.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 4",
+    "Image Dimension": "112 x 184",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote tries to stand up after being stoned by the galley slaves; beside him, Sancho, robbed, and his donkey.\nRemarkable figure of don Quixote.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote tries to stand up after being stoned by the galley slaves; beside him, Sancho, robbed, and his donkey. <br/>Remarkable figure of don Quixote. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1866-Paris-Vresse-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Don Quichotte croyant délivrer une dame qui ètait dans son carosse combat le cavalier qui l'escorte.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 9",
+    "Subject": "9.2 Conclusion of adventure with Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 5",
+    "Image Dimension": "112 x 184",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote draws his sword against the defeated Basque; next to him, his sword and the cushion we was using to protect himself.\nIn the background, Sancho yelling and the Basque ladies beside their carriage.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "9.2 Conclusion of adventure with Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote draws his sword against the defeated Basque; next to him, his sword and the cushion we was using to protect himself. <br/>In the background, Sancho yelling and the Basque ladies beside their carriage. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1866-Paris-Vresse-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-008",
+    "Illustration No.": "1 2",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Un forçat vole l'âne de Sancho",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.2 SP’s donkey is stolen",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 6",
+    "Image Dimension": "112 x 87",
+    "Page Dimension": "164 x 260",
+    "Commentary": "In Sierra Morena, while don Quixote and Sancho are sleeping on their mounts, Ginés de Pasamonte steals Sancho's donkey, leaving the squire on his saddlepack on four stakes.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=453&amp;image=1866-Paris-Vresse-01-008.jpg&amp;IllNo=2\">2</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "23.2 SP’s donkey is stolen<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "In Sierra Morena, while don Quixote and Sancho are sleeping on their mounts, Ginés de Pasamonte steals Sancho's donkey, leaving the squire on his saddlepack on four stakes. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1866-Paris-Vresse-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-008",
+    "Illustration No.": "1 2",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Un forçat vole l'âne de Sancho",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.2 SP’s donkey is stolen",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 6",
+    "Image Dimension": "112 x 87",
+    "Page Dimension": "164 x 260",
+    "Commentary": "In Sierra Morena, while don Quixote and Sancho are sleeping on their mounts, Ginés de Pasamonte steals Sancho's donkey, leaving the squire on his saddlepack on four stakes.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=453&amp;image=1866-Paris-Vresse-01-008.jpg&amp;IllNo=2\">2</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "23.2 SP’s donkey is stolen<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "In Sierra Morena, while don Quixote and Sancho are sleeping on their mounts, Ginés de Pasamonte steals Sancho's donkey, leaving the squire on his saddlepack on four stakes.\n<br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1866-Paris-Vresse-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-009",
+    "Illustration No.": "1 2",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Don Quichotte livre bataille à des moutons.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 7",
+    "Image Dimension": "112 x 90",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacking a flock of sheep.\nIn the background, a shepherd gets ready to stone him (left) while Sancho yells trying to stop his master.\nWell-known scene.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=453&amp;image=1866-Paris-Vresse-01-009.jpg&amp;IllNo=2\">2</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacking a flock of sheep. <br/>In the background, a shepherd gets ready to stone him (left) while Sancho yells trying to stop his master. <br/>Well-known scene. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1866-Paris-Vresse-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-009",
+    "Illustration No.": "1 2",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Don Quichotte livre bataille à des moutons.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 7",
+    "Image Dimension": "112 x 90",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacking a flock of sheep.\nIn the background, a shepherd gets ready to stone him (left) while Sancho yells trying to stop his master.\nWell-known scene.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=453&amp;image=1866-Paris-Vresse-01-009.jpg&amp;IllNo=2\">2</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacking a flock of sheep.\n<br/>In the background, a shepherd gets ready to stone him (left) while Sancho yells trying to stop his master.\n<br/>Well-known scene.\n<br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1866-Paris-Vresse-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-010",
+    "Illustration No.": "1 2",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Don Quichotte relève la belle Dulcinè.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 8",
+    "Image Dimension": "112 x 90",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote asks Princess Micomicona not to remain knelt and to stand up; observing the scene, Sancho and the barber (disguised as Micomicona's squire with a fake beard).\nWell-known scene.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=453&amp;image=1866-Paris-Vresse-01-010.jpg&amp;IllNo=2\">2</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote asks Princess Micomicona not to remain knelt and to stand up; observing the scene, Sancho and the barber (disguised as Micomicona's squire with a fake beard). <br/>Well-known scene. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1866-Paris-Vresse-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-010",
+    "Illustration No.": "1 2",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Don Quichotte relève la belle Dulcinè.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 8",
+    "Image Dimension": "112 x 90",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote asks Princess Micomicona not to remain knelt and to stand up; observing the scene, Sancho and the barber (disguised as Micomicona's squire with a fake beard).\nWell-known scene.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=453&amp;image=1866-Paris-Vresse-01-010.jpg&amp;IllNo=2\">2</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote asks Princess Micomicona not to remain knelt and to stand up; observing the scene, Sancho and the barber (disguised as Micomicona's squire with a fake beard).\n<br/>Well-known scene.\n<br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1866-Paris-Vresse-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Dèfaite du Chevalier des miroirs.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 9",
+    "Image Dimension": "112 x 184",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against the Knight of the Mirrors (Sansón Carrasco) and defeats him.\nObserving the scene, Sancho (from the top o a tree) and the Knight of the Mirrors' squire (Tomé Cecial).\nWell-known scene and composition.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against the Knight of the Mirrors (Sansón Carrasco) and defeats him. <br/>Observing the scene, Sancho (from the top o a tree) and the Knight of the Mirrors' squire (Tomé Cecial). <br/>Well-known scene and composition. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1866-Paris-Vresse-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Tèmèrite de Don Quichotte! Heureusement le lion lui baille au nez",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 10",
+    "Image Dimension": "112 x 184",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote stands ready to fight against a lion, but the animal remains inside its cage just yawning.\nWell-known scene and composition.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote stands ready to fight against a lion, but the animal remains inside its cage just yawning. <br/>Well-known scene and composition. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1866-Paris-Vresse-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Sancho gouverneur rendant la justice.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 SP’s judgments at Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 11",
+    "Image Dimension": "112 x 184",
+    "Page Dimension": "164 x 260",
+    "Commentary": "In Barataria Island, governor Sancho judging the case of a man accused of not giving back a quantity of money; Sancho orders to break a walking stick where the money is hiden.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "45.2 SP’s judgments at Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "In Barataria Island, governor Sancho judging the case of a man accused of not giving back a quantity of money; Sancho orders to break a walking stick where the money is hiden. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1866-Paris-Vresse-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Don Quichotte et Sancho sur le cheval de bois.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 12",
+    "Image Dimension": "112 x 184",
+    "Page Dimension": "164 x 260",
+    "Commentary": "One of the Duke's servants lights the fuse of Clavileño and the wooden horse, with don Quixote and Sancho mounted on it and blindfolded, explodes.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "One of the Duke's servants lights the fuse of Clavileño and the wooden horse, with don Quixote and Sancho mounted on it and blindfolded, explodes. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1866-Paris-Vresse-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Don Quichotte est vaincu par le chevalier de la Blanche-Lune",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 13",
+    "Image Dimension": "112 x 184",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote is defeated by the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona; Sancho appears running to help his master.\nWell-known scene.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote is defeated by the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona; Sancho appears running to help his master. <br/>Well-known scene. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1866-Paris-Vresse-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Retour de Don Quichotte dans son village.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 73",
+    "Subject": "73.3 DQ and SP returns to their houses",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 15",
+    "Image Dimension": "112 x 184",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Don Quixote and Sancho return to their village; the barber and the priest help don Quixote.\nGreat composition with several figures and good setting.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "73.3 DQ and SP returns to their houses<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote and Sancho return to their village; the barber and the priest help don Quixote. <br/>Great composition with several figures and good setting. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1866-Paris-Vresse-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/453/1866-Paris-Vresse-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/453/1866-Paris-Vresse-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/453/1866-Paris-Vresse-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=453&image=1866-Paris-Vresse-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1866-Paris-Vresse-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Ricard (copied after Edmond Morin)",
+    "Engraver": "",
+    "Lithographer": "Lith. Roche",
+    "Title Caption": "Mort de Don Quichotte.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 16",
+    "Image Dimension": "112 x 184",
+    "Page Dimension": "164 x 260",
+    "Commentary": "Alonso Quijano dies sane in his bed surrounded by the priest, Sancho, the barber, the niece and the housekeeper.\nNotice the different gestures of grief and sorrow.\nGood drawing and coloring and well-lithographed illustration.",
+    "Notes": "1 - Copied after Edmon Morin's illustration for Paris: Chez Auber, 1850."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Alonso Quijano dies sane in his bed surrounded by the priest, Sancho, the barber, the niece and the housekeeper. <br/>Notice the different gestures of grief and sorrow. <br/>Good drawing and coloring and well-lithographed illustration."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

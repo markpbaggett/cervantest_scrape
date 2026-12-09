@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=60&orderBy=1",
+  "listing_page": 60,
+  "listing_position": 1183,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1440&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "1440",
+ "fields": {
+  "Year": "1985",
+  "Place": "Mexico",
+  "Publisher": "UNAM",
+  "Title": "Homenaje a Cervantes",
+  "Author": "Blas Galindo",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Miscellaneous",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Suite for Orchestra."
+ },
+ "fields_html": {
+  "Year": "<b>1985</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1440/1985-Mexico-Autonoma-01-001-t.jpg\" target=\"_blank\">\n<i>Homenaje a Cervantes</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1440/1985-Mexico-Autonoma-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1440&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1440.gif"
+ },
+ "edition_key": "1440",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1985-Mexico-Autonoma-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1440/1985-Mexico-Autonoma-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1440/1985-Mexico-Autonoma-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1440/1985-Mexico-Autonoma-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1440&image=1985-Mexico-Autonoma-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1985-Mexico-Autonoma-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1440/1985-Mexico-Autonoma-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1440/1985-Mexico-Autonoma-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1440/1985-Mexico-Autonoma-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1440&image=1985-Mexico-Autonoma-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

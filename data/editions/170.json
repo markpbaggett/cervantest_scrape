@@ -1,0 +1,705 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=25&orderBy=1",
+  "listing_page": 25,
+  "listing_position": 491,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=170&orderBy=1&page=1",
+  "gallery_image_count": 17
+ },
+ "edition_id": "170",
+ "fields": {
+  "Year": "1870",
+  "Place": "New York",
+  "Publisher": "Hurst and Co.",
+  "Title": "The Adventures of the Ingenious Gentleman Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "Peter Motteux",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "LC460",
+  "Library": "TAMU",
+  "Illustrations": "This edition contains 16 chapter illustrations designed by L. Hopkins and reproduced by process. Also in New York: Hurst & Co., c.1880.",
+  "Description": "American Book Exchange edition."
+ },
+ "fields_html": {
+  "Year": "<b>1870</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New York-01-000-t.jpg\" target=\"_blank\">\n<i>The Adventures of the Ingenious Gentleman Don Quixote de la Mancha </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New York-01-000-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=170&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/170.gif"
+ },
+ "edition_key": "170",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1870-New York-01-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1870-New York-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The Victorious Windmill",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "127 x 88",
+    "Page Dimension": "182 x 121",
+    "Commentary": "Don Quixote and Rocinante, attacking a windmill (Dutch), are hit and thrown away by the windmill sail.\nIn the background, Sancho and his donkey.\nSimple and basic composition used in previous editions.\nCaricature and comical style.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Rocinante, attacking a windmill (Dutch), are hit and thrown away by the windmill sail. <br/>In the background, Sancho and his donkey. <br/>Simple and basic composition used in previous editions. <br/>Caricature and comical style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1870-New York-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-002.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-002",
+    "Illustration No.": "1",
+    "Illustrator": "L. Kopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Sancho Panza experiences many ups and downs",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 74",
+    "Image Dimension": "127 x 88",
+    "Page Dimension": "182 x 121",
+    "Commentary": "In the foreground, Sancho being blanketed by the innkeeper, Juan Palomeque, and others; don Quixote observes the scene from behind the inn wall unable to help him.\nWell-known scene and composition.\nSancho's figure, \"flying\", is very remarkable.\nDrawing with caricature style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In the foreground, Sancho being blanketed by the innkeeper, Juan Palomeque, and others; don Quixote observes the scene from behind the inn wall unable to help him. <br/>Well-known scene and composition. <br/>Sancho's figure, \"flying\", is very remarkable. <br/>Drawing with caricature style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1870-New York-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Unexpected conduct of the Tattered Knight",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.3 Cardenio attacks DQ and SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 120",
+    "Image Dimension": "87 x 126",
+    "Page Dimension": "121 x 182",
+    "Commentary": "In Sierra Morena, after attacking don Quixote, Cardenio fights with Sancho and tramples him; a goatherd observes them frightened.\nExcellent representation of the scene; with good visual humour.\nNotice don Quixote's ridiculous figure fallen on a rock.\nRemarkable drawing; close to caricature.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.3 Cardenio attacks DQ and SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, after attacking don Quixote, Cardenio fights with Sancho and tramples him; a goatherd observes them frightened. <br/>Excellent representation of the scene; with good visual humour. <br/>Notice don Quixote's ridiculous figure fallen on a rock. <br/>Remarkable drawing; close to caricature."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1870-New York-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Reunion of hearts long severed",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.2 Recovery of Sancho´s donkey",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 152",
+    "Image Dimension": "70 x 72",
+    "Page Dimension": "182 x 121",
+    "Commentary": "In Sierra Morena, Sancho recovers his donkey and embraces it tight.\nTender scene represented since 18th century.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.2 Recovery of Sancho´s donkey<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, Sancho recovers his donkey and embraces it tight. <br/>Tender scene represented since 18th century. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1870-New York-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The barber cools the ardor of the victorious Don Quixote",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 192",
+    "Image Dimension": "87 x 127",
+    "Page Dimension": "121 x 182",
+    "Commentary": "The barber is ready to throw a bucket of water to don Quixote, who, asleep, is attacking the wineskins in the inn.\nAlso the innkeeper, the priest and Cardenio.\nThe scene has been resolved with good humour; notice some details like don Quixote slipping.\nGood drawing and original scene.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The barber is ready to throw a bucket of water to don Quixote, who, asleep, is attacking the wineskins in the inn. <br/>Also the innkeeper, the priest and Cardenio. <br/>The scene has been resolved with good humour; notice some details like don Quixote slipping. <br/>Good drawing and original scene."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1870-New York-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The Moor trew himself headlong into the sea",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato\n41.2 The captive and Zoraida’s escape in boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 236",
+    "Image Dimension": "126 x 88",
+    "Page Dimension": "182 x 121",
+    "Commentary": "Agi Morato, Zoraida's father, jumps and throws himself into the sea from the boat when he discovers that his daughter has decided to flee away with the captive.\nDrawing is acceptable, but forced in some figures (notice Agi Morato jumping).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato<br/>41.2 The captive and Zoraida’s escape in boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Agi Morato, Zoraida's father, jumps and throws himself into the sea from the boat when he discovers that his daughter has decided to flee away with the captive. <br/>Drawing is acceptable, but forced in some figures (notice Agi Morato jumping)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1870-New York-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "L. Kopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Foemen unworthy of Don Quixote's steel",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 44",
+    "Subject": "44.2 DQ’s cowardice to help the innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 256",
+    "Image Dimension": "88 x 126",
+    "Page Dimension": "121 x 182",
+    "Commentary": "The innkeeper's wife and daughter ask don Quixote to kelp her husband/father because four guests, who did not want to pay, are beating him.\nDon Quixote refuses to do it arguing that this adventure belongs to his squire.\nScene resolved with good humour; notice the innkeeper's wife pushing don Quixote.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.2 DQ’s cowardice to help the innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The innkeeper's wife and daughter ask don Quixote to kelp her husband/father because four guests, who did not want to pay, are beating him. <br/>Don Quixote refuses to do it arguing that this adventure belongs to his squire. <br/>Scene resolved with good humour; notice the innkeeper's wife pushing don Quixote. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1870-New York-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Dulcinea mounts in a singularly enchanted way",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 324",
+    "Image Dimension": "87 x 126",
+    "Page Dimension": "121 x 182",
+    "Commentary": "When the enchanted Dulcinea (a peasant girl) falls from her mule, don Quixote tries to help her, but she jumps astride the mule quickly.\nNotice don Quixote and Sancho's expressions (the first astonished and the second laughing).\nGood caricature drawing.\nIn the background, two other peasant girls.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "When the enchanted Dulcinea (a peasant girl) falls from her mule, don Quixote tries to help her, but she jumps astride the mule quickly. <br/>Notice don Quixote and Sancho's expressions (the first astonished and the second laughing). <br/>Good caricature drawing. <br/>In the background, two other peasant girls."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1870-New York-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote beards the Lion in his Den",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 352",
+    "Image Dimension": "88 x 127",
+    "Page Dimension": "121 x 182",
+    "Commentary": "Don Quixote standing before the opened cage of a lion ready to fight with it, but the lion remains inside with its back turned on don Quixote.\nWell-known scene resolved with the basic elements and figures; the lionkeeper, the carter, Sancho and don Diego have not been represented.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote standing before the opened cage of a lion ready to fight with it, but the lion remains inside with its back turned on don Quixote. <br/>Well-known scene resolved with the basic elements and figures; the lionkeeper, the carter, Sancho and don Diego have not been represented. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1870-New York-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote in the Cave of Montesinos",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 376",
+    "Image Dimension": "126 x 88",
+    "Page Dimension": "182 x 121",
+    "Commentary": "Sancho and the bachelor's cousin hold the rope to which don Quixote (already inside the cave) is tied.\nOriginal and funny image; good drawing.\nNotice the head of Rocinante and the ears of Sancho's donkey behind the hill.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho and the bachelor's cousin hold the rope to which don Quixote (already inside the cave) is tied. <br/>Original and funny image; good drawing. <br/>Notice the head of Rocinante and the ears of Sancho's donkey behind the hill."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1870-New York-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote in a shower",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 27",
+    "Subject": "27.2 Episode of braying mayors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 401",
+    "Image Dimension": "88 x 126",
+    "Page Dimension": "121 x 182",
+    "Commentary": "Don Quixote riding Rocinante at full gallop to run away from the members of the braying mayors squadron, who are stoning him.\nIn the background, Sancho remains fallen on the ground.\nComical scene about don Quixote's cowardice.\nGood drawing; notice the representation of Rocinante galloping.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "27.2 Episode of braying mayors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote riding Rocinante at full gallop to run away from the members of the braying mayors squadron, who are stoning him. <br/>In the background, Sancho remains fallen on the ground. <br/>Comical scene about don Quixote's cowardice. <br/>Good drawing; notice the representation of Rocinante galloping."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1870-New York-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The Enchanted Bark",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 409",
+    "Image Dimension": "88 x 126",
+    "Page Dimension": "121 x 182",
+    "Commentary": "Don Quixote and Sancho, both in a boat in river Ebro, arrive to a mill.\nDon Quixote gets ready to fight with the millers while Sancho begins to pray as they get closer to the mill wheel.\nWell-known scene.\nGood drawing as a whole.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho, both in a boat in river Ebro, arrive to a mill. <br/>Don Quixote gets ready to fight with the millers while Sancho begins to pray as they get closer to the mill wheel. <br/>Well-known scene. <br/>Good drawing as a whole."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1870-New York-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "L. Kopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The Court of Sancho Panza",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 SP’s judgments at Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 472",
+    "Image Dimension": "88 x 126",
+    "Page Dimension": "121 x 182",
+    "Commentary": "In Barataria Island, governor Sancho judges between a farmer and a tailor, who is showing the five little hoods he has made for the farmer (one hood on each finger).\nDrawing with little quality; the scene is not new.",
+    "Notes": "1 - This illustration can be compared with Antonio and Isidro Carnicero's for Madrid: Ibarra, 1782."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 SP’s judgments at Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Barataria Island, governor Sancho judges between a farmer and a tailor, who is showing the five little hoods he has made for the farmer (one hood on each finger). <br/>Drawing with little quality; the scene is not new."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1870-New York-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "I am come to whip thee, Sancho!",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 60",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 504",
+    "Image Dimension": "52 x 70",
+    "Page Dimension": "182 x 121",
+    "Commentary": "Sancho fights with don Quixote and defeats him because the knight had tried to whip him while he was asleep.\nDon Quixote's face and expression is the most remarkable detail in this illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho fights with don Quixote and defeats him because the knight had tried to whip him while he was asleep. <br/>Don Quixote's face and expression is the most remarkable detail in this illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1870-New York-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Downfall of Governor Sancho Panza",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 55",
+    "Subject": "55.1 SP falls into a pit",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 522",
+    "Image Dimension": "118 x 62",
+    "Page Dimension": "182 x 121",
+    "Commentary": "Sancho and his donkey falling into a pit.\nVery original image.\nRemarkable drawing to represent movement; Sancho's expression is quite remarkable too.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "55.1 SP falls into a pit<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho and his donkey falling into a pit. <br/>Very original image. <br/>Remarkable drawing to represent movement; Sancho's expression is quite remarkable too."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1870-New York-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/170/1870-New%20York-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/170/1870-New%20York-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/170/1870-New%20York-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=170&image=1870-New%20York-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1870-New York-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "An ill omen!",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 73",
+    "Subject": "73.1 Omens about Dulcinea and DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 600",
+    "Image Dimension": "126 x 88",
+    "Page Dimension": "182 x 121",
+    "Commentary": "Sancho shows to don Quixote the hare that the knight had considered a bad omen about Dulcinea.\nDon Quixote's gesture refers to \"malum sigmun, malum signum; liebre huye, galgos la siguen, Dulcinea no parece\" (73:2).\nIn the background, their village.\nAcceptable drawing, but not remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "73.1 Omens about Dulcinea and DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho shows to don Quixote the hare that the knight had considered a bad omen about Dulcinea. <br/>Don Quixote's gesture refers to \"malum sigmun, malum signum; liebre huye, galgos la siguen, Dulcinea no parece\" (73:2). <br/>In the background, their village. <br/>Acceptable drawing, but not remarkable."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

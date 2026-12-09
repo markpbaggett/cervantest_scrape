@@ -1,0 +1,475 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=38&orderBy=1",
+  "listing_page": 38,
+  "listing_position": 754,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1488&orderBy=1&page=1",
+  "gallery_image_count": 12
+ },
+ "edition_id": "1488",
+ "fields": {
+  "Year": "1916",
+  "Place": "Paris",
+  "Publisher": "Société Littéraire de France",
+  "Title": "Le Jaloux Carrizales d'Estremadure",
+  "Author": "",
+  "Translator": "Louis Viardot",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "a. Editions",
+  "References": "P53746",
+  "Library": "TAMU",
+  "Illustrations": "1 portrait of Cervantes, 1 headpiece, 7 chapter illustrations, and 1 tailpiece designed and engraved on wood by Louis Jou.",
+  "Description": "Edition limited to 410 copies, unbound, printed by Impremérie Nationale commemorating the 300th anniversary of Cervantes´death. Our copy one of 380 in \"velin blanc\"."
+ },
+ "fields_html": {
+  "Year": "<b>1916</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-002-t.jpg\" target=\"_blank\">\n<i>Le Jaloux Carrizales d'Estremadure</i></a>",
+  "Description": "Edition limited to 410 copies, unbound, printed by <i>Impremérie Nationale</i> commemorating the 300th anniversary of Cervantes´death. Our copy one of 380 in \"velin blanc\"."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1488&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1488.gif"
+ },
+ "edition_key": "1488",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1916-Paris-Societe-01-001-a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-001-a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1488/1916-Paris-Societe-01-001-a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1488/1916-Paris-Societe-01-001-a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1488&image=1916-Paris-Societe-01-001-a.jpg"
+   },
+   "fields": {
+    "Image": "1916-Paris-Societe-01-001-a",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Jou",
+    "Engraver": "Louis Jou",
+    "Lithographer": "",
+    "Title Caption": "MIGUEL DE CERVANTES",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait\nTitle page",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "280 x 190",
+    "Page Dimension": "325 x 228",
+    "Commentary": "Cervantes' portrait framed by an architectural composition with baluster columns.\nBased on Gregorio Ferro and Fernando Selma's print for Retratos de los Españoles Ilustres, con un epítome de sus vidas (Madrid: Imprenta Real, 1791).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#637\">Louis Jou</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#637\">Louis Jou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>Title page<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Cervantes' portrait framed by an architectural composition with baluster columns. <br/>Based on Gregorio Ferro and Fernando Selma's print for <i>Retratos de los Españoles Ilustres, con un epítome de sus vidas</i> (Madrid: Imprenta Real, 1791)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1916-Paris-Societe-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1488/1916-Paris-Societe-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1488/1916-Paris-Societe-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1488&image=1916-Paris-Societe-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1916-Paris-Societe-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1488/1916-Paris-Societe-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1488/1916-Paris-Societe-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1488&image=1916-Paris-Societe-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1916-Paris-Societe-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1488/1916-Paris-Societe-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1488/1916-Paris-Societe-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1488&image=1916-Paris-Societe-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1916-Paris-Societe-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Jou",
+    "Engraver": "Louis Jou",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Jealous Estramaduran (El celoso extremeño)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "1",
+    "Image Dimension": "50 x 130",
+    "Page Dimension": "325 x 228",
+    "Commentary": "The Jealous Estramaduran (El celoso extremeño).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#637\">Louis Jou</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#637\">Louis Jou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "The Jealous Estramaduran (<i>El celoso extremeño</i>)",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The Jealous Estramaduran (<i>El celoso extremeño</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1916-Paris-Societe-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1488/1916-Paris-Societe-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1488/1916-Paris-Societe-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1488&image=1916-Paris-Societe-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1916-Paris-Societe-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Jou",
+    "Engraver": "Louis Jou",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Jealous Estramaduran (El celoso extremeño)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "3",
+    "Image Dimension": "200 x 127",
+    "Page Dimension": "325 x 228",
+    "Commentary": "The Jealous Estramaduran (El celoso extremeño).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#637\">Louis Jou</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#637\">Louis Jou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "The Jealous Estramaduran (<i>El celoso extremeño</i>)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The Jealous Estramaduran (<i>El celoso extremeño</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1916-Paris-Societe-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1488/1916-Paris-Societe-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1488/1916-Paris-Societe-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1488&image=1916-Paris-Societe-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1916-Paris-Societe-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Jou",
+    "Engraver": "Louis Jou",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Jealous Estramaduran (El celoso extremeño)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "15",
+    "Image Dimension": "200 x 127",
+    "Page Dimension": "325 x 228",
+    "Commentary": "The Jealous Estramaduran (El celoso extremeño).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#637\">Louis Jou</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#637\">Louis Jou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "The Jealous Estramaduran (<i>El celoso extremeño</i>)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The Jealous Estramaduran (<i>El celoso extremeño</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1916-Paris-Societe-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1488/1916-Paris-Societe-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1488/1916-Paris-Societe-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1488&image=1916-Paris-Societe-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1916-Paris-Societe-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Jou",
+    "Engraver": "Louis Jou",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Jealous Estramaduran (El celoso extremeño).",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "21",
+    "Image Dimension": "200 x 127",
+    "Page Dimension": "325 x 228",
+    "Commentary": "The Jealous Estramaduran (El celoso extremeño).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#637\">Louis Jou</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#637\">Louis Jou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "The Jealous Estramaduran (<i>El celoso extremeño</i>).",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The Jealous Estramaduran (<i>El celoso extremeño</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1916-Paris-Societe-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1488/1916-Paris-Societe-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1488/1916-Paris-Societe-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1488&image=1916-Paris-Societe-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1916-Paris-Societe-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Jou",
+    "Engraver": "Louis Jou",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Jealous Estramaduran (El celoso extremeño)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "29",
+    "Image Dimension": "200 x 127",
+    "Page Dimension": "325 x 228",
+    "Commentary": "The Jealous Estramaduran (El celoso extremeño)..",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#637\">Louis Jou</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#637\">Louis Jou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "The Jealous Estramaduran (<i>El celoso extremeño</i>)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The Jealous Estramaduran (<i>El celoso extremeño</i>).."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1916-Paris-Societe-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1488/1916-Paris-Societe-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1488/1916-Paris-Societe-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1488&image=1916-Paris-Societe-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1916-Paris-Societe-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Jou",
+    "Engraver": "Louis Jou",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Jealous Estramaduran (El celoso extremeño)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "37",
+    "Image Dimension": "200 x 127",
+    "Page Dimension": "325 x 228",
+    "Commentary": "The Jealous Estramaduran (El celoso extremeño).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#637\">Louis Jou</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#637\">Louis Jou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "The Jealous Estramaduran (<i>El celoso extremeño</i>)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The Jealous Estramaduran (<i>El celoso extremeño</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1916-Paris-Societe-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1488/1916-Paris-Societe-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1488/1916-Paris-Societe-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1488&image=1916-Paris-Societe-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1916-Paris-Societe-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Jou",
+    "Engraver": "Louis Jou",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Jealous Estramaduran (El celoso extremeño)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "45",
+    "Image Dimension": "200 x 127",
+    "Page Dimension": "325 x 228",
+    "Commentary": "The Jealous Estramaduran (El celoso extremeño).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#637\">Louis Jou</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#637\">Louis Jou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "The Jealous Estramaduran (<i>El celoso extremeño</i>)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The Jealous Estramaduran (<i>El celoso extremeño</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1916-Paris-Societe-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1488/1916-Paris-Societe-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1488/1916-Paris-Societe-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1488&image=1916-Paris-Societe-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1916-Paris-Societe-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Jou",
+    "Engraver": "Louis Jou",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Jealous Estramaduran (El celoso extremeño)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "53",
+    "Image Dimension": "200 x 127",
+    "Page Dimension": "325 x 228",
+    "Commentary": "The Jealous Estramaduran (El celoso extremeño).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#637\">Louis Jou</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#637\">Louis Jou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "The Jealous Estramaduran (<i>El celoso extremeño</i>)",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The Jealous Estramaduran (<i>El celoso extremeño</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1916-Paris-Societe-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1488/1916-Paris-Societe-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1488/1916-Paris-Societe-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1488/1916-Paris-Societe-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1488&image=1916-Paris-Societe-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1916-Paris-Societe-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Jou",
+    "Engraver": "Louis Jou",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Jealous Estramaduran (El celoso extremeño)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "59",
+    "Image Dimension": "130 x 85",
+    "Page Dimension": "325 x 228",
+    "Commentary": "The Jealous Estramaduran (El celoso extremeño).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#637\">Louis Jou</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#637\">Louis Jou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "The Jealous Estramaduran (<i>El celoso extremeño</i>)",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The Jealous Estramaduran (<i>El celoso extremeño</i>)."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

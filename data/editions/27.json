@@ -1,0 +1,232 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=8&orderBy=1",
+  "listing_page": 8,
+  "listing_position": 144,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=27&orderBy=1&page=1",
+  "gallery_image_count": 9
+ },
+ "edition_id": "27",
+ "fields": {
+  "Year": "1755",
+  "Place": "Venezia",
+  "Publisher": "Guglielmo Zerletti",
+  "Title": "Vita e azioni dell’Ingegnoso Cittadino D. Chisciotte della Mancia",
+  "Author": "",
+  "Translator": "Lorenzo Franciosini Fiorentino",
+  "Editor": "",
+  "Lang.": "ITA",
+  "Vol.": "4",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "S824; G284; RR422",
+  "Library": "TAMU",
+  "Illustrations": "Vignetted engraving in title pages, with the lemma, \"La felicita delle lettere\".",
+  "Description": "Fifth edition in Italian, \"corrected\", with notes taken from the London: Tonson, 1738 edition, and an abridged translation of the Life of Cervantes by Mayans. Cushing has Part I (1605) only. Contains two volumes in one."
+ },
+ "fields_html": {
+  "Year": "<b>1755</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/27/1755-Venezia-Zerletti-01-002-t.jpg\" target=\"_blank\">\n<i>Vita e azioni dell’Ingegnoso Cittadino D. Chisciotte della Mancia</i></a>",
+  "Description": "Fifth edition in Italian, \"corrected\", with notes taken from the London: Tonson, 1738 edition, and an abridged translation of the <i>Life of Cervantes</i> by Mayans. Cushing has Part I (1605) only. Contains two volumes in one."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/27/1755-Venezia-Zerletti-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=27&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/27.gif"
+ },
+ "edition_key": "27",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1755-Venezia-Zerletti-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/27/1755-Venezia-Zerletti-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/27/1755-Venezia-Zerletti-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/27/1755-Venezia-Zerletti-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=27&image=1755-Venezia-Zerletti-01-001-x.jpg"
+   },
+   "fields": {
+    "Image": "1755-Venezia-Zerletti-01-001-x",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Ex libris",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Ex libris<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1755-Venezia-Zerletti-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/27/1755-Venezia-Zerletti-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/27/1755-Venezia-Zerletti-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/27/1755-Venezia-Zerletti-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=27&image=1755-Venezia-Zerletti-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1755-Venezia-Zerletti-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1755-Venezia-Zerletti-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/27/1755-Venezia-Zerletti-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/27/1755-Venezia-Zerletti-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/27/1755-Venezia-Zerletti-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=27&image=1755-Venezia-Zerletti-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1755-Venezia-Zerletti-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/27/1755-Venezia-Zerletti-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/27/1755-Venezia-Zerletti-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/27/1755-Venezia-Zerletti-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=27&image=1755-Venezia-Zerletti-01-004.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1755-Venezia-Zerletti-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/27/1755-Venezia-Zerletti-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/27/1755-Venezia-Zerletti-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/27/1755-Venezia-Zerletti-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=27&image=1755-Venezia-Zerletti-01-005.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1755-Venezia-Zerletti-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/27/1755-Venezia-Zerletti-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/27/1755-Venezia-Zerletti-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/27/1755-Venezia-Zerletti-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=27&image=1755-Venezia-Zerletti-01-006.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1755-Venezia-Zerletti-01-007-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/27/1755-Venezia-Zerletti-01-007-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/27/1755-Venezia-Zerletti-01-007-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/27/1755-Venezia-Zerletti-01-007-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=27&image=1755-Venezia-Zerletti-01-007-t.jpg"
+   },
+   "fields": {
+    "Image": "1755-Venezia-Zerletti-01-007-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1755-Venezia-Zerletti-01-008-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/27/1755-Venezia-Zerletti-01-008-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/27/1755-Venezia-Zerletti-01-008-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/27/1755-Venezia-Zerletti-01-008-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=27&image=1755-Venezia-Zerletti-01-008-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1755-Venezia-Zerletti-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/27/1755-Venezia-Zerletti-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/27/1755-Venezia-Zerletti-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/27/1755-Venezia-Zerletti-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=27&image=1755-Venezia-Zerletti-01-009.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

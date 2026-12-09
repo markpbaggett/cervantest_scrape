@@ -1,0 +1,169 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=25&orderBy=1",
+  "listing_page": 25,
+  "listing_position": 497,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=734&orderBy=1&page=1",
+  "gallery_image_count": 10
+ },
+ "edition_id": "734",
+ "fields": {
+  "Year": "1871-1872",
+  "Place": "Paris",
+  "Publisher": "Librairie de la Bibliothèque Nationale",
+  "Title": "Don Quichotte",
+  "Author": "",
+  "Translator": "Florian",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "4",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "P52870",
+  "Library": "TAMU",
+  "Illustrations": "Engraved title pages.",
+  "Description": "This is the second edition. Contains four tomes in two volumes."
+ },
+ "fields_html": {
+  "Year": "<b>1871-1872</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/734/1871-1872-Paris-Librairies-02-001-t.jpg\" target=\"_blank\">\n<i>Don Quichotte </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/734/1871-1872-Paris-Librairies-02-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=734&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/734.gif"
+ },
+ "edition_key": "734",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1871-1872-Paris-Librairies-01-001-a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/734/1871-1872-Paris-Librairies-01-001-a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/734/1871-1872-Paris-Librairies-01-001-a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/734/1871-1872-Paris-Librairies-01-001-a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=734&image=1871-1872-Paris-Librairies-01-001-a.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1871-1872-Paris-Librairies-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/734/1871-1872-Paris-Librairies-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/734/1871-1872-Paris-Librairies-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/734/1871-1872-Paris-Librairies-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=734&image=1871-1872-Paris-Librairies-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1871-1872-Paris-Librairies-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/734/1871-1872-Paris-Librairies-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/734/1871-1872-Paris-Librairies-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/734/1871-1872-Paris-Librairies-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=734&image=1871-1872-Paris-Librairies-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1871-1872-Paris-Librairies-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/734/1871-1872-Paris-Librairies-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/734/1871-1872-Paris-Librairies-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/734/1871-1872-Paris-Librairies-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=734&image=1871-1872-Paris-Librairies-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1871-1872-Paris-Librairies-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/734/1871-1872-Paris-Librairies-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/734/1871-1872-Paris-Librairies-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/734/1871-1872-Paris-Librairies-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=734&image=1871-1872-Paris-Librairies-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1871-1872-Paris-Librairies-03-001-a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/734/1871-1872-Paris-Librairies-03-001-a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/734/1871-1872-Paris-Librairies-03-001-a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/734/1871-1872-Paris-Librairies-03-001-a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=734&image=1871-1872-Paris-Librairies-03-001-a.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1871-1872-Paris-Librairies-03-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/734/1871-1872-Paris-Librairies-03-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/734/1871-1872-Paris-Librairies-03-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/734/1871-1872-Paris-Librairies-03-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=734&image=1871-1872-Paris-Librairies-03-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 8,
+   "filename": "1871-1872-Paris-Librairies-03-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/734/1871-1872-Paris-Librairies-03-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/734/1871-1872-Paris-Librairies-03-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/734/1871-1872-Paris-Librairies-03-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=734&image=1871-1872-Paris-Librairies-03-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1871-1872-Paris-Librairies-04-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/734/1871-1872-Paris-Librairies-04-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/734/1871-1872-Paris-Librairies-04-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/734/1871-1872-Paris-Librairies-04-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=734&image=1871-1872-Paris-Librairies-04-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 10,
+   "filename": "1871-1872-Paris-Librairies-04-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/734/1871-1872-Paris-Librairies-04-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/734/1871-1872-Paris-Librairies-04-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/734/1871-1872-Paris-Librairies-04-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=734&image=1871-1872-Paris-Librairies-04-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

@@ -1,0 +1,1195 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=43&orderBy=1",
+  "listing_page": 43,
+  "listing_position": 856,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=238&orderBy=1&page=1",
+  "gallery_image_count": 31
+ },
+ "edition_id": "238",
+ "fields": {
+  "Year": "1933",
+  "Place": "New York",
+  "Publisher": "Limited Editions Club",
+  "Title": "The Ingenious Gentleman Don Quixote of La Mancha",
+  "Author": "",
+  "Translator": "John Ormsby",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "2",
+  "Size": "F",
+  "Index": "b. Editions",
+  "References": "P52687",
+  "Library": "TAMU",
+  "Illustrations": "Contains two frontispieces, two illustrated title pages and 25 chapter illustrations designed and engraved on wood by Enric Cristófol Ricart.",
+  "Description": "1st edition thus; limited edition, Cushing´s copy number 489 of 1500. Printed in Guarro paper by Oliva de Vilanova in Barcelona."
+ },
+ "fields_html": {
+  "Year": "<b>1933</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-002-t.jpg\" target=\"_blank\">\n<i>The Ingenious Gentleman Don Quixote of La Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=238&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/238.gif"
+ },
+ "edition_key": "238",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1933-New-York-Limited-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Cervantes imagining his characters don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes\n02.2 Quixote illustration",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Cervantes, imprisoned in Argamasilla de Alba, begins to write the story of don Quixote and Sancho; both characters appear as silhouettes over the whole illustration.\nRemarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>02.2 Quixote illustration<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Cervantes, imprisoned in Argamasilla de Alba, begins to write the story of don Quixote and Sancho; both characters appear as silhouettes over the whole illustration. <br/>Remarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1933-New-York-Limited-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's portrait",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page or v",
+    "Image Dimension": "80 x 56",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Don Quixote's portrait.\nImage resolved as a caricature with great personality (comical solemnity).\nRemarkable use of wood engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote's portrait. <br/>Image resolved as a caricature with great personality (comical solemnity). <br/>Remarkable use of wood engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1933-New-York-Limited-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1933-New-York-Limited-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Juan Haldudo whipping Andrés and arrival of don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "47",
+    "Image Dimension": "190 x 130",
+    "Page Dimension": "270 x 195",
+    "Commentary": "In the foreground, Juan Haldudo whipping his servant Andrés, tied to a tree.\nIn the background, don Quixote approaching.\nWell-known scene, resolved with little novelty, but with remarkable use of wood engraving to create effective black and white contrasts.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In the foreground, Juan Haldudo whipping his servant Andrés, tied to a tree. <br/>In the background, don Quixote approaching. <br/>Well-known scene, resolved with little novelty, but with remarkable use of wood engraving to create effective black and white contrasts."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1933-New-York-Limited-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote proposes Sancho Panza to be his squire",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "7.4 Sancho Panza agrees to be his squire",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "73",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Don Quixote proposes Sancho Panza to be his squire.\nNotable illustration; notice don Quixote's gesture and Sancho's expression; the whole scene is resolved with these two elements.\nRemarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines.\nNotice that Ricart's signature (\"R\") is taken by a hen in his beak.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.4 Sancho Panza agrees to be his squire<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote proposes Sancho Panza to be his squire. <br/>Notable illustration; notice don Quixote's gesture and Sancho's expression; the whole scene is resolved with these two elements. <br/>Remarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines. <br/>Notice that Ricart's signature (\"R\") is taken by a hen in his beak."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1933-New-York-Limited-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho asks don Quixote for his insula",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 10",
+    "Subject": "10.1 SP asks DQ for his insula",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "89",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "After the adventure of the Basque, defeated by don Quixote, Sancho asks him if he has already conquered his ínsula.\nIn the background, it still appears the carriage of the Basque ladies.\nRemarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.1 SP asks DQ for his insula<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "After the adventure of the Basque, defeated by don Quixote, Sancho asks him if he has already conquered his ínsula. <br/>In the background, it still appears the carriage of the Basque ladies. <br/>Remarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1933-New-York-Limited-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote accompanied by Vivaldo and other gentleman and followed by Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 13",
+    "Subject": "13.2 Encounter with Vivaldo and Ambrosio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "109",
+    "Image Dimension": "190 x 130",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Don Quixote, Vivaldo, other gentleman on horseback and Sancho on their way towards the place where Grisóstomo is going to be buried.\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "13.2 Encounter with Vivaldo and Ambrosio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, Vivaldo, other gentleman on horseback and Sancho on their way towards the place where Grisóstomo is going to be buried. <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1933-New-York-Limited-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The innkeeper discovers the fight among Sancho, Maritornes and the muleteer",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.2 Episode of Maritornes\n16.3 DQ fights with muleteer",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "139",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "The innkeeper Juan Palomeque enters don Quixote's room and discovers the fight among Sancho, Maritornes (who tries to hide) and the muleteer.\nDon Quixote remains half-dead on his broken bed (feet in the foreground).\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.2 Episode of Maritornes<br/>16.3 DQ fights with muleteer<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The innkeeper Juan Palomeque enters don Quixote's room and discovers the fight among Sancho, Maritornes (who tries to hide) and the muleteer. <br/>Don Quixote remains half-dead on his broken bed (feet in the foreground). <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1933-New-York-Limited-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho resting after the adventure of the dead body",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "167",
+    "Image Dimension": "190 x 130",
+    "Page Dimension": "270 x 195",
+    "Commentary": "After the adventure of the dead body, don Quixote and Sancho dine and rest in a valley, stretched upon the green grass; Sancho looks for some water.\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "After the adventure of the dead body, don Quixote and Sancho dine and rest in a valley, stretched upon the green grass; Sancho looks for some water. <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1933-New-York-Limited-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho encounter the galley slaves",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "193",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Don Quixote and Sancho (background) encounter a chain of galley slaves (Ginés de Pasamonte among them) escorted by guards on foot and on horseback.\nRemarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho (background) encounter a chain of galley slaves (Ginés de Pasamonte among them) escorted by guards on foot and on horseback. <br/>Remarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1933-New-York-Limited-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote founds the right place to perform his love penance",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "229",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "In Sierra Morena, don Quixote and Sancho arrive at the foot of a high mountain like an isolated peak, where don Quixote decides to perform his love penance.\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In Sierra Morena, don Quixote and Sancho arrive at the foot of a high mountain like an isolated peak, where don Quixote decides to perform his love penance. <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1933-New-York-Limited-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dorotea washing her feet",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "263",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "In Sierra Morena, Dorotea in man clothes and washing her feet into a stream.\nRemarkable use of wood engraving to create effective black and white contrasts with an Art Deco sense; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In Sierra Morena, Dorotea in man clothes and washing her feet into a stream. <br/>Remarkable use of wood engraving to create effective black and white contrasts with an Art Deco sense; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1933-New-York-Limited-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Andrés embracing don Quixote's legs",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.2 Reappearance of Andrés",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "303",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Andrés, embracing don Quixote's legs, asks him not to help him ever again.\nAside, Sancho with his donkey and Rocinante, and in the background, the priest, the barber, Dorotea and Cardenio.\nRemarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.2 Reappearance of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Andrés, embracing don Quixote's legs, asks him not to help him ever again. <br/>Aside, Sancho with his donkey and Rocinante, and in the background, the priest, the barber, Dorotea and Cardenio. <br/>Remarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1933-New-York-Limited-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The priest continues reading the novel of El curioso impertinente",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Reading of El curioso impertinente continues",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "331",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "At Juan Palomeque's inn, the priest continues reading the novel of El curioso impertinente; around him, the innkeeper, Dorotea, the barber, Cardenio and Sancho.\nRemarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "The priest continues reading the novel of <i>El curioso impertinente</i>",
+    "Subject": "34.1 Reading of El curioso impertinente continues<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At Juan Palomeque's inn, the priest continues reading the novel of <i>El curioso impertinente</i>; around him, the innkeeper, Dorotea, the barber, Cardenio and Sancho. <br/>Remarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1933-New-York-Limited-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote begins his speech about arms and letters",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 37",
+    "Subject": "37.3 DQ speech of arms and letters",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "367",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "At Juan Palomeque's inn, don Quixote begins his speech about arms and letters during the dinner; the innkeeper's wife appears behind him.\nRemarkable representation of don Quixote; good caricature.\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "37.3 DQ speech of arms and letters<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At Juan Palomeque's inn, don Quixote begins his speech about arms and letters during the dinner; the innkeeper's wife appears behind him. <br/>Remarkable representation of don Quixote; good caricature. <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1933-New-York-Limited-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Captive's boat is captured by French pirates",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 41",
+    "Subject": "41.2 The captive and Zoraida’s escape in boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "409",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Captive's boat is captured by a French vessel; accurate to Cervantes' text, the mast of the boat appears cut in half.\nGood and detailed representation of the vessel.\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.2 The captive and Zoraida’s escape in boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Captive's boat is captured by a French vessel; accurate to Cervantes' text, the mast of the boat appears cut in half. <br/>Good and detailed representation of the vessel. <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1933-New-York-Limited-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Doña Clara tells her love story to Dorotea",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.1 Doña Clara’s love tale (Don Luis)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "425",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "At night in Juan Palomeque's inn, doña Clara tells her love story to Dorotea trying not to awake Luscinda (sleeping in the foreground).\nIllustration resolved with great accuracy.\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.1 Doña Clara’s love tale (Don Luis)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At night in Juan Palomeque's inn, doña Clara tells her love story to Dorotea trying not to awake Luscinda (sleeping in the foreground). <br/>Illustration resolved with great accuracy. <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1933-New-York-Limited-02-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-02-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote dreaming with knights, damsels and dragons",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "02. Frontispiece",
+    "Subject": "",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f. title page",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Don Quixote, resting bed, dreams with errant knights, damsels, dragons, hippogryph, chivalric books, casttles...\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, resting bed, dreams with errant knights, damsels, dragons, hippogryph, chivalric books, casttles... <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1933-New-York-Limited-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-02-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's portrait",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Title page engraving",
+    "Illustration Type": "Title page",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "Title page or 5",
+    "Image Dimension": "80 x 55",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Sancho's portrait; good caricature; notice his expression.\nRemarkable use of wood engraving to create effective black and white contrasts.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Title page engraving<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho's portrait; good caricature; notice his expression. <br/>Remarkable use of wood engraving to create effective black and white contrasts."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1933-New-York-Limited-02-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 21,
+   "filename": "1933-New-York-Limited-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho imagines himself as a governor",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "47",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Sancho imagines himself as a governor.\nIllustration resolved with notable originality; notice that Sancho's clothes as a governor (sword, hat, cloak and boots) appear as superposed to his real figure.\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho imagines himself as a governor. <br/>Illustration resolved with notable originality; notice that Sancho's clothes as a governor (sword, hat, cloak and boots) appear as superposed to his real figure. <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1933-New-York-Limited-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho enter El Toboso",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 9",
+    "Subject": "9.1 DQ and SP arrive to El Toboso",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "71",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "At night, don Quixote and Sancho enter El Toboso.\nAccurate detail: a dog barking.\nRemarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "9.1 DQ and SP arrive to El Toboso<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At night, don Quixote and Sancho enter El Toboso. <br/>Accurate detail: a dog barking. <br/>Remarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1933-New-York-Limited-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and the Knight of the Mirrors' squire dine together",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 13",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "101",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "At night, while don Quixote and the Knight of the Mirrors (Sansón Carrasco) talk (background), Sancho and the Knight of the Mirrors' squire (Tomé Cecial disguised with a fake big nose) dine, drink wine and sleep.\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At night, while don Quixote and the Knight of the Mirrors (Sansón Carrasco) talk (background), Sancho and the Knight of the Mirrors' squire (Tomé Cecial disguised with a fake big nose) dine, drink wine and sleep. <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1933-New-York-Limited-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "127",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Don Quixote, standing before the cage of the lion, awaits ready to fight with the animal, but the lion remains inside the cage.\nWell-known scene, resolved with certain novelty in its style and point of view (from inside the cage).\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, standing before the cage of the lion, awaits ready to fight with the animal, but the lion remains inside the cage. <br/>Well-known scene, resolved with certain novelty in its style and point of view (from inside the cage). <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1933-New-York-Limited-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho in the enchanted boat",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "217",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Don Quixote and Sancho, both in the enchanted boat, sail away in the Ebro river, leaving Rocinante and the donkey on the river bank.\nRemarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho, both in the enchanted boat, sail away in the Ebro river, leaving Rocinante and the donkey on the river bank. <br/>Remarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1933-New-York-Limited-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-009.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-02-009",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho fly mounted on Rocinante",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "295",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, believe to fly mounted on the wooden horse Clavileño.\nWell-known scene, resolved with certain originality in its style.\nRemarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, believe to fly mounted on the wooden horse Clavileño. <br/>Well-known scene, resolved with certain originality in its style. <br/>Remarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1933-New-York-Limited-02-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-010.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-02-010",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Governor Sancho Panza",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 SP arrives to Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "323",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Sancho dressed as governor of Barataria Island; remarkable image of comical dignity.\nRemarkable use of wood engraving to create effective black and white contrasts and a figure of great volume.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 SP arrives to Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho dressed as governor of Barataria Island; remarkable image of comical dignity. <br/>Remarkable use of wood engraving to create effective black and white contrasts and a figure of great volume."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1933-New-York-Limited-02-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-011.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-02-011",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho discovers don Diego de la Llana's daughter disguised in man clothes",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 49",
+    "Subject": "49.3 SP discovers a lady disguised as a man",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "357",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "During the night rounds at Barataria Island, governor Sancho discovers a lady (don Diego de la Llana's daughter) disguised in men clothes.\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "49.3 SP discovers a lady disguised as a man<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "During the night rounds at Barataria Island, governor Sancho discovers a lady (don Diego de la Llana's daughter) disguised in men clothes. <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1933-New-York-Limited-02-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-012.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-02-012",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote tangled in a net",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "417",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Don Quixote gets tangled in the nets of a pair of shepherdesses.\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote gets tangled in the nets of a pair of shepherdesses. <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1933-New-York-Limited-02-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-013.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-02-013",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sansón Carrasco disguised as Knight of the White Moon",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 65",
+    "Subject": "65.1 Identity of knight of White Moon revealed",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "469",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Sansón Carrasco takes off his armor after defeating don Quixote as Knight of the White Moon.\nRemarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "65.1 Identity of knight of White Moon revealed<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sansón Carrasco takes off his armor after defeating don Quixote as Knight of the White Moon. <br/>Remarkable use of wood engraving to create effective black and white contrasts; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1933-New-York-Limited-02-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/238/1933-New-York-Limited-02-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/238/1933-New-York-Limited-02-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/238/1933-New-York-Limited-02-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=238&image=1933-New-York-Limited-02-014.jpg"
+   },
+   "fields": {
+    "Image": "1933-New-York-Limited-02-014",
+    "Illustration No.": "1",
+    "Illustrator": "Enric Cristófol Ricart",
+    "Engraver": "Enric Cristófol Ricart",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho catches the hare taken by don Quixote for a bad omen",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 73",
+    "Subject": "73.1 Omens about Dulcinea and DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "510",
+    "Image Dimension": "190 x 128",
+    "Page Dimension": "270 x 195",
+    "Commentary": "Sancho catches the hare that, chased by several greyhounds, don Quixote considers as a bad omen about Dulcinea (chased by enchanters).\nRemarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "73.1 Omens about Dulcinea and DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho catches the hare that, chased by several greyhounds, don Quixote considers as a bad omen about Dulcinea (chased by enchanters). <br/>Remarkable use of wood engraving to create effective black and white contrasts and figures of great volume; notice the use of very fine lines."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

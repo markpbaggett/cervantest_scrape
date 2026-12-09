@@ -1,0 +1,980 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=14&orderBy=1",
+  "listing_page": 14,
+  "listing_position": 263,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=66&orderBy=1&page=1",
+  "gallery_image_count": 32
+ },
+ "edition_id": "66",
+ "fields": {
+  "Year": "1808-1814",
+  "Place": "Barcelona",
+  "Publisher": "Sierra y Martí",
+  "Title": "Historia del ingenioso hidalgo Don Quixote de la Mancha compuesto por Miguel de Cervantes Saavedra",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "6",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "A109; S74; G503; RR94; P52038; BN70",
+  "Library": "TAMU",
+  "Illustrations": "Contains 19 illustrations newly engraved by Manuel Peleguer y Tossar (copper plates) after the plates by F. Miranda and N. Cobo for Madrid: Imprenta de Vega, 1804 (one frontis + 19 illustrations); they are also copies after Antonio Rodríguez' illustrations for Madrid: Imprenta Real, 1797-98 (one portrait, 48 illustrations and six headpieces).",
+  "Description": "It is a repeat of Madrid: Imprenta de la Vega, 1804."
+ },
+ "fields_html": {
+  "Year": "<b>1808-1814 </b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-01-001-t.jpg\" target=\"_blank\">\n<i>Historia del ingenioso hidalgo Don Quixote de la Mancha compuesto por Miguel de Cervantes Saavedra</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=66&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/66.gif"
+ },
+ "edition_key": "66",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1808-Barcelona-01-000-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-01-000-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-01-000-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-01-000-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-01-000-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1808-Barcelona-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1808-Barcelona-01-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-01-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-01-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-01-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-01-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1808-Barcelona-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-01-002.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-01-002",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "D. Quixote prueva la resistencia de su celada.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 7",
+    "Image Dimension": "90 x 52",
+    "Page Dimension": "136 x 70",
+    "Commentary": "At his library,don Quixote tests his helmet beating it with his sword.\nDrawing and engraving are acceptable, but with little quality, without good details.",
+    "Notes": "1 - Copy after F. Miranda's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797.\n2 - Compared with Antonio Rodríguez' illustration, Peleguer's copy is less detailed, but it has been included a greyhound."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At his library,don Quixote tests his helmet beating it with his sword. <br/>Drawing and engraving are acceptable, but with little quality, without good details.",
+    "Notes": "1 - Copy after F. Miranda's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797. <br/>2 - Compared with Antonio Rodríguez' illustration, Peleguer's copy is less detailed, but it has been included a greyhound."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1808-Barcelona-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "D. Quixote es derrivado por los molinos que se imaginó eran Gigantes.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 82",
+    "Image Dimension": "90 x 52",
+    "Page Dimension": "136 x 70",
+    "Commentary": "In the foreground, don Quixote and Rocinante fallen on the ground after attacking a windmill; Sancho runs from the background to help him.\nDetailed engraving; good for the small format of the image; notice some details (don Quixote's armor, windmills...).",
+    "Notes": "1 - Copy after M. Álvarez' illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797.\n2 - Before this illustration, there were two other plates in 1797 edition: \"Ynvencion del ventero para que pudiese beber D. Quixote\" and \"Castigados los arrieros que no respetaron las armas de D. Quixote quieren otros vengarlos\"; they have not been included in 1808 edition."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote and Rocinante fallen on the ground after attacking a windmill; Sancho runs from the background to help him. <br/>Detailed engraving; good for the small format of the image; notice some details (don Quixote's armor, windmills...).",
+    "Notes": "1 - Copy after M. Álvarez' illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797. <br/>2 - Before this illustration, there were two other plates in 1797 edition: \"Ynvencion del ventero para que pudiese beber D. Quixote\" and \"Castigados los arrieros que no respetaron las armas de D. Quixote quieren otros vengarlos\"; they have not been included in 1808 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1808-Barcelona-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "Sancho es manteado por no pagar Don Quixote lo que gastó en la venta.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 225",
+    "Image Dimension": "90 x 52",
+    "Page Dimension": "136 x 70",
+    "Commentary": "In the foreground, Sancho's blanketing observed by don Quixote from behind the inn wall (in the background).\nWell-known scene; basic composition used since Savery (Dordrecht: Savery, 1657).\nGood engraving; notice the variety of gestures and movements; Sancho's \"flying\" figure is quite remarkable.",
+    "Notes": "1 - Good copy after M. Álvarez' illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797.\n2 - Before this illustration, there were two other plates in 1797 edition: \"Escarmienta el valor de Dn. Quixote al osado Vizcaino\" and \"Presencia y apoya Dn. Quixote la defensa de Marcela, a quien imputaban la muerte de Grisostomo\"; they have not been included in 1808 edition."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, Sancho's blanketing observed by don Quixote from behind the inn wall (in the background). <br/>Well-known scene; basic composition used since Savery (Dordrecht: Savery, 1657). <br/>Good engraving; notice the variety of gestures and movements; Sancho's \"flying\" figure is quite remarkable.",
+    "Notes": "1 - Good copy after M. Álvarez' illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797. <br/>2 - Before this illustration, there were two other plates in 1797 edition: \"Escarmienta el valor de Dn. Quixote al osado Vizcaino\" and \"Presencia y apoya Dn. Quixote la defensa de Marcela, a quien imputaban la muerte de Grisostomo\"; they have not been included in 1808 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1808-Barcelona-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "Sancho presenta á D. Quixote el yelmo de Mabrino",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 292",
+    "Image Dimension": "90 x 52",
+    "Page Dimension": "136 x 70",
+    "Commentary": "In the foreground, Sancho hands Mambrino's helmet (the barber basin) to don Quixote, while the barber runs away (left background).\nDetailed engraving; good for the small format of the plate.",
+    "Notes": "1 - Good copy after F. Miranda's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797.\n2 - Before this illustration, there were two other plates in 1797 edition: \"Recaen sobre Sancho los efectos del brebaje que había tomado Dn. Quixote\" and \"Correse D. Quixote y burlase Sancho al descubrir la ridicula causa de su asombro\"; they have not been included in 1808 edition."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, Sancho hands Mambrino's helmet (the barber basin) to don Quixote, while the barber runs away (left background). <br/>Detailed engraving; good for the small format of the plate.",
+    "Notes": "1 - Good copy after F. Miranda's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797. <br/>2 - Before this illustration, there were two other plates in 1797 edition: \"Recaen sobre Sancho los efectos del brebaje que había tomado Dn. Quixote\" and \"Correse D. Quixote y burlase Sancho al descubrir la ridicula causa de su asombro\"; they have not been included in 1808 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1808-Barcelona-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1808-Barcelona-02-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-02-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-02-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-02-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-02-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 10,
+   "filename": "1808-Barcelona-02-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-02-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-02-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-02-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-02-002.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-02-002",
+    "Illustration No.": "1",
+    "Illustrator": "Isidro Carnicero and Antonio Carnicero (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "D. Quixote dá medio desnudo algunos brincos en el aire para que Sancho informe á Dulcinea de sus finezas.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.5 DQ performs mad acts",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 83",
+    "Image Dimension": "90 x 51",
+    "Page Dimension": "136 x 70",
+    "Commentary": "Before Sancho leaves for El Toboso, don Quixote begins to do some somersaults (in the image only jumping) as part of his love penance.\nThe engraving is not too much remarkable; details represented with little care.\nWell-known scene since Savery (Dordrecht: Savery, 1657).",
+    "Notes": "1 - It has not been copied after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797 (quite different), but after Isidro and Antonio Carnicero's plate for Madrid: Ibarra, 1782 (and Viuda de Ibarra, 1787). The copy was done after F. Miranda's engraving for Madrid: Vega, 1804.\n2 - Before this illustration, there were two other plates in 1797 edition: \"Fruto que lograron D. Quixote y Sancho de haber librado á los galeotes\" and \"Pesado fin que tubo para D. Quixote y Sancho la relacion de Cardenio\"; they have not been included in 1808 edition."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Before Sancho leaves for El Toboso, don Quixote begins to do some somersaults (in the image only jumping) as part of his love penance. <br/>The engraving is not too much remarkable; details represented with little care. <br/>Well-known scene since Savery (Dordrecht: Savery, 1657).",
+    "Notes": "1 - It has not been copied after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797 (quite different), but after Isidro and Antonio Carnicero's plate for Madrid: Ibarra, 1782 (and Viuda de Ibarra, 1787). The copy was done after F. Miranda's engraving for Madrid: Vega, 1804. <br/>2 - Before this illustration, there were two other plates in 1797 edition: \"Fruto que lograron D. Quixote y Sancho de haber librado á los galeotes\" and \"Pesado fin que tubo para D. Quixote y Sancho la relacion de Cardenio\"; they have not been included in 1808 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1808-Barcelona-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "D. Quixote se ofrece al desagravio de la supuesta infanta Micomicona.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 181",
+    "Image Dimension": "90 x 52",
+    "Page Dimension": "136 x 70",
+    "Commentary": "Princess Micomicona (Dorotea) kneels before don Quixote begging for his help; also the barber disguised as Micomicona's page and Sancho; in the background, the priest and Cardenio hidden.\nGood and detailed engraving (notice the figures of don Quixote, Micomicona and the barber; the others resolved with less detail); clear print.",
+    "Notes": "1 - Good copy after M. Álvarez' illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Princess Micomicona (Dorotea) kneels before don Quixote begging for his help; also the barber disguised as Micomicona's page and Sancho; in the background, the priest and Cardenio hidden. <br/>Good and detailed engraving (notice the figures of don Quixote, Micomicona and the barber; the others resolved with less detail); clear print."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1808-Barcelona-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "Intenta D. Quixote castigar la desvergüenza del muchacho Andres.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.2 Reappearance of Andrés",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 235",
+    "Image Dimension": "90 x 51",
+    "Page Dimension": "136 x 70",
+    "Commentary": "Don Quixote tries to punish Andrés, but he runs away; \"Íbase a levantar don Quijote para castigarle, mas él se puso a correr de modo que ninguno se atrevió a seguirle\" (31:2).\nIn the background, as a bucolic scene, the group of the priest, the barber (disguised), Micomicona (Dorotea), Cardenio and Sancho.\nGood engraving; acceptable for the small format.",
+    "Notes": "1 - Copy after M. Álvarez' illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797.\n2 - Before this illustration, there was other plate in 1797 edition: \"Castigo de Sancho por haber preferido otra hermosura á la de Dulcinea\"; it has not been included in 1808 edition."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.2 Reappearance of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote tries to punish Andrés, but he runs away; \"Íbase a levantar don Quijote para castigarle, mas él se puso a correr de modo que ninguno se atrevió a seguirle\" (31:2). <br/>In the background, as a bucolic scene, the group of the priest, the barber (disguised), Micomicona (Dorotea), Cardenio and Sancho. <br/>Good engraving; acceptable for the small format.",
+    "Notes": "1 - Copy after M. Álvarez' illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797. <br/>2 - Before this illustration, there was other plate in 1797 edition: \"Castigo de Sancho por haber preferido otra hermosura á la de Dulcinea\"; it has not been included in 1808 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1808-Barcelona-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "D. Quixote sueña que se halla en batalla con un Gigante y rompe unos pellejos de vino.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 334",
+    "Image Dimension": "90 x 51",
+    "Page Dimension": "136 x 70",
+    "Commentary": "In the foreground, don Quixote asleep, with a blanket around his arm and brandishing his sword while Sancho looks at the cut wineskins.\nIn the background, the innkeeper, holding a lamp, the priest, the barber, Cardenio and Dorotea entering the room.\nAcceptable engraving.",
+    "Notes": "1 - Good copy after F. Miranda's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote asleep, with a blanket around his arm and brandishing his sword while Sancho looks at the cut wineskins. <br/>In the background, the innkeeper, holding a lamp, the priest, the barber, Cardenio and Dorotea entering the room. <br/>Acceptable engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1808-Barcelona-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-03-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 15,
+   "filename": "1808-Barcelona-03-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-03-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-03-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-03-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-03-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 16,
+   "filename": "1808-Barcelona-03-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-03-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-03-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-03-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-03-002.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-03-002",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "Burla que jugaron á D. Quixote Maritornes y la hija del ventero.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 172",
+    "Image Dimension": "90 x 51",
+    "Page Dimension": "136 x 70",
+    "Commentary": "Don Quixote, who was standing on Rocinante, falls down and remains hanged by one hand tied to a window when four travelers arrive to the inn and Rocinante moves to smell the mares; hearing don Quixote's screams, the innkeepers comes out.\nGood engraving, but scene with little novelty.",
+    "Notes": "1 - Good copy after N. Cobo's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote, who was standing on Rocinante, falls down and remains hanged by one hand tied to a window when four travelers arrive to the inn and Rocinante moves to smell the mares; hearing don Quixote's screams, the innkeepers comes out. <br/>Good engraving, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1808-Barcelona-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "Sacan á D. Quixote de la jaula y le entran en su casa.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 320",
+    "Image Dimension": "90 x 52",
+    "Page Dimension": "136 x 70",
+    "Commentary": "Good composition with three groups of figures:\nIn the center, the carter takes don Quixote out of the cage.\nOn the left, Sancho and his wife talking about the donkey.\nOn the right, the barber, the priest, the housekeeper and the niece.\nTwo children observe the scene.\nGood and detailed engraving; notice don Quixote's aching expression.",
+    "Notes": "1 - Copy after F. Miranda's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797.\n2 - Before this illustration, there were five other plates in 1797 edition: \"Pide permiso D. Quixote a la figurada Infanta Micomicona para socorrer al ventero\", \"Renuevase en la venta la discordia del campo de Agramante\", \"Sacan de la venta á D. Quixote encantado como nadie lo fue antes\", \"Pendencia con el cabrero en que el valor de D. Quixote quedo menos ayroso que esperaba\" and \"Aventura de los disciplinantes\"; they have not been included in 1808 edition."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Good composition with three groups of figures: <br/>In the center, the carter takes don Quixote out of the cage. <br/>On the left, Sancho and his wife talking about the donkey. <br/>On the right, the barber, the priest, the housekeeper and the niece. <br/>Two children observe the scene. <br/>Good and detailed engraving; notice don Quixote's aching expression.",
+    "Notes": "1 - Copy after F. Miranda's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797. <br/>2 - Before this illustration, there were five other plates in 1797 edition: \"Pide permiso D. Quixote a la figurada Infanta Micomicona para socorrer al ventero\", \"Renuevase en la venta la discordia del campo de Agramante\", \"Sacan de la venta á D. Quixote encantado como nadie lo fue antes\", \"Pendencia con el cabrero en que el valor de D. Quixote quedo menos ayroso que esperaba\" and \"Aventura de los disciplinantes\"; they have not been included in 1808 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1808-Barcelona-04-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-04-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-04-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-04-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-04-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 19,
+   "filename": "1808-Barcelona-04-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-04-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-04-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-04-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-04-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 20,
+   "filename": "1808-Barcelona-04-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-04-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-04-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-04-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-04-002.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-04-002",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "D. Quixote á despecho del ama y la sobrina recibe á Sancho con los brazos abiertos",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 6",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 35",
+    "Image Dimension": "90 x 52",
+    "Page Dimension": "136 x 70",
+    "Commentary": "Don Quixote welcomes Sancho with open arms; in the background, the housekeeper and niece observe them.\nGood setting and engraving; notice don Quixote's figure, extremely elongated.",
+    "Notes": "1 - Copy after F. Miranda's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote welcomes Sancho with open arms; in the background, the housekeeper and niece observe them. <br/>Good setting and engraving; notice don Quixote's figure, extremely elongated."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1808-Barcelona-04-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-04-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-04-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-04-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-04-003.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-04-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "Asustado Rocinante por el bogiganga cae con D. Quixote.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 153",
+    "Image Dimension": "90 x 52",
+    "Page Dimension": "136 x 70",
+    "Commentary": "Well-known scene since Savery (Dordrecht: Savery, 1657), but now the composition has been turned.\nIn the foreground, don Quixote and Rocinante fallen on the ground; Sancho arrives from the background to help him.\nIn the background, the bojiganga stealing Sancho's donkey and the cart with actors (Death, Devil, King and Knight).\nThe engraving is not too much good; the movements are not resolved quite well.",
+    "Notes": "1 - Copy after N. Cobo's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797.\n2 - Before this illustration, there were two other plates in 1797 edition: \"Con la oferta del Bachiller convence D. Quixote á Sancho de que no le faltarían escuderos\" and \"Arrodillase D. Quixote delante de la supuesta Dulcinea\"; they have not been included in 1808 edition."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Well-known scene since Savery (Dordrecht: Savery, 1657), but now the composition has been turned. <br/>In the foreground, don Quixote and Rocinante fallen on the ground; Sancho arrives from the background to help him. <br/>In the background, the bojiganga stealing Sancho's donkey and the cart with actors (Death, Devil, King and Knight). <br/>The engraving is not too much good; the movements are not resolved quite well.",
+    "Notes": "1 - Copy after N. Cobo's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797. <br/>2 - Before this illustration, there were two other plates in 1797 edition: \"Con la oferta del Bachiller convence D. Quixote á Sancho de que no le faltarían escuderos\" and \"Arrodillase D. Quixote delante de la supuesta Dulcinea\"; they have not been included in 1808 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1808-Barcelona-04-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-04-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-04-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-04-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-04-004.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-04-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "Baxa Colgado D. Quixote á la Cueba de Montesinos.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 328",
+    "Image Dimension": "90 x 51",
+    "Page Dimension": "136 x 70",
+    "Commentary": "Don Quixote descends into Montesinos' cave tied to rope; Sancho and the bachelor's cousin hold it.\nGood engraving (better in don Quixote's figure); Sancho and the cousin's gestures are forced.",
+    "Notes": "1 - Copy after N. Cobo's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797.\n2 - Before this illustration, there were three other plates in 1797 edition: \"Vence y descubre D. Quixote al Caballero de los espejos\", \"Desafía D. Quixote á la fiereza de los leones\" and \"Favorece D. Quixote al ardid de Basilio sin penetrarle\"; they have not been included in 1808 edition."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote descends into Montesinos' cave tied to rope; Sancho and the bachelor's cousin hold it. <br/>Good engraving (better in don Quixote's figure); Sancho and the cousin's gestures are forced.",
+    "Notes": "1 - Copy after N. Cobo's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797. <br/>2 - Before this illustration, there were three other plates in 1797 edition: \"Vence y descubre D. Quixote al Caballero de los espejos\", \"Desafía D. Quixote á la fiereza de los leones\" and \"Favorece D. Quixote al ardid de Basilio sin penetrarle\"; they have not been included in 1808 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1808-Barcelona-05-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-05-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-05-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-05-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-05-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 24,
+   "filename": "1808-Barcelona-05-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-05-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-05-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-05-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-05-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 25,
+   "filename": "1808-Barcelona-05-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-05-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-05-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-05-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-05-002.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-05-002",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "Destrozo que hizo D. Quixote en el retablo de maese Pedro.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "V",
+    "Page Number": "f.p. 44",
+    "Image Dimension": "90 x 52",
+    "Page Dimension": "136 x 70",
+    "Commentary": "In the center of the composition, don Quixote attacking the theater and the puppets; on the left, Maese Pedro appears from the upper part of the theater (also his ape and his servant holding a wand).\nGood engraving; remarkable skill to detail many figures in a small-format illustration.",
+    "Notes": "1 - Copy after M. Álvarez' illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the center of the composition, don Quixote attacking the theater and the puppets; on the left, Maese Pedro appears from the upper part of the theater (also his ape and his servant holding a wand). <br/>Good engraving; remarkable skill to detail many figures in a small-format illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1808-Barcelona-05-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-05-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-05-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-05-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-05-003.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-05-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "Aventura del barco encantado.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "V",
+    "Page Number": "f.p. 77",
+    "Image Dimension": "90 x 51",
+    "Page Dimension": "136 x 70",
+    "Commentary": "Don Quixote and Sancho in the \"enchanted\" boat in Ebro river; don Quixote brandishing his sword against the millers, who try to prevent the boat from crashing into the mill wheel, while Sancho prays.\nThe mill is a model of rustic and picturesque architecture.\nSancho's figure is remarkable.",
+    "Notes": "1 - Copy after N. Cobo's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho in the \"enchanted\" boat in Ebro river; don Quixote brandishing his sword against the millers, who try to prevent the boat from crashing into the mill wheel, while Sancho prays. <br/>The mill is a model of rustic and picturesque architecture. <br/>Sancho's figure is remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1808-Barcelona-05-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-05-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-05-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-05-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-05-004.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-05-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "Espantase Dª Rodríguez al ver la ridicula figura de D. Quixote.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "V",
+    "Page Number": "f.p. 337",
+    "Image Dimension": "90 x 51",
+    "Page Dimension": "136 x 70",
+    "Commentary": "Don Quixote, standing on his bed and bandaged, and doña Rodríguez, holding a candle and wearing spectacles; both frightened of each other.\nDetailed and rich setting; good engraving.\nThis illustration can be compared with Isidro and Antonio Carnicero's (Madrid: Ibarra, 1782 and Viuda de Ibarra, 1787).",
+    "Notes": "1 - Copy after M. Álvarez' illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797.\n2 - Before this illustration, there were five other plates in 1797 edition: \"Caen desairadamente de sus cabalgaduras D. Quixote y Sancho en presencia de los Duques\", \"Las criadas de la Duquesa xabonan las barbas á D. Quixote\", \"Aventura del desencanto de Dulcinea\", \"Caen D. Quixote y Sancho del Clavileño\" and \"Dolorosa pelea que sostubo D. Quixote contra el furor de un gato\"; they have not been included in 1808 edition."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote, standing on his bed and bandaged, and doña Rodríguez, holding a candle and wearing spectacles; both frightened of each other. <br/>Detailed and rich setting; good engraving. <br/>This illustration can be compared with Isidro and Antonio Carnicero's (Madrid: Ibarra, 1782 and Viuda de Ibarra, 1787).",
+    "Notes": "1 - Copy after M. Álvarez' illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797. <br/>2 - Before this illustration, there were five other plates in 1797 edition: \"Caen desairadamente de sus cabalgaduras D. Quixote y Sancho en presencia de los Duques\", \"Las criadas de la Duquesa xabonan las barbas á D. Quixote\", \"Aventura del desencanto de Dulcinea\", \"Caen D. Quixote y Sancho del Clavileño\" and \"Dolorosa pelea que sostubo D. Quixote contra el furor de un gato\"; they have not been included in 1808 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1808-Barcelona-06-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-06-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-06-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-06-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-06-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 29,
+   "filename": "1808-Barcelona-06-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-06-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-06-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-06-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-06-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 30,
+   "filename": "1808-Barcelona-06-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-06-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-06-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-06-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-06-002.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-06-002",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "Atropellan los toros á D. Quixote y á Sancho.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.3 DQ is trampled by bulls",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "VI",
+    "Page Number": "f.p. 139",
+    "Image Dimension": "90 x 51",
+    "Page Dimension": "136 x 70",
+    "Commentary": "In the foreground, don Quixote and Sancho trampled by a herd of bulls; in the background, some horsemen.\nThe movement of the figures has been resolved well; drawing and engraving are acceptable.",
+    "Notes": "1 - Copy after N. Cobo's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797.\n2 - Before this illustration, there was other plate in 1797 edition: \"Concluye antes de empezar la batalla de D. Quixote con el lacayo Tosilos\"; it has not been included in 1808 edition."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.3 DQ is trampled by bulls<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote and Sancho trampled by a herd of bulls; in the background, some horsemen. <br/>The movement of the figures has been resolved well; drawing and engraving are acceptable.",
+    "Notes": "1 - Copy after N. Cobo's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797. <br/>2 - Before this illustration, there was other plate in 1797 edition: \"Concluye antes de empezar la batalla de D. Quixote con el lacayo Tosilos\"; it has not been included in 1808 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1808-Barcelona-06-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-06-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-06-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-06-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-06-003.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-06-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "D. Quixote queda vencido por el Caballero de la blanca luna.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "VI",
+    "Page Number": "f.p. 239",
+    "Image Dimension": "90 x 52",
+    "Page Dimension": "136 x 70",
+    "Commentary": "In the foreground, don Quixote fallen on the ground defeated by the Knight of the White Moon (Sansón Carrasco) on Barcelona beach.\nIn the background, Sancho, Antonio Moreno, the viceroy and others.\nWell-known scene; it has been represented almost with the same composition since Savery (Dordrecht: Savery, 1657).\nGood engraving.",
+    "Notes": "1 - Copy after F. Miranda's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797.\n2 - Before this illustration, there were two other plates in 1797 edition: \"Sorprenden á D. Quixote los vandoleros\", \"Luce D. Quixote su gallardia danzando en un sarao\" and \"Pasa volteado Sancho por toda la chusma de la galera\"; they have not been included in 1808 edition."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote fallen on the ground defeated by the Knight of the White Moon (Sansón Carrasco) on Barcelona beach. <br/>In the background, Sancho, Antonio Moreno, the viceroy and others. <br/>Well-known scene; it has been represented almost with the same composition since Savery (Dordrecht: Savery, 1657). <br/>Good engraving.",
+    "Notes": "1 - Copy after F. Miranda's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797. <br/>2 - Before this illustration, there were two other plates in 1797 edition: \"Sorprenden á D. Quixote los vandoleros\", \"Luce D. Quixote su gallardia danzando en un sarao\" and \"Pasa volteado Sancho por toda la chusma de la galera\"; they have not been included in 1808 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1808-Barcelona-06-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/66/1808-Barcelona-06-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/66/1808-Barcelona-06-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/66/1808-Barcelona-06-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=66&image=1808-Barcelona-06-004.jpg"
+   },
+   "fields": {
+    "Image": "1808-Barcelona-06-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Manuel Peleguer y Tossar",
+    "Lithographer": "",
+    "Title Caption": "Entran por ultima vez D. Quixote y Sancho en su Pueblo.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 73",
+    "Subject": "73.3 DQ and SP returns to their houses",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "VI",
+    "Page Number": "f.p. 321",
+    "Image Dimension": "90 x 51",
+    "Page Dimension": "136 x 70",
+    "Commentary": "Composition with two groups of figures:\nOn the left, don Quixote (already without his armor) welcome by the priest and Sansón Carrasco.\nOn the right, Sancho with his donkey, carrying the robe and capirote from Altisidora's adventure, and some children; \"venid, muchachos, y veréis al asno de Sancho Panza más galán que Mingo, y la bestia de Don Quijote, más flaca hoy que el primer día\" (63:2).\nGood and detailed engraving; interesting setting too.",
+    "Notes": "1 - Placed in chapter 62:2, but it belongs to chapter 63:2.\n2 - Copy after N. Cobo's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797.\n3 - Before this illustration, there was other plate in 1797 edition: \"Ahuyenta Sancho á las Dueñas que le punzaban\"; it has not been included in 1808 edition."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#153\">Manuel Peleguer y Tossar</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "73.3 DQ and SP returns to their houses<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Composition with two groups of figures: <br/>On the left, don Quixote (already without his armor) welcome by the priest and Sansón Carrasco. <br/>On the right, Sancho with his donkey, carrying the robe and <i>capirote</i> from Altisidora's adventure, and some children; \"venid, muchachos, y veréis al asno de Sancho Panza más galán que Mingo, y la bestia de Don Quijote, más flaca hoy que el primer día\" (63:2). <br/>Good and detailed engraving; interesting setting too.",
+    "Notes": "1 - Placed in chapter 62:2, but it belongs to chapter 63:2. <br/>2 - Copy after N. Cobo's illustration for Madrid: Imprenta de Vega, 1804, which was also a copy after Antonio Rodríguez' illustration for Madrid: Imprenta Real, 1797. <br/>3 - Before this illustration, there was other plate in 1797 edition: \"Ahuyenta Sancho á las Dueñas que le punzaban\"; it has not been included in 1808 edition."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

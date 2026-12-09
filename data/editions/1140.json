@@ -1,0 +1,841 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=39&orderBy=1",
+  "listing_page": 39,
+  "listing_position": 773,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1140&orderBy=1&page=1",
+  "gallery_image_count": 32
+ },
+ "edition_id": "1140",
+ "fields": {
+  "Year": "1922",
+  "Place": "Madrid",
+  "Publisher": "Instituto-Escuela Junta para Ampliación de Estudios",
+  "Title": "Don Quijote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "José R. Lomba",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "P52308; BN879",
+  "Library": "TAMU",
+  "Illustrations": "6 chapter illustrations and 6 vignettes by Fernando Marco. Pictorial cover reproducing one of the chapter illustrations; also with ornamental headpieces.",
+  "Description": "Published in the Biblioteca Literaria del Estudiante, Dir. Ramón Menéndez Pidal, number 22."
+ },
+ "fields_html": {
+  "Year": "<b>1922</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quijote de la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1140&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1140.gif"
+ },
+ "edition_key": "1140",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1922-Madrid-Estudios-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Marco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIJOTE DE LA MANCHA",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 33",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea",
+    "Illustration Type": "Chapter illustration\nFront cover",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "97 x 76",
+    "Page Dimension": "182 x 116",
+    "Commentary": "Sancho talking to the Duchess about Dulcinea's fake enchantment; also, doña Rodríguez, Altisidora, and other maiden.\nGood and detailed drawing, and good expressions, but with little novelty.",
+    "Notes": "1 - Same illus. f.p. 270."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#639\">Fernando Marco</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>Front cover<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho talking to the Duchess about Dulcinea's fake enchantment; also, doña Rodríguez, Altisidora, and other maiden. <br/>Good and detailed drawing, and good expressions, but with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1922-Madrid-Estudios-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustration Type": "Title page<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1922-Madrid-Estudios-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1922-Madrid-Estudios-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-004.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1922-Madrid-Estudios-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Marco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote arriving at the inn",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.2. DQ arrives at inn (castle)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "16",
+    "Image Dimension": "42 x 80",
+    "Page Dimension": "182 x 116",
+    "Commentary": "Don Quixote, fully-armed and mounted on Rocinante, approaches the first inn.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#639\">Fernando Marco</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.2. DQ arrives at inn (castle)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, fully-armed and mounted on Rocinante, approaches the first inn. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1922-Madrid-Estudios-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Marco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "y puesto el un cabo en la boca, por el otro le iba echando el vino;...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.4. DQ’s dinner at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 22",
+    "Image Dimension": "130 x 80",
+    "Page Dimension": "182 x 116",
+    "Commentary": "At the inn, don Quixote is helped to have dinner by the innkeeper using a cane through the helmet visor; also in the scene, both party girls and a swineherd.\nGood drawing, detailed setting, and good expressions, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#639\">Fernando Marco</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.4. DQ’s dinner at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At the inn, don Quixote is helped to have dinner by the innkeeper using a cane through the helmet visor; also in the scene, both party girls and a swineherd. <br/>Good drawing, detailed setting, and good expressions, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1922-Madrid-Estudios-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-007.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 8,
+   "filename": "1922-Madrid-Estudios-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-008.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1922-Madrid-Estudios-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-009.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 10,
+   "filename": "1922-Madrid-Estudios-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-010.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1922-Madrid-Estudios-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Marco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated by the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "50",
+    "Image Dimension": "90 x 80",
+    "Page Dimension": "182 x 116",
+    "Commentary": "After being don Quixote defeated by a windmill, Sancho, mounted on his donkey, runs to help him.\nGood drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#639\">Fernando Marco</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "After being don Quixote defeated by a windmill, Sancho, mounted on his donkey, runs to help him. <br/>Good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1922-Madrid-Estudios-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-012.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 13,
+   "filename": "1922-Madrid-Estudios-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-013.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 14,
+   "filename": "1922-Madrid-Estudios-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-014.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 15,
+   "filename": "1922-Madrid-Estudios-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Marco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote and Mambrino's helmet",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.2 Encounter with barber\n21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "99",
+    "Image Dimension": "45 x 80",
+    "Page Dimension": "182 x 116",
+    "Commentary": "Don Quixote, mounted on Rocinante, observes Mambrino's helmet (barber basin), abandoned by the barber (running away in the background).\nGood drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#639\">Fernando Marco</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.2 Encounter with barber<br/>21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, observes Mambrino's helmet (barber basin), abandoned by the barber (running away in the background). <br/>Good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1922-Madrid-Estudios-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Marco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "...y luego, sin más ni más, dió dos zapatetas en el aire...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea\n25.4 SP’s embassy to Dulcinea;\n25.5 DQ performs mad acts",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 136",
+    "Image Dimension": "130 x 80",
+    "Page Dimension": "182 x 116",
+    "Commentary": "In Sierra Morena, don Quixote performs his love penance half-naked (somersaults), while Sancho, mounted on Rocinante and holding a broom bunch, observes him.\nGood drawing, but little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#639\">Fernando Marco</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>25.4 SP’s embassy to Dulcinea;<br/>25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, don Quixote performs his love penance half-naked (somersaults), while Sancho, mounted on Rocinante and holding a broom bunch, observes him. <br/>Good drawing, but little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1922-Madrid-Estudios-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Marco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "...Ténganse todos; todos envainen; todos se sosieguen;...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 152",
+    "Image Dimension": "128 x 80",
+    "Page Dimension": "182 x 116",
+    "Commentary": "At Juan Palomeque's inn, don Quixote tries to calm the dispute about packsaddle down; around him, the priest, barbers, Sancho, officers of Justice, don Fernando, Dorotea (or Luscinda)...; Agramant's Camp.\nGood drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#639\">Fernando Marco</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At Juan Palomeque's inn, don Quixote tries to calm the dispute about packsaddle down; around him, the priest, barbers, Sancho, officers of Justice, don Fernando, Dorotea (or Luscinda)...; Agramant's Camp. <br/>Good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1922-Madrid-Estudios-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-018.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 19,
+   "filename": "1922-Madrid-Estudios-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-019.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 20,
+   "filename": "1922-Madrid-Estudios-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Marco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Sancho and Teresa Panza",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "189",
+    "Image Dimension": "60 x 85",
+    "Page Dimension": "182 x 116",
+    "Commentary": "Sancho Panza tells his wife Teresa don Quixote's plans for a new sally.\nGood drawing and setting, but little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#639\">Fernando Marco</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho Panza tells his wife Teresa don Quixote's plans for a new sally. <br/>Good drawing and setting, but little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1922-Madrid-Estudios-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-021.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 22,
+   "filename": "1922-Madrid-Estudios-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Marco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "...de manera, que dió con la señora Dulcinea en tierra;...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 206",
+    "Image Dimension": "128 x 80",
+    "Page Dimension": "182 x 116",
+    "Commentary": "One of the three peasant girls from El Toboso, trying to run away, falls from her donkey; aside, don Quixote and Sancho.\nGood drawing, but little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#639\">Fernando Marco</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "One of the three peasant girls from El Toboso, trying to run away, falls from her donkey; aside, don Quixote and Sancho. <br/>Good drawing, but little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1922-Madrid-Estudios-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-023.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 24,
+   "filename": "1922-Madrid-Estudios-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Marco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Sancho at Camacho's feast",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Wedding of Camacho",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "218",
+    "Image Dimension": "45 x 75",
+    "Page Dimension": "182 x 116",
+    "Commentary": "During Camacho's feast, one of the cooks offers to Sancho a spoon with some hens and geese.\nGood drawing, but little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#639\">Fernando Marco</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Wedding of Camacho<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "During Camacho's feast, one of the cooks offers to Sancho a spoon with some hens and geese. <br/>Good drawing, but little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1922-Madrid-Estudios-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Marco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Estas piernas abrazo, bien así como si abrazara las dos columnas de Hércules...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 25",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 238",
+    "Image Dimension": "130 x 80",
+    "Page Dimension": "182 x 116",
+    "Commentary": "Encounter among don Quixote, Sancho, and Maese Pedro (Ginés de Pasamonte disguised); also, maese Pedro's ape, and several inn guests.\nGood and detailed drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#639\">Fernando Marco</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Encounter among don Quixote, Sancho, and Maese Pedro (Ginés de Pasamonte disguised); also, maese Pedro's ape, and several inn guests. <br/>Good and detailed drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1922-Madrid-Estudios-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-026.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 27,
+   "filename": "1922-Madrid-Estudios-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-027.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Marco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The enchanted boat",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "259",
+    "Image Dimension": "60 x 80",
+    "Page Dimension": "182 x 116",
+    "Commentary": "In the Ebro river, don Quixote and Sancho get into a boat leaving Rocinante and Sancho's donkey on the river bank.\nGood drawing, but with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#639\">Fernando Marco</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In the Ebro river, don Quixote and Sancho get into a boat leaving Rocinante and Sancho's donkey on the river bank. <br/>Good drawing, but with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1922-Madrid-Estudios-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-028.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 29,
+   "filename": "1922-Madrid-Estudios-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-029.jpg"
+   },
+   "fields": {
+    "Image": "1922-Madrid-Estudios-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Marco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... y no ocupa más pies de tierra el cuerpo del papa que el del sacristán...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 33",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 270",
+    "Image Dimension": "122 x 80",
+    "Page Dimension": "182 x 116",
+    "Commentary": "Sancho talking to the Duchess about Dulcinea's fake enchantment; also, doña Rodríguez, Altisidora, and other maiden.\nGood and detailed drawing, and good expressions, but with little",
+    "Notes": "1 - Same illus. in front cover."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#639\">Fernando Marco</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho talking to the Duchess about Dulcinea's fake enchantment; also, doña Rodríguez, Altisidora, and other maiden. <br/>Good and detailed drawing, and good expressions, but with little"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1922-Madrid-Estudios-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-030.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 31,
+   "filename": "1922-Madrid-Estudios-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-031.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 32,
+   "filename": "1922-Madrid-Estudios-01-032.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1140/1922-Madrid-Estudios-01-032.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1140/1922-Madrid-Estudios-01-032.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1140/1922-Madrid-Estudios-01-032.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1140&image=1922-Madrid-Estudios-01-032.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

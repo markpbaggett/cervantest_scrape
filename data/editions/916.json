@@ -1,0 +1,78 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=6&orderBy=1",
+  "listing_page": 6,
+  "listing_position": 106,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=916&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "916",
+ "fields": {
+  "Year": "1734",
+  "Place": "London",
+  "Publisher": "Printed for J. Watts",
+  "Title": "Don Quixote in England: a comedy, as it is acted at the New Theater in the Hay-market",
+  "Author": "Henry Fielding",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Adaptations",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Includes music."
+ },
+ "fields_html": {
+  "Year": "<b>1734</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/916/1734 London Watts-01-001-t.jpg\" target=\"_blank\">\n<i>Don Quixote in England: a comedy, as it is acted at the New Theater in the Hay-market</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/916/1734 London Watts-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=916&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/916.gif"
+ },
+ "edition_key": "916",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1734 London Watts-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/916/1734%20London%20Watts-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/916/1734%20London%20Watts-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/916/1734%20London%20Watts-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=916&image=1734%20London%20Watts-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1734 London Watts-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/916/1734%20London%20Watts-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/916/1734%20London%20Watts-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/916/1734%20London%20Watts-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=916&image=1734%20London%20Watts-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1734 London Watts-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/916/1734%20London%20Watts-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/916/1734%20London%20Watts-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/916/1734%20London%20Watts-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=916&image=1734%20London%20Watts-01-003.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

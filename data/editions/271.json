@@ -1,0 +1,129 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=9&orderBy=1",
+  "listing_page": 9,
+  "listing_position": 170,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=271&orderBy=1&page=1",
+  "gallery_image_count": 5
+ },
+ "edition_id": "271",
+ "fields": {
+  "Year": "1774",
+  "Place": "London",
+  "Publisher": "Printed for J. Dodsley",
+  "Title": "The Spiritual Quixote: or, the Summer’s Ramble of Mr. Geoffry Wildgoose. A Comic Romance.",
+  "Author": "Richard Graves",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "3",
+  "Size": "8vo",
+  "Index": "e. Continuations and Imitations",
+  "References": "R498",
+  "Library": "TAMU",
+  "Illustrations": "Contains three frontispieces and illustrated title page in volume 1 by S. Wale engraved by C. Grignion.",
+  "Description": "Second edition; first published in 1773. Cushing has 2 copies: copy 1 complete in 3 vols., copy 2 lacking vol. 3."
+ },
+ "fields_html": {
+  "Year": "<b>1774</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/271/1774-London-Dodsley-01-001-t.jpg\" target=\"_blank\">\n<i>The Spiritual Quixote: or, the Summer’s Ramble of Mr. Geoffry Wildgoose. A Comic Romance.</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/271/1774-London-Dodsley-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=271&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/271.gif"
+ },
+ "edition_key": "271",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1774-London-Dodsley-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/271/1774-London-Dodsley-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/271/1774-London-Dodsley-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/271/1774-London-Dodsley-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=271&image=1774-London-Dodsley-01-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1774-London-Dodsley-01-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1774-London-Dodsley-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/271/1774-London-Dodsley-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/271/1774-London-Dodsley-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/271/1774-London-Dodsley-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=271&image=1774-London-Dodsley-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1774-London-Dodsley-02-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/271/1774-London-Dodsley-02-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/271/1774-London-Dodsley-02-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/271/1774-London-Dodsley-02-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=271&image=1774-London-Dodsley-02-001-f.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1774-London-Dodsley-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/271/1774-London-Dodsley-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/271/1774-London-Dodsley-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/271/1774-London-Dodsley-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=271&image=1774-London-Dodsley-02-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1774-London-Dodsley-02-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/271/1774-London-Dodsley-02-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/271/1774-London-Dodsley-02-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/271/1774-London-Dodsley-02-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=271&image=1774-London-Dodsley-02-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

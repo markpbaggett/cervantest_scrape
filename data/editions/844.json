@@ -1,0 +1,53 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=50&orderBy=1",
+  "listing_page": 50,
+  "listing_position": 992,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=844&orderBy=1&page=1",
+  "gallery_image_count": 1
+ },
+ "edition_id": "844",
+ "fields": {
+  "Year": "1952",
+  "Place": "Madrid",
+  "Publisher": "Cuadernos de Literatura",
+  "Title": "Móviles y metas del actuar quijotesco",
+  "Author": "Alberto Navarro González",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Criticism",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Small portrait of Cervantes on the cover.",
+  "Description": "Special numbered edition limited to 25 copies; Cushing´s copy n. 4. Bound separata of essay originally published in Cuadernos de Literatura 22-24 (1950): 31-46."
+ },
+ "fields_html": {
+  "Year": "<b>1952</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/844/1952-Madrid-Literatura-01-001-c.jpg\" target=\"_blank\">\n<i>Móviles y metas del actuar quijotesco</i></a>",
+  "Description": "Special numbered edition limited to 25 copies; Cushing´s copy n. 4. Bound separata of essay originally published in <i>Cuadernos de Literatura</i> 22-24 (1950): 31-46."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/844/1952-Madrid-Literatura-01-001-c.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=844&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/844.gif"
+ },
+ "edition_key": "844",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1952-Madrid-Literatura-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/844/1952-Madrid-Literatura-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/844/1952-Madrid-Literatura-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/844/1952-Madrid-Literatura-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=844&image=1952-Madrid-Literatura-01-001-c.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

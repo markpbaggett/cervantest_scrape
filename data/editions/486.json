@@ -1,0 +1,803 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=22&orderBy=1",
+  "listing_page": 22,
+  "listing_position": 427,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=486&orderBy=1&page=1",
+  "gallery_image_count": 20
+ },
+ "edition_id": "486",
+ "fields": {
+  "Year": "1853",
+  "Place": "Paris",
+  "Publisher": "Didier",
+  "Title": "Histoire de Don Quichotte de la Manche",
+  "Author": "",
+  "Translator": "F. Brotonne",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "2",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "S654; P52832",
+  "Library": "TAMU",
+  "Illustrations": "Contains two illustrated title pages (one repeated in both vols.) designed by Ange-Louis Janet \"Janet Lange\" and engraved by Rambert (first used for Paris: Didier, 1846) and 16 chapter illustrations designed by Nicolas-Toussaint Charlet (nine from Paris: Chez Marlin, 1830) and F. Courtin (seven from Paris: Hiard, 1832; also 1836) and engraved by Ferdinand-Sébastien Goulu (3), Auguste Dutillois (2), Antoine-Joseph Gaitte (2), Pierre-Nicolas Géraut (2), Jean-Jacques Frilley (5), Lefèvre Jne (1) and Tavernier (1).",
+  "Description": "Same text as in the Paris 1837 edition of Brotonne's translation but with new illustrations. Charlet's illustrations appeared first in the Paris 1830 by Marlin."
+ },
+ "fields_html": {
+  "Year": "<b>1853</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-01-002-t.jpg\" target=\"_blank\">\n<i>Histoire de Don Quichotte de la Manche </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=486&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/486.gif"
+ },
+ "edition_key": "486",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1853-Paris-Didier-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Nicolas-Toussaint Charlet",
+    "Engraver": "Jean-Jacques Frilley",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote at his library",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. illustrated title page",
+    "Image Dimension": "78 x 63",
+    "Page Dimension": "175 x 115",
+    "Commentary": "New don Quixote's model, more comical, as a caricature; a very slim figure with marked mad expression (eyes, nose...).\nAlso the greyhound, arms, books...\nDon Quixote as introducing himself to the reader.\nGood image.",
+    "Notes": "1 - Placed as frontispiece.\n2 - Same plate first engraved for Paris: Chez Marlin, 1830."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#48\">Nicolas-Toussaint Charlet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#75\">Jean-Jacques Frilley</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "New don Quixote's model, more comical, as a caricature; a very slim figure with marked mad expression (eyes, nose...). <br/>Also the greyhound, arms, books... <br/>Don Quixote as introducing himself to the reader. <br/>Good image.",
+    "Notes": "1 - Placed as frontispiece. <br/>2 - Same plate first engraved for Paris: Chez Marlin, 1830."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1853-Paris-Didier-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Ange-Louis Janet",
+    "Engraver": "Rambert (Charles Rambert?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's second sally",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Previous to page I",
+    "Image Dimension": "57 x 85",
+    "Page Dimension": "175 x 115",
+    "Commentary": "Canonical image; don Quixote on Rocinante and Sancho on his donkey with their village in the background; don Quixote's second sally or first sally of both characters together.\nDon Quixote is wearing the basin on his head, although he has not won it yet.\nIt can be compared with Johannot's illustration (Paris: Dubochet, 1836-37).",
+    "Notes": "1 - Same vignette first engraved for Paris: Didier, 1846.\n2 - Also used for volume II."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#270\">Ange-Louis Janet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Canonical image; don Quixote on Rocinante and Sancho on his donkey with their village in the background; don Quixote's second sally or first sally of both characters together. <br/>Don Quixote is wearing the basin on his head, although he has not won it yet. <br/>It can be compared with Johannot's illustration (Paris: Dubochet, 1836-37).",
+    "Notes": "1 - Same vignette first engraved for Paris: Didier, 1846. <br/>2 - Also used for volume II."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1853-Paris-Didier-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1853-Paris-Didier-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Auguste Dutillois",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote asking the innkeeper to knight him",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 DQ at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 19",
+    "Image Dimension": "73 x 60",
+    "Page Dimension": "175 x 115",
+    "Commentary": "At the inn stable, don Quixote kneels before the innkeeper (believing he is the landlord of the castle) begging him to be knighted.\nDrawing and engraving are quite remarkable; detailed figures with good gestures and expressions.",
+    "Notes": "1 - Same plate first engraved for Paris: Hiard, 1832."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#63\">Auguste Dutillois</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 DQ at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "At the inn stable, don Quixote kneels before the innkeeper (believing he is the landlord of the castle) begging him to be knighted. <br/>Drawing and engraving are quite remarkable; detailed figures with good gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1853-Paris-Didier-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Nicolas-Toussaint Charlet",
+    "Engraver": "Ferdinand-Sébastien Goulu",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 49",
+    "Image Dimension": "67 x 54",
+    "Page Dimension": "175 x 115",
+    "Commentary": "Don Quixote ready to attack a windmill while Sancho, in the background, gesticulates trying to stop him.\nWell-known comical scene.\nSmal size figures but with good expressions.\nGood and detailed engraving.\nPicturesque and detailed setting.",
+    "Notes": "1 - Same plate first engraved for Paris: Chez Marlin, 1830."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#48\">Nicolas-Toussaint Charlet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#84\">Ferdinand-Sébastien Goulu</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote ready to attack a windmill while Sancho, in the background, gesticulates trying to stop him. <br/>Well-known comical scene. <br/>Smal size figures but with good expressions. <br/>Good and detailed engraving. <br/>Picturesque and detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1853-Paris-Didier-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Ferdinand-Sébastien Goulu",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking the flock of sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 119",
+    "Image Dimension": "74 x 63",
+    "Page Dimension": "175 x 115",
+    "Commentary": "In the foreground, don Quixote mounted on Rocinante attacking a flock of sheep; notice the expressions of both don Quixote and Rocinante.\nIn the background, to the left, one shepherd preparing his sling to stoned don Quixote; and to the right, Sancho.\nDrawing and engraving are acceptable as a whole, but with some deficiencies.",
+    "Notes": "1 - Same plate first engraved for Paris: Hiard, 1832."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#84\">Ferdinand-Sébastien Goulu</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "In the foreground, don Quixote mounted on Rocinante attacking a flock of sheep; notice the expressions of both don Quixote and Rocinante. <br/>In the background, to the left, one shepherd preparing his sling to stoned don Quixote; and to the right, Sancho. <br/>Drawing and engraving are acceptable as a whole, but with some deficiencies."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1853-Paris-Didier-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Nicolas-Toussaint Charlet",
+    "Engraver": "Lefèvre Jne.",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeating the barber",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 143",
+    "Image Dimension": "80 x 66",
+    "Page Dimension": "175 x 115",
+    "Commentary": "The barber throws himself from his mule to avoid don Quixote's attack; the barber basin (Mambrino's helmet) on the ground.\nIn the background, Sancho.\nDon Quixote's figure on Rocinante is quite remarkable; notice the elongated figure (face, moustache, helmet...).\nGood picturesque details.\nGood drawing and engraving.",
+    "Notes": "1 - Same plate first engraved for Paris: Chez Marlin, 1830."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#48\">Nicolas-Toussaint Charlet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#263\">Lefèvre Jne.</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "The barber throws himself from his mule to avoid don Quixote's attack; the barber basin (Mambrino's helmet) on the ground. <br/>In the background, Sancho. <br/>Don Quixote's figure on Rocinante is quite remarkable; notice the elongated figure (face, moustache, helmet...). <br/>Good picturesque details. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1853-Paris-Didier-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Nicolas-Toussaint Charlet",
+    "Engraver": "Jean-Jacques Frilley",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's penance",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.5 DQ performs mad acts",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 195",
+    "Image Dimension": "86 x 67",
+    "Page Dimension": "175 x 115",
+    "Commentary": "In the foreground, don Quixote doing some somersaults before Sancho leaves for El Toboso.\nWell-known comical scene since Savery (Dordrecht: Savery, 1657).\nDon Quixote's figure, extremely elongated, is ridiculous but remarkable.\nDrawing and engraving are quite good; notice shading in don Quixote's shirt.",
+    "Notes": "1 - Same plate first engraved for Paris: Chez Marlin, 1830."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#48\">Nicolas-Toussaint Charlet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#75\">Jean-Jacques Frilley</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "In the foreground, don Quixote doing some somersaults before Sancho leaves for El Toboso. <br/>Well-known comical scene since Savery (Dordrecht: Savery, 1657). <br/>Don Quixote's figure, extremely elongated, is ridiculous but remarkable. <br/>Drawing and engraving are quite good; notice shading in don Quixote's shirt."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1853-Paris-Didier-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Ferdinand-Sébastien Goulu",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking the wineskins",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 304",
+    "Image Dimension": "140 x 84",
+    "Page Dimension": "175 x 115",
+    "Commentary": "Sancho and the innkeeper discover don Quixote attacking some wineskins (believing they are giant Pandafilando).\nAccurate to Cervantes' text, don Quixote appears asleep and with his arm wrapped with a blanket.\nDrawing and engraving are acceptable, but poor; gestures and expression have not been represented well.",
+    "Notes": "1 - Same plate first engraved for Paris: Hiard, 1832."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#84\">Ferdinand-Sébastien Goulu</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Sancho and the innkeeper discover don Quixote attacking some wineskins (believing they are giant Pandafilando). <br/>Accurate to Cervantes' text, don Quixote appears asleep and with his arm wrapped with a blanket. <br/>Drawing and engraving are acceptable, but poor; gestures and expression have not been represented well."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1853-Paris-Didier-02-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-02-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-02-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-02-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-02-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-02-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Nicolas-Toussaint Charlet",
+    "Engraver": "Jean-Jacques Frilley",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Governor Sancho and doctor Pedro Recio",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f. illustrated title page",
+    "Image Dimension": "76 x 61",
+    "Page Dimension": "175 x 115",
+    "Commentary": "Governor Sancho observes upset how doctor Pedro Recio, pointing with his wand, orders several servants to take away the dishes from his table.\nWell-known scene and simple composition.\nRemarkable drawing and engraving; notice Sancho's gesture, his clothes...",
+    "Notes": "1 - Placed as frontispiece.\n2 - Same plate first engraved for Paris: Chez Marlin, 1830."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#48\">Nicolas-Toussaint Charlet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#75\">Jean-Jacques Frilley</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Governor Sancho observes upset how doctor Pedro Recio, pointing with his wand, orders several servants to take away the dishes from his table. <br/>Well-known scene and simple composition. <br/>Remarkable drawing and engraving; notice Sancho's gesture, his clothes...",
+    "Notes": "1 - Placed as frontispiece. <br/>2 - Same plate first engraved for Paris: Chez Marlin, 1830."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1853-Paris-Didier-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-02-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-02-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Ange-Louis Janet",
+    "Engraver": "Rambert (Charles Rambert?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's third sally",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Title page engraving",
+    "Illustration Type": "Title page",
+    "Technique": "",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "Previous to page 1",
+    "Image Dimension": "57 x 85",
+    "Page Dimension": "175 x 115",
+    "Commentary": "Canonical image; don Quixote on Rocinante and Sancho on his donkey with their village in the background; don Quixote's third sally or second sally of both characters together.\nIt can be compared with Johannot's illustration (Paris: Dubochet, 1836-37).",
+    "Notes": "1 - Same vignette first engraved for Paris: Didier, 1846.\n2 - Also used for volume I."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#270\">Ange-Louis Janet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Title page engraving<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Commentary": "Canonical image; don Quixote on Rocinante and Sancho on his donkey with their village in the background; don Quixote's third sally or second sally of both characters together. <br/>It can be compared with Johannot's illustration (Paris: Dubochet, 1836-37).",
+    "Notes": "1 - Same vignette first engraved for Paris: Didier, 1846. <br/>2 - Also used for volume I."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1853-Paris-Didier-02-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-02-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-02-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-02-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-02-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 13,
+   "filename": "1853-Paris-Didier-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Nicolas-Toussaint Charlet",
+    "Engraver": "Jean-Jacques Frilley",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the enchanted Dulcinea",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 67",
+    "Image Dimension": "74 x 63",
+    "Page Dimension": "175 x 115",
+    "Commentary": "Don Quixote and Sancho knelt down before a peasant girl introduced by Sancho as the enchanted Dulcinea; in the background, two other peasant girls.\nNotable disproportion among Dulcinea and don Quixote and Sancho (smaller and more ridiculous figures).\nPicturesque setting.\nGood drawing and engraving.\nWell-known scene.",
+    "Notes": "1 - Same plate first engraved for Paris: Chez Marlin, 1830."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#48\">Nicolas-Toussaint Charlet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#75\">Jean-Jacques Frilley</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote and Sancho knelt down before a peasant girl introduced by Sancho as the enchanted Dulcinea; in the background, two other peasant girls. <br/>Notable disproportion among Dulcinea and don Quixote and Sancho (smaller and more ridiculous figures). <br/>Picturesque setting. <br/>Good drawing and engraving. <br/>Well-known scene."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1853-Paris-Didier-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Antoine-Joseph Gaitte",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and the Knight of the Mirrors' squire",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 93",
+    "Image Dimension": "78 x 64",
+    "Page Dimension": "175 x 115",
+    "Commentary": "During the duel between don Quixote and the Knight of the Mirrors (Sansón Carrasco) (background), Sancho remains climbed on a tree looking at the other squire (Tomé Cecial) and scared by his big nose (and fake).\nDrawing and engraving are excellent; well-detailed figures.",
+    "Notes": "1 - Same plate first engraved for Paris: Hiard, 1832."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#258\">Antoine-Joseph Gaitte</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "During the duel between don Quixote and the Knight of the Mirrors (Sansón Carrasco) (background), Sancho remains climbed on a tree looking at the other squire (Tomé Cecial) and scared by his big nose (and fake). <br/>Drawing and engraving are excellent; well-detailed figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1853-Paris-Didier-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Antoine-Joseph Gaitte",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 114",
+    "Image Dimension": "73 x 67",
+    "Page Dimension": "175 x 115",
+    "Commentary": "In the foreground, don Quixote ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it.\nIn the background, Sancho, don Diego and the carter running away.\nWell-known scene and composition; illustration with little novelty.\nDrawing and engraving are excellent; don Quixote's detailed figure is quite remarkable.",
+    "Notes": "1 - Same plate first engraved for Paris: Hiard, 1832."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#258\">Antoine-Joseph Gaitte</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "In the foreground, don Quixote ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it. <br/>In the background, Sancho, don Diego and the carter running away. <br/>Well-known scene and composition; illustration with little novelty. <br/>Drawing and engraving are excellent; don Quixote's detailed figure is quite remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1853-Paris-Didier-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Nicolas-Toussaint Charlet",
+    "Engraver": "Jean-Jacques Frilley",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote into Montesinos' cave",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ’s tale of his experience in the cave",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 157",
+    "Image Dimension": "74 x 63",
+    "Page Dimension": "175 x 115",
+    "Commentary": "Don Quixote asleep into Montesinos' cave \"dreaming\" that Montesinos shows him Belerma's procession.\nMontesinos and Belerma with her retinue have been drawn and engraved as transparent figures; very remarkable.\nThe ambiguity of the scene (real or dreamt) has been resolved with originality.",
+    "Notes": "1 - Same plate first engraved for Paris: Chez Marlin, 1830."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#48\">Nicolas-Toussaint Charlet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#75\">Jean-Jacques Frilley</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ’s tale of his experience in the cave<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote asleep into Montesinos' cave \"dreaming\" that Montesinos shows him Belerma's procession. <br/>Montesinos and Belerma with her retinue have been drawn and engraved as transparent figures; very remarkable. <br/>The ambiguity of the scene (real or dreamt) has been resolved with originality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1853-Paris-Didier-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Nicolas-Toussaint Charlet",
+    "Engraver": "Auguste Dutillois",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking Maese Pedro's theater",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 184",
+    "Image Dimension": "78 x 54",
+    "Page Dimension": "175 x 115",
+    "Commentary": "The scene has been resolved with certain novelty; it does not only appears don Quixote's well-known image attacking and destroying the theater, but also Maese Pedro knelt and embracing don Quixote's leg to stop him.\nMaese Pedro should wear a patch.\nDon Quixote's elongated figure is ridiculous.\nNot many characters: don Quixote, Maese Pedro, Sancho and other figure in the background (the bachelor's cousin?).\nGood drawing and engraving.",
+    "Notes": "1 - Same plate first engraved for Paris: Chez Marlin, 1830."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#48\">Nicolas-Toussaint Charlet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#63\">Auguste Dutillois</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "The scene has been resolved with certain novelty; it does not only appears don Quixote's well-known image attacking and destroying the theater, but also Maese Pedro knelt and embracing don Quixote's leg to stop him. <br/>Maese Pedro should wear a patch. <br/>Don Quixote's elongated figure is ridiculous. <br/>Not many characters: don Quixote, Maese Pedro, Sancho and other figure in the background (the bachelor's cousin?). <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1853-Paris-Didier-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-02-009.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-02-009",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Pierre-Nicolas Géraut",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho mounted on Clavileño",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 275",
+    "Image Dimension": "76 x 65",
+    "Page Dimension": "175 x 115",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on Clavileño while two Duke's servants simulate its flight with a pair of bellows and a torch.\nWell-known scene; illustration with little novelty.\nDrawing and engraving are acceptable, but not with great quality.",
+    "Notes": "1 - Same plate first engraved for Paris: Hiard, 1832."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#262\">Pierre-Nicolas Géraut</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on Clavileño while two Duke's servants simulate its flight with a pair of bellows and a torch. <br/>Well-known scene; illustration with little novelty. <br/>Drawing and engraving are acceptable, but not with great quality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1853-Paris-Didier-02-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-02-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-02-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-02-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-02-010.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-02-010",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Pierre-Nicolas Géraut",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Governor Sancho judging in Barataria Island",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 SP’s judgments at Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 305",
+    "Image Dimension": "77 x 63",
+    "Page Dimension": "175 x 115",
+    "Commentary": "In Barataria Island, governor Sancho judging between a man and the woman that has accused him of raping her; the woman is holding the bag with money that Sancho has ordered the man to give her.\nAlso a soldier and the secretary.\nDrawing and engraving are quite acceptable; Sancho's figure is remarkable.",
+    "Notes": "1 - Same plate first engraved for Paris: Hiard, 1832."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#262\">Pierre-Nicolas Géraut</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 SP’s judgments at Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "In Barataria Island, governor Sancho judging between a man and the woman that has accused him of raping her; the woman is holding the bag with money that Sancho has ordered the man to give her. <br/>Also a soldier and the secretary. <br/>Drawing and engraving are quite acceptable; Sancho's figure is remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1853-Paris-Didier-02-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/486/1853-Paris-Didier-02-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/486/1853-Paris-Didier-02-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/486/1853-Paris-Didier-02-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=486&image=1853-Paris-Didier-02-011.jpg"
+   },
+   "fields": {
+    "Image": "1853-Paris-Didier-02-011",
+    "Illustration No.": "1",
+    "Illustrator": "Nicolas-Toussaint Charlet",
+    "Engraver": "Tavernier (Ernest Louis Tavernier? or Pierre Joseph Tavernier?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's death",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.1 DQ falls ill and recovers his sanity\n74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 488",
+    "Image Dimension": "86 x 62",
+    "Page Dimension": "175 x 115",
+    "Commentary": "Alonso Quijano in his bed being confessed by the priest; also in the scene, Sancho, despaired, and the niece (or housekeeper).\nGood engraving.",
+    "Notes": "1 - Same plate first engraved for Paris: Chez Marlin, 1830."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#48\">Nicolas-Toussaint Charlet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.1 DQ falls ill and recovers his sanity<br/>74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Alonso Quijano in his bed being confessed by the priest; also in the scene, Sancho, despaired, and the niece (or housekeeper). <br/>Good engraving."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

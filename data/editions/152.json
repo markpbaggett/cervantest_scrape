@@ -1,0 +1,105 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=25&orderBy=1",
+  "listing_page": 25,
+  "listing_position": 498,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=152&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "152",
+ "fields": {
+  "Year": "1871",
+  "Place": "Philadelphia",
+  "Publisher": "J. B. Lippincott",
+  "Title": "Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "Charles Jarvis",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "S454; LC455",
+  "Library": "TAMU",
+  "Illustrations": "Contains an unsigned chapter illustration in color (placed as frontis).\nAlso used for Boston & New York: Lee and Shephard, 1874.",
+  "Description": "Same as 1867 edition at Library of Congress. Complete in one volume"
+ },
+ "fields_html": {
+  "Year": "<b>1871</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/152/1871-Philadelphia-Lippincott-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quixote de la Mancha </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/152/1871-Philadelphia-Lippincott-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=152&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/152.gif"
+ },
+ "edition_key": "152",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1871-Philadelphia-Lippincott-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/152/1871-Philadelphia-Lippincott-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/152/1871-Philadelphia-Lippincott-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/152/1871-Philadelphia-Lippincott-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=152&image=1871-Philadelphia-Lippincott-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1871-Philadelphia-Lippincott-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Squeeze me not so hard, good Sancho, or thou wilt unhorse me, an easier paced steed I never rode in all my life.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "129 x 85",
+    "Page Dimension": "190 x 125",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on Clavileño while Duke's servants simulate its flight with torches and pairs of bellows; the Duke and the Duchess observe the scene.\nGood drawing (detailed period clothes) and color, but lacking originality.",
+    "Notes": "1 - Also in Boston & New York: Lee and Shephard, 1874.\n2 - Placed as frontis."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on Clavileño while Duke's servants simulate its flight with torches and pairs of bellows; the Duke and the Duchess observe the scene. <br/>Good drawing (detailed period clothes) and color, but lacking originality.",
+    "Notes": "1 - Also in Boston &amp; New York: Lee and Shephard, 1874. <br/>2 - Placed as frontis."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1871-Philadelphia-Lippincott-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/152/1871-Philadelphia-Lippincott-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/152/1871-Philadelphia-Lippincott-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/152/1871-Philadelphia-Lippincott-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=152&image=1871-Philadelphia-Lippincott-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1871-Philadelphia-Lippincott-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/152/1871-Philadelphia-Lippincott-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/152/1871-Philadelphia-Lippincott-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/152/1871-Philadelphia-Lippincott-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=152&image=1871-Philadelphia-Lippincott-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

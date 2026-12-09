@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=22&orderBy=1",
+  "listing_page": 22,
+  "listing_position": 426,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=802&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "802",
+ "fields": {
+  "Year": "1853",
+  "Place": "Paris",
+  "Publisher": "Didier Librairie",
+  "Title": "Don Quichotte",
+  "Author": "Alonso Fernández de Avellaneda",
+  "Translator": "A. Germond de Lavigne",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "e. Continuations and Imitations",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Illustrated title page",
+  "Description": ""
+ },
+ "fields_html": {
+  "Year": "<b>1853</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/802/1853b-Paris-Didier-01-001-t.jpg\" target=\"_blank\">\n<i>Don Quichotte</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/802/1853b-Paris-Didier-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=802&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/802.gif"
+ },
+ "edition_key": "802",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1853b-Paris-Didier-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/802/1853b-Paris-Didier-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/802/1853b-Paris-Didier-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/802/1853b-Paris-Didier-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=802&image=1853b-Paris-Didier-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1853b-Paris-Didier-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/802/1853b-Paris-Didier-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/802/1853b-Paris-Didier-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/802/1853b-Paris-Didier-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=802&image=1853b-Paris-Didier-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

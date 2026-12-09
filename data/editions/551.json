@@ -1,0 +1,80 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=22&orderBy=1",
+  "listing_page": 22,
+  "listing_position": 439,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=551&orderBy=1&page=1",
+  "gallery_image_count": 1
+ },
+ "edition_id": "551",
+ "fields": {
+  "Year": "1857-1863",
+  "Place": "Glasgow, Edinburgh, London, New York",
+  "Publisher": "William Mackenzie",
+  "Title": "Portrait of Cervantes",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "f. Albums and Engravings",
+  "References": "A370",
+  "Library": "TAMU",
+  "Illustrations": "Portrait of Cervantes newly engraved by E. Mackenzie (or F. Mackenzie) after Gregorio Ferro and Fernando Selma's print for Retratos de los Españoles Ilustres, con un epítome de sus vidas (Madrid: Imprenta Real, 1791). \"An important portrait, well engraved\" (Ashbee).",
+  "Description": "From The Imperial Dictionary of Universal Biography: a Series of Original Memoirs of Distinguished Men, of all Ages and all Nations. Glasgow, Edinburgh, London, New York: William Mackenzie, 1857-1863, vol. I, f.p. 958."
+ },
+ "fields_html": {
+  "Year": "<b>1857-1863</b>",
+  "Title": "<i>Portrait of Cervantes</i>",
+  "Illustrations": "Portrait of Cervantes newly engraved by E. Mackenzie (or F. Mackenzie) after Gregorio Ferro and Fernando Selma's print for <i>Retratos de los Españoles Ilustres, con un epítome de sus vidas</i> (Madrid: Imprenta Real, 1791). \"An important portrait, well engraved\" (Ashbee).",
+  "Description": "From <i>The Imperial Dictionary of Universal Biography: a Series of Original Memoirs of Distinguished Men, of all Ages and all Nations</i>. Glasgow, Edinburgh, London, New York: William Mackenzie, 1857-1863, vol. I, f.p. 958."
+ },
+ "links": {
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=551&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/551.gif"
+ },
+ "edition_key": "551",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1908 New York Rossiter.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/551/1908%20New%20York%20Rossiter.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/551/1908%20New%20York%20Rossiter.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/551/1908%20New%20York%20Rossiter.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=551&image=1908%20New%20York%20Rossiter.jpg"
+   },
+   "fields": {
+    "Image": "1908 New York Rossiter",
+    "Illustration No.": "1",
+    "Illustrator": "Gregorio Ferro (copied after)",
+    "Engraver": "E. Mackenzie",
+    "Lithographer": "",
+    "Title Caption": "CERVANTES.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Burin engraving\nStipple / Crayon manner",
+    "Color": "Black and white",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "130 x 103",
+    "Page Dimension": "250 x 173",
+    "Commentary": "Cervantes' portrait based on Gregorio Ferro and Fernando Selma's print for Retratos de los Españoles Ilustres, con un epítome de sus vidas (Madrid: Imprenta Real, 1791).\nExcellent engraving.",
+    "Notes": "1 - Illustration from The Imperial Dictionary of Universal Biography: a Series of Original Memoirs of Distinguished Men, of all Ages and all Nations (Glasgow, Edinburgh, London, New York: William Mackenzie, 1857-1863, vol. I, f.p. 958).\n2 - Mackenzie's initial may be \"E\" or \"F\".\n3 - Framed."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#690\">E. Mackenzie</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Burin engraving<br/>Stipple / Crayon manner<br/>",
+    "Commentary": "Cervantes' portrait based on Gregorio Ferro and Fernando Selma's print for <i>Retratos de los Españoles Ilustres, con un epítome de sus vidas</i> (Madrid: Imprenta Real, 1791). <br/>Excellent engraving.",
+    "Notes": "1 - Illustration from <i>The Imperial Dictionary of Universal Biography: a Series of Original Memoirs of Distinguished Men, of all Ages and all Nations</i> (Glasgow, Edinburgh, London, New York: William Mackenzie, 1857-1863, vol. I, f.p. 958). <br/>2 - Mackenzie's initial may be \"E\" or \"F\". <br/>3 - Framed."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

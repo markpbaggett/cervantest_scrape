@@ -1,0 +1,433 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=25&orderBy=1",
+  "listing_page": 25,
+  "listing_position": 482,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=353&orderBy=1&page=1",
+  "gallery_image_count": 11
+ },
+ "edition_id": "353",
+ "fields": {
+  "Year": "c1869",
+  "Place": "Leipzig",
+  "Publisher": "Alfred Dehmigke's Verlag",
+  "Title": "Leben und Thaten des sinnreichen Junker Don Quixote von La Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Dr. Lauckhard",
+  "Lang.": "GER",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "A259; P53065; RR602",
+  "Library": "TAMU",
+  "Illustrations": "Contains nine chromolithographs after the designs by Ludwig Löffler (one illustrated cover + eight chapter illustrations); the lithographer is Oscar Fürstenau.\nSame illustrations also in Leipzig: Moritz Geiszler, 1880.\nAshbee and Rico only mention six illustrations.",
+  "Description": "Abridged edition for young readers."
+ },
+ "fields_html": {
+  "Year": "<b>c1869</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/353/1869-Leipzig-Dehmigke-01-003-t.jpg\" target=\"_blank\">\n<i>Leben und Thaten des sinnreichen Junker Don Quixote von La Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/353/1869-Leipzig-Dehmigke-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=353&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/353.gif"
+ },
+ "edition_key": "353",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1869-Leipzig-Dehmigke-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/353/1869-Leipzig-Dehmigke-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/353/1869-Leipzig-Dehmigke-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/353/1869-Leipzig-Dehmigke-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=353&image=1869-Leipzig-Dehmigke-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1869-Leipzig-Dehmigke-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Ludwig Löffler",
+    "Engraver": "",
+    "Lithographer": "Oscar Fürstenau",
+    "Title Caption": "",
+    "Title Supplied": "Sanchos' blanketing in Juan Palomeque's inn",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Front cover",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Fron cover",
+    "Image Dimension": "177 x 118",
+    "Page Dimension": "186 x 135",
+    "Commentary": "Don Quixote observes Sancho's blanketing from the other side of the inn wall unable to help his squire.\nWell-known scene.\nNotice that even the innkeeper's wife is taking part in the blanketing.\nAcceptable drawing; comical figures as caricatures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#120\">Ludwig Löffler</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#426\">Oscar Fürstenau</a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote observes Sancho's blanketing from the other side of the inn wall unable to help his squire. <br/>Well-known scene. <br/>Notice that even the innkeeper's wife is taking part in the blanketing. <br/>Acceptable drawing; comical figures as caricatures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1869-Leipzig-Dehmigke-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/353/1869-Leipzig-Dehmigke-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/353/1869-Leipzig-Dehmigke-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/353/1869-Leipzig-Dehmigke-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=353&image=1869-Leipzig-Dehmigke-01-002.jpg"
+   },
+   "fields": {
+    "Image": "1869-Leipzig-Dehmigke-01-002",
+    "Illustration No.": "1",
+    "Illustrator": "Ludwig Löffler",
+    "Engraver": "",
+    "Lithographer": "Oscar Fürstenau",
+    "Title Caption": "Don Quixote's Kampf gegen die Windmühlen.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "146 x 102",
+    "Page Dimension": "186 x 135",
+    "Commentary": "In the foreground, don Quixote and Rocinante \"defeated\" by the windmill sail.\nIn the background, Sancho on his donkey waving alarmed.\nWell-known scene and composition, resolved with little novelty.\nGood drawing and shading/coloring and well-resolved movement.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#120\">Ludwig Löffler</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#426\">Oscar Fürstenau</a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "In the foreground, don Quixote and Rocinante \"defeated\" by the windmill sail. <br/>In the background, Sancho on his donkey waving alarmed. <br/>Well-known scene and composition, resolved with little novelty. <br/>Good drawing and shading/coloring and well-resolved movement."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1869-Leipzig-Dehmigke-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/353/1869-Leipzig-Dehmigke-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/353/1869-Leipzig-Dehmigke-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/353/1869-Leipzig-Dehmigke-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=353&image=1869-Leipzig-Dehmigke-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1869-Leipzig-Dehmigke-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/353/1869-Leipzig-Dehmigke-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/353/1869-Leipzig-Dehmigke-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/353/1869-Leipzig-Dehmigke-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=353&image=1869-Leipzig-Dehmigke-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1869-Leipzig-Dehmigke-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/353/1869-Leipzig-Dehmigke-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/353/1869-Leipzig-Dehmigke-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/353/1869-Leipzig-Dehmigke-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=353&image=1869-Leipzig-Dehmigke-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1869-Leipzig-Dehmigke-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Ludwig Löffler",
+    "Engraver": "",
+    "Lithographer": "Oscar Fürstenau",
+    "Title Caption": "Don Quixote wird zum Ritter gesrhlagen.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 6",
+    "Image Dimension": "146 x 102",
+    "Page Dimension": "186 x 135",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper; witnessing the scene, a boy holding a candle, two party girls (doña Molinera and doña Tolosa, without the sword and spurs) and some muleteers.\nDon Quixote's arms still placed beside the well.\nWell-known scene, resolved with little novelty.\nGood drawing, although some figures (notice the boy with the candle) look bad-resolved; good coloring and night light.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#120\">Ludwig Löffler</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#426\">Oscar Fürstenau</a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper; witnessing the scene, a boy holding a candle, two party girls (doña Molinera and doña Tolosa, without the sword and spurs) and some muleteers. <br/>Don Quixote's arms still placed beside the well. <br/>Well-known scene, resolved with little novelty. <br/>Good drawing, although some figures (notice the boy with the candle) look bad-resolved; good coloring and night light."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1869-Leipzig-Dehmigke-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/353/1869-Leipzig-Dehmigke-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/353/1869-Leipzig-Dehmigke-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/353/1869-Leipzig-Dehmigke-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=353&image=1869-Leipzig-Dehmigke-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1869-Leipzig-Dehmigke-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Ludwig Löffler",
+    "Engraver": "",
+    "Lithographer": "Oscar Fürstenau",
+    "Title Caption": "Don Quixote's Kampf gegen die Weinschläuche.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 48",
+    "Image Dimension": "146 x 102",
+    "Page Dimension": "186 x 135",
+    "Commentary": "The innkeeper and Sancho discover don Quixote attacking several wineskins.\nAccurate to Cervantes' text, don Quixote appears asleep, in shirt, his arm wrapped in a blanket, with a night cap on his head and brandishing his sword.\nWell-known scene, resolved with little novelty.\nGood drawing and good coloring and shading (notice the light and shadow effects produced by the candle).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#120\">Ludwig Löffler</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#426\">Oscar Fürstenau</a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "The innkeeper and Sancho discover don Quixote attacking several wineskins. <br/>Accurate to Cervantes' text, don Quixote appears asleep, in shirt, his arm wrapped in a blanket, with a night cap on his head and brandishing his sword. <br/>Well-known scene, resolved with little novelty. <br/>Good drawing and good coloring and shading (notice the light and shadow effects produced by the candle)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1869-Leipzig-Dehmigke-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/353/1869-Leipzig-Dehmigke-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/353/1869-Leipzig-Dehmigke-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/353/1869-Leipzig-Dehmigke-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=353&image=1869-Leipzig-Dehmigke-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1869-Leipzig-Dehmigke-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Ludwig Löffler",
+    "Engraver": "",
+    "Lithographer": "Oscar Fürstenau",
+    "Title Caption": "Don Quixote erfährt von Sancho Pansa die mit ihm gespielte Komödie.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 49",
+    "Subject": "49.1 SP and DQ dialogue about his enchantment",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 72",
+    "Image Dimension": "146 x 102",
+    "Page Dimension": "186 x 135",
+    "Commentary": "Sancho talking with don Quixote, \"enchanted\" into a cage on an ox-cart, about his enchantment.\nIn the background, the barber and the priest.\nGood drawing and good coloring; don Quixote's expression (quite melancholic) is specially remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#120\">Ludwig Löffler</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#426\">Oscar Fürstenau</a>",
+    "Subject": "49.1 SP and DQ dialogue about his enchantment<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Sancho talking with don Quixote, \"enchanted\" into a cage on an ox-cart, about his enchantment. <br/>In the background, the barber and the priest. <br/>Good drawing and good coloring; don Quixote's expression (quite melancholic) is specially remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1869-Leipzig-Dehmigke-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/353/1869-Leipzig-Dehmigke-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/353/1869-Leipzig-Dehmigke-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/353/1869-Leipzig-Dehmigke-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=353&image=1869-Leipzig-Dehmigke-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1869-Leipzig-Dehmigke-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Ludwig Löffler",
+    "Engraver": "",
+    "Lithographer": "Oscar Fürstenau",
+    "Title Caption": "Don Quixote und Sancho Pansa huldigen den Damen.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 104",
+    "Image Dimension": "143 x 102",
+    "Page Dimension": "186 x 135",
+    "Commentary": "Don Quixote and Sancho kneel before three peasant girls on donkeys while the squire introduces one of them to don Quixote as the enchanted Dulcinea.\nWell-known scene, resolved with little novelty.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#120\">Ludwig Löffler</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#426\">Oscar Fürstenau</a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote and Sancho kneel before three peasant girls on donkeys while the squire introduces one of them to don Quixote as the enchanted Dulcinea. <br/>Well-known scene, resolved with little novelty. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1869-Leipzig-Dehmigke-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/353/1869-Leipzig-Dehmigke-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/353/1869-Leipzig-Dehmigke-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/353/1869-Leipzig-Dehmigke-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=353&image=1869-Leipzig-Dehmigke-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1869-Leipzig-Dehmigke-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Ludwig Löffler",
+    "Engraver": "",
+    "Lithographer": "Oscar Fürstenau",
+    "Title Caption": "Das Gastmahl heim Herzog.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.3 Washing of beards episode",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 172",
+    "Image Dimension": "146 x 102",
+    "Page Dimension": "186 x 135",
+    "Commentary": "Sancho chased by Duke's servants that want to wash her beard with dish-water; one of the servants shows the bucket with dirty water to the Duchess, the Duke, don Quixote and the ecclesiastic.\nGood drawing; the figure of the Duchess, smiling, is specially remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#120\">Ludwig Löffler</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#426\">Oscar Fürstenau</a>",
+    "Subject": "32.3 Washing of beards episode<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Sancho chased by Duke's servants that want to wash her beard with dish-water; one of the servants shows the bucket with dirty water to the Duchess, the Duke, don Quixote and the ecclesiastic. <br/>Good drawing; the figure of the Duchess, smiling, is specially remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1869-Leipzig-Dehmigke-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/353/1869-Leipzig-Dehmigke-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/353/1869-Leipzig-Dehmigke-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/353/1869-Leipzig-Dehmigke-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=353&image=1869-Leipzig-Dehmigke-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1869-Leipzig-Dehmigke-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Ludwig Löffler",
+    "Engraver": "",
+    "Lithographer": "Oscar Fürstenau",
+    "Title Caption": "Sancho Pansa als Stadthalter.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 SP arrives to Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 208",
+    "Image Dimension": "146 x 102",
+    "Page Dimension": "186 x 135",
+    "Commentary": "Remarkable illustration; good drawing and well-resolved figures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#120\">Ludwig Löffler</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#426\">Oscar Fürstenau</a>",
+    "Subject": "45.1 SP arrives to Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1869-Leipzig-Dehmigke-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/353/1869-Leipzig-Dehmigke-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/353/1869-Leipzig-Dehmigke-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/353/1869-Leipzig-Dehmigke-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=353&image=1869-Leipzig-Dehmigke-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1869-Leipzig-Dehmigke-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Ludwig Löffler",
+    "Engraver": "",
+    "Lithographer": "Oscar Fürstenau",
+    "Title Caption": "Don Quixote macht sein Testament.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.2 DQ makes his will",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 308",
+    "Image Dimension": "146 x 102",
+    "Page Dimension": "186 x 135",
+    "Commentary": "Don Quixote, in bed, dictates his last will to a notary.\nIn the left background, Sancho, the priest (?) and the barber (?).\nRemarkable drawing and use of color; notice the figure of don Quixote, completely white (dying), and the dim light.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#120\">Ludwig Löffler</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#426\">Oscar Fürstenau</a>",
+    "Subject": "74.2 DQ makes his will<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote, in bed, dictates his last will to a notary. <br/>In the left background, Sancho, the priest (?) and the barber (?). <br/>Remarkable drawing and use of color; notice the figure of don Quixote, completely white (dying), and the dim light."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

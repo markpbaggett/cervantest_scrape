@@ -1,0 +1,66 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=29&orderBy=1",
+  "listing_page": 29,
+  "listing_position": 575,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=706&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "706",
+ "fields": {
+  "Year": "1891",
+  "Place": "London",
+  "Publisher": "Walter Scott Library",
+  "Title": "Life of Miguel de Cervantes",
+  "Author": "Henry Edward Watts",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Biography",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Includes facsimiles of various documents related to Cervantes' life.",
+  "Description": "It was first published in 1888 as part of his edition of the Quixote."
+ },
+ "fields_html": {
+  "Year": "<b>1891</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/706/1891-London-Scott-01-001-t.jpg\" target=\"_blank\">\n<i>Life of Miguel de Cervantes</i></a>",
+  "Description": "It was first published in 1888 as part of his edition of the <i>Quixote</i>."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/706/1891-London-Scott-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=706&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/706.gif"
+ },
+ "edition_key": "706",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1891-London-Scott-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/706/1891-London-Scott-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/706/1891-London-Scott-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/706/1891-London-Scott-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=706&image=1891-London-Scott-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1891-London-Scott-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/706/1891-London-Scott-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/706/1891-London-Scott-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/706/1891-London-Scott-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=706&image=1891-London-Scott-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

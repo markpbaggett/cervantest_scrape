@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=32&orderBy=1",
+  "listing_page": 32,
+  "listing_position": 639,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=837&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "837",
+ "fields": {
+  "Year": "1901",
+  "Place": "Madrid",
+  "Publisher": "Sucesores de Rivadeneyra",
+  "Title": "Historia de los varios sucesos ocurridos en la aldea después de la muerte del ingenioso hidalgo Don Quijote de la Mancha",
+  "Author": "José Abaurre Mesa",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "e. Continuations and Imitations",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Two tomes in one volume."
+ },
+ "fields_html": {
+  "Year": "<b>1901</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/837/1901-Madrid-Rivadeneyra-01-001-t.jpg\" target=\"_blank\">\n<i>Historia de los varios sucesos ocurridos en la aldea después de la muerte del ingenioso hidalgo Don Quijote de la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/837/1901-Madrid-Rivadeneyra-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=837&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/837.gif"
+ },
+ "edition_key": "837",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1901-Madrid-Rivadeneyra-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/837/1901-Madrid-Rivadeneyra-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/837/1901-Madrid-Rivadeneyra-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/837/1901-Madrid-Rivadeneyra-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=837&image=1901-Madrid-Rivadeneyra-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1901-Madrid-Rivadeneyra-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/837/1901-Madrid-Rivadeneyra-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/837/1901-Madrid-Rivadeneyra-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/837/1901-Madrid-Rivadeneyra-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=837&image=1901-Madrid-Rivadeneyra-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

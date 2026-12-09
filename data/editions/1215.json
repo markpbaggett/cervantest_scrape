@@ -1,0 +1,1277 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=50&orderBy=1",
+  "listing_page": 50,
+  "listing_position": 982,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1215&orderBy=1&page=1",
+  "gallery_image_count": 31
+ },
+ "edition_id": "1215",
+ "fields": {
+  "Year": "1951",
+  "Place": "Firenze",
+  "Publisher": "R. Franceschini & Figlio",
+  "Title": "Don Chisciotte della Mancia",
+  "Author": "E. Tommasi Crudeli",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ITA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "6 chapter illustrations in color, 22 drawings through text, illustrated title page, and pictorial front cover by Fernando Baldi.",
+  "Description": "Abridged edition for children in 20 chapters."
+ },
+ "fields_html": {
+  "Year": "<b>1951</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-002-t.jpg\" target=\"_blank\">\n<i>Don Chisciotte della Mancia</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1215&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1215.gif"
+ },
+ "edition_key": "1215",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1951-Firenze-Franceschini-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Chisciotte della Mancia",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration\nFront cover",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "146 x 105",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a windmill (with the image of a giant as imagined by don Quixote); in the foreground, Sancho on his donkey observing the scene.\nGood drawing for a children's edition.",
+    "Notes": "1 - Same illus. f.p. 12."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>Front cover<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a windmill (with the image of a giant as imagined by don Quixote); in the foreground, Sancho on his donkey observing the scene. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1951-Firenze-Franceschini-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Book, spurs, and sword",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "70 x 55",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Chivalry references: sword, spurs, book...",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1951-Firenze-Franceschini-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1951-Firenze-Franceschini-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's vigil",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 DQ at inn\n3.2 Vigil of arms",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "4",
+    "Image Dimension": "120 x 30",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote at night (moon) during the vigil of his arms.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 DQ at inn<br/>3.2 Vigil of arms<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote at night (moon) during the vigil of his arms. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1951-Firenze-Franceschini-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's blanketing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 4",
+    "Image Dimension": "150 x 110",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote, mounted on Rocinante, observes Sancho's blanketing.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, observes Sancho's blanketing. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1951-Firenze-Franceschini-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Juan Palomeque",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 DQ at inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "5",
+    "Image Dimension": "75 x 30",
+    "Page Dimension": "215 x 150",
+    "Commentary": "The innkeeper.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 DQ at inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The innkeeper. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1951-Firenze-Franceschini-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the windmills",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 12",
+    "Image Dimension": "150 x 110",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a windmill (with the image of a giant as imagined by don Quixote); in the foreground, Sancho on his donkey observing the scene.\nGood drawing for a children's edition.",
+    "Notes": "1 - Same image in front cover."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a windmill (with the image of a giant as imagined by don Quixote); in the foreground, Sancho on his donkey observing the scene. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1951-Firenze-Franceschini-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The fulling mills",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "32",
+    "Image Dimension": "150 x 50",
+    "Page Dimension": "215 x 150",
+    "Commentary": "The fulling mills.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The fulling mills. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1951-Firenze-Franceschini-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho under the rain",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "33",
+    "Image Dimension": "105 x 55",
+    "Page Dimension": "215 x 150",
+    "Commentary": "At the beginning of the adventure with the barber, it is said that began to rain.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At the beginning of the adventure with the barber, it is said that began to rain. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1951-Firenze-Franceschini-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote observing the galley-slaves",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "36",
+    "Image Dimension": "160 x 40",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote, mounted on Rocinante, observes the arrival of the galley-slaves.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, observes the arrival of the galley-slaves. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1951-Firenze-Franceschini-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and the Knight of the Mirrors' squire",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 13",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 36",
+    "Image Dimension": "210 x 150",
+    "Page Dimension": "215 x 150",
+    "Commentary": "After eating and drinking, Sancho and the Knight of the Mirrors' squire (Tomé Cecial) spend the night sleeping.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "After eating and drinking, Sancho and the Knight of the Mirrors' squire (Tomé Cecial) spend the night sleeping. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1951-Firenze-Franceschini-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the galley-slaves",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)\n22.2 Dialogue with galeotes",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "37",
+    "Image Dimension": "180 x 70",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote talking to the galley-slaves; aside, Sancho.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>22.2 Dialogue with galeotes<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote talking to the galley-slaves; aside, Sancho. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1951-Firenze-Franceschini-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and princess Micomicona",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "44",
+    "Image Dimension": "95 x 45",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Princess Micomicona (Dorotea) knelt before don Quixote.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Princess Micomicona (Dorotea) knelt before don Quixote. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1951-Firenze-Franceschini-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote wearing Mambrino's helmet",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 44",
+    "Image Dimension": "215 x 150",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Remarkable portrait of don Quixote wearing Mambrino's helmet (barber basin); excellent expression.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1951-Firenze-Franceschini-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the priest",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "48",
+    "Image Dimension": "95 x 60",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote, taking the priest for princess Micomicona, kneels before him after the adventure with the wineskins.\nVery original image.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, taking the priest for princess Micomicona, kneels before him after the adventure with the wineskins. <br/>Very original image. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1951-Firenze-Franceschini-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the wineskins",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 48",
+    "Image Dimension": "150 x 110",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote, asleep, in shirt, and with a night cap, attacking several wineskins; the innkeeper and Sancho enter the room.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, asleep, in shirt, and with a night cap, attacking several wineskins; the innkeeper and Sancho enter the room. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1951-Firenze-Franceschini-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote enchanted",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "51",
+    "Image Dimension": "130 x 65",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote \"enchanted\" into a cage.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote \"enchanted\" into a cage. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1951-Firenze-Franceschini-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Rocinante",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "54",
+    "Image Dimension": "160 x 50",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote armed and mounted on Rocinante.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote armed and mounted on Rocinante. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1951-Firenze-Franceschini-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated and Sancho crying",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "55",
+    "Image Dimension": "180 x 55",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote defeated by the penitents and Sancho crying.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote defeated by the penitents and Sancho crying. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1951-Firenze-Franceschini-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Knight of the White Moon",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "58",
+    "Image Dimension": "130 x 70",
+    "Page Dimension": "215 x 150",
+    "Commentary": "The Knight of the White Moon (Sansón Carrasco).\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The Knight of the White Moon (Sansón Carrasco). <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1951-Firenze-Franceschini-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the Knight of the Mirrors",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 12",
+    "Subject": "12.1 Encounter and adventure with the knight of the Mirrors\n12.2 The knight of the Mirrors defies DQ",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "61",
+    "Image Dimension": "180 x 60",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote and the Knight of the Mirrors (Sansón Carrasco).\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "12.1 Encounter and adventure with the knight of the Mirrors<br/>12.2 The knight of the Mirrors defies DQ<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and the Knight of the Mirrors (Sansón Carrasco). <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1951-Firenze-Franceschini-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the Knight of the Mirrors' squire",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "64",
+    "Image Dimension": "130 x 75",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote and the Knight of the Mirrors' squire (Tomé Cecial disguised with a fake ugly nose).\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and the Knight of the Mirrors' squire (Tomé Cecial disguised with a fake ugly nose). <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1951-Firenze-Franceschini-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Knight of the Mirrors",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "65",
+    "Image Dimension": "135 x 45",
+    "Page Dimension": "215 x 150",
+    "Commentary": "The Knight of the Mirrors (Sansón Carrasco).\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The Knight of the Mirrors (Sansón Carrasco). <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1951-Firenze-Franceschini-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the melted curds",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.1 The cheese in DQ’s helmet",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "68",
+    "Image Dimension": "105 x 50",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote wearing Mambrino's helmet with the curds placed by Sancho.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.1 The cheese in DQ’s helmet<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote wearing Mambrino's helmet with the curds placed by Sancho. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1951-Firenze-Franceschini-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "69",
+    "Image Dimension": "95 x 40",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote mounted on Rocinante (in the middle of the road waiting for the cart with the lion).\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote mounted on Rocinante (in the middle of the road waiting for the cart with the lion). <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1951-Firenze-Franceschini-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defying the lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "72",
+    "Image Dimension": "130 x 85",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote standing and defying (the lion).\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote standing and defying (the lion). <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1951-Firenze-Franceschini-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-027.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote descending into the cave",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "73",
+    "Image Dimension": "20 x 70",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Sancho and the bachelor's cousin helping don Quixote to descend into Montesinos' cave.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho and the bachelor's cousin helping don Quixote to descend into Montesinos' cave. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1951-Firenze-Franceschini-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-028.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Montesinos",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ’s tale of his experience in the cave",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "76",
+    "Image Dimension": "200 x 80",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote and Montesinos before Durandante's tomb inside the cave.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ’s tale of his experience in the cave<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Montesinos before Durandante's tomb inside the cave. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1951-Firenze-Franceschini-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-029.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote at the ball",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 84",
+    "Image Dimension": "150 x 110",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote dancing during Antonio Moreno's ball with several women; Sancho observes them.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote dancing during Antonio Moreno's ball with several women; Sancho observes them. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1951-Firenze-Franceschini-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-030.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote falls ill",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.1 DQ falls ill and recovers his sanity",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "89",
+    "Image Dimension": "95 x 40",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Don Quixote seated and ill.\nGood drawing for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.1 DQ falls ill and recovers his sanity<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote seated and ill. <br/>Good drawing for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1951-Firenze-Franceschini-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1215/1951-Firenze-Franceschini-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1215/1951-Firenze-Franceschini-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1215/1951-Firenze-Franceschini-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1215&image=1951-Firenze-Franceschini-01-031.jpg"
+   },
+   "fields": {
+    "Image": "1951-Firenze-Franceschini-01-031",
+    "Illustration No.": "1",
+    "Illustrator": "Fernando Baldi",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho Panza",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Colophon\nVignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "92",
+    "Image Dimension": "55 x 50",
+    "Page Dimension": "215 x 150",
+    "Commentary": "Canonical silhouettes of don Quixote mounted on Rocinante accompanied by Sancho on his donkey.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#651\">Fernando Baldi</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Colophon<br/>Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  }
+ ]
+}

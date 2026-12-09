@@ -1,0 +1,66 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=1&orderBy=1",
+  "listing_page": 1,
+  "listing_position": 18,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1306&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "1306",
+ "fields": {
+  "Year": "1612",
+  "Place": "Madrid",
+  "Publisher": "Juan de la Cuesta",
+  "Title": "Obras del excelente poeta Garcilasso de la Vega",
+  "Author": "Garcilaso de la Vega",
+  "Translator": "",
+  "Editor": "Francisco Sánchez",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo small",
+  "Index": "a. Sources",
+  "References": "P354698",
+  "Library": "TAMU",
+  "Illustrations": "Printer´s emblem on title page, \"Post tenebras spero lvcem\".",
+  "Description": "Bound together with Dotrina del estoico filosofo Epicteto, que se llama comunmente Enchiridion, traduzido del griego, by Francisco Sánchez (Madrid: Juan de la Cuesta, 1612), first edition.\nSuperlibris of \"Biblioteca de Salvá\" stamped in gold in both covers, and with the seal of Heredia, bound in green morocco. Very rare; only copy thus.\nAcquired with the support of the Lynn Holleran and Chuck Bowman Cervantes Endowment."
+ },
+ "fields_html": {
+  "Year": "<b>1612</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1306/1612-Madrid-Cuesta-01-001-t.jpg\" target=\"_blank\">\n<i>Obras del excelente poeta Garcilasso de la Vega</i></a>",
+  "Description": "Bound together with <i>Dotrina del estoico filosofo Epicteto, que se llama comunmente Enchiridion, traduzido del griego</i>, by Francisco Sánchez (Madrid: Juan de la Cuesta, 1612), first edition.\nSuperlibris of \"Biblioteca de Salvá\" stamped in gold in both covers, and with the seal of Heredia, bound in green morocco. Very rare; only copy thus.\nAcquired with the support of the Lynn Holleran and Chuck Bowman Cervantes Endowment."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1306/1612-Madrid-Cuesta-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1306&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1306.gif"
+ },
+ "edition_key": "1306",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1612-Madrid-Cuesta-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1306/1612-Madrid-Cuesta-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1306/1612-Madrid-Cuesta-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1306/1612-Madrid-Cuesta-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1306&image=1612-Madrid-Cuesta-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1612-Madrid-Cuesta-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1306/1612-Madrid-Cuesta-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1306/1612-Madrid-Cuesta-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1306/1612-Madrid-Cuesta-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1306&image=1612-Madrid-Cuesta-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

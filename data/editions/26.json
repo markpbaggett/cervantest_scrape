@@ -1,0 +1,1307 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=8&orderBy=1",
+  "listing_page": 8,
+  "listing_position": 143,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=26&orderBy=1&page=1",
+  "gallery_image_count": 35
+ },
+ "edition_id": "26",
+ "fields": {
+  "Year": "1755",
+  "Place": "London",
+  "Publisher": "A. Millar, et al.",
+  "Title": "The History and Adventures of the Renowned Don Quixote",
+  "Author": "",
+  "Translator": "Tobias Smollett",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "2",
+  "Size": "4to large",
+  "Index": "b. Editions",
+  "References": "A51; S356; G283; RR453; P52485; GG130-134",
+  "Library": "TAMU",
+  "Illustrations": "Contains 28 illustrations by Francis Hayman (one frontis + 27 chapter illustrations) engraved by Charles Grignion (12), Simon François Ravenet (8), Gérard Scotin (6), and Johann Sebastien Müller (2), after a special series of drawings now in the print collection of the British Museum. The same drawings were newly-engraved by G. V. Neist in a smaller format for the second edition (1761), third (1765), fourth (1770), fifth (1782) editions, and for London: W. Longman, 1786. Givanel only mentions 25 illustrations.",
+  "Description": "First edition of Tobias Smollett´s translation. A splendid edition, with armorial ex libris."
+ },
+ "fields_html": {
+  "Year": "<b>1755</b>",
+  "Publisher": "A. Millar, <i>et al</i>.",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-003-t.jpg\" target=\"_blank\">\n<i>The History and Adventures of the Renowned Don Quixote </i></a>",
+  "Description": "First edition of Tobias Smollett´s translation. A splendid edition, with armorial <i>ex libris</i>."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=26&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/26.gif"
+ },
+ "edition_key": "26",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1755-London-Millar-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-001-x.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-001-x",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Ex libris",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "",
+    "Image Dimension": "233 x 174",
+    "Page Dimension": "279 x 219",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Ex libris<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1755-London-Millar-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Charles Grignion",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Truth (Athena) and Comedy knock down the buildings of Knight Errant Novels",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.3 Allegorical/symbolic representations",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. t.p.",
+    "Image Dimension": "230 x 174",
+    "Page Dimension": "279 x 219",
+    "Commentary": "In the foreground, Comedy (with comedy mask and sword) knocks down a gothic castle protected by a dragon (Knight Errant Books, Gothic literature); from a tower of this castle, a dwarf blows a horn (reference to chapter 2:1).\nIn the background, in front of a classical temple, Athena (Wisdom or Truth with a shining shield) pushes away a deformed dwarf, a four-armed Moorish and a pair of shadows (don Quixote and Dulcinea or doña Rodríguez? Durandarte and Belerma?).\nThis frontispiece continues the liking for allegorical frontispieces that began with Coypel (Paris: Surugue, 1723 - 1724) and with Vanderbank (London: Tonson, 1738).\nIllustration of great beauty (see Comedy's figure); excellent engraving and drawing.",
+    "Notes": "1 - \"In the Frontispiece the Designer seems to have imbided the true spirit of Cervantes, and to have made a full display of the extravagance of Quixotism or Knight-Errantry. The strong Castles, which have been raised in the romantic ages of Chivalry, are here represented as falling to ruins on the appearance of Minerva, who by the mirror which she holds in her hand, reflecting the rays of science on the edifices of folly, exposes at once the ridiculous notions of romance. The gloom of falsehood being exposed, Truth hastily advances on the mansions of superstition, where the shield is suspended over the castle-gate; which she cleaves asunder, and by putting her hand against the gate the fabric gives way, the pillars separate into their different parts, and the massy building falls to the ground: While the Knight-Errant, with his Squire, placed in the shade, seem to be attempting to defend against the emanations of light and wisdom, two ladies who are travelling at a distance” (by J. Stratford, editor, in London: S. Rousseau, 1811)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Charles Grignion</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.3 Allegorical/symbolic representations<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, Comedy (with comedy mask and sword) knocks down a gothic castle protected by a dragon (Knight Errant Books, Gothic literature); from a tower of this castle, a dwarf blows a horn (reference to chapter 2:1). <br/>In the background, in front of a classical temple, Athena (Wisdom or Truth with a shining shield) pushes away a deformed dwarf, a four-armed Moorish and a pair of shadows (don Quixote and Dulcinea or doña Rodríguez? Durandarte and Belerma?). <br/>This frontispiece continues the liking for allegorical frontispieces that began with Coypel (Paris: Surugue, 1723 - 1724) and with Vanderbank (London: Tonson, 1738). <br/>Illustration of great beauty (see Comedy's figure); excellent engraving and drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1755-London-Millar-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1755-London-Millar-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1755-London-Millar-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-005.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1755-London-Millar-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Charles Grignion I",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted by the innkeeper at the inn",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 17",
+    "Image Dimension": "240 x 177",
+    "Page Dimension": "279 x 219",
+    "Commentary": "Conventional composition.\nDon Quixote knelt down, the innkeeper with a book and a sword, doña Molinera holding the spurs, doña Tolosa (without don Quixote's sword) and a boy with a candle (two more figures do not appear in Cervantes' text).\nMonumental figures, well-drawn and engraved, and clearly-influenced by Vanderbank's style (see Vanderbank's same episode illustration in London: Tonson, 1738).\nLight and shadow effects (moon light) masterly reproduced by engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Charles Grignion I</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Conventional composition. <br/>Don Quixote knelt down, the innkeeper with a book and a sword, doña Molinera holding the spurs, doña Tolosa (without don Quixote's sword) and a boy with a candle (two more figures do not appear in Cervantes' text). <br/>Monumental figures, well-drawn and engraved, and clearly-influenced by Vanderbank's style (see Vanderbank's same episode illustration in London: Tonson, 1738). <br/>Light and shadow effects (moon light) masterly reproduced by engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1755-London-Millar-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Charles Grignion I",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote returns at home taken by Pedro Alonso",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 5",
+    "Subject": "5.3 DQ returns home",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 27",
+    "Image Dimension": "233 x 174",
+    "Page Dimension": "279 x 219",
+    "Commentary": "After his first sally, don Quixote, on Pedro Alonso's mule, returns at home.\nThe housekeeper, his niece and the priest (or the barber) receive them. Rocinante carries don Quixote's arms.\nMonumental figures, well-drawn and engraved, influenced by Vanderbank and Van der Gucht's styles.\nDetailed setting that shows English liking for the picturesque.",
+    "Notes": "1 - This episode was not represented in London: Tonson, 1738."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Charles Grignion I</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.3 DQ returns home<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "After his first sally, don Quixote, on Pedro Alonso's mule, returns at home. <br/>The housekeeper, his niece and the priest (or the barber) receive them. Rocinante carries don Quixote's arms. <br/>Monumental figures, well-drawn and engraved, influenced by Vanderbank and Van der Gucht's styles. <br/>Detailed setting that shows English liking for the picturesque."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1755-London-Millar-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Louis Gérard Scotin (?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Grisóstomo´s burial and Marcela´s appearance",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 14",
+    "Subject": "14.3 Marcela’s appearance and speech\n14.4 Burial of Grisóstomo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 75",
+    "Image Dimension": "232 x 178",
+    "Page Dimension": "279 x 219",
+    "Commentary": "In the foreground, two shepherds digging Grisóstomo's grave.\nIn the background (down), Grisóstomo's corpse surrounded by don Quixote, Sancho, Ambrosio, Vivaldo and shepherds; they all look at Marcela (up).\nConventional composition, but Hayman´s drawing and Scotin's engraving make it unique.\nGrisóstomo's figure is remarkable; draw as a classical lying Christ (figure of great beauty).",
+    "Notes": "1 - Clearly influenced by Vanderbank's style."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.3 Marcela’s appearance and speech<br/>14.4 Burial of Grisóstomo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, two shepherds digging Grisóstomo's grave. <br/>In the background (down), Grisóstomo's corpse surrounded by don Quixote, Sancho, Ambrosio, Vivaldo and shepherds; they all look at Marcela (up). <br/>Conventional composition, but Hayman´s drawing and Scotin's engraving make it unique. <br/>Grisóstomo's figure is remarkable; draw as a classical lying Christ (figure of great beauty)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1755-London-Millar-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Johann Sebastien Müller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Night fighting with Maritornes",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.2 Episode of Maritornes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 92",
+    "Image Dimension": "228 x 177",
+    "Page Dimension": "279 x 219",
+    "Commentary": "In the foreground, lighted by the innkeeper's candle, Sancho fighting with Maritornes and the muleteer.\nIn the background, don Quixote lies half dead.\nConventional composition and well-known scene, but Hayman's realism makes it unique (see muleteer's face, half-naked Maritornes, inn setting...).",
+    "Notes": "1 - This adventure was represented in London: Tonson, 1738, but in a previous moment."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#144\">Johann Sebastien Müller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.2 Episode of Maritornes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, lighted by the innkeeper's candle, Sancho fighting with Maritornes and the muleteer. <br/>In the background, don Quixote lies half dead. <br/>Conventional composition and well-known scene, but Hayman's realism makes it unique (see muleteer's face, half-naked Maritornes, inn setting...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1755-London-Millar-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Charles Grignion I",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho counts don Quixote's teeth",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.2 SP counting DQ’s teeth",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 106",
+    "Image Dimension": "230 x 175",
+    "Page Dimension": "279 x 219",
+    "Commentary": "Don Quixote, after having fought with a flock of sheep, has been stoned by the shepherds; Sancho counts how many teeth remain in his mouth.\nFrom the whole episode, it has been chosen a comical/kind scene that shows the mutual care relation between don Quixote and Sancho; it has been chosen neither the previous fight nor the next scene (don Quixote and Sancho vomiting), two scenes of crude humour.\nIn the background, the shepherds bringing the flock together.",
+    "Notes": "1 - This episode was already represented by Vanderbank in London: Tonson, 1738."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Charles Grignion I</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.2 SP counting DQ’s teeth<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote, after having fought with a flock of sheep, has been stoned by the shepherds; Sancho counts how many teeth remain in his mouth. <br/>From the whole episode, it has been chosen a comical/kind scene that shows the mutual care relation between don Quixote and Sancho; it has been chosen neither the previous fight nor the next scene (don Quixote and Sancho vomiting), two scenes of crude humour. <br/>In the background, the shepherds bringing the flock together."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1755-London-Millar-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Simon François Ravenet",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeats Alonso López",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 111",
+    "Image Dimension": "236 x 175",
+    "Page Dimension": "279 x 219",
+    "Commentary": "At night, don Quixote makes the companions of a dead body flee away (in the background); one of them is Alonso López.\nIn the foreground, lighted by a fallen torch, don Quixote aims his lance against him.\nSancho observes him holding a chicken; \"andaba ocupado desbalijando una acémila de repuesto que traían aquellos buenos señores bien abastecida de cosas de comer\" (19:1).\nExcellent drawing and engraving.",
+    "Notes": "1 - This episode was not represented in London: Tonson, 1738."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#171\">Simon François Ravenet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At night, don Quixote makes the companions of a dead body flee away (in the background); one of them is Alonso López. <br/>In the foreground, lighted by a fallen torch, don Quixote aims his lance against him. <br/>Sancho observes him holding a chicken; \"andaba ocupado desbalijando una acémila de repuesto que traían aquellos buenos señores bien abastecida de cosas de comer\" (19:1). <br/>Excellent drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1755-London-Millar-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Simon François Ravenet",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote observes the recently-conquered barber basin (Mambrino's helmet)",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 126",
+    "Image Dimension": "233 x 176",
+    "Page Dimension": "279 x 219",
+    "Commentary": "In the foreground, don Quixote, mounted on Rocinante, raises a barber basin (Mambrino´s helmet); Sancho observes him and laughs.\nIn the background, the defeated barber flees away.\nLarge-size figures, well-drawn and engraved.",
+    "Notes": "1 - This episode was also represented in London: Tonson, 1738, but in a different way."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#171\">Simon François Ravenet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote, mounted on Rocinante, raises a barber basin (Mambrino´s helmet); Sancho observes him and laughs. <br/>In the background, the defeated barber flees away. <br/>Large-size figures, well-drawn and engraved."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1755-London-Millar-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Simon François Ravenet",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho beaten by Cardenio",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.3 Cardenio attacks DQ and SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 159",
+    "Image Dimension": "235 x 179",
+    "Page Dimension": "279 x 219",
+    "Commentary": "After beating don Quixote and Sancho, Cardenio leaves and the goatherd appears to help them.\nNot too much accurate; according to Cervantes' text, the goatherd is also beaten by Cardenio.\nThe engraving is excelent; the drawing rather unexpressive (neither Cardenio does look like a violent mad man, nor don Quixote and Sancho like just beaten).",
+    "Notes": "1 - Some details by etching.\n2 - Vanderbank chose the previous dialog (London: Tonson, 1738)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#171\">Simon François Ravenet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.3 Cardenio attacks DQ and SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "After beating don Quixote and Sancho, Cardenio leaves and the goatherd appears to help them. <br/>Not too much accurate; according to Cervantes' text, the goatherd is also beaten by Cardenio. <br/>The engraving is excelent; the drawing rather unexpressive (neither Cardenio does look like a violent mad man, nor don Quixote and Sancho like just beaten).",
+    "Notes": "1 - Some details by etching. <br/>2 - Vanderbank chose the previous dialog (London: Tonson, 1738)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1755-London-Millar-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Charles Grignion I",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The priest, the barber and Cardenio encounter Dorotea",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 195",
+    "Image Dimension": "233 x 175",
+    "Page Dimension": "279 x 219",
+    "Commentary": "In the center, Dorotea, washing his feet into a stream and with his hair spread; from the left, the priest, the barber and Cardenio appear, surprising Dorotea.\nTypified composition for 18th century editions.\nDrawing, engraving and shading are excellent; Dorotea´s figure of great beauty (even showing her breast).",
+    "Notes": "1 - Clearly influenced by Vanderbank's style (London: Tonson, 1738)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Charles Grignion I</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the center, Dorotea, washing his feet into a stream and with his hair spread; from the left, the priest, the barber and Cardenio appear, surprising Dorotea. <br/>Typified composition for 18th century editions. <br/>Drawing, engraving and shading are excellent; Dorotea´s figure of great beauty (even showing her breast)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1755-London-Millar-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Louis Gérard Scotin",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote meets Princess Micomicona (Dorotea)",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 211",
+    "Image Dimension": "231 x 177",
+    "Page Dimension": "279 x 219",
+    "Commentary": "Typified composition in 18th century editions.\nIn the foreground, Micomicona (Dorotea) kneels down before don Quixote, who tries to prevent her from doing it, while Sancho introduces her to the knight; also the barber disguised with a beard as her squire.\nIn the background, the priest and Cardenio are \"hidden\".\nThe young man on the right does not appear in Cervantes' text.\nDon Quixote's arms remain on a tree (reference to his previous penance).\nDrawing and engraving are excelent (see pleats in Micomicona's dress, her face, barber's face...).",
+    "Notes": "1 - This episode was already represented in London: Tonson, 1738; Hayman's composition is almost an inverted copy of Vanderbank's illustration."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#185\">Louis Gérard Scotin</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Typified composition in 18th century editions. <br/>In the foreground, Micomicona (Dorotea) kneels down before don Quixote, who tries to prevent her from doing it, while Sancho introduces her to the knight; also the barber disguised with a beard as her squire. <br/>In the background, the priest and Cardenio are \"hidden\". <br/>The young man on the right does not appear in Cervantes' text. <br/>Don Quixote's arms remain on a tree (reference to his previous penance). <br/>Drawing and engraving are excelent (see pleats in Micomicona's dress, her face, barber's face...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1755-London-Millar-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Charles Grignion I",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacks the wineskins",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 270",
+    "Image Dimension": "236 x 174",
+    "Page Dimension": "279 x 219",
+    "Commentary": "Don Quixote attacks the wineskins (accurate to Cervantes' text: asleep, dressing his shirt, a night-cap, a blanket wrapped around his left arm and wielding his sword).\nThe innkeeper, prepared to hit him, tries to stop him; the barber, the priest, Sancho and Dorotea observe the scene.\nScene resolved with naturalism.\nSancho's figure (almost as a grotesque buffoon) is remarkable.",
+    "Notes": "1 - This episode was also represented by Vanderbank in London: Tonson, 1738, but in a different way."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Charles Grignion I</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote attacks the wineskins (accurate to Cervantes' text: asleep, dressing his shirt, a night-cap, a blanket wrapped around his left arm and wielding his sword). <br/>The innkeeper, prepared to hit him, tries to stop him; the barber, the priest, Sancho and Dorotea observe the scene. <br/>Scene resolved with naturalism. <br/>Sancho's figure (almost as a grotesque buffoon) is remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1755-London-Millar-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Simon François Ravenet",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dorotea defends Cardenio and Luscinda",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 36",
+    "Subject": "36.1 Arrival of Luscinda, Don Fernando at inn\n36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 281",
+    "Image Dimension": "237 x 180",
+    "Page Dimension": "279 x 219",
+    "Commentary": "Tendernes and drama are combined in this scene; the loving encounter between Cardenio and Luscinda opposed to Dorotea preventing don Fernando from drawing his sword.\nThe priest and Sancho, frightened, observe the scene (the barber should appear too).\nIllustration of great beauty (see Dorotea and Luscinda's figures) and fine engraving (see Luscinda's dress).",
+    "Notes": "1 - This episode was also represented by Vanderbank in London: Tonson, 1738, but in a different way. Vanderbank is colder."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#171\">Simon François Ravenet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "36.1 Arrival of Luscinda, Don Fernando at inn<br/>36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Tendernes and drama are combined in this scene; the loving encounter between Cardenio and Luscinda opposed to Dorotea preventing don Fernando from drawing his sword. <br/>The priest and Sancho, frightened, observe the scene (the barber should appear too). <br/>Illustration of great beauty (see Dorotea and Luscinda's figures) and fine engraving (see Luscinda's dress)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1755-London-Millar-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Charles Grignion I",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dispute at the inn about the barber basin (Mambrino's helmet) and the packsaddle",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 353",
+    "Image Dimension": "231 x 175",
+    "Page Dimension": "279 x 219",
+    "Commentary": "In the center, the barber maese Nicolás declares before the mocked barber that the basin is Mambrino's helmet; on the left, don Quixote seizes Sancho, who wants to recuperate the stolen packsaddle; the priest and several characters (don Fernando, officers of justice...) observe the scene.\nEnglish picturesque setting; some anecdotal details (dog).\nExcellent drawing and engraving.",
+    "Notes": "1 - This episode was also represented by Vanderbank in London: Tonson, 1738, but in a different moment."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Charles Grignion I</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the center, the barber maese Nicolás declares before the mocked barber that the basin is Mambrino's helmet; on the left, don Quixote seizes Sancho, who wants to recuperate the stolen packsaddle; the priest and several characters (don Fernando, officers of justice...) observe the scene. <br/>English picturesque setting; some anecdotal details (dog). <br/>Excellent drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1755-London-Millar-02-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 20,
+   "filename": "1755-London-Millar-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 21,
+   "filename": "1755-London-Millar-02-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 22,
+   "filename": "1755-London-Millar-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Louis Gérard Scotin",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote encounters the enchanted Dulcinea",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 54",
+    "Image Dimension": "230 x 174",
+    "Page Dimension": "279 x 219",
+    "Commentary": "Don Quixote and Sancho kneel down before three peasant girls while Sancho introduces one of them as the enchanted Dulcinea and holds the reins of her donkey.\nScene resolved with 18th century conventional composition.\nMonumental figures and remarkable setting (detailed landscape).\nCarefully-drawn and engraved gestures.",
+    "Notes": "1 - See Vanderbank's same episode illustration in London: Tonson, 1738."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#185\">Louis Gérard Scotin</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho kneel down before three peasant girls while Sancho introduces one of them as the enchanted Dulcinea and holds the reins of her donkey. <br/>Scene resolved with 18th century conventional composition. <br/>Monumental figures and remarkable setting (detailed landscape). <br/>Carefully-drawn and engraved gestures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1755-London-Millar-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Louis Gérard Scotin",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeats the Knight of the Mirrors",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 80",
+    "Image Dimension": "231 x 176",
+    "Page Dimension": "279 x 219",
+    "Commentary": "Don Quixote defeats the Knight of the Mirrors (Sansón Carrasco) and his squire (Tomé Cecial) takes off his fake nose to stop don Quixote and prevent him from hurting Carrasco.\nIllustration close to that by Coypel (Paris: Surugue, 1723 - 1724); Tomé Cecial's figure is almost a copy.\nIn Coypel's illustration, don Quixote appeared showing mercy; now, he is more defiant (he wields his sword towards Carrasco's neck).\nSancho remains climbed on the tree.\nDrawing and engraving are excellent; large-size figures.",
+    "Notes": "1 - This episode was also represented by Vanderbank in London: Tonson, 1738, but in a previous moment."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#185\">Louis Gérard Scotin</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote defeats the Knight of the Mirrors (Sansón Carrasco) and his squire (Tomé Cecial) takes off his fake nose to stop don Quixote and prevent him from hurting Carrasco. <br/>Illustration close to that by Coypel (Paris: Surugue, 1723 - 1724); Tomé Cecial's figure is almost a copy. <br/>In Coypel's illustration, don Quixote appeared showing mercy; now, he is more defiant (he wields his sword towards Carrasco's neck). <br/>Sancho remains climbed on the tree. <br/>Drawing and engraving are excellent; large-size figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1755-London-Millar-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Johann Sebastien Müller",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Basilio gets married with Quiteria",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 21",
+    "Subject": "21.1 Basilio’s deception\n21.2 Marriage of Basilio and Quiteria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 127",
+    "Image Dimension": "233 x 174",
+    "Page Dimension": "279 x 219",
+    "Commentary": "Two groups of figures:\nOn the left, the priest marrying Basilio, \"deadly injured\", and Quiteria; Sancho observes them with distrust.\nOn the right, don Quixote stops Camacho to allow the wedding.\nIn the background, several figures.\nScene resolved with great beauty (see Basilio and Quiteria's idealized figures in contrast with Sancho's naturalist face, almost grotesque).\nDrawing and engraving are excellent.",
+    "Notes": "1 - This episode was also represented by Vanderbank in London: Tonson, 1738, but in a different moment."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#144\">Johann Sebastien Müller</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.1 Basilio’s deception<br/>21.2 Marriage of Basilio and Quiteria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Two groups of figures: <br/>On the left, the priest marrying Basilio, \"deadly injured\", and Quiteria; Sancho observes them with distrust. <br/>On the right, don Quixote stops Camacho to allow the wedding. <br/>In the background, several figures. <br/>Scene resolved with great beauty (see Basilio and Quiteria's idealized figures in contrast with Sancho's naturalist face, almost grotesque). <br/>Drawing and engraving are excellent."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1755-London-Millar-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Simon François Ravenet",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacks Maese Pedro's puppets",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 163",
+    "Image Dimension": "234 x 173",
+    "Page Dimension": "279 x 219",
+    "Commentary": "Don Quixote attacking the puppets of Maese Pedro's theater; Sancho tries to stop him and Maese Pedro appears from behind the set (he should wear a patch); in the foreground, the boy, Maese Pedro's servant, who was telling the story.\nOther figures observe the scene with astonishment and laughing.\nScene resolved without too much originality, with good drawing and unequal engraving.",
+    "Notes": "1 - This episode was not represented in London: Tonson, 1738."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#171\">Simon François Ravenet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote attacking the puppets of Maese Pedro's theater; Sancho tries to stop him and Maese Pedro appears from behind the set (he should wear a patch); in the foreground, the boy, Maese Pedro's servant, who was telling the story. <br/>Other figures observe the scene with astonishment and laughing. <br/>Scene resolved without too much originality, with good drawing and unequal engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1755-London-Millar-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Simon François Ravenet",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote makes a bow before the Duchess",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 186",
+    "Image Dimension": "234 x 173",
+    "Page Dimension": "279 x 219",
+    "Commentary": "Don Quixote and Sancho encounter the Duchess hunting.\nThis episode allows to represent both don Quixote and Sancho in a comical way (both of them fallen on the ground from their mounts), but Hayman has preferred to represent only Sancho fallen, while don Quixote is already up and making a bow before the Duchess.\nThis image of the Duchess ridding a horse and holding a goshawk will be habitual in 18th century editions.\nExcellent drawing and engraving.",
+    "Notes": "1 - This episode was not represented in London: Tonson, 1738."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#171\">Simon François Ravenet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho encounter the Duchess hunting. <br/>This episode allows to represent both don Quixote and Sancho in a comical way (both of them fallen on the ground from their mounts), but Hayman has preferred to represent only Sancho fallen, while don Quixote is already up and making a bow before the Duchess. <br/>This image of the Duchess ridding a horse and holding a goshawk will be habitual in 18th century editions. <br/>Excellent drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1755-London-Millar-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-009.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-009",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Louis Gérard Scotin",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The housekeeper and the niece prevent Sancho from visiting don Quixote",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 SP fights with housekeeper and niece",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 189",
+    "Image Dimension": "225 x 174",
+    "Page Dimension": "279 x 219",
+    "Commentary": "In the right foreground, the housekeeper and the niece preventing Sancho from going into the house; also the greyhound.\nIn the left background, after hearing Sancho's shouts, don Quixote, the barber and the priest go out of the house.\nSimple composition, but with excellent drawing (see housekeeper and Sancho's figures in tension) and engraving.",
+    "Notes": "1 - According to its own reference, this illustration is situated in Part II, Book II, Chapter 14, f.p. 189 (of this edition or 31:2), but this reference is wrong. It should be in Part II, Book I, Chapter 2, between pp. 10 and 11 (of this edition or 2:2).\n2 - This episode was not represented in London: Tonson, 1738."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#185\">Louis Gérard Scotin</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 SP fights with housekeeper and niece<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the right foreground, the housekeeper and the niece preventing Sancho from going into the house; also the greyhound. <br/>In the left background, after hearing Sancho's shouts, don Quixote, the barber and the priest go out of the house. <br/>Simple composition, but with excellent drawing (see housekeeper and Sancho's figures in tension) and engraving.",
+    "Notes": "1 - According to its own reference, this illustration is situated in Part II, Book II, Chapter 14, f.p. 189 (of this edition or 31:2), but this reference is wrong. It should be in Part II, Book I, Chapter 2, between pp. 10 and 11 (of this edition or 2:2). <br/>2 - This episode was not represented in London: Tonson, 1738."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1755-London-Millar-02-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-010.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-010",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Charles Grignion I",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The ecclesiastic leaves the table of the Duke",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.1 DQ and the ecclesiastic",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 194",
+    "Image Dimension": "230 x 172",
+    "Page Dimension": "279 x 219",
+    "Commentary": "During a meal with the Duke, the Duchess, don Quixote and Sancho, an ecclesiastic gets angry with the Duke and the Duchess because they are humouring don Quixote.\nScene resolved with austerity (furniture, clothes, table... without French baroquism); background architecture is austere too, so the characters are highlighted.\nAs an habitual anecdotal detail in Hayman, there is a dog.",
+    "Notes": "1 - This episode was also represented by Vanderbank in London: Tonson, 1738, but in a previous moment."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Charles Grignion I</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.1 DQ and the ecclesiastic<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "During a meal with the Duke, the Duchess, don Quixote and Sancho, an ecclesiastic gets angry with the Duke and the Duchess because they are humouring don Quixote. <br/>Scene resolved with austerity (furniture, clothes, table... without French baroquism); background architecture is austere too, so the characters are highlighted. <br/>As an habitual anecdotal detail in Hayman, there is a dog."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1755-London-Millar-02-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-011.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-011",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Charles Grignion I",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's dinner at Barataria Island",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 284",
+    "Image Dimension": "231 x 173",
+    "Page Dimension": "279 x 219",
+    "Commentary": "Sancho sat upset at an empty table while Pedro Recio orders one servant to take away the dishes.\nScene resolved with more austerity than in French illustrations.\nConventional composition.\nAs in the previous illustration, austere background arquitecture; now, there is one allegory of Justice, reference to Sancho's good government.\nSee central female figure, of great beauty in drawing and engraving.",
+    "Notes": "1 - This episode was also represented by Vanderbank in London: Tonson, 1738, but in a different way."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Charles Grignion I</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Sancho sat upset at an empty table while Pedro Recio orders one servant to take away the dishes. <br/>Scene resolved with more austerity than in French illustrations. <br/>Conventional composition. <br/>As in the previous illustration, austere background arquitecture; now, there is one allegory of Justice, reference to Sancho's good government. <br/>See central female figure, of great beauty in drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1755-London-Millar-02-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-012.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-012",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Charles Grignion I",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's night adventure with doña Rodríguez",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 296",
+    "Image Dimension": "227 x 173",
+    "Page Dimension": "279 x 219",
+    "Commentary": "From the whole episode, Hayman has chosen one moment of fine humour; the funny description of don Quixote and doña Rodríguez has been masterly represented (see doña Rodríguez' realistic face).\nFrom the door, one Duchess' maiden observes doña Rodríguez going into don Quixote's room.\nExcellent drawing and engraving.",
+    "Notes": "\"Bellísima estampa. No busquemos aquí -como tampoco en los anteriores, las de Vanderbank- fidelidad literal al texto cervantino, ni absoluta propiedad en las figuras o en la indumentaria, ni eso que más tarde el siglo XIX llamará «sabor local». Aquí el Quijote está transformado, esto es, realmente traducido a la vida inglesa de a mediados del siglo XVIII. Es el instante en que, pasado el susto del primer momento en el cual lo mismo la dueña que Don Quijote se tomaron mutuamente por fantasmas o ánimas del purgatorio, Doña Rodríguez vuelve al aposento de aquél, después de encender de nuevo la vela\" (GG132)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Charles Grignion I</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "From the whole episode, Hayman has chosen one moment of fine humour; the funny description of don Quixote and doña Rodríguez has been masterly represented (see doña Rodríguez' realistic face). <br/>From the door, one Duchess' maiden observes doña Rodríguez going into don Quixote's room. <br/>Excellent drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1755-London-Millar-02-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-013.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-013",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Charles Grignion I",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho discovers don Diego de la Llana´s daughter disguised as a man",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 49",
+    "Subject": "49.3 SP discovers a lady disguised as a man",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 305",
+    "Image Dimension": "238 x 176",
+    "Page Dimension": "279 x 219",
+    "Commentary": "During his night round in Barataria Island, Governor Sancho discovers don Diego de la Llana's daughter disguised as a man. One soldier lights her with a lantern and one boy with a candle.\nLight and shadow contrasts are not too much intense due to full moon light.\nRemarkable setting.\nGood and realistic drawing; well-engraved figures.",
+    "Notes": "1 - This episode was not represented in London: Tonson, 1738.\n2 - \"La escena está muy bien compuesta, pero es artificiosa. Tipos e indumentaria son contemporáneos del artista. Y esa plaza monumental, en la que operan Sancho y su ronda, ni es de la Ínsula Barataria, ni española, ni siquiera inglesa. Parece más bien el centro de una vaga ciudad italiana, que el artista, hendido de reminiscencias clásicas y académicas, como su propio siglo, probablemente ha visto sólo en imaginación\" (Givanel 132)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Charles Grignion I</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "49.3 SP discovers a lady disguised as a man<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "During his night round in Barataria Island, Governor Sancho discovers don Diego de la Llana's daughter disguised as a man. One soldier lights her with a lantern and one boy with a candle. <br/>Light and shadow contrasts are not too much intense due to full moon light. <br/>Remarkable setting. <br/>Good and realistic drawing; well-engraved figures.",
+    "Notes": "1 - This episode was not represented in London: Tonson, 1738. <br/>2 - \"La escena está muy bien compuesta, pero es artificiosa. Tipos e indumentaria son contemporáneos del artista. Y esa plaza monumental, en la que operan Sancho y su ronda, ni es de la Ínsula Barataria, ni española, ni siquiera inglesa. Parece más bien el centro de una vaga ciudad italiana, que el artista, hendido de reminiscencias clásicas y académicas, como su propio siglo, probablemente ha visto sólo en imaginación\" (Givanel 132)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1755-London-Millar-02-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-014.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-014",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Simon François Ravenet",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Teresa Panza receives a letter and presents from the Duchess",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 50",
+    "Subject": "50.1 Duchess’s page takes letter and presents to SP’s wife",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 311",
+    "Image Dimension": "235 x 173",
+    "Page Dimension": "279 x 219",
+    "Commentary": "The Duchess' page, knelt down before Teresa Panza, gives her letters and presents from Sancho and the Duchess.\nAccurate details to Cervantes' text: Sanchica appears barefoot and Teresa holding a distaff of tow.\nHabitual scene in 18th century editions.\nSetting, clothes and details according to English liking for picturesquism.\nLarge-size figures.\nExcellent drawing and engraving.",
+    "Notes": "1 - Clearly influenced by Vanderbank's same episode illustration (London: Tonson, 1738)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#171\">Simon François Ravenet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "50.1 Duchess’s page takes letter and presents to SP’s wife<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The Duchess' page, knelt down before Teresa Panza, gives her letters and presents from Sancho and the Duchess. <br/>Accurate details to Cervantes' text: Sanchica appears barefoot and Teresa holding a distaff of tow. <br/>Habitual scene in 18th century editions. <br/>Setting, clothes and details according to English liking for picturesquism. <br/>Large-size figures. <br/>Excellent drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "1755-London-Millar-02-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-015.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-015",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Charles Grignion I",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Adventure of the enchanted head",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.4 Episode of the enchanted head",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 400",
+    "Image Dimension": "234 x 174",
+    "Page Dimension": "279 x 219",
+    "Commentary": "After hearing the answer of the enchanted head, Sancho gets angry and don Quixote shouts him: \"Bestia [...], ¿qué quieres que te responda?\" (62:2).\nSancho's gesture has been exaggerated.\nDon Antonio, his wife and friends observe the scene.\nScene resolved with great austerity.\nFigures of great beauty (see women's faces), but without too much relation between them.\nThe enchanted head as a Roman bust (accurate to Cervantes' text).\nExcellent drawing and engraving.",
+    "Notes": "1 - This episode was not represented in London: Tonson, 1738."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Charles Grignion I</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.4 Episode of the enchanted head<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "After hearing the answer of the enchanted head, Sancho gets angry and don Quixote shouts him: \"Bestia [...], ¿qué quieres que te responda?\" (62:2). <br/>Sancho's gesture has been exaggerated. <br/>Don Antonio, his wife and friends observe the scene. <br/>Scene resolved with great austerity. <br/>Figures of great beauty (see women's faces), but without too much relation between them. <br/>The enchanted head as a Roman bust (accurate to Cervantes' text). <br/>Excellent drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "1755-London-Millar-02-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-016.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-016",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Louis Gérard Scotin",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote stops Sancho whipping himself",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 71",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p.",
+    "Image Dimension": "231 x 176",
+    "Page Dimension": "279 x 219",
+    "Commentary": "Don Quixote prevents Sancho from continuing whipping himself.\nAccurate representation.\nExcellent drawing and engraving in both figures; Sancho's one is very remarkable.\n\"Acudió Don Quijote luego al son de la lastimada voz y del golpe del riguroso azote, y asiendo del torcido cabestro que le servía de corbacho a Sancho, le dijo: No permita la suerte, Sancho amigo, que por el gusto mío pierdas tú la vida\" (71:2).",
+    "Notes": "1 - Clearly influenced by Vanderbank's same episode illustration (London: Tonson, 1738)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#185\">Louis Gérard Scotin</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote prevents Sancho from continuing whipping himself. <br/>Accurate representation. <br/>Excellent drawing and engraving in both figures; Sancho's one is very remarkable. <br/>\"Acudió Don Quijote luego al son de la lastimada voz y del golpe del riguroso azote, y asiendo del torcido cabestro que le servía de corbacho a Sancho, le dijo: No permita la suerte, Sancho amigo, que por el gusto mío pierdas tú la vida\" (71:2)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1755-London-Millar-02-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/26/1755-London-Millar-02-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/26/1755-London-Millar-02-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/26/1755-London-Millar-02-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=26&image=1755-London-Millar-02-017.jpg"
+   },
+   "fields": {
+    "Image": "1755-London-Millar-02-017",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman",
+    "Engraver": "Simon François Ravenet",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho returns at home",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 73",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 458",
+    "Image Dimension": "235 x 177",
+    "Page Dimension": "279 x 219",
+    "Commentary": "Sancho and don Quixote returns to their village.\nIn the foreground, Sancho is welcome by his wife and daughter (realistic figures).\nSancho's donkey carries the clothes of Altisidora's episode (the mitre should be a capirote with painted devils).\nIn the background, don Quixote, the priest, the barber and the housekeeper.\nAs an habitual anecdotal detail in Hayman's illustrations, there is one dog.\nHayman chooses this episode as last illustration, not don Quixote's last will or death.\nExcellent drawing and engraving.",
+    "Notes": "1 - This episode was not represented in London: Tonson, 1738; Vanderbank chose \"Don Quixote's last will\" as last illustration."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#96\">Francis Hayman</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#171\">Simon François Ravenet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Sancho and don Quixote returns to their village. <br/>In the foreground, Sancho is welcome by his wife and daughter (realistic figures). <br/>Sancho's donkey carries the clothes of Altisidora's episode (the mitre should be a <i>capirote</i> with painted devils). <br/>In the background, don Quixote, the priest, the barber and the housekeeper. <br/>As an habitual anecdotal detail in Hayman's illustrations, there is one dog. <br/>Hayman chooses this episode as last illustration, not don Quixote's last will or death. <br/>Excellent drawing and engraving."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

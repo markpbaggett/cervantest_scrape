@@ -1,0 +1,624 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=23&orderBy=1",
+  "listing_page": 23,
+  "listing_position": 441,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=130&orderBy=1&page=1",
+  "gallery_image_count": 17
+ },
+ "edition_id": "130",
+ "fields": {
+  "Year": "1857",
+  "Place": "New York",
+  "Publisher": "Appleton",
+  "Title": "Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "Peter Motteux; Charles Jarvis; Tobias Smollett",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "S435; P52557; RR508",
+  "Library": "TAMU",
+  "Illustrations": "Contains a frontispiece and 14 chapter illustrations wood-engraved by John William Orr after John Gilbert's illustrations (London: Charles Daly, 1842; also in London: Bohn, 1842). It has the same wooden blocks first engraved for New York: Appleton, 1853.",
+  "Description": "This is the second edition. Suñé estimates 1855 and 1869 for these editions."
+ },
+ "fields_html": {
+  "Year": "<b>1857</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quixote de la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=130&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/130.gif"
+ },
+ "edition_key": "130",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1854-New-York-Appleton-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes\n02.2 Quixote illustration\n02.3 Allegorical/symbolic representations",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>02.2 Quixote illustration<br/>02.3 Allegorical/symbolic representations<br/>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1854-New-York-Appleton-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1854-New-York-Appleton-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1854-New-York-Appleton-01-004-s.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-004-s.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-004-s.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-004-s.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-004-s.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1854-New-York-Appleton-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.2. DQ arrives at inn (castle)\n2.3. DQ received by ”ladies”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 43",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.2. DQ arrives at inn (castle)<br/>2.3. DQ received by ”ladies”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1854-New-York-Appleton-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 47",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1854-New-York-Appleton-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 9",
+    "Subject": "9.2 Conclusion of adventure with Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 65",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "9.2 Conclusion of adventure with Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1854-New-York-Appleton-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 93",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1854-New-York-Appleton-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 149",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1854-New-York-Appleton-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 225",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1854-New-York-Appleton-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 242",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1854-New-York-Appleton-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 284",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1854-New-York-Appleton-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ’s tale of his experience in the cave\n23.2 DQ encounter with the enchanted Dulcinea in the cave",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 327",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ’s tale of his experience in the cave<br/>23.2 DQ encounter with the enchanted Dulcinea in the cave<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1854-New-York-Appleton-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 33",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 362",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1854-New-York-Appleton-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 38",
+    "Subject": "38.1 Trifaldi’s story\n38.2 Arrival of Countess Trifaldi",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 377",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "38.1 Trifaldi’s story<br/>38.2 Arrival of Countess Trifaldi<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1854-New-York-Appleton-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.2 End of SP’s government\n53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 428",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.2 End of SP’s government<br/>53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1854-New-York-Appleton-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/130/1854-New-York-Appleton-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/130/1854-New-York-Appleton-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/130/1854-New-York-Appleton-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=130&image=1854-New-York-Appleton-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1854-New-York-Appleton-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 460",
+    "Image Dimension": "",
+    "Page Dimension": "230 x 140",
+    "Commentary": "",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Bad-preserved paper."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first engraved for New York: Appleton, 1853; excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Bad-preserved paper."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

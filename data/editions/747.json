@@ -1,0 +1,117 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=2&orderBy=1",
+  "listing_page": 2,
+  "listing_position": 28,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=747&orderBy=1&page=1",
+  "gallery_image_count": 4
+ },
+ "edition_id": "747",
+ "fields": {
+  "Year": "1617",
+  "Place": "Barcelona",
+  "Publisher": "Sebastian Matevat",
+  "Title": "Segvnda Parte del ingenioso cavallero Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo small",
+  "Index": "b. Editions",
+  "References": "A3; R16; S17; P51989; BN13",
+  "Library": "TAMU",
+  "Illustrations": "The title page is adorned with a chivalric woodcut of an armed and mounted knight, intended to represent Don Quixote.",
+  "Description": "Text after Valencia 1616 edition. Together with Part I, regarded as first edition of complete Don Quixote in two parts. Very rare as a set; only listed in OCLC. Cushing's copy trimmed and rebound in 19th century leather, with ex libris of Armando Cotarelo Valledor and Joaquim Monzo i Lasala. A gift of Sara and John Lindsey."
+ },
+ "fields_html": {
+  "Year": "<b>1617</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/747/1617-Barcelona-Matevat-01-003-t.jpg\" target=\"_blank\">\n<i>Segvnda Parte del ingenioso cavallero Don Quixote de la Mancha</i></a>",
+  "Description": "Text after Valencia 1616 edition. Together with Part I, regarded as first edition of complete <i>Don Quixote</i> in two parts. Very rare as a set; only listed in OCLC. Cushing's copy trimmed and rebound in 19th century leather, with <i>ex libris</i> of Armando Cotarelo Valledor and Joaquim Monzo i Lasala. A gift of Sara and John Lindsey."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/747/1617-Barcelona-Matevat-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=747&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/747.gif"
+ },
+ "edition_key": "747",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1617-Barcelona-Matevat-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/747/1617-Barcelona-Matevat-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/747/1617-Barcelona-Matevat-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/747/1617-Barcelona-Matevat-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=747&image=1617-Barcelona-Matevat-01-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1617-Barcelona-Matevat-01-002-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/747/1617-Barcelona-Matevat-01-002-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/747/1617-Barcelona-Matevat-01-002-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/747/1617-Barcelona-Matevat-01-002-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=747&image=1617-Barcelona-Matevat-01-002-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1617-Barcelona-Matevat-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/747/1617-Barcelona-Matevat-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/747/1617-Barcelona-Matevat-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/747/1617-Barcelona-Matevat-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=747&image=1617-Barcelona-Matevat-01-003-t.jpg"
+   },
+   "fields": {
+    "Image": "1617-Barcelona-Matevat-01-003-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1617-Barcelona-Matevat-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/747/1617-Barcelona-Matevat-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/747/1617-Barcelona-Matevat-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/747/1617-Barcelona-Matevat-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=747&image=1617-Barcelona-Matevat-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

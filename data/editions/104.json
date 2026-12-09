@@ -1,0 +1,860 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=19&orderBy=1",
+  "listing_page": 19,
+  "listing_position": 362,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=104&orderBy=1&page=1",
+  "gallery_image_count": 27
+ },
+ "edition_id": "104",
+ "fields": {
+  "Year": "1836",
+  "Place": "Paris",
+  "Publisher": "A. Hiard",
+  "Title": "Histoire de l'admirable Don Quichotte de la Manche",
+  "Author": "",
+  "Translator": "F. de Saint Martin",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "5",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "A165; S619; RR354",
+  "Library": "TAMU",
+  "Illustrations": "Contains a portrait of Cervantes engraved by Auguste Dutillois after Achille Jacques Jean Devéria's (Paris: Delongchamps, 1825; based on José del Castillo's for Madrid: Ibarra, 1780) and 16 chapter illustrations designed by F. Courtin and engraved by Ferdinand-Sébastien Goulu (4), Auguste Dutillois (4), Blanchard (2), Ferdinand (2), Antoine-Joseph Gaitte (2) and Pierre-Nicolas Géraut (2). It was re-printed after Paris: Hiard, 1832.\nIt has 11 illus. (vols. I - VII) about Cervantes' Don Quixote, and five illustrations\n(vols. VII - X) about Saint-Martin's Continuation.",
+  "Description": "Ten tomes in five volumes. The last two include the Continuation by Saint-Martin. This is a reprint of the 1832 edition by the same publisher."
+ },
+ "fields_html": {
+  "Year": "<b>1836</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-01-000-t.jpg\" target=\"_blank\">\n<i>Histoire de l'admirable Don Quichotte de la Manche </i></a>",
+  "Illustrations": "Contains a portrait of Cervantes engraved by Auguste Dutillois after Achille Jacques Jean Devéria's (Paris: Delongchamps, 1825; based on José del Castillo's for Madrid: Ibarra, 1780) and 16 chapter illustrations designed by F. Courtin and engraved by Ferdinand-Sébastien Goulu (4), Auguste Dutillois (4), Blanchard (2), Ferdinand (2), Antoine-Joseph Gaitte (2) and Pierre-Nicolas Géraut (2). It was re-printed after Paris: Hiard, 1832.\nIt has 11 illus. (vols. I - VII) about Cervantes' <i>Don Quixote</i>, and five illustrations\n(vols. VII - X) about Saint-Martin's <i>Continuation</i>.",
+  "Description": "Ten tomes in five volumes. The last two include the <i>Continuation</i> by Saint-Martin. This is a reprint of the 1832 edition by the same publisher."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-01-000-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=104&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/104.gif"
+ },
+ "edition_key": "104",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1836-Paris-Hiard-01-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-01-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-01-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-01-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-01-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1836-Paris-Hiard-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "José del Castillo / Achille Jacques Jean Devéria (copied after)",
+    "Engraver": "Auguste Dutillois",
+    "Lithographer": "",
+    "Title Caption": "Cervantès. Né en 1547 - Mort en 1616.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Portrait",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "70 x 54",
+    "Page Dimension": "140 x 84",
+    "Commentary": "Cervantes' portrait.\nVery remarkable engraving.",
+    "Notes": "1 - Copied after Devéria's portrait (Paris: Delongchamps, 1825), based on Castillo's (Madrid: Ibarra, 1780)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#63\">Auguste Dutillois</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Cervantes' portrait. <br/>Very remarkable engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1836-Paris-Hiard-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-01-002.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-01-002",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Auguste Dutillois",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote asking the innkeeper to knight him",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 DQ at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 20",
+    "Image Dimension": "73 x 60",
+    "Page Dimension": "140 x 84",
+    "Commentary": "At the inn stable, don Quixote kneels before the innkeeper (believing he is the landlord of the castle) begging him to be knighted.\nDrawing and engraving are quite remarkable; detailed figures with good gestures and expressions.",
+    "Notes": "1 - Compare with illus. about the same episode in London: Rivington, 1792."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#63\">Auguste Dutillois</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 DQ at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At the inn stable, don Quixote kneels before the innkeeper (believing he is the landlord of the castle) begging him to be knighted. <br/>Drawing and engraving are quite remarkable; detailed figures with good gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1836-Paris-Hiard-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Ferdinand-Sébastien Goulu",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking the flock of sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 162",
+    "Image Dimension": "74 x 63",
+    "Page Dimension": "140 x 84",
+    "Commentary": "In the foreground, don Quixote mounted on Rocinante attacking a flock of sheep; notice the expressions of both don Quixote and Rocinante.\nIn the background, to the left, one shepherd preparing his sling to stoned don Quixote; and to the right, Sancho.\nDrawing and engraving are acceptable as a whole, but with some deficiencies.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#84\">Ferdinand-Sébastien Goulu</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote mounted on Rocinante attacking a flock of sheep; notice the expressions of both don Quixote and Rocinante. <br/>In the background, to the left, one shepherd preparing his sling to stoned don Quixote; and to the right, Sancho. <br/>Drawing and engraving are acceptable as a whole, but with some deficiencies."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1836-Paris-Hiard-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Auguste Dutillois",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's penance in Sierra Morena",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 DQ love madness",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving\nStipple / Crayon manner",
+    "Color": "Black and white",
+    "Volume": "II (bound with vol. I in tome I)",
+    "Page Number": "f. title page",
+    "Image Dimension": "76 x 65",
+    "Page Dimension": "140 x 84",
+    "Commentary": "In Sierra Morena, don Quixote, completely naked, writes some poems to Dulcinea as part of his love penance.\nHis arms and barber basin (Mambrino's helmet) left aside.\nVery original illustration; drawing and engraving are quite good, although don Quixote's naked figure looks rare.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#63\">Auguste Dutillois</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 DQ love madness<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>Stipple / Crayon manner<br/>",
+    "Commentary": "In Sierra Morena, don Quixote, completely naked, writes some poems to Dulcinea as part of his love penance. <br/>His arms and barber basin (Mambrino's helmet) left aside. <br/>Very original illustration; drawing and engraving are quite good, although don Quixote's naked figure looks rare."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1836-Paris-Hiard-02-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-02-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-02-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-02-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-02-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1836-Paris-Hiard-02-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-02-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-02-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-02-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-02-001.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-02-001",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Ferdinand-Sébastien Goulu",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking the wineskins",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III (bound with vol. IV in tome II)",
+    "Page Number": "f. title page",
+    "Image Dimension": "73 x 60",
+    "Page Dimension": "140 x 84",
+    "Commentary": "Sancho and the innkeeper discover don Quixote attacking some wineskins (believing they are giant Pandafilando).\nAccurate to Cervantes' text, don Quixote appears asleep and with his arm wrapped with a blanket.\nDrawing and engraving are acceptable, but poor; gestures and expression have not been represented well.",
+    "Notes": "1 - Places as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#84\">Ferdinand-Sébastien Goulu</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Sancho and the innkeeper discover don Quixote attacking some wineskins (believing they are giant Pandafilando). <br/>Accurate to Cervantes' text, don Quixote appears asleep and with his arm wrapped with a blanket. <br/>Drawing and engraving are acceptable, but poor; gestures and expression have not been represented well."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1836-Paris-Hiard-02-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-02-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-02-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-02-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-02-002.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-02-002",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Blanchard (Auguste Blanchard I?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote hanged by his hand tied to a window",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III (bound with vol. IV in tome II)",
+    "Page Number": "f.p. 115",
+    "Image Dimension": "76 x 60",
+    "Page Dimension": "140 x 84",
+    "Commentary": "Don Quixote completely hanged by his hand tied to a window; Rocinante has gone to smell one mare.\nMeanwhile, a group of travelers (servants of don Luis' father) are welcome by the innkeeper.\nWell-known scene, resolved without novelty.\nDrawing and engraving are acceptable, but poor in some details (background figures).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote completely hanged by his hand tied to a window; Rocinante has gone to smell one mare. <br/>Meanwhile, a group of travelers (servants of don Luis' father) are welcome by the innkeeper. <br/>Well-known scene, resolved without novelty. <br/>Drawing and engraving are acceptable, but poor in some details (background figures)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1836-Paris-Hiard-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Antoine-Joseph Gaitte",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and the Knight of the Mirrors' squire",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV (bound with vol. III in tome II)",
+    "Page Number": "f. title page",
+    "Image Dimension": "78 x 64",
+    "Page Dimension": "140 x 84",
+    "Commentary": "During the duel between don Quixote and the Knight of the Mirrors (Sansón Carrasco) (background), Sancho remains climbed on a tree looking at the other squire (Tomé Cecial) and scared by his big nose (and fake).\nDrawing and engraving are excellent; well-detailed figures.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#258\">Antoine-Joseph Gaitte</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "During the duel between don Quixote and the Knight of the Mirrors (Sansón Carrasco) (background), Sancho remains climbed on a tree looking at the other squire (Tomé Cecial) and scared by his big nose (and fake). <br/>Drawing and engraving are excellent; well-detailed figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1836-Paris-Hiard-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Antoine-Joseph Gaitte",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV (bound with vol. III in tome II)",
+    "Page Number": "f.p. 158",
+    "Image Dimension": "73 x 67",
+    "Page Dimension": "140 x 84",
+    "Commentary": "In the foreground, don Quixote ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it.\nIn the background, Sancho, don Diego and the carter fleeing away.\nWell-known scene and composition; illustration with little novelty.\nDrawing and engraving are excellent; don Quixote's detailed figure is quite remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#258\">Antoine-Joseph Gaitte</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it. <br/>In the background, Sancho, don Diego and the carter fleeing away. <br/>Well-known scene and composition; illustration with little novelty. <br/>Drawing and engraving are excellent; don Quixote's detailed figure is quite remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1836-Paris-Hiard-03-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-03-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-03-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-03-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-03-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 12,
+   "filename": "1836-Paris-Hiard-03-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-03-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-03-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-03-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-03-001.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-03-001",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Blanchard (Auguste Blanchard I?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho hanged upside down",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "V (bound with vol. VI in tome III)",
+    "Page Number": "f. title page",
+    "Image Dimension": "80 x 63",
+    "Page Dimension": "140 x 84",
+    "Commentary": "In the foreground, Sancho hanged upside down from the branch of a tree; the Duchess observes him; also his donkey.\nIn the background, don Quixote mounted on Rocinante.\nDrawing and engraving are very acceptable; detailed figures.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "In the foreground, Sancho hanged upside down from the branch of a tree; the Duchess observes him; also his donkey. <br/>In the background, don Quixote mounted on Rocinante. <br/>Drawing and engraving are very acceptable; detailed figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1836-Paris-Hiard-03-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-03-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-03-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-03-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-03-002.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-03-002",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Pierre-Nicolas Géraut",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho mounted on Clavileño",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "V (bound with vol. VI in tome III)",
+    "Page Number": "f.p. 190",
+    "Image Dimension": "76 x 65",
+    "Page Dimension": "140 x 84",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on Clavileño while two Duke's servants simulate its flight with a pair of bellows and a torch.\nWell-known scene; illustration with little novelty.\nDrawing and engraving are acceptable, but not with great quality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#262\">Pierre-Nicolas Géraut</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on Clavileño while two Duke's servants simulate its flight with a pair of bellows and a torch. <br/>Well-known scene; illustration with little novelty. <br/>Drawing and engraving are acceptable, but not with great quality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1836-Paris-Hiard-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Pierre-Nicolas Géraut",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Governor Sancho judging in Barataria Island",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 SP’s judgments at Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "VI (bound with vol. V in tome III)",
+    "Page Number": "f. title page",
+    "Image Dimension": "77 x 63",
+    "Page Dimension": "140 x 84",
+    "Commentary": "In Barataria Island, governor Sancho judging between a man and the woman that has accused him of raping her; the woman is holding the bag with money that Sancho has ordered the man to give her.\nAlso a soldier and the secretary.\nDrawing and engraving are quite acceptable; Sancho's figure is remarkable.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#262\">Pierre-Nicolas Géraut</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 SP’s judgments at Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In Barataria Island, governor Sancho judging between a man and the woman that has accused him of raping her; the woman is holding the bag with money that Sancho has ordered the man to give her. <br/>Also a soldier and the secretary. <br/>Drawing and engraving are quite acceptable; Sancho's figure is remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1836-Paris-Hiard-04-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-04-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-04-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-04-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-04-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 16,
+   "filename": "1836-Paris-Hiard-04-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-04-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-04-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-04-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-04-001.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-04-001",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Auguste Dutillois",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Altisidora visiting don Quixote at night",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 70",
+    "Subject": "70.1 DQ victim of Altisidora’s anger",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "Vol. VII (bound with vol. VIII in tome IV)",
+    "Page Number": "f. title page",
+    "Image Dimension": "76 x 63",
+    "Page Dimension": "140 x 84",
+    "Commentary": "At night, after the episode of her mock death and resurrection, Altisidora visits don Quixote \"coronada con la misma guirnalda que en el túmulo tenía, y vestida una tunicela de tafetán blanco sembrada de flores de oro, y sueltos los cabellos por las espaldas, arrimada a un báculo de negro y finísimo ébano\" (70:2).\nAccurate to Cervantes' text.\nSancho observes the scene hidden.\nDrawing and engraving are acceptable, but with some faults.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#63\">Auguste Dutillois</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "70.1 DQ victim of Altisidora’s anger<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At night, after the episode of her mock death and resurrection, Altisidora visits don Quixote \"coronada con la misma guirnalda que en el túmulo tenía, y vestida una tunicela de tafetán blanco sembrada de flores de oro, y sueltos los cabellos por las espaldas, arrimada a un báculo de negro y finísimo ébano\" (70:2). <br/>Accurate to Cervantes' text. <br/>Sancho observes the scene hidden. <br/>Drawing and engraving are acceptable, but with some faults."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1836-Paris-Hiard-04-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-04-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-04-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-04-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-04-002.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-04-002",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Ferdinand-Sébastien Goulu",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "VII (bound with vol. VIII in tome IV)",
+    "Page Number": "f.p. 166",
+    "Image Dimension": "78 x 63",
+    "Page Dimension": "140 x 84",
+    "Commentary": "Illustration relative to Filleau de Saint-Martin's Continuation.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#84\">Ferdinand-Sébastien Goulu</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Illustration relative to Filleau de Saint-Martin's <i>Continuation</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1836-Paris-Hiard-04-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-04-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-04-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-04-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-04-003.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-04-003",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Ferdinand-Sébastien Goulu",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "VIII (bound with vol. VII in tome IV)",
+    "Page Number": "f. title page",
+    "Image Dimension": "82 x 60",
+    "Page Dimension": "140 x 84",
+    "Commentary": "Illustration relative to Filleau de Saint-Martin's Continuation.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#84\">Ferdinand-Sébastien Goulu</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Illustration relative to Filleau de Saint-Martin's <i>Continuation</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1836-Paris-Hiard-04-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-04-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-04-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-04-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-04-004.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-04-004",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Ferdinand",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "VIII (bound with vol. VII in tome IV)",
+    "Page Number": "f.p. 169",
+    "Image Dimension": "78 x 60",
+    "Page Dimension": "140 x 84",
+    "Commentary": "Illustration relative to Filleau de Saint-Martin's Continuation.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#84\">Ferdinand</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Illustration relative to Filleau de Saint-Martin's <i>Continuation</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1836-Paris-Hiard-05-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-05-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-05-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-05-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-05-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 21,
+   "filename": "1836-Paris-Hiard-05-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-05-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-05-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-05-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-05-001.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-05-001",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Ferdinand",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IX (bound with vol. X in tome V)",
+    "Page Number": "f. title page",
+    "Image Dimension": "80 x 67",
+    "Page Dimension": "140 x 84",
+    "Commentary": "Illustration relative to Filleau de Saint-Martin's Continuation.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#84\">Ferdinand</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Illustration relative to Filleau de Saint-Martin's <i>Continuation</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1836-Paris-Hiard-05-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-05-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-05-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-05-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-05-002.jpg"
+   },
+   "fields": {
+    "Image": "1836-Paris-Hiard-05-002",
+    "Illustration No.": "1",
+    "Illustrator": "F. Courtin",
+    "Engraver": "Auguste Dutillois",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "X (bound with vol. IX in tome V)",
+    "Page Number": "f. title page",
+    "Image Dimension": "80 x 65",
+    "Page Dimension": "140 x 84",
+    "Commentary": "Illustration relative to Filleau de Saint-Martin's Continuation.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#259\">F. Courtin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#63\">Auguste Dutillois</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "Illustration relative to Filleau de Saint-Martin's <i>Continuation</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1836-Paris-Hiard-06-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-06-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-06-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-06-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-06-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 24,
+   "filename": "1836-Paris-Hiard-07-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-07-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-07-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-07-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-07-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 25,
+   "filename": "1836-Paris-Hiard-08-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-08-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-08-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-08-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-08-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 26,
+   "filename": "1836-Paris-Hiard-09-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-09-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-09-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-09-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-09-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 27,
+   "filename": "1836-Paris-Hiard-10-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/104/1836-Paris-Hiard-10-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/104/1836-Paris-Hiard-10-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/104/1836-Paris-Hiard-10-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=104&image=1836-Paris-Hiard-10-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

@@ -1,0 +1,2064 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=18&orderBy=1",
+  "listing_page": 18,
+  "listing_position": 344,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=373&orderBy=1&page=1",
+  "gallery_image_count": 56
+ },
+ "edition_id": "373",
+ "fields": {
+  "Year": "1832",
+  "Place": "Madrid",
+  "Publisher": "Imprenta que fue de Fuentenebro",
+  "Title": "El ingenioso hidalgo Don Quijote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "4",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "RR110; P52058; BN91; A164; RR110",
+  "Library": "TAMU",
+  "Illustrations": "Contains 48 chapter illustrations designed by Antonio Rodríguez and engraved by Pedro Vicente Rodríguez (8), Tomás López Enguídanos (16), Manuel Albuerne (8), Rafael Esteve Vilella (4), Bartolomé Vázquez (2), Blas Ametller (2), Antonio Vázquez (4), José Vázquez (2) and Mariano Brandi (2). Same plates first engraved for Madrid: Imprenta Real, 1797.",
+  "Description": "Text from Madrid, 1819 RAE edition; plates from Madrid, 1797 edition. \"Hermoseada con las mismas cuarenta y ocho estampas que sirvieron de adorno á aquella [1797, Imprenta Real], las cuales están grabadas por los mejores profesores que ha habido en España, y han servido también de original para la última edición de París de Didot\" (Advertencia del editor, vol. I, p. III).\nAshbee and Río y Rico describe an edition by same editor from same year but with one portrait + 12 illus. (after 1819 RAE edition)."
+ },
+ "fields_html": {
+  "Year": "<b>1832</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-001-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo Don Quijote de la Mancha </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=373&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/373.gif"
+ },
+ "edition_key": "373",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1832-Madrid-Fuentenebro-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1832-Madrid-Fuentenebro-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1832-Madrid-Fuentenebro-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 8",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1832-Madrid-Fuentenebro-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.4. DQ’s dinner at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 21",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.4. DQ’s dinner at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1832-Madrid-Fuentenebro-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 DQ at inn\n3.2 Vigil of arms\n3.3 Fight with muleteer",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 28",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 DQ at inn<br/>3.2 Vigil of arms<br/>3.3 Fight with muleteer<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1832-Madrid-Fuentenebro-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 71",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1832-Madrid-Fuentenebro-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 9",
+    "Subject": "9.2 Conclusion of adventure with Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 90",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "9.2 Conclusion of adventure with Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1832-Madrid-Fuentenebro-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation\n14.2 Grisóstomo´s song\n14.3 Marcela’s appearance and speech\n14.4 Burial of Grisóstomo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 142",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation<br/>14.2 Grisóstomo´s song<br/>14.3 Marcela’s appearance and speech<br/>14.4 Burial of Grisóstomo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1832-Madrid-Fuentenebro-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 186",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1832-Madrid-Fuentenebro-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 202",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1832-Madrid-Fuentenebro-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 236",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1832-Madrid-Fuentenebro-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 245",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1832-Madrid-Fuentenebro-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)\n22.4 Liberation of galeotes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 276",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>22.4 Liberation of galeotes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1832-Madrid-Fuentenebro-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.3 Cardenio attacks DQ and SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 310",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.3 Cardenio attacks DQ and SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1832-Madrid-Fuentenebro-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea\n25.4 SP’s embassy to Dulcinea;\n25.5 DQ performs mad acts",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 319",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>25.4 SP’s embassy to Dulcinea;<br/>25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1832-Madrid-Fuentenebro-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 17,
+   "filename": "1832-Madrid-Fuentenebro-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 18,
+   "filename": "1832-Madrid-Fuentenebro-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 68",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1832-Madrid-Fuentenebro-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.3 DQ punishes SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 89",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.3 DQ punishes SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1832-Madrid-Fuentenebro-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.2 Reappearance of Andrés",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 111",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.2 Reappearance of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1832-Madrid-Fuentenebro-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 191",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1832-Madrid-Fuentenebro-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 342",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1832-Madrid-Fuentenebro-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 44",
+    "Subject": "44.2 DQ’s cowardice to help the innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 350",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.2 DQ’s cowardice to help the innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1832-Madrid-Fuentenebro-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-02-009.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-02-009",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 363",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1832-Madrid-Fuentenebro-02-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-02-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-02-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-02-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-02-010.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-02-010",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 46",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 383",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1832-Madrid-Fuentenebro-02-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-02-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-02-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-02-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-02-011.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-02-011",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.1 Fight with the goatherd",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 449",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.1 Fight with the goatherd<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1832-Madrid-Fuentenebro-02-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-02-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-02-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-02-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-02-012.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-02-012",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 454",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1832-Madrid-Fuentenebro-02-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-02-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-02-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-02-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-02-013.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-02-013",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 459",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1832-Madrid-Fuentenebro-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 30,
+   "filename": "1832-Madrid-Fuentenebro-03-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 31,
+   "filename": "1832-Madrid-Fuentenebro-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 7",
+    "Subject": "7.1 Preparations for third sally",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 84",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.1 Preparations for third sally<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1832-Madrid-Fuentenebro-03-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-004.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-03-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 7",
+    "Subject": "7.1 Preparations for third sally\n7.2 Sansón Carrasco proposes DQ to be his squire",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 92",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.1 Preparations for third sally<br/>7.2 Sansón Carrasco proposes DQ to be his squire<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "1832-Madrid-Fuentenebro-03-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-005.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-03-005",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 123",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "1832-Madrid-Fuentenebro-03-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-006.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-03-006",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 136",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1832-Madrid-Fuentenebro-03-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-007.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-03-007",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 176",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797.\n2 - Wrongly-placed in chapter 14:2."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797. <br/>2 - Wrongly-placed in chapter 14:2."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1832-Madrid-Fuentenebro-03-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-008.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-03-008",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 208",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797.\n2 - Wrongly-placed in chapter 16:2."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797. <br/>2 - Wrongly-placed in chapter 16:2."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "1832-Madrid-Fuentenebro-03-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-009.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-03-009",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 21",
+    "Subject": "21.1 Basilio’s deception\n21.2 Marriage of Basilio and Quiteria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 267",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.1 Basilio’s deception<br/>21.2 Marriage of Basilio and Quiteria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "1832-Madrid-Fuentenebro-03-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-010.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-03-010",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 280",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "1832-Madrid-Fuentenebro-03-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-011.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-03-011",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 334",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "1832-Madrid-Fuentenebro-03-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-012.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-03-012",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 370",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "1832-Madrid-Fuentenebro-03-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-013.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-03-013",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 377",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "1832-Madrid-Fuentenebro-03-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-014.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-03-014",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.3 Washing of beards episode",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 401",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.3 Washing of beards episode<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "1832-Madrid-Fuentenebro-03-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-03-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-03-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-03-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-03-015.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-03-015",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 35",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 453",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 44,
+   "filename": "1832-Madrid-Fuentenebro-04-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-04-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-04-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-04-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-04-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 45,
+   "filename": "1832-Madrid-Fuentenebro-04-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-04-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-04-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-04-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-04-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 46,
+   "filename": "1832-Madrid-Fuentenebro-04-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-04-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-04-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-04-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-04-003.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-04-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 53",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 47,
+   "filename": "1832-Madrid-Fuentenebro-04-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-04-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-04-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-04-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-04-004.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-04-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 46",
+    "Subject": "46.1 Adventure of the cats",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 109",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.1 Adventure of the cats<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 48,
+   "filename": "1832-Madrid-Fuentenebro-04-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-04-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-04-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-04-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-04-005.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-04-005",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 128",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 49,
+   "filename": "1832-Madrid-Fuentenebro-04-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-04-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-04-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-04-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-04-006.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-04-006",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 56",
+    "Subject": "56.1 DQ agrees to fight Tosilos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 239",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "56.1 DQ agrees to fight Tosilos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 50,
+   "filename": "1832-Madrid-Fuentenebro-04-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-04-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-04-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-04-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-04-007.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-04-007",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.3 DQ is trampled by bulls",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 267",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.3 DQ is trampled by bulls<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 51,
+   "filename": "1832-Madrid-Fuentenebro-04-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-04-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-04-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-04-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-04-008.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-04-008",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 60",
+    "Subject": "60.2 DQ meets Roque Guinart, the bandit, on his way to Barcelona",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 287",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "60.2 DQ meets Roque Guinart, the bandit, on his way to Barcelona<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 52,
+   "filename": "1832-Madrid-Fuentenebro-04-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-04-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-04-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-04-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-04-009.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-04-009",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 315",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 53,
+   "filename": "1832-Madrid-Fuentenebro-04-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-04-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-04-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-04-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-04-010.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-04-010",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 63",
+    "Subject": "63.1 Episode of galleys at sea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 329",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "63.1 Episode of galleys at sea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 54,
+   "filename": "1832-Madrid-Fuentenebro-04-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-04-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-04-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-04-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-04-011.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-04-011",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 348",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 55,
+   "filename": "1832-Madrid-Fuentenebro-04-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-04-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-04-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-04-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-04-012.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-04-012",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 69",
+    "Subject": "69.1 DQ and SP back the Dukes´ palace\n69.2 Altisidora’s mock death and resurrection",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 391",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "69.1 DQ and SP back the Dukes´ palace<br/>69.2 Altisidora’s mock death and resurrection<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 56,
+   "filename": "1832-Madrid-Fuentenebro-04-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/373/1832-Madrid-Fuentenebro-04-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/373/1832-Madrid-Fuentenebro-04-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/373/1832-Madrid-Fuentenebro-04-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=373&image=1832-Madrid-Fuentenebro-04-013.jpg"
+   },
+   "fields": {
+    "Image": "1832-Madrid-Fuentenebro-04-013",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 73",
+    "Subject": "73.3 DQ and SP returns to their houses",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 424",
+    "Image Dimension": "",
+    "Page Dimension": "137 x 80",
+    "Commentary": "",
+    "Notes": "1 - Same plate first engraved for Madrid: Imprenta Real, 1797."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#252\">Antonio Rodríguez</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "73.3 DQ and SP returns to their houses<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  }
+ ]
+}

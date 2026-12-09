@@ -1,0 +1,434 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=43&orderBy=1",
+  "listing_page": 43,
+  "listing_position": 841,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=711&orderBy=1&page=1",
+  "gallery_image_count": 11
+ },
+ "edition_id": "711",
+ "fields": {
+  "Year": "1930",
+  "Place": "Paris",
+  "Publisher": "Pierre Lafitte et Cie., Éditeurs",
+  "Title": "Don Quichotte",
+  "Author": "Henri Duvernois",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains an illustrated front cover and eight chapter illustrations designed by F. M. B. Blaikie. All are in color. The same illustrations first published in London: E.C. & T.C. Jack, c1910.",
+  "Description": "Adaptation for young children."
+ },
+ "fields_html": {
+  "Year": "<b>1930</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/711/1930-Paris-Lafitte-01-003-t.jpg\" target=\"_blank\">\n<i>Don Quichotte</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/711/1930-Paris-Lafitte-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=711&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/711.gif"
+ },
+ "edition_key": "711",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1930-Paris-Lafitte-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/711/1930-Paris-Lafitte-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/711/1930-Paris-Lafitte-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/711/1930-Paris-Lafitte-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=711&image=1930-Paris-Lafitte-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1930-Paris-Lafitte-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "F. M. B. Blaikie",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho on the road",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 DQ’s second sally with Sancho",
+    "Illustration Type": "Front cover",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "100 x 75",
+    "Page Dimension": "142 x 110",
+    "Commentary": "Canonical images of don Quixote mounted on Rocinante followed by Sancho on his donkey.\nGood drawing style in keeping with a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#568\">F. M. B. Blaikie</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 DQ’s second sally with Sancho<br/>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Canonical images of don Quixote mounted on Rocinante followed by Sancho on his donkey. <br/>Good drawing style in keeping with a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1930-Paris-Lafitte-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/711/1930-Paris-Lafitte-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/711/1930-Paris-Lafitte-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/711/1930-Paris-Lafitte-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=711&image=1930-Paris-Lafitte-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1930-Paris-Lafitte-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "F. M. B. Blaikie",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'Rendez tout de suite la liberté à ce garçon'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés\n4.3 DQ frees Andrés from Juan Haldudo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "120 x 87",
+    "Page Dimension": "142 x 110",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders Juan Haldudo to release Andrés, tied to a tree.\nGood drawing style in keeping with a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#568\">F. M. B. Blaikie</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>4.3 DQ frees Andrés from Juan Haldudo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders Juan Haldudo to release Andrés, tied to a tree. <br/>Good drawing style in keeping with a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1930-Paris-Lafitte-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/711/1930-Paris-Lafitte-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/711/1930-Paris-Lafitte-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/711/1930-Paris-Lafitte-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=711&image=1930-Paris-Lafitte-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1930-Paris-Lafitte-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/711/1930-Paris-Lafitte-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/711/1930-Paris-Lafitte-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/711/1930-Paris-Lafitte-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=711&image=1930-Paris-Lafitte-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1930-Paris-Lafitte-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/711/1930-Paris-Lafitte-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/711/1930-Paris-Lafitte-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/711/1930-Paris-Lafitte-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=711&image=1930-Paris-Lafitte-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1930-Paris-Lafitte-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "F. M. B. Blaikie",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte perça de sa lance une des ailes du moulin",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 26",
+    "Image Dimension": "120 x 87",
+    "Page Dimension": "142 x 110",
+    "Commentary": "Don Quixote hits with his lance one of the windmills sails, being throwing off from Rocinante.\nGood drawing style in keeping with a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#568\">F. M. B. Blaikie</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote hits with his lance one of the windmills sails, being throwing off from Rocinante. <br/>Good drawing style in keeping with a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1930-Paris-Lafitte-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/711/1930-Paris-Lafitte-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/711/1930-Paris-Lafitte-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/711/1930-Paris-Lafitte-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=711&image=1930-Paris-Lafitte-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1930-Paris-Lafitte-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "F. M. B. Blaikie",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Le voleur emmena au loin l'âne fatigué",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.2 SP’s donkey is stolen",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 38",
+    "Image Dimension": "120 x 87",
+    "Page Dimension": "142 x 110",
+    "Commentary": "During the night in Sierra Morena, while don Quixote and Sancho are sleeping, Ginés de Pasamonte steals Sancho's donkey, leaving the squire on his packsadle on four stakes.\nGood drawing style in keeping with a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#568\">F. M. B. Blaikie</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.2 SP’s donkey is stolen<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "During the night in Sierra Morena, while don Quixote and Sancho are sleeping, Ginés de Pasamonte steals Sancho's donkey, leaving the squire on his packsadle on four stakes. <br/>Good drawing style in keeping with a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1930-Paris-Lafitte-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/711/1930-Paris-Lafitte-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/711/1930-Paris-Lafitte-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/711/1930-Paris-Lafitte-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=711&image=1930-Paris-Lafitte-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1930-Paris-Lafitte-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "F. M. B. Blaikie",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Le fou agitait ses vesseis au nez de Rossinante",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 48",
+    "Image Dimension": "91 x 120",
+    "Page Dimension": "110 x 142",
+    "Commentary": "In the foreground, Rocinante (with don Quixote mounted on him) is frightened by a bojiganga waving a stick with three blown bladders.\nIn the background, Sancho with his donkey and the cart with the actors of Angulo el Malo's company (disguised to perform Las Cortes de la Muerte as Devil, Emperor...).\nGood drawing style in keeping with a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#568\">F. M. B. Blaikie</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "In the foreground, Rocinante (with don Quixote mounted on him) is frightened by a <i>bojiganga</i> waving a stick with three blown bladders. <br/>In the background, Sancho with his donkey and the cart with the actors of Angulo el Malo's company (disguised to perform <i>Las Cortes de la Muerte</i> as Devil, Emperor...). <br/>Good drawing style in keeping with a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1930-Paris-Lafitte-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/711/1930-Paris-Lafitte-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/711/1930-Paris-Lafitte-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/711/1930-Paris-Lafitte-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=711&image=1930-Paris-Lafitte-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1930-Paris-Lafitte-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "F. M. B. Blaikie",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'Forcez-le à sortir,' cria Don Quichotte",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 72",
+    "Image Dimension": "87 x 120",
+    "Page Dimension": "110 x 142",
+    "Commentary": "Don Quixote gets ready to fight against a lion and orders the lion-keeper to make the animal go out of the cage; the carter jumps onto the cart (not accurate to Cervantes' text) and Sancho observes the scene from the background.\nGood drawing style in keeping with a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#568\">F. M. B. Blaikie</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote gets ready to fight against a lion and orders the lion-keeper to make the animal go out of the cage; the carter jumps onto the cart (not accurate to Cervantes' text) and Sancho observes the scene from the background. <br/>Good drawing style in keeping with a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1930-Paris-Lafitte-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/711/1930-Paris-Lafitte-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/711/1930-Paris-Lafitte-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/711/1930-Paris-Lafitte-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=711&image=1930-Paris-Lafitte-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1930-Paris-Lafitte-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "F. M. B. Blaikie",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Il en sortit dix couronnes d'or",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 SP’s judgments at Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 102",
+    "Image Dimension": "87 x 120",
+    "Page Dimension": "142 x 110",
+    "Commentary": "In Barataria Island, governor Sancho orders to break the walking stick where some coins have been hidden; the accused old man observes the scene surprised.\nGood drawing style in keeping with a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#568\">F. M. B. Blaikie</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 SP’s judgments at Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "In Barataria Island, governor Sancho orders to break the walking stick where some coins have been hidden; the accused old man observes the scene surprised. <br/>Good drawing style in keeping with a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1930-Paris-Lafitte-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/711/1930-Paris-Lafitte-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/711/1930-Paris-Lafitte-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/711/1930-Paris-Lafitte-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=711&image=1930-Paris-Lafitte-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1930-Paris-Lafitte-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "F. M. B. Blaikie",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Le taureau fondit sur Rossinante",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.3 DQ is trampled by bulls",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 110",
+    "Image Dimension": "121 x 87",
+    "Page Dimension": "142 x 110",
+    "Commentary": "Don Quixote and Rocinante are trampled by a herd of bulls.\nWell-resolved composition and movement.\nGood drawing style in keeping with a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#568\">F. M. B. Blaikie</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.3 DQ is trampled by bulls<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Rocinante are trampled by a herd of bulls. <br/>Well-resolved composition and movement. <br/>Good drawing style in keeping with a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1930-Paris-Lafitte-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/711/1930-Paris-Lafitte-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/711/1930-Paris-Lafitte-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/711/1930-Paris-Lafitte-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=711&image=1930-Paris-Lafitte-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1930-Paris-Lafitte-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "F. M. B. Blaikie",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Les deux chevaliers étaient prêts pour le combat",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 116",
+    "Image Dimension": "87 x 120",
+    "Page Dimension": "110 x 142",
+    "Commentary": "Don Quixote and the Knight of the White Moon (Sansón Carrasco) gets ready for their combat on Barcelona beach; Sancho observes them.\nGood drawing style in keeping with a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#568\">F. M. B. Blaikie</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and the Knight of the White Moon (Sansón Carrasco) gets ready for their combat on Barcelona beach; Sancho observes them. <br/>Good drawing style in keeping with a children's edition."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

@@ -1,0 +1,611 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=6&orderBy=1",
+  "listing_page": 6,
+  "listing_position": 101,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=878&orderBy=1&page=1",
+  "gallery_image_count": 16
+ },
+ "edition_id": "878",
+ "fields": {
+  "Year": "1733",
+  "Place": "Amsterdam",
+  "Publisher": "Jan Kouwe",
+  "Title": "Vermaakelyke Minneryen Bestaande in Ongehoorde ontmoetingen, worderlyke omzwervingen en zeltaame uitkoomsten...",
+  "Author": "",
+  "Translator": "Benjamin van der Meer",
+  "Editor": "",
+  "Lang.": "DUT",
+  "Vol.": "2",
+  "Size": "8vo",
+  "Index": "a. Editions",
+  "References": "P53576",
+  "Library": "TAMU",
+  "Illustrations": "Contains one frontis and 11 chapter illustrations designed and engraved by Adolf van der Laan.",
+  "Description": "First translation-edition of the Novelas exemplares in Dutch. 2 volumes in 1.\nIt includes only 11 of Cervantes´ novelas plus \"Historia de Ruiz Diaz.\". Palau gives date of edition as 1731; very rare, not in COPAC, and no copies in USA libraries (WorldCat)."
+ },
+ "fields_html": {
+  "Year": "<b>1733</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-01-002-t.jpg\" target=\"_blank\">\n<i>Vermaakelyke Minneryen Bestaande in Ongehoorde ontmoetingen, worderlyke omzwervingen en zeltaame uitkoomsten...</i></a>",
+  "Description": "First translation-edition of the <i> Novelas exemplares</i> in Dutch. 2 volumes in 1.\nIt includes only 11 of Cervantes´ novelas plus \"Historia de Ruiz Diaz.\". Palau gives date of edition as 1731; very rare, not in COPAC, and no copies in USA libraries (WorldCat)."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=878&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/878.gif"
+ },
+ "edition_key": "878",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1733-Amsterdam-Kouwe-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf van der Laan",
+    "Engraver": "Adolf van der Laan",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Novelas Ejemplares",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I (bound in tome 1)",
+    "Page Number": "Prev. to title page",
+    "Image Dimension": "120 x 70",
+    "Page Dimension": "148 x 95",
+    "Commentary": "Galant scene with the titles of 11 novels and Venus' charriot.\nExcellent drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#634\">Adolf van der Laan</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#634\">Adolf van der Laan</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Galant scene with the titles of 11 novels and Venus' charriot. <br/>Excellent drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1733-Amsterdam-Kouwe-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1733-Amsterdam-Kouwe-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1733-Amsterdam-Kouwe-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf van der Laan",
+    "Engraver": "Adolf van der Laan",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "La Ilustre Fregona",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I (bound in tome 1)",
+    "Page Number": "f.p. 67",
+    "Image Dimension": "120 x 70",
+    "Page Dimension": "148 x 95",
+    "Commentary": "La Ilustre Fregona.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#634\">Adolf van der Laan</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#634\">Adolf van der Laan</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1733-Amsterdam-Kouwe-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf van der Laan",
+    "Engraver": "Adolf van der Laan",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Historia de Ruiz Diaz",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I (bound in tome 1)",
+    "Page Number": "f.p. 92",
+    "Image Dimension": "120 x 70",
+    "Page Dimension": "148 x 95",
+    "Commentary": "Historia de Ruiz Diaz.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#634\">Adolf van der Laan</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#634\">Adolf van der Laan</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1733-Amsterdam-Kouwe-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf van der Laan",
+    "Engraver": "Adolf van der Laan",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "El Amante Liberal",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I (bound in tome 1)",
+    "Page Number": "f.p. 185",
+    "Image Dimension": "120 x 70",
+    "Page Dimension": "148 x 95",
+    "Commentary": "El Amante Liberal.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#634\">Adolf van der Laan</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#634\">Adolf van der Laan</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1733-Amsterdam-Kouwe-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf van der Laan",
+    "Engraver": "Adolf van der Laan",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "La Gitanilla",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I (bound in tome 1)",
+    "Page Number": "f.p. 280",
+    "Image Dimension": "120 x 70",
+    "Page Dimension": "148 x 95",
+    "Commentary": "La Gitanilla.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#634\">Adolf van der Laan</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#634\">Adolf van der Laan</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1733-Amsterdam-Kouwe-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf van der Laan",
+    "Engraver": "Adolf van der Laan",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "La Fuerza de la Sangre",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I (bound in tome 1)",
+    "Page Number": "f.p. 318",
+    "Image Dimension": "120 x 70",
+    "Page Dimension": "148 x 95",
+    "Commentary": "La Fuerza de la Sangre.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#634\">Adolf van der Laan</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#634\">Adolf van der Laan</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1733-Amsterdam-Kouwe-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-02-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-02-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1733-Amsterdam-Kouwe-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1733-Amsterdam-Kouwe-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf van der Laan",
+    "Engraver": "Adolf van der Laan",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Matrimonio Engañoso",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II (bound in tome 1)",
+    "Page Number": "f.p. 15",
+    "Image Dimension": "120 x 70",
+    "Page Dimension": "148 x 95",
+    "Commentary": "El Matrimonio Engañoso.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#634\">Adolf van der Laan</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#634\">Adolf van der Laan</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1733-Amsterdam-Kouwe-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf van der Laan",
+    "Engraver": "Adolf van der Laan",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Coloquio de los Perros",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II (bound in tome 1)",
+    "Page Number": "f.p. 33",
+    "Image Dimension": "120 x 70",
+    "Page Dimension": "148 x 95",
+    "Commentary": "Coloquio de los Perros.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#634\">Adolf van der Laan</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#634\">Adolf van der Laan</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1733-Amsterdam-Kouwe-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf van der Laan",
+    "Engraver": "Adolf van der Laan",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "La Española Inglesa",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II (bound in tome 1)",
+    "Page Number": "f.p. 249",
+    "Image Dimension": "120 x 70",
+    "Page Dimension": "148 x 95",
+    "Commentary": "La Española Inglesa.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#634\">Adolf van der Laan</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#634\">Adolf van der Laan</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1733-Amsterdam-Kouwe-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf van der Laan",
+    "Engraver": "Adolf van der Laan",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Las Dos Doncellas",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II (bound in tome 1)",
+    "Page Number": "f.p. 206",
+    "Image Dimension": "120 x 70",
+    "Page Dimension": "148 x 95",
+    "Commentary": "Las Dos Doncellas.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#634\">Adolf van der Laan</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#634\">Adolf van der Laan</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1733-Amsterdam-Kouwe-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf van der Laan",
+    "Engraver": "Adolf van der Laan",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "El Celoso Extremeño",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II (bound in tome 1)",
+    "Page Number": "f.p. 256",
+    "Image Dimension": "120 x 70",
+    "Page Dimension": "148 x 95",
+    "Commentary": "El Celoso Extremeño.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#634\">Adolf van der Laan</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#634\">Adolf van der Laan</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1733-Amsterdam-Kouwe-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/878/1733-Amsterdam-Kouwe-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/878/1733-Amsterdam-Kouwe-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/878/1733-Amsterdam-Kouwe-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=878&image=1733-Amsterdam-Kouwe-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1733-Amsterdam-Kouwe-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf van der Laan",
+    "Engraver": "Adolf van der Laan",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "La Señora Cornelia",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II (bound in tome 1)",
+    "Page Number": "f.p. 314",
+    "Image Dimension": "120 x 70",
+    "Page Dimension": "148 x 95",
+    "Commentary": "La Señora Cornelia.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#634\">Adolf van der Laan</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#634\">Adolf van der Laan</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  }
+ ]
+}

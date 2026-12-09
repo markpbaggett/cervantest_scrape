@@ -1,0 +1,79 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=4&orderBy=1",
+  "listing_page": 4,
+  "listing_position": 73,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1588&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "1588",
+ "fields": {
+  "Year": "1707",
+  "Place": "Paris",
+  "Publisher": "Chez Pierre Aubouyn",
+  "Title": "Nouvelles traduites de l'espagnol de Miguel de Cervantes",
+  "Author": "",
+  "Translator": "P. Hessein",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo small",
+  "Index": "a. Editions",
+  "References": "P53527",
+  "Library": "TAMU",
+  "Illustrations": "Ex libris Cte. du Hamel.",
+  "Description": "It includes 3 novels: Rinconet et Cortadille; Le Jaloux d'Estremadure; La Belle Egyptienne. Publisher P. Aubouyn not listed by Palau and not in WorldCat; only copy thus. Acquired wit the support of the Lynn Holleran and Chuck Bowman Cervantes Endowment."
+ },
+ "fields_html": {
+  "Year": "<b>1707</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1588/1707-Paris-Aubouyn-01-002-t.jpg\" target=\"_blank\">\n<i>Nouvelles traduites de l'espagnol de Miguel de Cervantes</i></a>",
+  "Description": "It includes 3 novels: <i>Rinconet et Cortadille; Le Jaloux d'Estremadure; La Belle Egyptienne</i>. Publisher P. Aubouyn not listed by Palau and not in WorldCat; only copy thus. Acquired wit the support of the Lynn Holleran and Chuck Bowman Cervantes Endowment."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1588/1707-Paris-Aubouyn-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1588&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1588.gif"
+ },
+ "edition_key": "1588",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1707-Paris-Aubouyn-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1588/1707-Paris-Aubouyn-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1588/1707-Paris-Aubouyn-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1588/1707-Paris-Aubouyn-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1588&image=1707-Paris-Aubouyn-01-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1707-Paris-Aubouyn-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1588/1707-Paris-Aubouyn-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1588/1707-Paris-Aubouyn-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1588/1707-Paris-Aubouyn-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1588&image=1707-Paris-Aubouyn-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1707-Paris-Aubouyn-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1588/1707-Paris-Aubouyn-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1588/1707-Paris-Aubouyn-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1588/1707-Paris-Aubouyn-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1588&image=1707-Paris-Aubouyn-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

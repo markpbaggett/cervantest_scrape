@@ -1,0 +1,965 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=4&orderBy=1",
+  "listing_page": 4,
+  "listing_position": 65,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=674&orderBy=1&page=1",
+  "gallery_image_count": 41
+ },
+ "edition_id": "674",
+ "fields": {
+  "Year": "1702",
+  "Place": "Lyon",
+  "Publisher": "Chez Thomas Amaulry",
+  "Title": "Histoire de l'admirable Don Quichotte de la Manche",
+  "Author": "",
+  "Translator": "Filleau de Saint-Martin",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "4",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "S535; P52713; RR304",
+  "Library": "TAMU",
+  "Illustrations": "Contains two frontispieces and 14 chapter illustrations newly done by unknown engraver after the ones by H. Cause for Paris: Barbin, 1681 (after Dordrecht: Savery, 1657; Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73).\nAll the illustrations about Cervantes' Don Quixote.\nRío y Rico refers to two frontis plus 13 illus. (1696 edition).",
+  "Description": "It follows Paris: C. Barbin, 1695 illustrated edition in five volumes, vol. 5 with the Continuation by Saint-Martin.\nThe first edition of Filleau's translation was published in Paris by Claude Barbin, 1677-1678, without illustrations.\nVolume I lacks the title page and frontis. Volume II lacks the frontis."
+ },
+ "fields_html": {
+  "Year": "<b>1702</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-02-001-t.jpg\" target=\"_blank\">\n<i>Histoire de l'admirable Don Quichotte de la Manche</i></a>",
+  "Illustrations": "Contains two frontispieces and 14 chapter illustrations newly done by unknown engraver after the ones by H. Cause for Paris: Barbin, 1681 (after Dordrecht: Savery, 1657; Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73).\nAll the illustrations about Cervantes' <i>Don Quixote</i>.\nRío y Rico refers to two frontis plus 13 illus. (1696 edition).",
+  "Description": "It follows Paris: C. Barbin, 1695 illustrated edition in five volumes, vol. 5 with the <i>Continuation</i> by Saint-Martin.\nThe first edition of Filleau's translation was published in Paris by Claude Barbin, 1677-1678, without illustrations.\nVolume I lacks the title page and frontis. Volume II lacks the frontis."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-02-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=674&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/674.gif"
+ },
+ "edition_key": "674",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1696-1702-Lyon-Amaulry-01-001-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-01-001-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-01-001-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-01-001-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-01-001-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1696-1702-Lyon-Amaulry-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-01-002.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1696-1702-Lyon-Amaulry-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-01-003.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1696-1702-Lyon-Amaulry-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-01-004.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1696-1702-Lyon-Amaulry-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-01-005.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1696-1702-Lyon-Amaulry-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sanchos' blanketing / Don Quixote attacking the flock os sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "137",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "Two different scenes in the same illustration (archaic):\nIn the foreground, Sancho's blanketing at Juan Palomeque's inn is observed by don Quixote from behind the inn wall.\nIn the background, don Quixote fighting with a flock of sheep.\nSimple composition that will be used until the 20th century.\nAcceptable drawing, but poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters).\n2 - Wrongly-placed in chapter 13:1."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Two different scenes in the same illustration (archaic): <br/>In the foreground, Sancho's blanketing at Juan Palomeque's inn is observed by don Quixote from behind the inn wall. <br/>In the background, don Quixote fighting with a flock of sheep. <br/>Simple composition that will be used until the 20th century. <br/>Acceptable drawing, but poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters). <br/>2 - Wrongly-placed in chapter 13:1."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1696-1702-Lyon-Amaulry-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Marcela's appeare during Grisóstomo's burial",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation\n14.2 Grisóstomo´s song\n14.3 Marcela’s appearance and speech\n14.4 Burial of Grisóstomo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 181",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "The background is divided in two parts: underneath, the dead shepherd Grisóstomo, his friend Ambrosio, Vivaldo reading Grisóstomo's song and don Quixote; above, Marcela's appearance and speech.\nMarcela's figure copies saint Gabriel's traditional image.\nIn the foreground, several shepherds digging Grisóstomo's grave.\nAcceptable drawing, but poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation<br/>14.2 Grisóstomo´s song<br/>14.3 Marcela’s appearance and speech<br/>14.4 Burial of Grisóstomo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "The background is divided in two parts: underneath, the dead shepherd Grisóstomo, his friend Ambrosio, Vivaldo reading Grisóstomo's song and don Quixote; above, Marcela's appearance and speech. <br/>Marcela's figure copies saint Gabriel's traditional image. <br/>In the foreground, several shepherds digging Grisóstomo's grave. <br/>Acceptable drawing, but poor engraving and printing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1696-1702-Lyon-Amaulry-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-01-008.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1696-1702-Lyon-Amaulry-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Mad Cardenio attacks don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.5 Encounter with Cardenio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 397",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "In Sierra Morena, Cardenio fighting against don Quixote, fallen defeated, and Sancho, protecting his head; the goatherd arrives to help them.\nSimple composition.\nAcceptable drawing, but poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters).\n2 - Wrongly-placed in chapter 25:1."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.5 Encounter with Cardenio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "In Sierra Morena, Cardenio fighting against don Quixote, fallen defeated, and Sancho, protecting his head; the goatherd arrives to help them. <br/>Simple composition. <br/>Acceptable drawing, but poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters). <br/>2 - Wrongly-placed in chapter 25:1."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1696-1702-Lyon-Amaulry-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1696-1702-Lyon-Amaulry-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 12,
+   "filename": "1696-1702-Lyon-Amaulry-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-02-003.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 13,
+   "filename": "1696-1702-Lyon-Amaulry-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-02-004.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 14,
+   "filename": "1696-1702-Lyon-Amaulry-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote punishing Sancho for preferring Micomicona's beauty",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.3 DQ punishes SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 67",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "Dorotea (princess Micomicona) prevents don Quixote from punishing Sancho for having preferred her beauty to Dulcinea's.\nAlso the priest, Cardenio and the barber, disguised as Micomicona's squire with a fake beard.\nAcceptable drawing, but poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.3 DQ punishes SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Dorotea (princess Micomicona) prevents don Quixote from punishing Sancho for having preferred her beauty to Dulcinea's. <br/>Also the priest, Cardenio and the barber, disguised as Micomicona's squire with a fake beard. <br/>Acceptable drawing, but poor engraving and printing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1696-1702-Lyon-Amaulry-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dorotea knelt before don Fernando",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 36",
+    "Subject": "36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 188",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "Dorotea recognises don Fernando and Luscinda, who has lost her mask (tafetán), and, knelt before don Fernando, begs him to let Luscinda go with Cardenio; Sancho, the priest and the barber observe them.\nAcceptable drawing, but poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Dorotea recognises don Fernando and Luscinda, who has lost her mask (<i>tafetán</i>), and, knelt before don Fernando, begs him to let Luscinda go with Cardenio; Sancho, the priest and the barber observe them. <br/>Acceptable drawing, but poor engraving and printing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1696-1702-Lyon-Amaulry-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dispute at the inn for the barber basin and the packsaddle",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 365",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "In the center of the composition, don Quixote with Mambrino's helmet (barber basin) shouting to calm down the fighting around him (Agramante's Camp); also don Fernando, officers of justice, innkeeper...\nOn the left, Sancho and the barber fighting for the packsaddle.\nAcceptable drawing, but poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "In the center of the composition, don Quixote with Mambrino's helmet (barber basin) shouting to calm down the fighting around him (Agramante's Camp); also don Fernando, officers of justice, innkeeper... <br/>On the left, Sancho and the barber fighting for the packsaddle. <br/>Acceptable drawing, but poor engraving and printing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1696-1702-Lyon-Amaulry-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-02-009.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 18,
+   "filename": "1696-1702-Lyon-Amaulry-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-03-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-03-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1696-1702-Lyon-Amaulry-03-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-03-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-03-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-03-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-03-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 20,
+   "filename": "1696-1702-Lyon-Amaulry-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-03-003.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 21,
+   "filename": "1696-1702-Lyon-Amaulry-03-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-03-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-03-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-03-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-03-004.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-03-004",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The bojiganga steals Sancho's donkey",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 155",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "The bojiganga steals Sancho's donkey while the squire goes to don Quixote's assistance (falling with Rocinante in the background).\nIn the cart, the actors of Angulo el Malo's disguised to perform Las Cortes de la Muerte (Devil, Cupid, Death, Angel, Emperor, Queen and Soldier); there is one additional player not from Cervantes' text.\nAcceptable drawing, but poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "The bojiganga steals Sancho's donkey while the squire goes to don Quixote's assistance (falling with Rocinante in the background). <br/>In the cart, the actors of Angulo el Malo's disguised to perform <i>Las Cortes de la Muerte</i> (Devil, Cupid, Death, Angel, Emperor, Queen and Soldier); there is one additional player not from Cervantes' text. <br/>Acceptable drawing, but poor engraving and printing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1696-1702-Lyon-Amaulry-03-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-03-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-03-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-03-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-03-005.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-03-005",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 247",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "In the foreground, don Quixote stands ready to fight with a lion while the lionkeeper opens the gate of the cage.\nIn the background, Sancho and don Diego de Miranda running away.\nThis composition, with not many changes, will be used until the 20th century.\nAcceptable drawing, but very poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "In the foreground, don Quixote stands ready to fight with a lion while the lionkeeper opens the gate of the cage. <br/>In the background, Sancho and don Diego de Miranda running away. <br/>This composition, with not many changes, will be used until the 20th century. <br/>Acceptable drawing, but very poor engraving and printing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1696-1702-Lyon-Amaulry-03-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-03-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-03-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-03-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-03-006.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 24,
+   "filename": "1696-1702-Lyon-Amaulry-03-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-03-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-03-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-03-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-03-007.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-03-007",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote surprised by a flock of birds at Montesinos' cave",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 335",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "Don Quixote is surprised by a flock of birds when he tries to descend into Montesinos' cave.\nSancho Panza and the bachelor's cousin hold the rope to which don Quixote is tied.\nPoor drawing and engraving and printing with very little quality.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote is surprised by a flock of birds when he tries to descend into Montesinos' cave. <br/>Sancho Panza and the bachelor's cousin hold the rope to which don Quixote is tied. <br/>Poor drawing and engraving and printing with very little quality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1696-1702-Lyon-Amaulry-03-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-03-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-03-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-03-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-03-008.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 26,
+   "filename": "1696-1702-Lyon-Amaulry-03-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-03-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-03-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-03-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-03-009.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-03-009",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking Maese Pedro's theater",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 403",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "Don Quixote raising his sword to attack Maese Pedro's theater while several astonished witnesses observe him.\nMaese Pedro appears from under the theater.\nAcceptable drawing, but very poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote raising his sword to attack Maese Pedro's theater while several astonished witnesses observe him. <br/>Maese Pedro appears from under the theater. <br/>Acceptable drawing, but very poor engraving and printing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1696-1702-Lyon-Amaulry-03-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-03-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-03-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-03-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-03-010.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 28,
+   "filename": "1696-1702-Lyon-Amaulry-03-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-03-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-03-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-03-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-03-011.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 29,
+   "filename": "1696-1702-Lyon-Amaulry-03-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-03-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-03-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-03-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-03-012.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 30,
+   "filename": "1696-1702-Lyon-Amaulry-04-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-04-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-04-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-04-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-04-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 31,
+   "filename": "1696-1702-Lyon-Amaulry-04-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-04-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-04-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-04-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-04-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 32,
+   "filename": "1696-1702-Lyon-Amaulry-04-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-04-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-04-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-04-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-04-003.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 33,
+   "filename": "1696-1702-Lyon-Amaulry-04-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-04-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-04-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-04-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-04-004.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 34,
+   "filename": "1696-1702-Lyon-Amaulry-04-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-04-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-04-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-04-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-04-005.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-04-005",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Arrival of Merlin's cart with the enchanted Dulcinea",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 35",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 20",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "In the foreground, with their backs turned to the viewer, as shadows, the Duke, the Duchess, don Quixote and Sancho; they observe the entry of Merlin´s cart with the enchanted Dulcinea (in the background).\nThe scene has been resolved with simplicity and without many details.\nAcceptable drawing, but very poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "In the foreground, with their backs turned to the viewer, as shadows, the Duke, the Duchess, don Quixote and Sancho; they observe the entry of Merlin´s cart with the enchanted Dulcinea (in the background). <br/>The scene has been resolved with simplicity and without many details. <br/>Acceptable drawing, but very poor engraving and printing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1696-1702-Lyon-Amaulry-04-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-04-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-04-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-04-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-04-006.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-04-006",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho mounted on Clavileño",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 103",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "In the foreground, don Quixote and Sancho mounted on Clavileño; two servants simulate its flight with bellows and torches; another servant is lighting its fuse.\nIn the background, under a rich tent, the Duke and the Duchess observe the scene.\nThis composition will be used without many changes until the 20th century.\nAcceptable drawing, but very poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "In the foreground, don Quixote and Sancho mounted on Clavileño; two servants simulate its flight with bellows and torches; another servant is lighting its fuse. <br/>In the background, under a rich tent, the Duke and the Duchess observe the scene. <br/>This composition will be used without many changes until the 20th century. <br/>Acceptable drawing, but very poor engraving and printing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1696-1702-Lyon-Amaulry-04-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-04-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-04-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-04-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-04-007.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 37,
+   "filename": "1696-1702-Lyon-Amaulry-04-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-04-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-04-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-04-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-04-008.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-04-008",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Invasion of Barataria ISland",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.1 Invasion of Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 311",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "In Barataria Island, governor Sancho, armed and tied between two planks (they should be shields), observes several men fighting with swords and torches.\nAcceptable drawing, but very poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.1 Invasion of Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "In Barataria Island, governor Sancho, armed and tied between two planks (they should be shields), observes several men fighting with swords and torches. <br/>Acceptable drawing, but very poor engraving and printing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "1696-1702-Lyon-Amaulry-04-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-04-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-04-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-04-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-04-009.jpg"
+   },
+   "fields": {
+    "Image": "1696-1702-Lyon-Amaulry-04-009",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated by the Knight of the White Moon",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 494",
+    "Image Dimension": "133 x 70",
+    "Page Dimension": "147 x 80",
+    "Commentary": "In the foreground, don Quixote defeated by the Knight of the White Moon (Sansón Carrasco).\nIn the background, Sancho, don Antonio Moreno, the viceroy and others on Barcelona beach (galley and tower).\nThis composition became canonical.\nAcceptable drawing, but very poor engraving and printing.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657 (also in Bruselas: Mommarte, 1662; Amberes: Verdussen, 1672-73; and laters)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "In the foreground, don Quixote defeated by the Knight of the White Moon (Sansón Carrasco). <br/>In the background, Sancho, don Antonio Moreno, the viceroy and others on Barcelona beach (galley and tower). <br/>This composition became canonical. <br/>Acceptable drawing, but very poor engraving and printing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "1696-1702-Lyon-Amaulry-05-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-05-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-05-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-05-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-05-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 40,
+   "filename": "1696-1702-Lyon-Amaulry-05-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-05-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-05-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-05-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-05-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 41,
+   "filename": "1696-1702-Lyon-Amaulry-05-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/674/1696-1702-Lyon-Amaulry-05-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/674/1696-1702-Lyon-Amaulry-05-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/674/1696-1702-Lyon-Amaulry-05-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=674&image=1696-1702-Lyon-Amaulry-05-003.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

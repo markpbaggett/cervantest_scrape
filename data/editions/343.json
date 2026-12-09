@@ -1,0 +1,92 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=33&orderBy=1",
+  "listing_page": 33,
+  "listing_position": 646,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=343&orderBy=1&page=1",
+  "gallery_image_count": 4
+ },
+ "edition_id": "343",
+ "fields": {
+  "Year": "1902",
+  "Place": "Glasgow",
+  "Publisher": "Gowans & Gray",
+  "Title": "Exemplary Novels",
+  "Author": "",
+  "Translator": "N. Maccoll",
+  "Editor": "J. Fitzmaurice-Kelly",
+  "Lang.": "ENG",
+  "Vol.": "2",
+  "Size": "8vo",
+  "Index": "a. Editions",
+  "References": "P51926",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Volumes VII and VIII of the The Complete Works of Cervantes. It contains an Introduction and notes by the editor. All 12 novels are included."
+ },
+ "fields_html": {
+  "Year": "<b>1902</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/343/1902-Glasgow-Gowans-01-001-t.jpg\" target=\"_blank\">\n<i>Exemplary Novels</i></a>",
+  "Description": "Volumes VII and VIII of the <i>The Complete Works of Cervantes</i>. It contains an Introduction and notes by the editor. All 12 novels are included."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/343/1902-Glasgow-Gowans-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=343&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/343.gif"
+ },
+ "edition_key": "343",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1902-Glasgow-Gowans-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/343/1902-Glasgow-Gowans-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/343/1902-Glasgow-Gowans-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/343/1902-Glasgow-Gowans-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=343&image=1902-Glasgow-Gowans-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1902-Glasgow-Gowans-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/343/1902-Glasgow-Gowans-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/343/1902-Glasgow-Gowans-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/343/1902-Glasgow-Gowans-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=343&image=1902-Glasgow-Gowans-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1902-Glasgow-Gowans-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/343/1902-Glasgow-Gowans-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/343/1902-Glasgow-Gowans-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/343/1902-Glasgow-Gowans-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=343&image=1902-Glasgow-Gowans-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1902-Glasgow-Gowans-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/343/1902-Glasgow-Gowans-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/343/1902-Glasgow-Gowans-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/343/1902-Glasgow-Gowans-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=343&image=1902-Glasgow-Gowans-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=5&orderBy=1",
+  "listing_page": 5,
+  "listing_position": 96,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=16&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "16",
+ "fields": {
+  "Year": "1729",
+  "Place": "London",
+  "Publisher": "J. Darby",
+  "Title": "The Comical History of Don Quixote: as it was acted at the Queen’s Theatre in Dorset Garden by Their Majesties Servants",
+  "Author": "Thomas D'Urfey",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "12mo",
+  "Index": "c. Adaptations",
+  "References": "G207",
+  "Library": "TAMU",
+  "Illustrations": "none",
+  "Description": "This is the second edition of all three parts in one volume of last piece set to music by Henry Purcell. The first edition was published in London, 1694."
+ },
+ "fields_html": {
+  "Year": "<b>1729</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/16/1729-London-Darby-01-001.jpg\" target=\"_blank\">\n<i>The Comical History of Don Quixote: as it was acted at the Queen’s Theatre in Dorset Garden by Their Majesties Servants </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/16/1729-London-Darby-01-001.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=16&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/16.gif"
+ },
+ "edition_key": "16",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1729-London-Darby-01-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/16/1729-London-Darby-01-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/16/1729-London-Darby-01-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/16/1729-London-Darby-01-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=16&image=1729-London-Darby-01-001.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1729-London-Darby-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/16/1729-London-Darby-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/16/1729-London-Darby-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/16/1729-London-Darby-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=16&image=1729-London-Darby-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=20&orderBy=1",
+  "listing_page": 20,
+  "listing_position": 400,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1644&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "1644",
+ "fields": {
+  "Year": "1846",
+  "Place": "Madrid",
+  "Publisher": "Imprenta de M. Rivadeneyra y CIA.",
+  "Title": "Obras de Miguel de Cervantes Saavedra",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Buenaventura Carlos Aribau",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "I. Complete Works",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Vol. 1"
+ },
+ "fields_html": {
+  "Year": "<b>1846</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1644/1846-Madird-Rivadeneyra-01-001-t.jpg\" target=\"_blank\">\n<i>Obras de Miguel de Cervantes Saavedra</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1644/1846-Madird-Rivadeneyra-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1644&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1644.gif"
+ },
+ "edition_key": "1644",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1846-Madird-Rivadeneyra-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1644/1846-Madird-Rivadeneyra-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1644/1846-Madird-Rivadeneyra-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1644/1846-Madird-Rivadeneyra-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1644&image=1846-Madird-Rivadeneyra-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1846-Madird-Rivadeneyra-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1644/1846-Madird-Rivadeneyra-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1644/1846-Madird-Rivadeneyra-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1644/1846-Madird-Rivadeneyra-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1644&image=1846-Madird-Rivadeneyra-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

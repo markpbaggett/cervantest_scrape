@@ -1,0 +1,313 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=10&orderBy=1",
+  "listing_page": 10,
+  "listing_position": 182,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=38&orderBy=1&page=1",
+  "gallery_image_count": 7
+ },
+ "edition_id": "38",
+ "fields": {
+  "Year": "1778",
+  "Place": "London",
+  "Publisher": "Printed for F. Newbery",
+  "Title": "The Life and Exploits of the ingenious gentleman Don Quixote de la Mancha. With the humorous conceits of his facetious squire Sancho Panca (sic)",
+  "Author": "",
+  "Translator": "Charles Jarvis",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "A71; S370; RR464; P52497",
+  "Library": "TAMU",
+  "Illustrations": "Six illustrations copied after Francis Hayman's designs (London: Millar, 1755) and newly engraved by Royce (only the first plate is signed).",
+  "Description": "Abridged edition in 41 chapters for young readers."
+ },
+ "fields_html": {
+  "Year": "<b>1778</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/38/1778-London-01-002-t.jpg\" target=\"_blank\">\n<i>The Life and Exploits of the ingenious gentleman Don Quixote de la Mancha. With the humorous conceits of his facetious squire Sancho Panca (sic)</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/38/1778-London-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=38&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/38.gif"
+ },
+ "edition_key": "38",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1778-London-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/38/1778-London-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/38/1778-London-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/38/1778-London-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=38&image=1778-London-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1778-London-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Royce",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted by the innkeeper",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "128 x 75",
+    "Page Dimension": "170 x 100",
+    "Commentary": "Conventional composition.\nDon Quixote knelt down, the innkeeper with a book and a sword, doña Molinera holding the spurs, doña Tolosa (without don Quixote's sword) and a boy with a candle (two more figures do not appear in Cervantes' text).\nDrawing and engraving are acceptable as a whole, but poor in details.",
+    "Notes": "1 - Placed as frontispiece.\n2 – Copy after Hayman’s illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Conventional composition. <br/>Don Quixote knelt down, the innkeeper with a book and a sword, doña Molinera holding the spurs, doña Tolosa (without don Quixote's sword) and a boy with a candle (two more figures do not appear in Cervantes' text). <br/>Drawing and engraving are acceptable as a whole, but poor in details.",
+    "Notes": "1 - Placed as frontispiece. <br/>2 – Copy after Hayman’s illustration for London: Millar, 1755."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1778-London-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/38/1778-London-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/38/1778-London-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/38/1778-London-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=38&image=1778-London-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1778-London-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Burin engraving",
+    "Color": "",
+    "Volume": "I",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1778-London-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/38/1778-London-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/38/1778-London-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/38/1778-London-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=38&image=1778-London-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1778-London-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Royce",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the barber basin",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 42",
+    "Image Dimension": "128 x 74",
+    "Page Dimension": "170 x 100",
+    "Commentary": "In the foreground, don Quixote, mounted on Rocinante, raises a barber basin (Mambrino´s helmet); Sancho observes him and laughs.\nIn the background, the defeated barber flees away.\nDrawing and engraving are acceptable as a whole, but deficient in some details.",
+    "Notes": "1 – Inverted copy after Hayman’s illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote, mounted on Rocinante, raises a barber basin (Mambrino´s helmet); Sancho observes him and laughs. <br/>In the background, the defeated barber flees away. <br/>Drawing and engraving are acceptable as a whole, but deficient in some details."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1778-London-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/38/1778-London-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/38/1778-London-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/38/1778-London-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=38&image=1778-London-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1778-London-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Royce",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Princess Micomicona kneels down before Don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 87",
+    "Image Dimension": "128 x 75",
+    "Page Dimension": "170 x 100",
+    "Commentary": "Typified composition in 18th century editions.\nIn the foreground, Micomicona (Dorotea) kneels down before don Quixote, who tries to prevent her from doing it, while Sancho introduces her to the knight; also the barber disguised with a beard as her squire.\nIn the background, the priest and Cardenio are \"hidden\".\nDon Quixote's arms remain on a tree (reference to his previous penance).\nDrawing and engraving are acceptable as a whole, but deficient in some details.",
+    "Notes": "1 – Copy after Hayman’s illustration for London: Millar, 1755; a figure that appeared on the right has not been copied, so now the illustration is more accurate to Cervantes' text."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Typified composition in 18th century editions. <br/>In the foreground, Micomicona (Dorotea) kneels down before don Quixote, who tries to prevent her from doing it, while Sancho introduces her to the knight; also the barber disguised with a beard as her squire. <br/>In the background, the priest and Cardenio are \"hidden\". <br/>Don Quixote's arms remain on a tree (reference to his previous penance). <br/>Drawing and engraving are acceptable as a whole, but deficient in some details."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1778-London-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/38/1778-London-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/38/1778-London-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/38/1778-London-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=38&image=1778-London-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1778-London-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Royce",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the enchanted Dulcinea",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 143",
+    "Image Dimension": "128 x 75",
+    "Page Dimension": "170 x 100",
+    "Commentary": "Don Quixote and Sancho kneel down before three peasant girls while Sancho introduces one of them as the enchanted Dulcinea and holds the reins of her donkey.\nScene resolved with 18th century conventional composition.\nDrawing and engraving are acceptable as a whole.",
+    "Notes": "1 – Inverted copy after Hayman’s illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho kneel down before three peasant girls while Sancho introduces one of them as the enchanted Dulcinea and holds the reins of her donkey. <br/>Scene resolved with 18th century conventional composition. <br/>Drawing and engraving are acceptable as a whole."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1778-London-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/38/1778-London-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/38/1778-London-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/38/1778-London-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=38&image=1778-London-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1778-London-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Royce",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacks Maese Pedro's theater",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 178",
+    "Image Dimension": "128 x 74",
+    "Page Dimension": "170 x 100",
+    "Commentary": "Don Quixote attacking the puppets of Maese Pedro's theater; Sancho tries to stop him and Maese Pedro appears from behind the set (he should wear a patch); in the foreground, the boy, Maese Pedro's servant, who was telling the story.\nOther figures observe the scene with astonishment and laughing.\nScene resolved without too much originality.\nDrawing and engraving are acceptable as a whole, but deficient in some details.",
+    "Notes": "1 – Copy after Hayman’s illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote attacking the puppets of Maese Pedro's theater; Sancho tries to stop him and Maese Pedro appears from behind the set (he should wear a patch); in the foreground, the boy, Maese Pedro's servant, who was telling the story. <br/>Other figures observe the scene with astonishment and laughing. <br/>Scene resolved without too much originality. <br/>Drawing and engraving are acceptable as a whole, but deficient in some details."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1778-London-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/38/1778-London-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/38/1778-London-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/38/1778-London-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=38&image=1778-London-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1778-London-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Royce",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's dinner at Barataria Island",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 219",
+    "Image Dimension": "128 x 75",
+    "Page Dimension": "170 x 100",
+    "Commentary": "Sancho sat upset at an empty table while Pedro Recio orders one servant to take away the dishes.\nConventional composition.\nAustere but theatrical background architecture; notice the allegory of Justice, reference to Sancho's good government.\nDrawing and engraving are acceptable as a whole, but deficient in the details.",
+    "Notes": "1 – Copy after Hayman’s illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Sancho sat upset at an empty table while Pedro Recio orders one servant to take away the dishes. <br/>Conventional composition. <br/>Austere but theatrical background architecture; notice the allegory of Justice, reference to Sancho's good government. <br/>Drawing and engraving are acceptable as a whole, but deficient in the details."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

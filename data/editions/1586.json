@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=31&orderBy=1",
+  "listing_page": 31,
+  "listing_position": 601,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1586&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "1586",
+ "fields": {
+  "Year": "1896",
+  "Place": "Munchen",
+  "Publisher": "K. Braun & F. Schneider",
+  "Title": "Leben und Thaten des scharfsinnigen Edlen Don Quixote von la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "GER",
+  "Vol.": "2",
+  "Size": "F",
+  "Index": "f. Albums and Engravings",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "2 folio size sheets with 6 hand colored illustrations each By Eduard Ille depicting scenes from both parts of the Quixote with German captions published in the Munchener Bilderbogen Sammelband 49.",
+  "Description": "Numbered 1175 and 1776, printed by Kgl. Hof- und Universitats Buchdruckerei von Dr. C. Wolf u. Sohn."
+ },
+ "fields_html": {
+  "Year": "<b>1896</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1586/1896-Munchen-Braun-01-001.jpg\" target=\"_blank\">\n<i>Leben und Thaten des scharfsinnigen Edlen Don Quixote von la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1586/1896-Munchen-Braun-01-001.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1586&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1586.gif"
+ },
+ "edition_key": "1586",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1896-Munchen-Braun-01-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1586/1896-Munchen-Braun-01-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1586/1896-Munchen-Braun-01-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1586/1896-Munchen-Braun-01-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1586&image=1896-Munchen-Braun-01-001.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1896-Munchen-Braun-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1586/1896-Munchen-Braun-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1586/1896-Munchen-Braun-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1586/1896-Munchen-Braun-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1586&image=1896-Munchen-Braun-01-002.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

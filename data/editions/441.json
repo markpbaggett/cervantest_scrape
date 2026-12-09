@@ -1,0 +1,656 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=3&orderBy=1",
+  "listing_page": 3,
+  "listing_position": 43,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=441&orderBy=1&page=1",
+  "gallery_image_count": 23
+ },
+ "edition_id": "441",
+ "fields": {
+  "Year": "1662",
+  "Place": "Bruselas",
+  "Publisher": "Juan Mommarte",
+  "Title": "Vida y hechos del ingenioso cavallero Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "2",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "A8; S21; P51993; RR42; G106-110; BN19",
+  "Library": "TAMU",
+  "Illustrations": "Complete edition with 2 frontispieces and 16 chapter illustrations, newly engraved by unknown engraver after Savery's 24 illustrations (Dordrecht: Savery 1657).\n8 illustrations from Savery's set have not been copied: \"Andrés' lashes\", \"The galley slaves\", \"DQ's penance\", \"DQ hanged at the inn\", \"The enchanted Dulcinea\", \"Braying mayors squadron\", \"Washing beards episode\" and \"Sancho's judgement\".\nRío y Rico refers to two illustrations (\"Don Quixote knighted\" and \"Doña Rodríguez' night adventure\") as if they appeared in this edition, but they don't.",
+  "Description": "First edition in Spanish with illustrations. Part I 1605; bound in vellum, with engraved ex-libris of T. Gascoigne Parlington and Ruben Dussault; Part II 1615, bound in 19th century tree calf; stamp of Ludovici Viansson-Ponte."
+ },
+ "fields_html": {
+  "Year": "<b>1662</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-004-t.jpg\" target=\"_blank\">\n<i>Vida y hechos del ingenioso cavallero Don Quixote de la Mancha </i></a>",
+  "Description": "First edition in Spanish with illustrations. Part I 1605; bound in vellum, with engraved <i>ex-libris</i> of T. Gascoigne Parlington and Ruben Dussault; Part II 1615, bound in 19th century tree calf; stamp of Ludovici Viansson-Ponte."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-004-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=441&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/441.gif"
+ },
+ "edition_key": "441",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1662-Bruselas-Mommarte-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-01-001-x.jpg"
+   },
+   "fields": {
+    "Image": "1662-Bruselas-Mommarte-01-001-x",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (?) (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Ex libris",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "",
+    "Image Dimension": "145 x 81",
+    "Page Dimension": "180 x 108",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Ex libris<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1662-Bruselas-Mommarte-01-002-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-002-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-01-002-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-01-002-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-01-002-x.jpg"
+   },
+   "fields": {
+    "Image": "1662-Bruselas-Mommarte-01-002-x",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (?) (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Ex libris",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "",
+    "Image Dimension": "145 x 81",
+    "Page Dimension": "180 x 108",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Ex libris<br/>",
+    "Technique": "Burin engraving<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1662-Bruselas-Mommarte-01-003-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-003-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-01-003-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-01-003-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-01-003-f.jpg"
+   },
+   "fields": {
+    "Image": "1662-Bruselas-Mommarte-01-003-f",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (?) (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don QUIXOTE de la MANCHA.",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.2 Quixote illustration",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Prev. to title page",
+    "Image Dimension": "156 x 82",
+    "Page Dimension": "180 x 108",
+    "Commentary": "In the center, don Quixote, mounted on Rocinante and wearing the barber basin, and Sancho Panza, embracing the head of his donkey.\nAt each side, on pedestals, \"AMADIS\" and \"ROLANDO\"; both as Roman soldiers.\nAbove, a medallion with Dulcinea's portrait.\nGood drawing and engraving.",
+    "Notes": "1 - Copied after Savery's frontispiece for Dordrecht: Savery, 1657.\n2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.2 Quixote illustration<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the center, don Quixote, mounted on Rocinante and wearing the barber basin, and Sancho Panza, embracing the head of his donkey. <br/>At each side, on pedestals, \"AMADIS\" and \"ROLANDO\"; both as Roman soldiers. <br/>Above, a medallion with Dulcinea's portrait. <br/>Good drawing and engraving.",
+    "Notes": "1 - Copied after Savery's frontispiece for Dordrecht: Savery, 1657. <br/>2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1662-Bruselas-Mommarte-01-004-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-004-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-01-004-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-01-004-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-01-004-t.jpg"
+   },
+   "fields": {
+    "Image": "1662-Bruselas-Mommarte-01-004-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "I.C.I.",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Emblem with inscription POST TENEBRAS SPERO LUCEM",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page",
+    "Technique": "Woodcut",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "47 x 52",
+    "Page Dimension": "180 x 108",
+    "Commentary": "Printer's emblem.\nA palm tree whose branches are caught by a man holding a spade (allegory of Work?) and by a woman with an anchor and holding a hawk (allegory of Hope).\nBetween them, a falconry gauntlet with a hawk and the inscription \"POST TENEBRAS SPERO LUCEM\" (After darkness, await light).\nThe gauntlet, the hawk and the inscription are elements also in Juan de la Cuesta's emblem in Madrid: Juan de la Cuesta, 1605.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Woodcut<br/>",
+    "Commentary": "Printer's emblem. <br/>A palm tree whose branches are caught by a man holding a spade (allegory of Work?) and by a woman with an anchor and holding a hawk (allegory of Hope). <br/>Between them, a falconry gauntlet with a hawk and the inscription \"POST TENEBRAS SPERO LUCEM\" (After darkness, await light). <br/>The gauntlet, the hawk and the inscription are elements also in Juan de la Cuesta's emblem in Madrid: Juan de la Cuesta, 1605."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1662-Bruselas-Mommarte-01-005-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-005-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-01-005-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-01-005-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-01-005-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1662-Bruselas-Mommarte-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1662-Bruselas-Mommarte-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (?) (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote fighting against the Basque and windmills",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)\n8.3 Episode with friars of St. Benedict\n8.4 Adventure with the Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 52",
+    "Image Dimension": "145 x 81",
+    "Page Dimension": "180 x 108",
+    "Commentary": "Three different scenes in the same plate (archaic):\nIn the background, the first one: don Quixote attacks the windmills while Sancho tries to stop him.\nIn the middle ground, the second one: Sancho is beaten by the Benedictine monks' servants.\nIn the foreground, don Quixote fights with the Basque, while a Basque lady observes them from her carriage.\nThe Basque holding a stool is not accurate to Cervantes' text; it should be a cushion.\nDrawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657.\n2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>8.3 Episode with friars of St. Benedict<br/>8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Three different scenes in the same plate (archaic): <br/>In the background, the first one: don Quixote attacks the windmills while Sancho tries to stop him. <br/>In the middle ground, the second one: Sancho is beaten by the Benedictine monks' servants. <br/>In the foreground, don Quixote fights with the Basque, while a Basque lady observes them from her carriage. <br/>The Basque holding a stool is not accurate to Cervantes' text; it should be a cushion. <br/>Drawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657. <br/>2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1662-Bruselas-Mommarte-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1662-Bruselas-Mommarte-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (?) (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Grisóstomo's burial and Marcela's speech",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation\n14.2 Grisóstomo´s song\n14.3 Marcela’s appearance and speech\n14.4 Burial of Grisóstomo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 102",
+    "Image Dimension": "146 x 81",
+    "Page Dimension": "180 x 108",
+    "Commentary": "The background is divided in two parts: underneath, the dead shepherd Grisóstomo, his friend Ambrosio, Vivaldo reading Grisóstomo's song and don Quixote; above, Marcela's appearance and speech.\nMarcela's figure copies saint Gabriel's traditional image.\nIn the foreground, several shepherds digging Grisóstomo's grave.\nDrawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657.\n2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation<br/>14.2 Grisóstomo´s song<br/>14.3 Marcela’s appearance and speech<br/>14.4 Burial of Grisóstomo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The background is divided in two parts: underneath, the dead shepherd Grisóstomo, his friend Ambrosio, Vivaldo reading Grisóstomo's song and don Quixote; above, Marcela's appearance and speech. <br/>Marcela's figure copies saint Gabriel's traditional image. <br/>In the foreground, several shepherds digging Grisóstomo's grave. <br/>Drawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657. <br/>2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1662-Bruselas-Mommarte-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1662-Bruselas-Mommarte-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (?) (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Night adventure with Maritornes",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.2 Episode of Maritornes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 132",
+    "Image Dimension": "145 x 81",
+    "Page Dimension": "180 x 108",
+    "Commentary": "In the foreground, don Quixote lying over the broken bed; meanwhile, in the background, the fight between Sancho, Maritornes and the muleteer is discovered by the innkeeper, who holds a candle.\nPoor drawing and engraving.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657.\n2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.2 Episode of Maritornes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote lying over the broken bed; meanwhile, in the background, the fight between Sancho, Maritornes and the muleteer is discovered by the innkeeper, who holds a candle. <br/>Poor drawing and engraving.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657. <br/>2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1662-Bruselas-Mommarte-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1662-Bruselas-Mommarte-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (?) (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho Panza's blanketing and don Quixote fighting with the flock of sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 152",
+    "Image Dimension": "145 x 81",
+    "Page Dimension": "180 x 108",
+    "Commentary": "Two different scenes in the same plate (archaic):\nIn the foreground, Sancho's blanketing is observed by don Quixote from behind the inn wall.\nIn the background, don Quixote fighting with a flock of sheep.\nSimple composition that will be used until the 20th century.\nDrawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657.\n2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Two different scenes in the same plate (archaic): <br/>In the foreground, Sancho's blanketing is observed by don Quixote from behind the inn wall. <br/>In the background, don Quixote fighting with a flock of sheep. <br/>Simple composition that will be used until the 20th century. <br/>Drawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657. <br/>2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1662-Bruselas-Mommarte-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1662-Bruselas-Mommarte-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (?) (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Cardenio attacks don Quixote and Sancho Panza",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.1 Story of Cardenio\n24.3 Cardenio attacks DQ and SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 236",
+    "Image Dimension": "146 x 81",
+    "Page Dimension": "180 x 108",
+    "Commentary": "In the foreground, Cardenio fighting against don Quixote, fallen defeated, and Sancho, protecting his head; the goatherd arrives to help them.\nSimple composition.\nDrawing and engraving are quite acceptable, but simple and without many details.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657.\n2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.1 Story of Cardenio<br/>24.3 Cardenio attacks DQ and SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, Cardenio fighting against don Quixote, fallen defeated, and Sancho, protecting his head; the goatherd arrives to help them. <br/>Simple composition. <br/>Drawing and engraving are quite acceptable, but simple and without many details.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657. <br/>2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1662-Bruselas-Mommarte-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1662-Bruselas-Mommarte-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (?) (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dispute at the inn about Mambrino's helmet (barber basin) and packsaddle",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 330",
+    "Image Dimension": "145 x 81",
+    "Page Dimension": "180 x 108",
+    "Commentary": "In the center of the composition, don Quixote with Mambrino's helmet (barber basin) shouting to calm down the fighting around him (Agramante's Camp); also don Fernando, officers of justice, innkeeper...\nOn the left, Sancho and the barber fighting for the packsaddle.\nDrawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657.\n2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions.\n3 - The illustration has been placed according to its own reference, \"Fol. 331\", in chapter 30:1 (Libro IV, Parte I, Cap. XXX), but it belongs to chapter 45:1 (Libro IV, Parte I, Cap. XLV), where it appears the illus. \"DQ punishing SP\" f.p. 536."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the center of the composition, don Quixote with Mambrino's helmet (barber basin) shouting to calm down the fighting around him (Agramante's Camp); also don Fernando, officers of justice, innkeeper... <br/>On the left, Sancho and the barber fighting for the packsaddle. <br/>Drawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657. <br/>2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions. <br/>3 - The illustration has been placed according to its own reference, \"Fol. 331\", in chapter 30:1 (Libro IV, Parte I, Cap. XXX), but it belongs to chapter 45:1 (Libro IV, Parte I, Cap. XLV), where it appears the illus. \"DQ punishing SP\" f.p. 536."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1662-Bruselas-Mommarte-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1662-Bruselas-Mommarte-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (?) (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dorotea knelt down before don Fernando",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 36",
+    "Subject": "36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 420",
+    "Image Dimension": "145 x 81",
+    "Page Dimension": "180 x 108",
+    "Commentary": "Dorotea recognises don Fernando and Luscinda, who has lost her mask (tafetán), and, knelt down before don Fernando, begs him to let Luscinda go with Cardenio; Sancho, the priest and the barber observe them.\nDrawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657.\n2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Dorotea recognises don Fernando and Luscinda, who has lost her mask (<i>tafetán</i>), and, knelt down before don Fernando, begs him to let Luscinda go with Cardenio; Sancho, the priest and the barber observe them. <br/>Drawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657. <br/>2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1662-Bruselas-Mommarte-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1662-Bruselas-Mommarte-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (?) (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote punishing Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.3 DQ punishes SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 536",
+    "Image Dimension": "146 x 81",
+    "Page Dimension": "180 x 108",
+    "Commentary": "Dorotea (Micomicona) prevents don Quixote from punishing Sancho for having preferred Micomicona's beauty to Dulcinea's.\nAlso the priest, Cardenio and the barber, disguised as Micomicona's page with a fake beard.\nDrawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657.\n2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions.\n3 - The illustration has been placed according to its own reference, \"Fol. 537\", in chapter 45:1 (Libro IV, Parte I, Cap. XLV), but it belongs to chapter 30:1 (Libro IV, Parte I, Cap. XXX), where it appears the illus. \"Dispute at the inn\" f.p. 331."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.3 DQ punishes SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Dorotea (Micomicona) prevents don Quixote from punishing Sancho for having preferred Micomicona's beauty to Dulcinea's. <br/>Also the priest, Cardenio and the barber, disguised as Micomicona's page with a fake beard. <br/>Drawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied after Savery's illustration for Dordrecht: Savery, 1657. <br/>2 - The same plate will be used for Amberes: Verdussen, 1672-73 and later editions. <br/>3 - The illustration has been placed according to its own reference, \"Fol. 537\", in chapter 45:1 (Libro IV, Parte I, Cap. XLV), but it belongs to chapter 30:1 (Libro IV, Parte I, Cap. XXX), where it appears the illus. \"Dispute at the inn\" f.p. 331."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1662-Bruselas-Mommarte-02-001-a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-02-001-a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-02-001-a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-02-001-a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-02-001-a.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 15,
+   "filename": "1662-Bruselas-Mommarte-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-02-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 16,
+   "filename": "1662-Bruselas-Mommarte-02-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-02-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-02-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-02-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-02-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 17,
+   "filename": "1662-Bruselas-Mommarte-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-02-004.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 18,
+   "filename": "1662-Bruselas-Mommarte-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-02-005.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 19,
+   "filename": "1662-Bruselas-Mommarte-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-02-006.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 20,
+   "filename": "1662-Bruselas-Mommarte-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-02-007.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 21,
+   "filename": "1662-Bruselas-Mommarte-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-02-008.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 22,
+   "filename": "1662-Bruselas-Mommarte-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-02-009.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 23,
+   "filename": "1662-Bruselas-Mommarte-02-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/441/1662-Bruselas-Mommarte-02-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/441/1662-Bruselas-Mommarte-02-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/441/1662-Bruselas-Mommarte-02-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=441&image=1662-Bruselas-Mommarte-02-010.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

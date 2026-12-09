@@ -1,0 +1,78 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=24&orderBy=1",
+  "listing_page": 24,
+  "listing_position": 468,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1580&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "1580",
+ "fields": {
+  "Year": "1864",
+  "Place": "Paris",
+  "Publisher": "Michel Lévy Freres",
+  "Title": "Don Quichotte",
+  "Author": "Victorien Sardou",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Adaptations",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Drama in 3 acts, first represented in Paris, June 25, 1864. First edition."
+ },
+ "fields_html": {
+  "Year": "<b>1864</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1580/1864-Paris-Levy-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quichotte</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1580/1864-Paris-Levy-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1580&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1580.gif"
+ },
+ "edition_key": "1580",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1864-Paris-Levy-01-001-a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1580/1864-Paris-Levy-01-001-a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1580/1864-Paris-Levy-01-001-a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1580/1864-Paris-Levy-01-001-a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1580&image=1864-Paris-Levy-01-001-a.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1864-Paris-Levy-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1580/1864-Paris-Levy-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1580/1864-Paris-Levy-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1580/1864-Paris-Levy-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1580&image=1864-Paris-Levy-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1864-Paris-Levy-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1580/1864-Paris-Levy-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1580/1864-Paris-Levy-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1580/1864-Paris-Levy-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1580&image=1864-Paris-Levy-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

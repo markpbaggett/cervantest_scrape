@@ -1,0 +1,559 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=9&orderBy=1",
+  "listing_page": 9,
+  "listing_position": 163,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=569&orderBy=1&page=1",
+  "gallery_image_count": 16
+ },
+ "edition_id": "569",
+ "fields": {
+  "Year": "1769, 1797",
+  "Place": "Valencia",
+  "Publisher": "Salvador Faulí",
+  "Title": "Novelas exemplares",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "2",
+  "Size": "8vo",
+  "Index": "a. Editions",
+  "References": "P53423",
+  "Library": "TAMU",
+  "Illustrations": "Illustrated with a portrait of Cervantes and 12 chapter illustrations newly-engraved by Tomás Planes after Jacob Folkema (La Haya: A costa de J. Néaulme, 1739). Vol. 1 is a 1797 reprint; vol. 2 is 1769 first ed.",
+  "Description": "Text is after Amberes 1743 edition. Volume I is dated 1797, from a reprint by Faulí, and volume II is from 1769 first edition by Faulí."
+ },
+ "fields_html": {
+  "Year": "<b>1769, 1797</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769 Valencia Fauli-01-001-t.jpg\" target=\"_blank\">\n<i>Novelas exemplares</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769 Valencia Fauli-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=569&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/569.gif"
+ },
+ "edition_key": "569",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1769 Valencia Fauli-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1769 Valencia Fauli-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "William Kent (and Jacob Folkema, copied after)",
+    "Engraver": "Tomás Planes",
+    "Lithographer": "",
+    "Title Caption": "RETRATO DE CERVANTES SAAVEDRA POR EL MISMO",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "122 x 80",
+    "Page Dimension": "171 x 102",
+    "Commentary": "Cervantes' portrait.",
+    "Notes": "1 - Same plate (dated 1769) first engraved by Planes for Valencia: Salvador Faulí, 1769.\n2 - Copied after Jacob Folkema (Novelas ejemplares, La Haya: A costa de J. Néaulme, 1739) after William Kent (London: Tonson, 1738)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#636\">Tomás Planes</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Same plate (dated 1769) first engraved by Planes for Valencia: Salvador Faulí, 1769. <br/>2 - Copied after Jacob Folkema (<i>Novelas ejemplares</i>, La Haya: A costa de J. Néaulme, 1739) after William Kent (London: Tonson, 1738)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1769 Valencia Fauli-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1769 Valencia Fauli-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1769 Valencia Fauli-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1769 Valencia Fauli-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Folkema (copied after)",
+    "Engraver": "Tomás Planes",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "La gitanilla",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 1",
+    "Image Dimension": "121 x 75",
+    "Page Dimension": "171 x 102",
+    "Commentary": "La gitanilla.",
+    "Notes": "1 - Same plate first engraved by Planes for Valencia: Salvador Faulí, 1769.\n2 - Copied after Jacob Folkema (Novelas ejemplares, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#636\">Tomás Planes</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Same plate first engraved by Planes for Valencia: Salvador Faulí, 1769. <br/>2 - Copied after Jacob Folkema (<i>Novelas ejemplares</i>, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1769 Valencia Fauli-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1769 Valencia Fauli-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Folkema (copied after)",
+    "Engraver": "Tomás Planes",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "El amante liberal",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 97",
+    "Image Dimension": "121 x 75",
+    "Page Dimension": "171 x 102",
+    "Commentary": "El amante liberal.",
+    "Notes": "1 - Same plate first engraved by Planes for Valencia: Salvador Faulí, 1769.\n2 - Copied after Jacob Folkema (Novelas ejemplares, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#636\">Tomás Planes</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Same plate first engraved by Planes for Valencia: Salvador Faulí, 1769. <br/>2 - Copied after Jacob Folkema (<i>Novelas ejemplares</i>, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1769 Valencia Fauli-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1769 Valencia Fauli-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Folkema (copied after)",
+    "Engraver": "Tomás Planes",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rinconete y Cortadillo",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 169",
+    "Image Dimension": "121 x 75",
+    "Page Dimension": "171 x 102",
+    "Commentary": "Rinconete y Cortadillo.",
+    "Notes": "1 - Same plate first engraved by Planes for Valencia: Salvador Faulí, 1769.\n2 - Copied after Jacob Folkema (Novelas ejemplares, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#636\">Tomás Planes</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Same plate first engraved by Planes for Valencia: Salvador Faulí, 1769. <br/>2 - Copied after Jacob Folkema (<i>Novelas ejemplares</i>, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1769 Valencia Fauli-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1769 Valencia Fauli-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Folkema (copied after)",
+    "Engraver": "Tomás Planes",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "La española inglesa",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 222",
+    "Image Dimension": "121 x 75",
+    "Page Dimension": "171 x 102",
+    "Commentary": "la española inglesa.",
+    "Notes": "1 - Same plate first engraved by Planes for Valencia: Salvador Faulí, 1769.\n2 - Copied after Jacob Folkema (Novelas ejemplares, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#636\">Tomás Planes</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Same plate first engraved by Planes for Valencia: Salvador Faulí, 1769. <br/>2 - Copied after Jacob Folkema (<i>Novelas ejemplares</i>, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1769 Valencia Fauli-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1769 Valencia Fauli-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Folkema (copied after)",
+    "Engraver": "Tomás Planes",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "El licenciado vidriera",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 284",
+    "Image Dimension": "121 x 75",
+    "Page Dimension": "171 x 102",
+    "Commentary": "El licenciado vidriera.",
+    "Notes": "1 - Same plate first engraved by Planes for Valencia: Salvador Faulí, 1769.\n2 - Copied after Jacob Folkema (Novelas ejemplares, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#636\">Tomás Planes</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Same plate first engraved by Planes for Valencia: Salvador Faulí, 1769. <br/>2 - Copied after Jacob Folkema (<i>Novelas ejemplares</i>, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1769 Valencia Fauli-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1769 Valencia Fauli-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Folkema (copied after)",
+    "Engraver": "Tomás Planes",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "La fuerza de la sangre",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 321",
+    "Image Dimension": "121 x 75",
+    "Page Dimension": "171 x 102",
+    "Commentary": "La fuerza de la sangre.",
+    "Notes": "1 - Same plate first engraved by Planes for Valencia: Salvador Faulí, 1769.\n2 - Copied after Jacob Folkema (Novelas ejemplares, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#636\">Tomás Planes</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Same plate first engraved by Planes for Valencia: Salvador Faulí, 1769. <br/>2 - Copied after Jacob Folkema (<i>Novelas ejemplares</i>, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1769 Valencia Fauli-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1769 Valencia Fauli-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 12,
+   "filename": "1769 Valencia Fauli-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1769 Valencia Fauli-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Folkema (copied after)",
+    "Engraver": "Tomás Planes",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "La ilustre fregona",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 68",
+    "Image Dimension": "121 x 75",
+    "Page Dimension": "140 x 90",
+    "Commentary": "La ilustre fregona.",
+    "Notes": "1 - Copied after Jacob Folkema (Novelas ejemplares, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#636\">Tomás Planes</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Copied after Jacob Folkema (<i>Novelas ejemplares</i>, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1769 Valencia Fauli-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1769 Valencia Fauli-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Folkema (copied after)",
+    "Engraver": "Tomás Planes",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Las dos doncellas",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 168",
+    "Image Dimension": "121 x 75",
+    "Page Dimension": "140 x 90",
+    "Commentary": "Las dos doncellas.",
+    "Notes": "1 - Copied after Jacob Folkema (Novelas ejemplares, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#636\">Tomás Planes</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Copied after Jacob Folkema (<i>Novelas ejemplares</i>, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1769 Valencia Fauli-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1769 Valencia Fauli-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Folkema (copied after)",
+    "Engraver": "Tomás Planes",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "La señora Cornelia",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 240",
+    "Image Dimension": "121 x 75",
+    "Page Dimension": "140 x 90",
+    "Commentary": "La señora Cornelia.",
+    "Notes": "1 - Copied after Jacob Folkema (Novelas ejemplares, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#636\">Tomás Planes</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Copied after Jacob Folkema (<i>Novelas ejemplares</i>, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1769 Valencia Fauli-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1769 Valencia Fauli-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Folkema (copied after)",
+    "Engraver": "Tomás Planes",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "El casamiento engañoso",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 308",
+    "Image Dimension": "121 x 75",
+    "Page Dimension": "140 x 90",
+    "Commentary": "El casamiento engañoso.",
+    "Notes": "1 - Copied after Jacob Folkema (Novelas ejemplares, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#636\">Tomás Planes</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Copied after Jacob Folkema (<i>Novelas ejemplares</i>, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1769 Valencia Fauli-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/569/1769%20Valencia%20Fauli-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/569/1769%20Valencia%20Fauli-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/569/1769%20Valencia%20Fauli-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=569&image=1769%20Valencia%20Fauli-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1769 Valencia Fauli-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Folkema (copied after)",
+    "Engraver": "Tomás Planes",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "El coloquio de los perros",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 320",
+    "Image Dimension": "121 x 75",
+    "Page Dimension": "140 x 90",
+    "Commentary": "El coloquio de los perros.",
+    "Notes": "1 - Copied after Jacob Folkema (Novelas ejemplares, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#636\">Tomás Planes</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 - Copied after Jacob Folkema (<i>Novelas ejemplares</i>, La Haya: A costa de J. Néaulme, 1739)."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=3&orderBy=1",
+  "listing_page": 3,
+  "listing_position": 42,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1289&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "1289",
+ "fields": {
+  "Year": "1662",
+  "Place": "Amsterdam",
+  "Publisher": "Juan de Ravenstein",
+  "Title": "Examen de ingenios para las sciencias . . .",
+  "Author": "Juan Huarte de San Juan",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "12mo",
+  "Index": "a. Sources",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Allegorical emblem on title page, \"En spectando.\"",
+  "Description": "First published in 1575; fourth edition of influential and extremely popular Renaissance treaty on psychology and physiology, an important source for the characterization of the \"ingenioso hidalgo\"."
+ },
+ "fields_html": {
+  "Year": "<b>1662</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1289/1662-Amsterdam-Ravenstein-01-001-t.jpg\" target=\"_blank\">\n<i>Examen de ingenios para las sciencias . . .</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1289/1662-Amsterdam-Ravenstein-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1289&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1289.gif"
+ },
+ "edition_key": "1289",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1662-Amsterdam-Ravenstein-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1289/1662-Amsterdam-Ravenstein-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1289/1662-Amsterdam-Ravenstein-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1289/1662-Amsterdam-Ravenstein-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1289&image=1662-Amsterdam-Ravenstein-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1662-Amsterdam-Ravenstein-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1289/1662-Amsterdam-Ravenstein-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1289/1662-Amsterdam-Ravenstein-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1289/1662-Amsterdam-Ravenstein-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1289&image=1662-Amsterdam-Ravenstein-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

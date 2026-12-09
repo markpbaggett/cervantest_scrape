@@ -1,0 +1,154 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=18&orderBy=1",
+  "listing_page": 18,
+  "listing_position": 353,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=102&orderBy=1&page=1",
+  "gallery_image_count": 7
+ },
+ "edition_id": "102",
+ "fields": {
+  "Year": "1833-1839",
+  "Place": "Madrid",
+  "Publisher": "D. E. Aguado, impresor de Cámara de S.M. y de su Real Casa",
+  "Title": "El ingenioso hidalgo Don Quijote de la Mancha, compuesto por Miguel de Cervantes Saavedra con el elogio de Cervantes por D. José Mor de Fuentes",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Diego Clemencín",
+  "Lang.": "SPA",
+  "Vol.": "6",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "S100; G657; P52063; RR115; BN95",
+  "Library": "TAMU",
+  "Illustrations": "Contains one portrait of Diego Clemencín designed by Federico de Madrazo y Kuntz and lithographed by J. Jorro.\n\"Han creido tambien hacer un obsequio al público, y aumentar el interés de este Comentario, con la publicacion del retrato litografiado de su autor, cuya modestia no le hubiera permitido hacer durante su vida lo que sus hijos y amigos creen tan oportuno despues de su muerte\" (Advertencia, vol. 4).\nRío y Rico refers to two portraits (Clemecín's and Cervantes') + six illustrations; Cervantes' portrait and illus. after Madrid: Imprenta Real, 1819.",
+  "Description": "Edition with extensive critical commentary and textual notes; contemporary binding."
+ },
+ "fields_html": {
+  "Year": "<b>1833-1839</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/102/1833-Madrid-01-002-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo Don Quijote de la Mancha, compuesto por Miguel de Cervantes Saavedra con el elogio de Cervantes por D. José Mor de Fuentes</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/102/1833-Madrid-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=102&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/102.gif"
+ },
+ "edition_key": "102",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1833-Madrid-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/102/1833-Madrid-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/102/1833-Madrid-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/102/1833-Madrid-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=102&image=1833-Madrid-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1833-Madrid-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "Federico de Madrazo y Kuntz",
+    "Engraver": "",
+    "Lithographer": "J. Jorro",
+    "Title Caption": "D. DIEGO CLEMENCIN. Nació en Murcia en 27 de Setiembre de 1765. Murió en Madrid en 30 de Julio de 1834.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "114 x 105",
+    "Page Dimension": "208 x 134",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Lithography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1833-Madrid-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/102/1833-Madrid-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/102/1833-Madrid-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/102/1833-Madrid-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=102&image=1833-Madrid-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1833-Madrid-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/102/1833-Madrid-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/102/1833-Madrid-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/102/1833-Madrid-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=102&image=1833-Madrid-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1833-Madrid-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/102/1833-Madrid-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/102/1833-Madrid-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/102/1833-Madrid-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=102&image=1833-Madrid-03-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1833-Madrid-04-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/102/1833-Madrid-04-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/102/1833-Madrid-04-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/102/1833-Madrid-04-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=102&image=1833-Madrid-04-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1833-Madrid-05-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/102/1833-Madrid-05-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/102/1833-Madrid-05-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/102/1833-Madrid-05-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=102&image=1833-Madrid-05-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1833-Madrid-06-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/102/1833-Madrid-06-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/102/1833-Madrid-06-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/102/1833-Madrid-06-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=102&image=1833-Madrid-06-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

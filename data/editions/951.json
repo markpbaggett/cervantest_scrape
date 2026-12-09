@@ -1,0 +1,78 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=74&orderBy=1",
+  "listing_page": 74,
+  "listing_position": 1464,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=951&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "951",
+ "fields": {
+  "Year": "2006",
+  "Place": "Valladolid",
+  "Publisher": "Universidad de Valladolid, Cátedra Jorge Guillén",
+  "Title": "Cervantinas y otras páginas",
+  "Author": "José Ricardo Morales",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Criticism",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Color reproduction of Velázquez´ \"Venus del espejo.\"",
+  "Description": "4 previously published essays about Cervantes in section 1."
+ },
+ "fields_html": {
+  "Year": "<b>2006</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/951/2006-Valladolid-Universidad-01-001-t.jpg\" target=\"_blank\">\n<i>Cervantinas y otras páginas</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/951/2006-Valladolid-Universidad-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=951&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/951.gif"
+ },
+ "edition_key": "951",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "2006-Valladolid-Universidad-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/951/2006-Valladolid-Universidad-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/951/2006-Valladolid-Universidad-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/951/2006-Valladolid-Universidad-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=951&image=2006-Valladolid-Universidad-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "2006-Valladolid-Universidad-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/951/2006-Valladolid-Universidad-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/951/2006-Valladolid-Universidad-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/951/2006-Valladolid-Universidad-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=951&image=2006-Valladolid-Universidad-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "2006-Valladolid-Universidad-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/951/2006-Valladolid-Universidad-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/951/2006-Valladolid-Universidad-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/951/2006-Valladolid-Universidad-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=951&image=2006-Valladolid-Universidad-01-003.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

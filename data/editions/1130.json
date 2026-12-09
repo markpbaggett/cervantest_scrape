@@ -1,0 +1,54 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=26&orderBy=1",
+  "listing_page": 26,
+  "listing_position": 518,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1130&orderBy=1&page=1",
+  "gallery_image_count": 1
+ },
+ "edition_id": "1130",
+ "fields": {
+  "Year": "1877",
+  "Place": "Paris",
+  "Publisher": "Revue des deux mondes",
+  "Title": "La vie et l´oeuvre des Cervantes",
+  "Author": "Prosper Mérimée",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Biography",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "It was published in the Revue des deux mondes volume XXIV (December 15, 1877), pages 721-768. Essay written as Introduction to the French translation of Don Quixote by Lucien Biart, published by Hetzel in Paris, 1878."
+ },
+ "fields_html": {
+  "Year": "<b>1877</b>",
+  "Publisher": "<i>Revue des deux mondes</i>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1130/1877-Paris-Revue-01-001-t.jpg\" target=\"_blank\">\n<i>La vie et l´oeuvre des Cervantes</i></a>",
+  "Description": "It was published in the <i>Revue des deux mondes</i> volume XXIV (December 15, 1877), pages 721-768. Essay written as Introduction to the French translation of <i>Don Quixote</i> by Lucien Biart, published by Hetzel in Paris, 1878."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1130/1877-Paris-Revue-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1130&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1130.gif"
+ },
+ "edition_key": "1130",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1877-Paris-Revue-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1130/1877-Paris-Revue-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1130/1877-Paris-Revue-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1130/1877-Paris-Revue-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1130&image=1877-Paris-Revue-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

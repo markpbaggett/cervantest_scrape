@@ -1,0 +1,597 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=52&orderBy=1",
+  "listing_page": 52,
+  "listing_position": 1037,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1500&orderBy=1&page=1",
+  "gallery_image_count": 15
+ },
+ "edition_id": "1500",
+ "fields": {
+  "Year": "1959",
+  "Place": "México, D.F.",
+  "Publisher": "Librería de Manuel Porrúa",
+  "Title": "Miguel de Cervantes Saavedra, su vida y sus obras",
+  "Author": "Pablo C. Moreno",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Biography",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Front cover with vignette reproduced after Madrid: Manuel Martín, 1765; 1 Cervantes' portrait and 3 chapter illustrations reproduced after London: Tonson, 1738; and 8 title pages of Cervantes' works (Don Quixote, La Galatea, Novelas ejemplares, Viaje del Parnaso, and Trabajos de Persiles y Sigismunda.",
+  "Description": "Biblioteca Mexicana 21."
+ },
+ "fields_html": {
+  "Year": "<b>1959</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-002-t.jpg\" target=\"_blank\">\n<i>Miguel de Cervantes Saavedra, su vida y sus obras</i></a>",
+  "Illustrations": "Front cover with vignette reproduced after Madrid: Manuel Martín, 1765; 1 Cervantes' portrait and 3 chapter illustrations reproduced after London: Tonson, 1738; and 8 title pages of Cervantes' works (<i>Don Quixote</i>, <i>La Galatea</i>, <i>Novelas ejemplares</i>, <i>Viaje del Parnaso</i>, and <i>Trabajos de Persiles y Sigismunda</i>."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1500&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1500.gif"
+ },
+ "edition_key": "1500",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1959-Mexico-Porrua-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1959-Mexico-Porrua-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (based on)",
+    "Engraver": "Unknown (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho with Roland and Amadis",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Front cover",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "55 x 80",
+    "Page Dimension": "205 x 155",
+    "Commentary": "Don Quixote mounted on Rocinante and Sancho embracing his donkey.\nOn the left, Amadis; on the right, Rolando; both as Roman sculptures on pedestals.\nBetween them, Dulcinea's portrait in a medallion.",
+    "Notes": "1 – Process reproduction after Madrid: Manuel Martín, 1765 (and 1782; copied after Madrid: Juan de San Martín, 1741)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote mounted on Rocinante and Sancho embracing his donkey. <br/>On the left, Amadis; on the right, Rolando; both as Roman sculptures on pedestals. <br/>Between them, Dulcinea's portrait in a medallion."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1959-Mexico-Porrua-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1959-Mexico-Porrua-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1959-Mexico-Porrua-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1959-Mexico-Porrua-01-004",
+    "Illustration No.": "1 2",
+    "Illustrator": "William Kent",
+    "Engraver": "George Vertue (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Cervantes",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "153",
+    "Image Dimension": "100 x 72",
+    "Page Dimension": "155 x 205",
+    "Commentary": "Cervantes' portrait as a writer (holding a quill, at his library...) and as a soldier (helmet and sword on the wall).\nIn the background, Don Quixote and Sancho Panza represented in an ambiguous way. Are they real? (in a window) or fictitious? (in a painting).",
+    "Notes": "1 - Process reproduction after London: Tonson, 1738."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=1500&amp;image=1959-Mexico-Porrua-01-004.jpg&amp;IllNo=2\">2</a>",
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#109\">William Kent</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait as a writer (holding a quill, at his library...) and as a soldier (helmet and sword on the wall). <br/>In the background, Don Quixote and Sancho Panza represented in an ambiguous way. Are they real? (in a window) or fictitious? (in a painting)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1959-Mexico-Porrua-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1959-Mexico-Porrua-01-004",
+    "Illustration No.": "1 2",
+    "Illustrator": "William Kent",
+    "Engraver": "George Vertue (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Cervantes",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "153",
+    "Image Dimension": "100 x 72",
+    "Page Dimension": "155 x 205",
+    "Commentary": "Cervantes' portrait as a writer (holding a quill, at his library...) and as a soldier (helmet and sword on the wall).\nIn the background, Don Quixote and Sancho Panza represented in an ambiguous way. Are they real? (in a window) or fictitious? (in a painting).",
+    "Notes": "1 - Process reproduction after London: Tonson, 1738."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=1500&amp;image=1959-Mexico-Porrua-01-004.jpg&amp;IllNo=2\">2</a>",
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#109\">William Kent</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait as a writer (holding a quill, at his library...) and as a soldier (helmet and sword on the wall).\n<br/>In the background, Don Quixote and Sancho Panza represented in an ambiguous way. Are they real? (in a window) or fictitious? (in a painting)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1959-Mexico-Porrua-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1959-Mexico-Porrua-01-005",
+    "Illustration No.": "1 2",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote 1605 princeps edition title page",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "154",
+    "Image Dimension": "100 x 60",
+    "Page Dimension": "155 x 205",
+    "Commentary": "Don Quixote 1605 princeps edition title page with Juan de la Cuesta's emblem (taken from Pedro de Madrigal).\nThe emblem presents a lion asleep and a hawk surrounded by the quotation \"Post tenebras spero lucem\" (After darkness I hope for light); this Latin dictum appears in Job Book: XVII, 12 and don Quixote uses it in chapter 68, part II.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=1500&amp;image=1959-Mexico-Porrua-01-005.jpg&amp;IllNo=2\">2</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Don Quixote</i> 1605 <i>princeps</i> edition title page",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Don Quixote</i> 1605 <i>princeps</i> edition title page with Juan de la Cuesta's emblem (taken from Pedro de Madrigal). <br/>The emblem presents a lion asleep and a hawk surrounded by the quotation \"Post tenebras spero lucem\" (After darkness I hope for light); this Latin dictum appears in Job Book: XVII, 12 and don Quixote uses it in chapter 68, part II."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1959-Mexico-Porrua-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1959-Mexico-Porrua-01-005",
+    "Illustration No.": "1 2",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote 1605 princeps edition title page",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "154",
+    "Image Dimension": "100 x 60",
+    "Page Dimension": "155 x 205",
+    "Commentary": "Don Quixote 1605 princeps edition title page with Juan de la Cuesta's emblem (taken from Pedro de Madrigal).\nThe emblem presents a lion asleep and a hawk surrounded by the quotation \"Post tenebras spero lucem\" (After darkness I hope for light); this Latin dictum appears in Job Book: XVII, 12 and don Quixote uses it in chapter 68, part II.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=1500&amp;image=1959-Mexico-Porrua-01-005.jpg&amp;IllNo=2\">2</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Don Quixote</i> 1605 <i>princeps</i> edition title page",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "<i>Don Quixote</i> 1605 <i>princeps</i> edition title page with Juan de la Cuesta's emblem (taken from Pedro de Madrigal).\n<br/>The emblem presents a lion asleep and a hawk surrounded by the quotation \"Post tenebras spero lucem\" (After darkness I hope for light); this Latin dictum appears in Job Book: XVII, 12 and don Quixote uses it in chapter 68, part II."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1959-Mexico-Porrua-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1959-Mexico-Porrua-01-006",
+    "Illustration No.": "1 2",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote first Mexican edition title page",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "155",
+    "Image Dimension": "105 x 65",
+    "Page Dimension": "155 x 205",
+    "Commentary": "Process reproduction of Don Quixote first Mexican edition title page (vol. II).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=1500&amp;image=1959-Mexico-Porrua-01-006.jpg&amp;IllNo=2\">2</a>",
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Don Quixote</i> first Mexican edition title page",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Process reproduction of <i>Don Quixote</i> first Mexican edition title page (vol. II)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1959-Mexico-Porrua-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1959-Mexico-Porrua-01-006",
+    "Illustration No.": "1 2",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote first Mexican edition title page",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "155",
+    "Image Dimension": "105 x 65",
+    "Page Dimension": "155 x 205",
+    "Commentary": "Process reproduction of Don Quixote first Mexican edition title page (vol. II).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=1500&amp;image=1959-Mexico-Porrua-01-006.jpg&amp;IllNo=2\">2</a>",
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Don Quixote</i> first Mexican edition title page",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Process reproduction of <i>Don Quixote</i> first Mexican edition title page (vol. II)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1959-Mexico-Porrua-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1959-Mexico-Porrua-01-007",
+    "Illustration No.": "1 2",
+    "Illustrator": "John Vanderbank",
+    "Engraver": "Gerard van der Gucht (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho talking to his wife, Teresa Panza, about his second sally",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "156",
+    "Image Dimension": "95 x 73",
+    "Page Dimension": "155 x 205",
+    "Commentary": "Teresa Panza answers to her husband, Sancho, about his second sally with don Quixote: \"Advertid que Sanchico tiene ya quince años cabales, y es razón que vaya á la escuela [...]. Mirad, también, que Mari Sancha vuestra hija no se morirá si la casamos\" (5:II).",
+    "Notes": "1 - Process reproduction after London: Tonson, 1738."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=1500&amp;image=1959-Mexico-Porrua-01-007.jpg&amp;IllNo=2\">2</a>",
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#212\">John Vanderbank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1959-Mexico-Porrua-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1959-Mexico-Porrua-01-007",
+    "Illustration No.": "1 2",
+    "Illustrator": "John Vanderbank",
+    "Engraver": "Gerard van der Gucht (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho talking to his wife, Teresa Panza, about his second sally",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "156",
+    "Image Dimension": "95 x 73",
+    "Page Dimension": "155 x 205",
+    "Commentary": "Teresa Panza answers to her husband, Sancho, about his second sally with don Quixote: \"Advertid que Sanchico tiene ya quince años cabales, y es razón que vaya á la escuela [...]. Mirad, también, que Mari Sancha vuestra hija no se morirá si la casamos\" (5:II).",
+    "Notes": "1 - Process reproduction after London: Tonson, 1738."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=1500&amp;image=1959-Mexico-Porrua-01-007.jpg&amp;IllNo=2\">2</a>",
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#212\">John Vanderbank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1959-Mexico-Porrua-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1959-Mexico-Porrua-01-008",
+    "Illustration No.": "1 2",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "La Galatea 1618 edition title page",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "157",
+    "Image Dimension": "105 x 65",
+    "Page Dimension": "155 x 205",
+    "Commentary": "Process reproduction of La Galatea Lisboa: Antonio Álvarez, 1618 edition title page.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=1500&amp;image=1959-Mexico-Porrua-01-008.jpg&amp;IllNo=2\">2</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>La Galatea</i> 1618 edition title page",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Process reproduction of <i>La Galatea</i> Lisboa: Antonio Álvarez, 1618 edition title page."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1959-Mexico-Porrua-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1959-Mexico-Porrua-01-008",
+    "Illustration No.": "1 2",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "La Galatea 1618 edition title page",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "157",
+    "Image Dimension": "105 x 65",
+    "Page Dimension": "155 x 205",
+    "Commentary": "Process reproduction of La Galatea Lisboa: Antonio Álvarez, 1618 edition title page.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=1500&amp;image=1959-Mexico-Porrua-01-008.jpg&amp;IllNo=2\">2</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>La Galatea</i> 1618 edition title page",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Process reproduction of <i>La Galatea</i> Lisboa: Antonio Álvarez, 1618 edition title page."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1959-Mexico-Porrua-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1959-Mexico-Porrua-01-009",
+    "Illustration No.": "1 2",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Viage del Parnaso 1614 edition title page",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "158",
+    "Image Dimension": "105 x 65",
+    "Page Dimension": "155 x 205",
+    "Commentary": "Process reproduction of Viage del Parnaso Madrid: Viuda de Alonso Martín, 1614 edition title page.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=1500&amp;image=1959-Mexico-Porrua-01-009.jpg&amp;IllNo=2\">2</a>",
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Viage del Parnaso</i> 1614 edition title page",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Process reproduction of <i>Viage del Parnaso</i> Madrid: Viuda de Alonso Martín, 1614 edition title page."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1959-Mexico-Porrua-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1500/1959-Mexico-Porrua-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1500/1959-Mexico-Porrua-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1500/1959-Mexico-Porrua-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1500&image=1959-Mexico-Porrua-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1959-Mexico-Porrua-01-009",
+    "Illustration No.": "1 2",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Viage del Parnaso 1614 edition title page",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "158",
+    "Image Dimension": "105 x 65",
+    "Page Dimension": "155 x 205",
+    "Commentary": "Process reproduction of Viage del Parnaso Madrid: Viuda de Alonso Martín, 1614 edition title page.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=1500&amp;image=1959-Mexico-Porrua-01-009.jpg&amp;IllNo=2\">2</a>",
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "<i>Viage del Parnaso</i> 1614 edition title page",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Process reproduction of <i>Viage del Parnaso</i> Madrid: Viuda de Alonso Martín, 1614 edition title page."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=1&orderBy=1",
+  "listing_page": 1,
+  "listing_position": 12,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=153&orderBy=1&page=1",
+  "gallery_image_count": 11
+ },
+ "edition_id": "153",
+ "fields": {
+  "Year": "1605, 1615 (1871-1873)",
+  "Place": "Barcelona",
+  "Publisher": "Narciso Ramírez y Herederos de Pablo Riera",
+  "Title": "El ingenioso hidalgo don Qvixote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Francisco López Fabra & Juan Eugenio Hartzenbusch",
+  "Lang.": "SPA",
+  "Vol.": "3",
+  "Size": "4to large",
+  "Index": "b. Editions",
+  "References": "RR170; R198; S183; P52135; BN161",
+  "Library": "TAMU",
+  "Illustrations": "First facsimile edition of both Madrid 1605 and 1615 princeps editions, reproducing the original title pages with Juan de la Cuesta's emblem; also with a new allegorical title page designed by Francisco Ortego and engraved by Tomás Carlos Capuz.",
+  "Description": "Volumes I-II, reproduce the Madrid 1605 and Madrid 1615 princeps from the Biblioteca Nacional copy; and volume III contains the 1633 notes by Hartzenbusch. The edition was initially published in 26 installments, \"reproducida en facsímile por la fototipografía, y publicada por su inventor el coronel Don Francisco López Fabra, bajo los auspicios de una Asociación Propagadora de la que son presidente el excmo. Sr. D. Juan Hartzenbusch, autor de las notas de esta edición, y secretario el Sr. D. Carlos Frontaura.\" Limited edition of 2,605 copies; Cushing's copy number is 466; printed on Capellades paper."
+ },
+ "fields_html": {
+  "Year": "<b>1605, 1615 (1871-1873)</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/153/1605-1615-(1871-1879)-Barcelona-Ramirez-01-001-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo don Qvixote de la Mancha </i></a>",
+  "Illustrations": "First facsimile edition of both Madrid 1605 and 1615 <i>princeps</i> editions, reproducing the original title pages with Juan de la Cuesta's emblem; also with a new allegorical title page designed by Francisco Ortego and engraved by Tomás Carlos Capuz.",
+  "Description": "Volumes I-II, reproduce the Madrid 1605 and Madrid 1615 <i>princeps</i> from the Biblioteca Nacional copy; and volume III contains the 1633 notes by Hartzenbusch. The edition was initially published in 26 installments, \"reproducida en facsímile por la fototipografía, y publicada por su inventor el coronel Don Francisco López Fabra, bajo los auspicios de una Asociación Propagadora de la que son presidente el excmo. Sr. D. Juan Hartzenbusch, autor de las notas de esta edición, y secretario el Sr. D. Carlos Frontaura.\" Limited edition of 2,605 copies; Cushing's copy number is 466; printed on Capellades paper."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/153/1605-1615-(1871-1879)-Barcelona-Ramirez-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=153&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/153.gif"
+ },
+ "edition_key": "153",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1605-1615-(1871-1879)-Barcelona-Ramirez-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=153&image=1605-1615-%281871-1879%29-Barcelona-Ramirez-01-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1605-1615-(1871-1879)-Barcelona-Ramirez-01-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "Francisco Ortego",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "DON QUIJOTE DE LA MANCHA",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "215 x 145",
+    "Page Dimension": "255 x 185",
+    "Commentary": "Above, Cervantes sat and wrote defending books against a dragon (bad literature, chivalric books...).\nAside, Rocinante, Sancho and his donkey.\nUnderneath, Don Quixote after defeating a giant; also two banners, one with two hearts pierced through by an arrow (Don Quixote's love for Dulcinea) and the other with a lion and a windmill.\nOriginal allegorical composition and good engraving.",
+    "Notes": "1 - Same illustrated title page for each volume."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#591\">Francisco Ortego</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Above, Cervantes sat and wrote defending books against a dragon (bad literature, chivalric books...).\n<br/>Aside, Rocinante, Sancho and his donkey.\n<br/>Underneath, Don Quixote after defeating a giant; also two banners, one with two hearts pierced through by an arrow (Don Quixote's love for Dulcinea) and the other with a lion and a windmill.\n<br/>Original allegorical composition and good engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1605-1615-(1871-1879)-Barcelona-Ramirez-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=153&image=1605-1615-%281871-1879%29-Barcelona-Ramirez-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1605-1615-(1871-1879)-Barcelona-Ramirez-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=153&image=1605-1615-%281871-1879%29-Barcelona-Ramirez-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1605-1615-(1871-1879)-Barcelona-Ramirez-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=153&image=1605-1615-%281871-1879%29-Barcelona-Ramirez-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1605-1615-(1871-1879)-Barcelona-Ramirez-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown (reproduced by photo-typography)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Juan de la Cuesta's printing emblem",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page (facsimile)",
+    "Image Dimension": "85 x 70",
+    "Page Dimension": "255 x 185",
+    "Commentary": "Juan de la Cuesta's emblem (taken from Pedro de Madrigal) as appeared in 1605 and 1615 princeps editions.\nThe emblem presents a lion asleep and a hawk surrounded by the quotation \"Post tenebras spero lucem\" (After darkness I hope for light); this Latin dictum appears in Job Book: XVII, 12 and don Quixote uses it in chapter 68, part II.",
+    "Notes": "1 - Same in 1615."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Juan de la Cuesta's emblem (taken from Pedro de Madrigal) as appeared in 1605 and 1615 <i>princeps</i> editions.\n<br/>The emblem presents a lion asleep and a hawk surrounded by the quotation \"Post tenebras spero lucem\" (After darkness I hope for light); this Latin dictum appears in Job Book: XVII, 12 and don Quixote uses it in chapter 68, part II."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1605-1615-(1871-1879)-Barcelona-Ramirez-02-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-02-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-02-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-02-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=153&image=1605-1615-%281871-1879%29-Barcelona-Ramirez-02-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1605-1615-(1871-1879)-Barcelona-Ramirez-02-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Francisco Ortego",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "DON QUIJOTE DE LA MANCHA",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "Title page",
+    "Image Dimension": "215 x 145",
+    "Page Dimension": "255 x 185",
+    "Commentary": "Above, Cervantes sat and wrote defending books against a dragon (bad literature, chivalric books...).\nAside, Rocinante, Sancho and his donkey.\nUnderneath, don Quixote after defeating a giant; also two banners, one with two hearts pierced through by an arrow (don Quixote's love for Dulcinea) and the other with a lion and a windmill.\nOriginal allegorical composition and good engraving.",
+    "Notes": "1 - Same illustrated title page for each volume."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#591\">Francisco Ortego</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Above, Cervantes sat and wrote defending books against a dragon (bad literature, chivalric books...).\n<br/>Aside, Rocinante, Sancho and his donkey.\n<br/>Underneath, don Quixote after defeating a giant; also two banners, one with two hearts pierced through by an arrow (don Quixote's love for Dulcinea) and the other with a lion and a windmill.\n<br/>Original allegorical composition and good engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1605-1615-(1871-1879)-Barcelona-Ramirez-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=153&image=1605-1615-%281871-1879%29-Barcelona-Ramirez-02-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1605-1615-(1871-1879)-Barcelona-Ramirez-02-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-02-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-02-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-02-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=153&image=1605-1615-%281871-1879%29-Barcelona-Ramirez-02-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 8,
+   "filename": "1605-1615-(1871-1879)-Barcelona-Ramirez-02-004-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-02-004-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-02-004-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-02-004-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=153&image=1605-1615-%281871-1879%29-Barcelona-Ramirez-02-004-t.jpg"
+   },
+   "fields": {
+    "Image": "1605-1615-(1871-1879)-Barcelona-Ramirez-02-004-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown (reproduced by photo-typography)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Juan de la Cuesta's emblem",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Title page engraving",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "Title page (facsimile)",
+    "Image Dimension": "85 x 70",
+    "Page Dimension": "255 x 185",
+    "Commentary": "Juan de la Cuesta's emblem (taken from Pedro de Madrigal) as appeared in 1605 and 1615 princeps editions.\nThe emblem presents a lion asleep and a hawk surrounded by the quotation \"Post tenebras spero lucem\" (After darkness I hope for light); this Latin dictum appears in Job Book: XVII, 12 and don Quixote uses it in chapter 68, part II.",
+    "Notes": "1 - Same in 1605."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Title page engraving<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Juan de la Cuesta's emblem (taken from Pedro de Madrigal) as appeared in 1605 and 1615 <i>princeps</i> editions.\n<br/>The emblem presents a lion asleep and a hawk surrounded by the quotation \"Post tenebras spero lucem\" (After darkness I hope for light); this Latin dictum appears in Job Book: XVII, 12 and don Quixote uses it in chapter 68, part II."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1605-1615-(1871-1879)-Barcelona-Ramirez-03-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-03-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-03-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-03-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=153&image=1605-1615-%281871-1879%29-Barcelona-Ramirez-03-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1605-1615-(1871-1879)-Barcelona-Ramirez-03-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Francisco Ortego",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "DON QUIJOTE DE LA MANCHA",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "Title page",
+    "Image Dimension": "215 x 145",
+    "Page Dimension": "255 x 185",
+    "Commentary": "Above, Cervantes sat and wrote defending books against a dragon (bad literature, chivalric books...).\nAside, Rocinante, Sancho and his donkey.\nUnderneath, don Quixote after defeating a giant; also two banners, one with two hearts pierced through by an arrow (don Quixote's love for Dulcinea) and the other with a lion and a windmill.\nOriginal allegorical composition and good engraving.",
+    "Notes": "1 - Same illustrated title page for each volume."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#591\">Francisco Ortego</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Above, Cervantes sat and wrote defending books against a dragon (bad literature, chivalric books...).\n<br/>Aside, Rocinante, Sancho and his donkey.\n<br/>Underneath, don Quixote after defeating a giant; also two banners, one with two hearts pierced through by an arrow (don Quixote's love for Dulcinea) and the other with a lion and a windmill.\n<br/>Original allegorical composition and good engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1605-1615-(1871-1879)-Barcelona-Ramirez-03-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-03-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-03-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-03-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=153&image=1605-1615-%281871-1879%29-Barcelona-Ramirez-03-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1605-1615-(1871-1879)-Barcelona-Ramirez-03-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-03-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-03-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/153/1605-1615-%281871-1879%29-Barcelona-Ramirez-03-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=153&image=1605-1615-%281871-1879%29-Barcelona-Ramirez-03-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

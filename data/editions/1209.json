@@ -1,0 +1,502 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=18&orderBy=1",
+  "listing_page": 18,
+  "listing_position": 341,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1209&orderBy=1&page=1",
+  "gallery_image_count": 17
+ },
+ "edition_id": "1209",
+ "fields": {
+  "Year": "1831",
+  "Place": "Madrid",
+  "Publisher": "Imprenta de D. J. Espinosa",
+  "Title": "El ingenioso hidalgo don Quijote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "4",
+  "Size": "16vo",
+  "Index": "b. Editions",
+  "References": "S90; P52054; A163; RR109",
+  "Library": "TAMU",
+  "Illustrations": "Portrait of Cervantes after José del Castillo's design (Madrid: Ibarra, 1780) and Blas Ametller's frame (Madrid: Imprenta Real, 1819); and 8 chapter illustrations newly engraved by E. Boix after Antonio Rodríguez' illustrations (Madrid: Imprenta Real, 1797-98). Probably copied after Paris: Didot, 1827.",
+  "Description": "Text follows Burgos, 1826 edition."
+ },
+ "fields_html": {
+  "Year": "<b>1831</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-01-002-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo don Quijote de la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1209&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1209.gif"
+ },
+ "edition_key": "1209",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1831-Madrid-Espinosa-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1831-Madrid-Espinosa-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "José del Castillo / Blas Ametller (copied after)",
+    "Engraver": "E. Boix",
+    "Lithographer": "",
+    "Title Caption": "MIGUEL DE CERVANTES SAAVEDRA",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "96 x 57",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Cervantes' portrait in an oval frame.\nUnderneath, a pedestal with an ouroboros (snake forming a circle), bifront Janus (Roman god that could see past and future), a laurel wreath and the inscription \"VIVET ET A NULLO TENEBRIS DAMNABITUR AEVO. Lucano\" (It [the poem] will live and it won’t be condemned to darkness by no generation; Lucan’s Pharsalia, IX. 986); all symbols about fame and inmortality.\nGood engraving.",
+    "Notes": "1 - Copied after Ametller's engraving for Madrid: Imprenta Real, 1819."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#599\">E. Boix</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Cervantes' portrait in an oval frame. <br/>Underneath, a pedestal with an <i>ouroboros</i> (snake forming a circle), bifront Janus (Roman god that could see past and future), a laurel wreath and the inscription \"VIVET ET A NULLO TENEBRIS DAMNABITUR AEVO. Lucano\" (It [the poem] will live and it won’t be condemned to darkness by no generation; Lucan’s <i>Pharsalia</i>, IX. 986); all symbols about fame and inmortality. <br/>Good engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1831-Madrid-Espinosa-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1831-Madrid-Espinosa-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1831-Madrid-Espinosa-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1831-Madrid-Espinosa-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Boix",
+    "Lithographer": "",
+    "Title Caption": "Prueba D. Quixote la resistencia de su celada.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 1",
+    "Image Dimension": "75 x 49",
+    "Page Dimension": "115 x 83",
+    "Commentary": "At his library, don Quixote begins to test the resistance of his helmet.\nBooks and arms all around the room.\nDark engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#599\">E. Boix</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At his library, don Quixote begins to test the resistance of his helmet. <br/>Books and arms all around the room. <br/>Dark engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1831-Madrid-Espinosa-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1831-Madrid-Espinosa-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Boix",
+    "Lithographer": "",
+    "Title Caption": "Fruto que lograron D. Quixote y Sancho de haber librado á los galeotes.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 329",
+    "Image Dimension": "75 x 49",
+    "Page Dimension": "115 x 83",
+    "Commentary": "After having released some galley slaves (Ginés de Pasamonte among them), don Quixote and Sancho are stoned and beaten by the same slaves; they also steal Sancho's robes and don Quixote's barber basin (Mambrino's helmet).\nDark engraving, with little detail.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#599\">E. Boix</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "After having released some galley slaves (Ginés de Pasamonte among them), don Quixote and Sancho are stoned and beaten by the same slaves; they also steal Sancho's robes and don Quixote's barber basin (Mambrino's helmet). <br/>Dark engraving, with little detail."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1831-Madrid-Espinosa-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1831-Madrid-Espinosa-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 8,
+   "filename": "1831-Madrid-Espinosa-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1831-Madrid-Espinosa-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Boix",
+    "Lithographer": "",
+    "Title Caption": "Pelea dormido D. Quijote con unos cueros de vino.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 199",
+    "Image Dimension": "77 x 50",
+    "Page Dimension": "115 x 83",
+    "Commentary": "At the inn, the innkeeper discovers don Quixote attacking the wineskins (accurate to Cervantes' text; asleep, holding his sword and his arm wrapped with a blanket) and Sancho looking for giant Pandafilando's head.\nBehind the innkeeper, other figures (priest, barber, Cardenio...).\nQuite acceptable engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#599\">E. Boix</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At the inn, the innkeeper discovers don Quixote attacking the wineskins (accurate to Cervantes' text; asleep, holding his sword and his arm wrapped with a blanket) and Sancho looking for giant Pandafilando's head. <br/>Behind the innkeeper, other figures (priest, barber, Cardenio...). <br/>Quite acceptable engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1831-Madrid-Espinosa-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1831-Madrid-Espinosa-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Boix",
+    "Lithographer": "",
+    "Title Caption": "Sacan á D. Quijote de la jaula y le entran en su casa.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village\n52.4 Reunion of SP and wife",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 444",
+    "Image Dimension": "75 x 50",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Don Quixote is taken back home \"enchanted\" into a cage on an ox-cart by the priest and barber; the niece and housekeeper welcome him.\nIn the foreground (left), Sancho with his wife Teresa.\nA pair of children observe the scene.\nDark engraving, but acceptable.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#599\">E. Boix</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village<br/>52.4 Reunion of SP and wife<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote is taken back home \"enchanted\" into a cage on an ox-cart by the priest and barber; the niece and housekeeper welcome him. <br/>In the foreground (left), Sancho with his wife Teresa. <br/>A pair of children observe the scene. <br/>Dark engraving, but acceptable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1831-Madrid-Espinosa-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-03-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1831-Madrid-Espinosa-03-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-03-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-03-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-03-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-03-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 12,
+   "filename": "1831-Madrid-Espinosa-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1831-Madrid-Espinosa-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Boix",
+    "Lithographer": "",
+    "Title Caption": "Desafia D. Quijote á la fiereza de los Leones.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 230",
+    "Image Dimension": "73 x 48",
+    "Page Dimension": "115 x 83",
+    "Commentary": "In the foreground, don Quixote with his sword and shield ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it.\nIn the background, Sancho, don Diego de Miranda and the carter.\nWell-known composition and scene.\nQuite acceptable engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#599\">E. Boix</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote with his sword and shield ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it. <br/>In the background, Sancho, don Diego de Miranda and the carter. <br/>Well-known composition and scene. <br/>Quite acceptable engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1831-Madrid-Espinosa-03-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-03-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-03-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-03-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-03-004.jpg"
+   },
+   "fields": {
+    "Image": "1831-Madrid-Espinosa-03-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Boix",
+    "Lithographer": "",
+    "Title Caption": "Destrozo que hizo D. Quijote en el retablo de Maese Pedro.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 369",
+    "Image Dimension": "74 x 48",
+    "Page Dimension": "115 x 83",
+    "Commentary": "Don Quixote attacking and destroying with his sword Maese Pedro's theater and puppets.\nMaese Pedro appears from inside the theater and his servant (holding a wand) running away in the foreground.\nSancho and others observe the scene; also Maese Pedro's ape.\nQuite acceptable engraving, but poor in details.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#599\">E. Boix</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote attacking and destroying with his sword Maese Pedro's theater and puppets. <br/>Maese Pedro appears from inside the theater and his servant (holding a wand) running away in the foreground. <br/>Sancho and others observe the scene; also Maese Pedro's ape. <br/>Quite acceptable engraving, but poor in details."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1831-Madrid-Espinosa-04-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-04-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-04-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-04-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-04-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 15,
+   "filename": "1831-Madrid-Espinosa-04-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-04-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-04-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-04-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-04-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 16,
+   "filename": "1831-Madrid-Espinosa-04-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-04-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-04-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-04-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-04-003.jpg"
+   },
+   "fields": {
+    "Image": "1831-Madrid-Espinosa-04-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Boix",
+    "Lithographer": "",
+    "Title Caption": "Espantase Doña Rodriguez al ver la ridicula figura de D. Quixote.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 156",
+    "Image Dimension": "77 x 48",
+    "Page Dimension": "115 x 83",
+    "Commentary": "At night, doña Rodríguez visits don Quixote in his room.\nBoth characters scare each other believing that they are ghosts; don Quixote, on his bed, wrapped with a blanket and bandaged, and doña Rodríguez wearing glasses and holding a candle.\nQuite acceptable engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#599\">E. Boix</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At night, doña Rodríguez visits don Quixote in his room. <br/>Both characters scare each other believing that they are ghosts; don Quixote, on his bed, wrapped with a blanket and bandaged, and doña Rodríguez wearing glasses and holding a candle. <br/>Quite acceptable engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1831-Madrid-Espinosa-04-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1209/1831-Madrid-Espinosa-04-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1209/1831-Madrid-Espinosa-04-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1209/1831-Madrid-Espinosa-04-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1209&image=1831-Madrid-Espinosa-04-004.jpg"
+   },
+   "fields": {
+    "Image": "1831-Madrid-Espinosa-04-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Boix",
+    "Lithographer": "",
+    "Title Caption": "Queda vencido D. Quixote por el Caballero de la blanca luna.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 427",
+    "Image Dimension": "74 x 47",
+    "Page Dimension": "115 x 83",
+    "Commentary": "On Barcelona beach, don Quixote is defeated by the Knight of the White Moon (Sansón Carrasco).\nIn the background, Sancho, don Antonio Moreno and the viceroy.\nWell-known scene and composition.\nQuite acceptable engraving, but poor in details.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#599\">E. Boix</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "On Barcelona beach, don Quixote is defeated by the Knight of the White Moon (Sansón Carrasco). <br/>In the background, Sancho, don Antonio Moreno and the viceroy. <br/>Well-known scene and composition. <br/>Quite acceptable engraving, but poor in details."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

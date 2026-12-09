@@ -1,0 +1,392 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=41&orderBy=1",
+  "listing_page": 41,
+  "listing_position": 807,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=231&orderBy=1&page=1",
+  "gallery_image_count": 10
+ },
+ "edition_id": "231",
+ "fields": {
+  "Year": "1926",
+  "Place": "London",
+  "Publisher": "George G. Harrap & Co.",
+  "Title": "Stories from Don Quixote",
+  "Author": "H. L. Havell",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Includes a frontispiece and seven chapter illustrations by Ernest Marriott. Same illus. first published in NY: Dodge Publishing Co., c1908 (frontis + 15 illus.).",
+  "Description": "Adaptation by H. L. Havell. First edition published in 1908. It was reprinted in 1909, 1911, 1913, 1919, 1923 and 1926."
+ },
+ "fields_html": {
+  "Year": "<b>1926</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/231/1919-London-Harrap-01-002-t.jpg\" target=\"_blank\">\n<i>Stories from Don Quixote</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/231/1919-London-Harrap-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=231&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/231.gif"
+ },
+ "edition_key": "231",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1919-London-Harrap-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/231/1919-London-Harrap-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/231/1919-London-Harrap-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/231/1919-London-Harrap-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=231&image=1919-London-Harrap-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1919-London-Harrap-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Ernest Marriott",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote de la Mancha",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "140 x 94",
+    "Page Dimension": "185 x 135",
+    "Commentary": "Canonical image of don Quixote, armed and mounted on Rocinante; notice his expression.\nGood use of black and white contrast.",
+    "Notes": "1 - Signed and dated in 1908."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#396\">Ernest Marriott</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Canonical image of don Quixote, armed and mounted on Rocinante; notice his expression. <br/>Good use of black and white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1919-London-Harrap-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/231/1919-London-Harrap-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/231/1919-London-Harrap-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/231/1919-London-Harrap-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=231&image=1919-London-Harrap-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1919-London-Harrap-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/231/1919-London-Harrap-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/231/1919-London-Harrap-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/231/1919-London-Harrap-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=231&image=1919-London-Harrap-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1919-London-Harrap-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/231/1919-London-Harrap-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/231/1919-London-Harrap-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/231/1919-London-Harrap-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=231&image=1919-London-Harrap-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1919-London-Harrap-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Ernest Marriott",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'He began to imagine that these wild inventions were sober reality'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels\n1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 4",
+    "Image Dimension": "140 x 94",
+    "Page Dimension": "185 x 135",
+    "Commentary": "Alonso Quijano reading chivalry books and brandishing his sword at his library; several books on the floor, on the table...\nWell-known image of the hidalgo becoming mad; good expression.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#396\">Ernest Marriott</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Alonso Quijano reading chivalry books and brandishing his sword at his library; several books on the floor, on the table... <br/>Well-known image of the hidalgo becoming mad; good expression. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1919-London-Harrap-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/231/1919-London-Harrap-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/231/1919-London-Harrap-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/231/1919-London-Harrap-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=231&image=1919-London-Harrap-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1919-London-Harrap-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Ernest Marriott",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'He charged full gallop at the nearest mill'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 38",
+    "Image Dimension": "140 x 94",
+    "Page Dimension": "185 x 135",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against one of the windmills despite Sancho's advice (waving in the background).\nWell-known scene, resolved with little novelty, but with good drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#396\">Ernest Marriott</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against one of the windmills despite Sancho's advice (waving in the background). <br/>Well-known scene, resolved with little novelty, but with good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1919-London-Harrap-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/231/1919-London-Harrap-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/231/1919-London-Harrap-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/231/1919-London-Harrap-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=231&image=1919-London-Harrap-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1919-London-Harrap-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Ernest Marriott",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'He lowered his lance and charged down the hill'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 64",
+    "Image Dimension": "138 x 97",
+    "Page Dimension": "185 x 135",
+    "Commentary": "Sancho observes don Quixote charging against a flock of sheep.\nGood composition and drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#396\">Ernest Marriott</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho observes don Quixote charging against a flock of sheep. <br/>Good composition and drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1919-London-Harrap-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/231/1919-London-Harrap-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/231/1919-London-Harrap-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/231/1919-London-Harrap-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=231&image=1919-London-Harrap-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1919-London-Harrap-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Ernest Marriott",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote and the Wine-skins",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 110",
+    "Image Dimension": "140 x 95",
+    "Page Dimension": "185 x 135",
+    "Commentary": "Don Quixote asleep and in shirt attacking with his sword the wineskins at Juan Palomeque's inn.\nRemarkable use of black and white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#396\">Ernest Marriott</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote asleep and in shirt attacking with his sword the wineskins at Juan Palomeque's inn. <br/>Remarkable use of black and white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1919-London-Harrap-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/231/1919-London-Harrap-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/231/1919-London-Harrap-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/231/1919-London-Harrap-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=231&image=1919-London-Harrap-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1919-London-Harrap-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Ernest Marriott",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'The growing light disclosed to him an object of terror'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 150",
+    "Image Dimension": "140 x 94",
+    "Page Dimension": "185 x 135",
+    "Commentary": "At dawn, Sancho discovers the (fake) big nose of the Knight of the Mirrors' squire (Tomé Cecial).\nIn the background, don Quixote talking with the Knight of the Mirrors (Sansón Carrasco).\nGood drawing; Tomé Cecial's figure is especially comical.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#396\">Ernest Marriott</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At dawn, Sancho discovers the (fake) big nose of the Knight of the Mirrors' squire (Tomé Cecial). <br/>In the background, don Quixote talking with the Knight of the Mirrors (Sansón Carrasco). <br/>Good drawing; Tomé Cecial's figure is especially comical."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1919-London-Harrap-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/231/1919-London-Harrap-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/231/1919-London-Harrap-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/231/1919-London-Harrap-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=231&image=1919-London-Harrap-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1919-London-Harrap-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Ernest Marriott",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'Sancho flung his arms round Don Quixote'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 198",
+    "Image Dimension": "94 x 140",
+    "Page Dimension": "135 x 185",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on Clavileño while the Duke's servants simulate its flight with torches and bellows.\nIn the background, observing the scene, the Duke and the Duchess.\nWell-known scene, resolved without novelty.\nGood drawing and good use of black and white contrasts.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#396\">Ernest Marriott</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on Clavileño while the Duke's servants simulate its flight with torches and bellows. <br/>In the background, observing the scene, the Duke and the Duchess. <br/>Well-known scene, resolved without novelty. <br/>Good drawing and good use of black and white contrasts."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1919-London-Harrap-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/231/1919-London-Harrap-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/231/1919-London-Harrap-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/231/1919-London-Harrap-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=231&image=1919-London-Harrap-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1919-London-Harrap-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Ernest Marriott",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The Death of Don Quixote",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 228",
+    "Image Dimension": "94 x 140",
+    "Page Dimension": "135 x 185",
+    "Commentary": "Alonso Quijano dies sane in his bed; beside her, her niece weeping; at the foot of the bed, Sancho, knelt and weeping too, the priest and the barber.\nGood drawing and good use of white and black contrasts.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#396\">Ernest Marriott</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Alonso Quijano dies sane in his bed; beside her, her niece weeping; at the foot of the bed, Sancho, knelt and weeping too, the priest and the barber. <br/>Good drawing and good use of white and black contrasts."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

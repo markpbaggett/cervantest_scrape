@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=40&orderBy=1",
+  "listing_page": 40,
+  "listing_position": 799,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=552&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "552",
+ "fields": {
+  "Year": "1925",
+  "Place": "Milano",
+  "Publisher": "A. Mondadori",
+  "Title": "Il libro di Don Chisciotte",
+  "Author": "Edoardo Scarfoglio",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ITA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "g. Other",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Autobiography in the light of Don Quixote. Newly revised edition by the author with new documents; first published, Roma 1885."
+ },
+ "fields_html": {
+  "Year": "<b>1925</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/552/1925-Milano-Mondadori-01-001-t.jpg\" target=\"_blank\">\n<i>Il libro di Don Chisciotte</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/552/1925-Milano-Mondadori-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=552&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/552.gif"
+ },
+ "edition_key": "552",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1925-Milano-Mondadori-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/552/1925-Milano-Mondadori-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/552/1925-Milano-Mondadori-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/552/1925-Milano-Mondadori-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=552&image=1925-Milano-Mondadori-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1925-Milano-Mondadori-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/552/1925-Milano-Mondadori-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/552/1925-Milano-Mondadori-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/552/1925-Milano-Mondadori-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=552&image=1925-Milano-Mondadori-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

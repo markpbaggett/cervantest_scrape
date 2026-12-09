@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=37&orderBy=1",
+  "listing_page": 37,
+  "listing_position": 728,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=383&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "383",
+ "fields": {
+  "Year": "1913",
+  "Place": "Madrid",
+  "Publisher": "Renacimiento",
+  "Title": "Vida de Don Quijote y Sancho según Miguel de Cervantes",
+  "Author": "Miguel de Unamuno",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Criticism",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "2nd edition"
+ },
+ "fields_html": {
+  "Year": "<b>1913</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/383/1913-Madrid-Renacimiento-01-001-t.jpg\" target=\"_blank\">\n<i>Vida de Don Quijote y Sancho según Miguel de Cervantes</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/383/1913-Madrid-Renacimiento-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=383&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/383.gif"
+ },
+ "edition_key": "383",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1913-Madrid-Renacimiento-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/383/1913-Madrid-Renacimiento-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/383/1913-Madrid-Renacimiento-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/383/1913-Madrid-Renacimiento-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=383&image=1913-Madrid-Renacimiento-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1913-Madrid-Renacimiento-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/383/1913-Madrid-Renacimiento-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/383/1913-Madrid-Renacimiento-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/383/1913-Madrid-Renacimiento-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=383&image=1913-Madrid-Renacimiento-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

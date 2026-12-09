@@ -1,0 +1,631 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=25&orderBy=1",
+  "listing_page": 25,
+  "listing_position": 499,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=169&orderBy=1&page=1",
+  "gallery_image_count": 16
+ },
+ "edition_id": "169",
+ "fields": {
+  "Year": "1872",
+  "Place": "London",
+  "Publisher": "Dean & Son, Printers and Publishers",
+  "Title": "The Wonderful Adventures of Don Quixote de la Mancha, and Sancho Panza, his Esquire",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "A263; S451",
+  "Library": "TAMU",
+  "Illustrations": "Contains an illustrated title page attributed to Joseph Kenny Meadows, four chapter illustrations by Adolf Schrödter (glyphographic copies by Taylor & Wass after the original plates designed and etched by Schrödter, first appearing in an illustrated wrapper in Altona/Leipzig: G. Mayer, 1863). It also has nine vignettes designed by Tony Johannot (four from Paris: Dubochet, 1836-37) and Joseph Kenny Meadows (5; three of them, portraits of DQ, SP and Dulcinea, from London: Effingham Wilson, 1833).",
+  "Description": "\"Abridged and adapted to youthful capacities by Sir Marvellous Crackjoke.\" Ashbee gives year as 1872."
+ },
+ "fields_html": {
+  "Year": "<b>1872</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-003-t.jpg\" target=\"_blank\">\n<i>The Wonderful Adventures of Don Quixote de la Mancha, and Sancho Panza, his Esquire</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=169&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/169.gif"
+ },
+ "edition_key": "169",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1872-London-Dean-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf Schrödter (copied after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote reading chivalry books at his library",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 1",
+    "Image Dimension": "176 x 141",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Don Quixote at his library reading the Amadis de Gaula; different chivalry books (El Caballero de la Cruz, Don Belianis, Palmerin by Silva, Historia del famoso Caballero Tirante el blanco, Florismarte de Hircania) and arms all around the room.\nThis is one of the most worth-noting images of Alonso Quijano becoming don Quixote; notice the intensity of his expression and look.\nMasterly drawing; very remarkable setting too (the armchair, books, lance...).",
+    "Notes": "1 - Placed as frontispiece.\n2 - Glyphographic copy by Taylor & Wass after the original plate designed and etched by Schrödter first appeared in an illustrated wrapper in Altona/Leipzig: G. Mayer (printed in Leipzig by G. Kreysing), 1863.\n3 - Glyphography: A process similar to etching, in which, by means of voltaic electricity, a raised copy of a drawing is made, so that it can be used to print from."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Commentary": "Don Quixote at his library reading the <i>Amadis de Gaula</i>; different chivalry books (<i>El Caballero de la Cruz</i>, <i>Don Belianis</i>, <i>Palmerin by Silva</i>, <i>Historia del famoso Caballero Tirante el blanco</i>, <i>Florismarte de Hircania</i>) and arms all around the room. <br/>This is one of the most worth-noting images of Alonso Quijano becoming don Quixote; notice the intensity of his expression and look. <br/>Masterly drawing; very remarkable setting too (the armchair, books, lance...).",
+    "Notes": "1 - Placed as frontispiece. <br/>2 - Glyphographic copy by Taylor &amp; Wass after the original plate designed and etched by Schrödter first appeared in an illustrated wrapper in Altona/Leipzig: G. Mayer (printed in Leipzig by G. Kreysing), 1863. <br/>3 - Glyphography: A process similar to etching, in which, by means of voltaic electricity, a raised copy of a drawing is made, so that it can be used to print from."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1872-London-Dean-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-002.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-002",
+    "Illustration No.": "1",
+    "Illustrator": "Joseph Kenny Meadows (?)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "THE WONDERFUL ADVENTURES OF DON QUIXOTE AND SANCHO PANZA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "1",
+    "Image Dimension": "208 x 166",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Original illustrated title page with the portraits in profile of don Quixote (reading and wearing spectacles) and Sancho (peeling a piece of fruit); also the heads of Rocinante with Mambrino's helmet (basin barber) and the donkey with Sancho's cap.\nGood drawing and engraving; both portraits, very expressive, are really remarkable.",
+    "Notes": "1 - Unsigned title page; Ashbee attributes it to Kenny Meadows.\n2 - Despite the reference \"with illustrations by Kenny Meadows & John Gilbert\", this edition does not have illustrations by John Gilbert, but by Kenny Meadows, Tony Johannot and Adolf Schrödter.\n3 - Johannot's illustrations have been mistaken with Gilbert's because they appeared together in London: Bohn, 1842 edition (and 1847)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Original illustrated title page with the portraits in profile of don Quixote (reading and wearing spectacles) and Sancho (peeling a piece of fruit); also the heads of Rocinante with Mambrino's helmet (basin barber) and the donkey with Sancho's cap. <br/>Good drawing and engraving; both portraits, very expressive, are really remarkable.",
+    "Notes": "1 - Unsigned title page; Ashbee attributes it to Kenny Meadows. <br/>2 - Despite the reference \"with illustrations by Kenny Meadows &amp; John Gilbert\", this edition does not have illustrations by John Gilbert, but by Kenny Meadows, Tony Johannot and Adolf Schrödter. <br/>3 - Johannot's illustrations have been mistaken with Gilbert's because they appeared together in London: Bohn, 1842 edition (and 1847)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1872-London-Dean-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1872-London-Dean-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1872-London-Dean-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf Schrödter (copied after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's vigil of arms",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.2 Vigil of arms",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 8",
+    "Image Dimension": "171 x 141",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Don Quixote during the vigil of his arms at the inn courtyard; accurate to Cervantes' place, the arms and armour (spurs, breast, gauntlets, arms, shield, helmet, sword...) have been placed on a water trough.\nDon Quixote's figure, extremely slim and elongated (almost disproportionate), is very remarkable; notice his expression, almost cadaverous.\nIn the background, the muleteer appears holding a lamp.\nMasterly drawing and excellent shading (moon light); very remarkable and well-detailed setting too.",
+    "Notes": "1 - Glyphographic copy by Taylor & Wass after the original plate designed and etched by Schrödter first appeared in an illustrated wrapper in Altona/Leipzig: G. Mayer (printed in Leipzig by G. Kreysing), 1863.\n2 - Glyphography: A process similar to etching, in which, by means of voltaic electricity, a raised copy of a drawing is made, so that it can be used to print from."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.2 Vigil of arms<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Commentary": "Don Quixote during the vigil of his arms at the inn courtyard; accurate to Cervantes' place, the arms and armour (spurs, breast, gauntlets, arms, shield, helmet, sword...) have been placed on a water trough. <br/>Don Quixote's figure, extremely slim and elongated (almost disproportionate), is very remarkable; notice his expression, almost cadaverous. <br/>In the background, the muleteer appears holding a lamp. <br/>Masterly drawing and excellent shading (moon light); very remarkable and well-detailed setting too.",
+    "Notes": "1 - Glyphographic copy by Taylor &amp; Wass after the original plate designed and etched by Schrödter first appeared in an illustrated wrapper in Altona/Leipzig: G. Mayer (printed in Leipzig by G. Kreysing), 1863. <br/>2 - Glyphography: A process similar to etching, in which, by means of voltaic electricity, a raised copy of a drawing is made, so that it can be used to print from."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1872-London-Dean-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote leaves the inn in search of adventures",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.1 DQ leaves inn; on the road in search of adventures",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "10",
+    "Image Dimension": "113 x 98",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Don Quixote, on Rocinante, leaves the inn after being knighted.\nTriumphal image (don Quixote with opened arms).\nGood drawing.",
+    "Notes": "1 - Same wooden block first used for Paris: Dubochet, 1836-37; now very worn out.\n2 - In 1836-37 edition, this vignette illustrates chapter 2:1 (don Quixote leaves his house in search of adventures)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.1 DQ leaves inn; on the road in search of adventures<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, on Rocinante, leaves the inn after being knighted. <br/>Triumphal image (don Quixote with opened arms). <br/>Good drawing.",
+    "Notes": "1 - Same wooden block first used for Paris: Dubochet, 1836-37; now very worn out. <br/>2 - In 1836-37 edition, this vignette illustrates chapter 2:1 (don Quixote leaves his house in search of adventures)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1872-London-Dean-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf Schrödter (copied after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 14",
+    "Image Dimension": "174 x 148",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Don Quixote and Rocinante are hit by the windmill sail, his lance broken and Rocinante thrown onto the ground upside down.\nFrom the background, Sancho observes the scene astonished mounted on his donkey.\nMasterly drawing; the movement and violence of the action has been perfectly-resolved; the figures of don Quixote and Rocinante are masterly, notice their well-resolved foreshortenings and don Quixote's expression; also Sancho is very remarkable.",
+    "Notes": "1 - Glyphographic copy by Taylor & Wass after the original plate designed and etched by Schrödter first appeared in an illustrated wrapper in Altona/Leipzig: G. Mayer (printed in Leipzig by G. Kreysing), 1863.\n2 - Glyphography: A process similar to etching, in which, by means of voltaic electricity, a raised copy of a drawing is made, so that it can be used to print from."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Commentary": "Don Quixote and Rocinante are hit by the windmill sail, his lance broken and Rocinante thrown onto the ground upside down. <br/>From the background, Sancho observes the scene astonished mounted on his donkey. <br/>Masterly drawing; the movement and violence of the action has been perfectly-resolved; the figures of don Quixote and Rocinante are masterly, notice their well-resolved foreshortenings and don Quixote's expression; also Sancho is very remarkable.",
+    "Notes": "1 - Glyphographic copy by Taylor &amp; Wass after the original plate designed and etched by Schrödter first appeared in an illustrated wrapper in Altona/Leipzig: G. Mayer (printed in Leipzig by G. Kreysing), 1863. <br/>2 - Glyphography: A process similar to etching, in which, by means of voltaic electricity, a raised copy of a drawing is made, so that it can be used to print from."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1872-London-Dean-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf Schrödter (copied after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote fighting against the Basque",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.4 Adventure with the Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 16",
+    "Image Dimension": "179 x 159",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Don Quixote mounted on Rocinante and lifting his sword completely ready to land it on the Basque, who is protecting himself with a cushion.\nIn the background, the carriage with the Basque ladies.\nMasterly drawing; the figures of don Quixote and the Basque are highly worth-noting, their expressions, details, gestures...; the expression of the scared Basque is excellent.",
+    "Notes": "1 - Glyphographic copy by Taylor & Wass after the original plate designed and etched by Schrödter first appeared in an illustrated wrapper in Altona/Leipzig: G. Mayer (printed in Leipzig by G. Kreysing), 1863.\n2 - Glyphography: A process similar to etching, in which, by means of voltaic electricity, a raised copy of a drawing is made, so that it can be used to print from."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Commentary": "Don Quixote mounted on Rocinante and lifting his sword completely ready to land it on the Basque, who is protecting himself with a cushion. <br/>In the background, the carriage with the Basque ladies. <br/>Masterly drawing; the figures of don Quixote and the Basque are highly worth-noting, their expressions, details, gestures...; the expression of the scared Basque is excellent.",
+    "Notes": "1 - Glyphographic copy by Taylor &amp; Wass after the original plate designed and etched by Schrödter first appeared in an illustrated wrapper in Altona/Leipzig: G. Mayer (printed in Leipzig by G. Kreysing), 1863. <br/>2 - Glyphography: A process similar to etching, in which, by means of voltaic electricity, a raised copy of a drawing is made, so that it can be used to print from."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1872-London-Dean-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Lacoste, father and sons",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The shepherds Quijotiz and Pancino",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Encounter with shepherds, real and pretended",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "18",
+    "Image Dimension": "117 x 108",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Vignette placed in chapter 6 of this abridged edition to illustrate don Quixote's encounter with a group of shepherds and Grisóstomo's tale.",
+    "Notes": "1 - Same wooden block first used for Paris: Dubochet, 1836-37; now very worn out.\n2 - In 1836-37 edition, this vignette illustrates chapter 67:2 (don Quixote decides to become a shepherd); see the commentary of this illustration in this edition."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Lacoste, father and sons</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Encounter with shepherds, real and pretended<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first used for Paris: Dubochet, 1836-37; now very worn out. <br/>2 - In 1836-37 edition, this vignette illustrates chapter 67:2 (don Quixote decides to become a shepherd); see the commentary of this illustration in this edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1872-London-Dean-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Joseph Kenny Meadows",
+    "Engraver": "J. Smith (John Orrin Smith?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho Panza and his donkey",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.2 SP names DQ, knight of the sad countenance (triste figura)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "26",
+    "Image Dimension": "80 x 68",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Sancho's portrait holding some food and a bota of wine and accompanied by his donkey.\nGood caricature style.",
+    "Notes": "1 - Placed in chapter 9 of this abridged edition (19:1).\n2 - Same illustration first appeared in London: Effingham Wilson et alii, 1833.\n3 - In 1833 edition, this portrait does not illustrate any specific chapter."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#254\">Joseph Kenny Meadows</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.2 SP names DQ, knight of the sad countenance (triste figura)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho's portrait holding some food and a <i>bota</i> of wine and accompanied by his donkey. <br/>Good caricature style.",
+    "Notes": "1 - Placed in chapter 9 of this abridged edition (19:1). <br/>2 - Same illustration first appeared in London: Effingham Wilson <i>et alii</i>, 1833. <br/>3 - In 1833 edition, this portrait does not illustrate any specific chapter."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1872-London-Dean-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Joseph Kenny Meadows",
+    "Engraver": "J. Smith (John Orrin Smith?)",
+    "Lithographer": "",
+    "Title Caption": "The incomparable Dulcinea del Toboso.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.2 Aldonza Lorenzo’s identity (Dulcinea)\n25.3 DQ’s letter to Dulcinea\n25.4 SP’s embassy to Dulcinea;",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "30",
+    "Image Dimension": "94 x 70",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Dulcinea's portrait.\nExcellent illustration; portrait full of irony; very remarkable caricature style.",
+    "Notes": "1 - Placed in chapter 11 of this abridged edition (25:1).\n2 - Same illustration first appeared in London: Effingham Wilson et alii, 1833.\n3 - In 1833 edition, this portrait does not illustrate any specific chapter."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#254\">Joseph Kenny Meadows</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.2 Aldonza Lorenzo’s identity (Dulcinea)<br/>25.3 DQ’s letter to Dulcinea<br/>25.4 SP’s embassy to Dulcinea;<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Dulcinea's portrait. <br/>Excellent illustration; portrait full of irony; very remarkable caricature style.",
+    "Notes": "1 - Placed in chapter 11 of this abridged edition (25:1). <br/>2 - Same illustration first appeared in London: Effingham Wilson <i>et alii</i>, 1833. <br/>3 - In 1833 edition, this portrait does not illustrate any specific chapter."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1872-London-Dean-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "John Quartley",
+    "Lithographer": "",
+    "Title Caption": "TOBOSO.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "32",
+    "Image Dimension": "70 x 115",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Vignette placed in chapter 11 of this abridged edition (31:1; Sancho tells don Quixote his embassy to El Toboso).",
+    "Notes": "1 - Same wooden block first used for Paris: Dubochet, 1836-37; now very worn out.\n2 - In 1836-37 edition, this vignette illustrates chapter 28:1 without any direct relation with that chapter."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#167\">John Quartley</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Notes": "1 - Same wooden block first used for Paris: Dubochet, 1836-37; now very worn out. <br/>2 - In 1836-37 edition, this vignette illustrates chapter 28:1 without any direct relation with that chapter."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1872-London-Dean-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Sancho watching the pot at Camacho's wedding.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Wedding of Camacho",
+    "Illustration Type": "Vignette",
+    "Technique": "",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "42",
+    "Image Dimension": "56 x 50",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Illustrates chapter 14 of this abridged edition (20:2; Sancho at Camacho's wedding).\nGood drawing.",
+    "Notes": "1 - Turned copy after the illustration first appeared in Paris: Dubochet, 1836-37; now very worn out.\n2 - In 1836-37 edition, this vignette is an initial \"N\" for chapter 11:1 (don Quixote and Sancho encounter a group of shepherds).\n3 - Notice the original \"N\" turned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Wedding of Camacho<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Commentary": "Illustrates chapter 14 of this abridged edition (20:2; Sancho at Camacho's wedding). <br/>Good drawing.",
+    "Notes": "1 - Turned copy after the illustration first appeared in Paris: Dubochet, 1836-37; now very worn out. <br/>2 - In 1836-37 edition, this vignette is an initial \"N\" for chapter 11:1 (don Quixote and Sancho encounter a group of shepherds). <br/>3 - Notice the original \"N\" turned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1872-London-Dean-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Joseph Kenny Meadows",
+    "Engraver": "J. Smith (John Orrin Smith?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The ecclesiastic of the Duke",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "47",
+    "Image Dimension": "95 x 75",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Remarkable portrait of the ecclesiastic; notice his expression and gesture, disdainful and haughty.\nGood caricature drawing and engraving.",
+    "Notes": "1 - Placed in chapter 15 of this abridged edition (31:2)\n2 - The origin of this illustration is unknown."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#254\">Joseph Kenny Meadows</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Remarkable portrait of the ecclesiastic; notice his expression and gesture, disdainful and haughty. <br/>Good caricature drawing and engraving.",
+    "Notes": "1 - Placed in chapter 15 of this abridged edition (31:2) <br/>2 - The origin of this illustration is unknown."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1872-London-Dean-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Joseph Kenny Meadows",
+    "Engraver": "J. Smith (John Orrin Smith?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Duke",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "49",
+    "Image Dimension": "100 x 72",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Meadows has tried to create a real portrait with a real personality, but the final result is poor.\nDrawing and engraving are acceptable.",
+    "Notes": "1 - Placed in chapter 15 of this abridged edition (31:2)\n2 - The origin of this illustration is unknown."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#254\">Joseph Kenny Meadows</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Meadows has tried to create a real portrait with a real personality, but the final result is poor. <br/>Drawing and engraving are acceptable.",
+    "Notes": "1 - Placed in chapter 15 of this abridged edition (31:2) <br/>2 - The origin of this illustration is unknown."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1872-London-Dean-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/169/1872-London-Dean-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/169/1872-London-Dean-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/169/1872-London-Dean-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=169&image=1872-London-Dean-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1872-London-Dean-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Joseph Kenny Meadows",
+    "Engraver": "J. Smith (John Orrin Smith?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote / Alonso Quijano",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "59",
+    "Image Dimension": "82 x 70",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Don Quixote's portrait.\nInteresting caricature style; don Quixote's expression is very remarkable, comical but also with great personality.",
+    "Notes": "1 - Placed in chapter 17 of this abridged edition (74:2).\n2 - Same illustration first appeared in London: Effingham Wilson et alii, 1833.\n3 - In 1833 edition, this portrait does not illustrate any specific chapter."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#254\">Joseph Kenny Meadows</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote's portrait. <br/>Interesting caricature style; don Quixote's expression is very remarkable, comical but also with great personality.",
+    "Notes": "1 - Placed in chapter 17 of this abridged edition (74:2). <br/>2 - Same illustration first appeared in London: Effingham Wilson <i>et alii</i>, 1833. <br/>3 - In 1833 edition, this portrait does not illustrate any specific chapter."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

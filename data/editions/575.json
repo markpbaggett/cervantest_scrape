@@ -1,0 +1,403 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=20&orderBy=1",
+  "listing_page": 20,
+  "listing_position": 396,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=575&orderBy=1&page=1",
+  "gallery_image_count": 12
+ },
+ "edition_id": "575",
+ "fields": {
+  "Year": "1845",
+  "Place": "Paris",
+  "Publisher": "Langlumé et Peltier, Editeurs",
+  "Title": "Don Quichotte en estampes mis à la portée des enfants par Mme. Wetzell",
+  "Author": "Mme. Wetzell",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "12mo oblong",
+  "Index": "d. Children's Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains nine hand-colored chapter illustrations by unknown designer and engraver; decorative cover.",
+  "Description": "Very rare children's album. Not in Rius, Palau or Suñé."
+ },
+ "fields_html": {
+  "Year": "<b>1845</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-003-t.jpg\" target=\"_blank\">\n<i>Don Quichotte en estampes mis à la portée des enfants par Mme. Wetzell</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=575&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/575.gif"
+ },
+ "edition_key": "575",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1845-Paris-Langlume-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/575/1845-Paris-Langlume-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/575/1845-Paris-Langlume-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=575&image=1845-Paris-Langlume-01-001-c.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1845-Paris-Langlume-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/575/1845-Paris-Langlume-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/575/1845-Paris-Langlume-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=575&image=1845-Paris-Langlume-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1845-Paris-Langlume-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "DÉPART DE DON QUICHOTTE.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally\n2.2. DQ arrives at inn (castle)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Colored",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "78 x 130",
+    "Page Dimension": "96 x 158",
+    "Commentary": "Don Quixote mounted on Rocinante and completely armed.\nIn the background, the inn with doña Molinera and doña Tolosa.\nDrawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>2.2. DQ arrives at inn (castle)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote mounted on Rocinante and completely armed. <br/>In the background, the inn with doña Molinera and doña Tolosa. <br/>Drawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1845-Paris-Langlume-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/575/1845-Paris-Langlume-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/575/1845-Paris-Langlume-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=575&image=1845-Paris-Langlume-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1845-Paris-Langlume-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/575/1845-Paris-Langlume-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/575/1845-Paris-Langlume-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=575&image=1845-Paris-Langlume-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1845-Paris-Langlume-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/575/1845-Paris-Langlume-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/575/1845-Paris-Langlume-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=575&image=1845-Paris-Langlume-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1845-Paris-Langlume-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "DON QUICHOTTE ARMÉ CHEVALIER.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Colored",
+    "Volume": "I",
+    "Page Number": "f.p. 9",
+    "Image Dimension": "78 x 130",
+    "Page Dimension": "96 x 158",
+    "Commentary": "At the inn (indoors), don Quixote is kighted by the innkeeper, who holds a book and a sword.\nDoña Molinera, doña Tolosa and a boy holding a candle observe the scene.\nDon Quixote's arms (spurs and sword) remain on a chair.\nDrawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At the inn (indoors), don Quixote is kighted by the innkeeper, who holds a book and a sword. <br/>Doña Molinera, doña Tolosa and a boy holding a candle observe the scene. <br/>Don Quixote's arms (spurs and sword) remain on a chair. <br/>Drawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1845-Paris-Langlume-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/575/1845-Paris-Langlume-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/575/1845-Paris-Langlume-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=575&image=1845-Paris-Langlume-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1845-Paris-Langlume-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "LA BIBLIOTHÈQUE DE DON QUICHOTTE.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 6",
+    "Subject": "6.2 Scrutiny of DQ’s library",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Colored",
+    "Volume": "I",
+    "Page Number": "f.p. 16",
+    "Image Dimension": "78 x 130",
+    "Page Dimension": "96 x 158",
+    "Commentary": "The priest, barber, niece and housekeeper during the scrutiny of don Quixote's library.\nWhile the priest and the barber read the books and decide which can be saved, the housekeeper throws through the window those that must be burnt.\nThe niece only observes the scene.\nDrawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "6.2 Scrutiny of DQ’s library<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The priest, barber, niece and housekeeper during the scrutiny of don Quixote's library. <br/>While the priest and the barber read the books and decide which can be saved, the housekeeper throws through the window those that must be burnt. <br/>The niece only observes the scene. <br/>Drawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1845-Paris-Langlume-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/575/1845-Paris-Langlume-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/575/1845-Paris-Langlume-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=575&image=1845-Paris-Langlume-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1845-Paris-Langlume-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "AVENTURE DES MOULINS À VENT.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Colored",
+    "Volume": "I",
+    "Page Number": "f.p. 20",
+    "Image Dimension": "78 x 130",
+    "Page Dimension": "96 x 158",
+    "Commentary": "Don Quixote lying on the ground and aching after attacking a windmill and being defeated by it; also Rocinante.\nSancho arrives mounted on his donkey to help him\nDrawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote lying on the ground and aching after attacking a windmill and being defeated by it; also Rocinante. <br/>Sancho arrives mounted on his donkey to help him <br/>Drawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1845-Paris-Langlume-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/575/1845-Paris-Langlume-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/575/1845-Paris-Langlume-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=575&image=1845-Paris-Langlume-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1845-Paris-Langlume-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "L'ARMET DE MAMBRIN.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Colored",
+    "Volume": "I",
+    "Page Number": "f.p. 24",
+    "Image Dimension": "78 x 130",
+    "Page Dimension": "96 x 158",
+    "Commentary": "Don Quixote mounted on Rocinante and trying to fit a barber basin on his head; meanwhile, Sancho puts the \"conquered\" packsaddle on his donkey.\nIn the background, the defeated barber running away.\nDrawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote mounted on Rocinante and trying to fit a barber basin on his head; meanwhile, Sancho puts the \"conquered\" packsaddle on his donkey. <br/>In the background, the defeated barber running away. <br/>Drawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1845-Paris-Langlume-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/575/1845-Paris-Langlume-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/575/1845-Paris-Langlume-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=575&image=1845-Paris-Langlume-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1845-Paris-Langlume-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "DULCINÉE DU TOBOSO.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Colored",
+    "Volume": "I",
+    "Page Number": "f.p. 31",
+    "Image Dimension": "78 x 130",
+    "Page Dimension": "96 x 158",
+    "Commentary": "Don Quixote and Sancho both knelt before three peasant girls mounted on donkeys.\nSancho introduces one of them to don Quixote as the enchanted Dulcinea.\nDrawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho both knelt before three peasant girls mounted on donkeys. <br/>Sancho introduces one of them to don Quixote as the enchanted Dulcinea. <br/>Drawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1845-Paris-Langlume-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/575/1845-Paris-Langlume-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/575/1845-Paris-Langlume-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=575&image=1845-Paris-Langlume-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1845-Paris-Langlume-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "SANCHO AUX NOCES DU GAMACHE.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Wedding of Camacho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Colored",
+    "Volume": "I",
+    "Page Number": "f.p. 35",
+    "Image Dimension": "78 x 130",
+    "Page Dimension": "96 x 158",
+    "Commentary": "In the foreground, Sancho eating the chickens that one of the cooks of Camacho's wedding has given to him.\nIn the background, dancers, musicians, cookers and other guests invited to Camacho's wedding.\nDrawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Wedding of Camacho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, Sancho eating the chickens that one of the cooks of Camacho's wedding has given to him. <br/>In the background, dancers, musicians, cookers and other guests invited to Camacho's wedding. <br/>Drawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1845-Paris-Langlume-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/575/1845-Paris-Langlume-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/575/1845-Paris-Langlume-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=575&image=1845-Paris-Langlume-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1845-Paris-Langlume-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "SANCHO GOUVERNEUR DE L'ILE DE BARATARIA.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Colored",
+    "Volume": "I",
+    "Page Number": "f.p. 40",
+    "Image Dimension": "78 x 130",
+    "Page Dimension": "96 x 158",
+    "Commentary": "At Barataria Island, governor Sancho is not allowed to eat by doctor Pedro Recio, who orders a servant to take away the dishes from Sancho's table.\nDrawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At Barataria Island, governor Sancho is not allowed to eat by doctor Pedro Recio, who orders a servant to take away the dishes from Sancho's table. <br/>Drawing and engraving are simple, but acceptable; colored with bright colors adequate for a children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1845-Paris-Langlume-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/575/1845-Paris-Langlume-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/575/1845-Paris-Langlume-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/575/1845-Paris-Langlume-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=575&image=1845-Paris-Langlume-01-012.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

@@ -1,0 +1,1209 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=64&orderBy=1",
+  "listing_page": 64,
+  "listing_position": 1266,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=425&orderBy=1&page=1",
+  "gallery_image_count": 30
+ },
+ "edition_id": "425",
+ "fields": {
+  "Year": "1995",
+  "Place": "London",
+  "Publisher": "The Folio Society",
+  "Title": "The History and Adventures of the Renowned Don Quixote",
+  "Author": "",
+  "Translator": "T. Smollett",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains a frontispiece, an illustrated title page, 15 chapter illustrations, nine headpieces, one tailpiece and decorated covers and spine designed by Quentin Blake.",
+  "Description": "Contains an Introduction by Robin Chapman. It was printed on Hamilton Wove paper by Cambridge University Press and bound by them in cloth printed with a drawing by Quentin Blake."
+ },
+ "fields_html": {
+  "Year": "<b>1995</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-003-t.jpg\" target=\"_blank\">\n<i>The History and Adventures of the Renowned Don Quixote</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=425&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/425.gif"
+ },
+ "edition_key": "425",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1995-London-Folio-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho Panza",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Back cover\nFront cover\nSpine",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Front cover-spine-back cover",
+    "Image Dimension": "250 x 375",
+    "Page Dimension": "250 x 375",
+    "Commentary": "Canonical image of don Quixote mounted on Rocinante and Sancho on his donkey with Quentin Blake's original drawing style; figures as quick and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Back cover<br/>Front cover<br/>Spine<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1995-London-Folio-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The Sage and Valiant Don Quixote de la Mancha",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 DQ’s second sally with Sancho",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "200 x 130",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote mounted on Rocinante and Sancho on his donkey in search of adventures.\nIllustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 DQ’s second sally with Sancho<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote mounted on Rocinante and Sancho on his donkey in search of adventures. <br/>Illustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1995-London-Folio-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1995-London-Folio-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1995-London-Folio-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the squeezed curds",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.1 The cheese in DQ’s helmet",
+    "Illustration Type": "Head vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "XV",
+    "Image Dimension": "50 x 55",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote, getting ready to confront a lion, places Mambrino's helmet on his head squeezing the curds that Sancho had placed into it.\nIllustration resolved with Quentin Blake's original drawing style; figure as a quick and expressive sketch.",
+    "Notes": "1 - Headpiece illustrating Robin Chapman's introduction."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.1 The cheese in DQ’s helmet<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, getting ready to confront a lion, places Mambrino's helmet on his head squeezing the curds that Sancho had placed into it. <br/>Illustration resolved with Quentin Blake's original drawing style; figure as a quick and expressive sketch."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1995-London-Folio-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote reading chivalric books",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Head vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "9",
+    "Image Dimension": "60 x 110",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote reading chivalric books at his library.\nIllustration resolved with Quentin Blake's original drawing style; comical figure as a quick and expressive sketch.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote reading chivalric books at his library. <br/>Illustration resolved with Quentin Blake's original drawing style; comical figure as a quick and expressive sketch."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1995-London-Folio-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Fly not, ye base and cowardly miscreants, for he is but a single knight who now attacks you",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 43",
+    "Image Dimension": "215 x 125",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote is lifted off by the windmill sail, leaving Rocinante on the ground.\nWell-known scene, resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote is lifted off by the windmill sail, leaving Rocinante on the ground. <br/>Well-known scene, resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1995-London-Folio-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho Panza",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 9",
+    "Subject": "9.1 Finding of manuscript with continuation of DQ’s story",
+    "Illustration Type": "Head vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "51",
+    "Image Dimension": "56 x 100",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Sancho Panza as described in the Arab manuscript founded by the author; \"as a person of a short stature, swag belly, and long spindle-shanks\" (p. 53).\nIllustration resolved with Quentin Blake's original drawing style; figure as a quick, comical and expressive sketch.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "9.1 Finding of manuscript with continuation of DQ’s story<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho Panza as described in the Arab manuscript founded by the author; \"as a person of a short stature, swag belly, and long spindle-shanks\" (p. 53). <br/>Illustration resolved with Quentin Blake's original drawing style; figure as a quick, comical and expressive sketch."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1995-London-Folio-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The flaming swords of the two valiant and incensed combatants... seemed to threaten heaven, earth and hell",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.4 Adventure with the Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 54",
+    "Image Dimension": "200 x 140",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote raises his sword to discharge it against the Basque while he protects himself with a cushion.\nIllustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote raises his sword to discharge it against the Basque while he protects himself with a cushion. <br/>Illustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1995-London-Folio-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho lifting up Rocinante",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.1 Episode of Rocinante and the mares\n15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Head vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "85",
+    "Image Dimension": "65 x 90",
+    "Page Dimension": "245 x 155",
+    "Commentary": "After being beaten by the Yangüeses, Sancho has to help Rocinante to stand up.\nOriginal illustration resolved with Quentin Blake's own drawing style; figures as quick, comical and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.1 Episode of Rocinante and the mares<br/>15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "After being beaten by the Yangüeses, Sancho has to help Rocinante to stand up. <br/>Original illustration resolved with Quentin Blake's own drawing style; figures as quick, comical and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1995-London-Folio-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "They began to toss him on high, and divert themselves with his capers, as the mob do with dogs at Shrove-tide",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 102",
+    "Image Dimension": "180 x 145",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Sancho's blanketing at Juan Palomeque's inn.\nWell-known scene, but resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho's blanketing at Juan Palomeque's inn. <br/>Well-known scene, but resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1995-London-Folio-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "He fair and softly, without being perceived, tied two of the horse's feet together",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)\n20.3 SP’s tricks DQ\n20.4 SP’s mishap (cagada)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 117",
+    "Image Dimension": "210 x 120",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Sancho, scared by the sound of the fulling mills, has to relieve himself beside don Quixote and Rocinante, whose legs he has tied so the horse can not move.\nIllustration resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>20.3 SP’s tricks DQ<br/>20.4 SP’s mishap (cagada)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho, scared by the sound of the fulling mills, has to relieve himself beside don Quixote and Rocinante, whose legs he has tied so the horse can not move. <br/>Illustration resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1995-London-Folio-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'The pagan for whom this renowned helmet was first forged, must have has a most capacious head: but the worst part of it is, that one half is wanting'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 126",
+    "Image Dimension": "205 x 135",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Sancho takes Mambrino's helmet (barber basin) to don Quixote, mounted on Rocinante, while the barber runs away.\nWell-known scene, but resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho takes Mambrino's helmet (barber basin) to don Quixote, mounted on Rocinante, while the barber runs away. <br/>Well-known scene, but resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1995-London-Folio-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "He stripped off his breaches... and without further ceremony, cut a couple of capers... disclosing his particulars",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.5 DQ performs mad acts",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 167",
+    "Image Dimension": "200 x 125",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote, half naked, begins his love penance in Sierra Morena (some capers and sumersaults).\nWell-known scene, but resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, half naked, begins his love penance in Sierra Morena (some capers and sumersaults). <br/>Well-known scene, but resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1995-London-Folio-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dorotea",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Head vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "189",
+    "Image Dimension": "55 x 115",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Dorotea washing her feet in a stream in Sierra Morena.\nIllustration resolved with Quentin Blake's original drawing style; figure as a quick and expressive sketch.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Dorotea washing her feet in a stream in Sierra Morena. <br/>Illustration resolved with Quentin Blake's original drawing style; figure as a quick and expressive sketch."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1995-London-Folio-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'Proceed, Sancho... recount the whole, without leaving one syllable untold'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea",
+    "Illustration Type": "",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 216",
+    "Image Dimension": "195 x 135",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote asks Sancho to tell him his embassy to El Toboso.\nIllustration resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote asks Sancho to tell him his embassy to El Toboso. <br/>Illustration resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1995-London-Folio-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "He hacked the winebags so furiously, that the whole room was afloat with their contents",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 254",
+    "Image Dimension": "208 x 120",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote, asleep, with a night cap and a blanket around his arm, attacks the wineskins at Juan Palomeque's inn.\nWell-known scene, but resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, asleep, with a night cap and a blanket around his arm, attacks the wineskins at Juan Palomeque's inn. <br/>Well-known scene, but resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1995-London-Folio-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'O knight of the rueful countenance! afflict not thyself on account of thy present confinement'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 46",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 334",
+    "Image Dimension": "220 x 120",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote is enchanted into a cage by enchanters (the priest, innkeeper, don Fernando and others disguised).\nWell-known scene, but resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote is enchanted into a cage by enchanters (the priest, innkeeper, don Fernando and others disguised). <br/>Well-known scene, but resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1995-London-Folio-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Knight of the Mirrors and his squire",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose",
+    "Illustration Type": "Head vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "381",
+    "Image Dimension": "53 x 100",
+    "Page Dimension": "245 x 155",
+    "Commentary": "The Knight of the Mirrors (Sansón Carrasco) with his squire (Tomé Cecial disguised with a fake big nose).\nIllustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches.",
+    "Notes": "1 - Placed in chapter 1:2."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "The Knight of the Mirrors (Sansón Carrasco) with his squire (Tomé Cecial disguised with a fake big nose). <br/>Illustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1995-London-Folio-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "They chanced to be overtaken by one of the company, dressed in motley, hung round with a number of morris-bells",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 431",
+    "Image Dimension": "185 x 130",
+    "Page Dimension": "245 x 155",
+    "Commentary": "The bojiganga waving a stick with three blown bladders and the cart with the actors of Angulo el Malo's company; all disguised to perform Las Cortes de la Muerte (Death, Devil, Angel, Cupid, Emperor, Kinght...).\nWell-known scene, but resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "The bojiganga waving a stick with three blown bladders and the cart with the actors of Angulo el Malo's company; all disguised to perform <i>Las Cortes de la Muerte</i> (Death, Devil, Angel, Cupid, Emperor, Kinght...). <br/>Well-known scene, but resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1995-London-Folio-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Maese Pedro and his monkey",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 25",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey",
+    "Illustration Type": "Head vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "469",
+    "Image Dimension": "55 x 115",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Maese Pedro (Ginés de Pasamonte disguised with a patch) and his monkey.\nIllustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches.",
+    "Notes": "1 - Placed in chapter 18:2."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Maese Pedro (Ginés de Pasamonte disguised with a patch) and his monkey. <br/>Illustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1995-London-Folio-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "He laid hold of a kettle, and dipping it in at once... brought up three pullets, and a couple of geese",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Wedding of Camacho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 483",
+    "Image Dimension": "210 x 120",
+    "Page Dimension": "245 x 155",
+    "Commentary": "A cook offers several geese and hens to Sancho during Camacho's wedding.\nIllustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Wedding of Camacho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "A cook offers several geese and hens to Sancho during Camacho's wedding. <br/>Illustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1995-London-Folio-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "He... began with incredible agility and fury to lay about him among the Moorish puppets",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 519",
+    "Image Dimension": "220 x 130",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote attacks and destroys Maese Pedro's theater and puppets.\nWell-known scene, but resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote attacks and destroys Maese Pedro's theater and puppets. <br/>Well-known scene, but resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1995-London-Folio-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'Indeed, we must have already entered the open sea, ay, and sailed at least seven or eight hundred leagues'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 532",
+    "Image Dimension": "210 x 120",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote and Sancho sailing in the enchanted boat in the Ebro river, while Sancho's donkey, braying, and Rocinante remain on the river bank.\nIllustration resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho sailing in the enchanted boat in the Ebro river, while Sancho's donkey, braying, and Rocinante remain on the river bank. <br/>Illustration resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1995-London-Folio-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho as governor",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 SP arrives to Barataria",
+    "Illustration Type": "Head vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "557",
+    "Image Dimension": "50 x 110",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Sancho as governor in Barataria Island.\nIllustration resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches.",
+    "Notes": "1 - Placed in chapter 33:2."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 SP arrives to Barataria<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho as governor in Barataria Island. <br/>Illustration resolved with Quentin Blake's original drawing style; figures as quick, comical and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1995-London-Folio-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'Hold fast, valiant Sancho, for we see thee totter'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 593",
+    "Image Dimension": "215 x 140",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on the wooden horse Clavileño; don Quixote believes to drive the horse using a peg on its forehead.\nWell-known scene, but resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on the wooden horse Clavileño; don Quixote believes to drive the horse using a peg on its forehead. <br/>Well-known scene, but resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1995-London-Folio-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-027.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Hemming and clearing his pipes, he with an hoarse, tho' not untuneful voice, sung",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 46",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 616",
+    "Image Dimension": "210 x 130",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote playing the lute and singing a song for Altisidora.\nIllustration resolved with Quentin Blake's original drawing style; figure as a quick, comical and expressive sketch.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote playing the lute and singing a song for Altisidora. <br/>Illustration resolved with Quentin Blake's original drawing style; figure as a quick, comical and expressive sketch."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1995-London-Folio-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-028.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho embracing his donkey",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Head vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "661",
+    "Image Dimension": "60 x 100",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Sancho embracing his donkey before leaving Barataria Island.\nIllustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho embracing his donkey before leaving Barataria Island. <br/>Illustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1995-London-Folio-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-029.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "He saw coming towards him, a knight, likewise armed cap-à-pie",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 726",
+    "Image Dimension": "210 x 130",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote encounters the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona.\nIllustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote encounters the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona. <br/>Illustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1995-London-Folio-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/425/1995-London-Folio-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/425/1995-London-Folio-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/425/1995-London-Folio-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=425&image=1995-London-Folio-01-030.jpg"
+   },
+   "fields": {
+    "Image": "1995-London-Folio-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Quentin Blake",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho return to their village",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 72",
+    "Subject": "72.2 SP and DQ arrive at their village",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "769",
+    "Image Dimension": "65 x 80",
+    "Page Dimension": "245 x 155",
+    "Commentary": "Don Quixote returns to his village after being defeated; Sancho follows him.\nIllustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches.",
+    "Notes": "1 - Placed in chapter 74:2."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#523\">Quentin Blake</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "72.2 SP and DQ arrive at their village<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote returns to his village after being defeated; Sancho follows him. <br/>Illustration resolved with Quentin Blake's original drawing style; figures as quick and expressive sketches."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

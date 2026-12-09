@@ -1,0 +1,92 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=33&orderBy=1",
+  "listing_page": 33,
+  "listing_position": 653,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1554&orderBy=1&page=1",
+  "gallery_image_count": 4
+ },
+ "edition_id": "1554",
+ "fields": {
+  "Year": "1903-C",
+  "Place": "Glasgow",
+  "Publisher": "Gowans and Gray",
+  "Title": "La Galatea",
+  "Author": "",
+  "Translator": "H. Oelsner and A.B. Welford",
+  "Editor": "J. Fitzmaurice-Kelly",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Vol 2 of Complete Works by Cervantes. Part of the Thomas F. Collison and Elizabeth Mason Collison Cervantes Collection donated by Bob and Malinda Wolter."
+ },
+ "fields_html": {
+  "Year": "<b>1903-C</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1554/1903-C-Glasgow-Gowans-01-003-t.jpg\" target=\"_blank\">\n<i>La Galatea</i></a>",
+  "Description": "Vol 2 of <i>Complete Works by Cervantes</i>. Part of the Thomas F. Collison and Elizabeth Mason Collison Cervantes Collection donated by Bob and Malinda Wolter."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1554/1903-C-Glasgow-Gowans-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1554&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1554.gif"
+ },
+ "edition_key": "1554",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1903-C-Glasgow-Gowans-01-001-a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1554/1903-C-Glasgow-Gowans-01-001-a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1554/1903-C-Glasgow-Gowans-01-001-a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1554/1903-C-Glasgow-Gowans-01-001-a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1554&image=1903-C-Glasgow-Gowans-01-001-a.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1903-C-Glasgow-Gowans-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1554/1903-C-Glasgow-Gowans-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1554/1903-C-Glasgow-Gowans-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1554/1903-C-Glasgow-Gowans-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1554&image=1903-C-Glasgow-Gowans-01-002.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1903-C-Glasgow-Gowans-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1554/1903-C-Glasgow-Gowans-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1554/1903-C-Glasgow-Gowans-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1554/1903-C-Glasgow-Gowans-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1554&image=1903-C-Glasgow-Gowans-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1903-C-Glasgow-Gowans-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1554/1903-C-Glasgow-Gowans-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1554/1903-C-Glasgow-Gowans-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1554/1903-C-Glasgow-Gowans-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1554&image=1903-C-Glasgow-Gowans-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

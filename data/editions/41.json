@@ -1,0 +1,963 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=10&orderBy=1",
+  "listing_page": 10,
+  "listing_position": 190,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=41&orderBy=1&page=1",
+  "gallery_image_count": 23
+ },
+ "edition_id": "41",
+ "fields": {
+  "Year": "1781",
+  "Place": "Londres; Salisbury",
+  "Publisher": "B. White et al; E. Easton",
+  "Title": "Historia del famoso cavallero, Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Rev. John Bowle",
+  "Lang.": "SPA",
+  "Vol.": "3",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "A22; A24; A25; A49; A80; S61; G369; RR80-81; P52025; BN58",
+  "Library": "TAMU",
+  "Illustrations": "The original edition includes six engraved title pages (one for each tome), one headpiece in the Dedication, engraved by Page, and a map of Spain, also engraved by Page (missing in Cushing's copy; digital image included courtesy of Dan Eisenberg). The copy in our collection is an extra illustrated copy (15 engravings) including one frontis by Henry Thomas Alken (1831), six large plates with Coypel's designs from set Paris: chez Surugue, c1723 (and later years), a large plate by Trémolières (unsigned and undated), two large plates after Coypel from the English set sold by G. Van der Gucht (c. 1725 and later years), two large plates from a 18th century set sold by Antoine Radigues and three large plates after Coypel engraved by Jean Daullé.\nSee, \"The Grangerized Copy of John Bowle's Edition of Don Quixote at the Cushing Memorial Library of Texas A&M University.\" Cervantes 23.2 (2003): 85-118.",
+  "Description": "First edition, second issue. It is the first edition of the Quixote with extensive commentary, critical notes, and textual variants. Comprised of six tomes bound in three volumes."
+ },
+ "fields_html": {
+  "Year": "<b>1781</b>",
+  "Publisher": "B. White <i>et al</i>; E. Easton",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-01-001-t.jpg\" target=\"_blank\">\n<i>Historia del famoso cavallero, Don Quixote de la Mancha </i></a>",
+  "Illustrations": "The original edition includes six engraved title pages (one for each tome), one headpiece in the Dedication, engraved by Page, and a map of Spain, also engraved by Page (missing in Cushing's copy; digital image included courtesy of Dan Eisenberg). The copy in our collection is an extra illustrated copy (15 engravings) including one frontis by Henry Thomas Alken (1831), six large plates with Coypel's designs from set Paris: <i>chez</i> Surugue, c1723 (and later years), a large plate by Trémolières (unsigned and undated), two large plates after Coypel from the English set sold by G. Van der Gucht (c. 1725 and later years), two large plates from a 18th century set sold by Antoine Radigues and three large plates after Coypel engraved by Jean Daullé.\nSee, \"The Grangerized Copy of John Bowle's Edition of <i>Don Quixote</i> at the Cushing Memorial Library of Texas A&amp;M University.\" <i>Cervantes</i> 23.2 (2003): 85-118.",
+  "Description": "First edition, second issue. It is the first edition of the <i>Quixote</i> with extensive commentary, critical notes, and textual variants. Comprised of six tomes bound in three volumes."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=41&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/41.gif"
+ },
+ "edition_key": "41",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1781London-Salisbury-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-01-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-01-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote de la Mancha title page",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page\nVignette",
+    "Technique": "Woodcut",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "title page",
+    "Image Dimension": "182 x 138",
+    "Page Dimension": "240 x 175",
+    "Commentary": "Title page for I Part, I Tome. It includes two medallions: one circular medallion with Juan de la Cuesta's printing emblem (lion, hawk and inscription \"Post tenebras spero lucem\"); and one oval medallion (don Quixote talks to the priest and the barber or to Sansón Carrasco and Sancho Panza).\nFrame with two trees and hanged arms (lance, armor, sword, basin...).",
+    "Notes": "1 - The other five title pages have the same frame, but the medallions change."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>Vignette<br/>",
+    "Technique": "Woodcut<br/>",
+    "Commentary": "Title page for I Part, I Tome. It includes two medallions: one circular medallion with Juan de la Cuesta's printing emblem (lion, hawk and inscription \"Post tenebras spero lucem\"); and one oval medallion (don Quixote talks to the priest and the barber or to Sansón Carrasco and Sancho Panza). <br/>Frame with two trees and hanged arms (lance, armor, sword, basin...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1781London-Salisbury-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-01-002.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-01-002",
+    "Illustration No.": "1",
+    "Illustrator": "Henry Alken",
+    "Engraver": "John Christian Zeitter",
+    "Lithographer": "",
+    "Title Caption": "He would draw his sword & fence, back stroke & fore stroke, with the walls; and when he was heartily tired, would say he had killed four Giants, as tall as so many steeples",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration\nFrontispiece",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "185 x 137",
+    "Page Dimension": "240 x 175",
+    "Commentary": "Don Quixote at his library, dressed with part of his armor and with his sword and surrounded by arms and books. He looks with mad eyes the book \"Feliciano de Silva Don Belianis\" (wrong title; Feliciano de Silva was the author of \"Amadís de Grecia\", not of \"Historia del magnánimo, valiente e invencible don Belianís de Grecia\", written by Jerónimo Hernández).\nBeginning of the Romantic image of don Quixote.\nIllustration of great pictorial valor; agile and spontaneous engraving.",
+    "Notes": "The engraver has used roulettes.\nUsed as a frontispiece.\nIllustration from the set \"Illustrations of Don Quixote: Designed by Henry Alken Engraved by John Zeitter. And Dedicated to the Memory of Cervantes\", London: S. H. Hawkins, 1831.\nSir Henry Alken (1785 – 1851): English painter, engraver and acquafortist. Son of artist Samuel Alken, he was specialized in hunting and sporting scenes. In 1801 and 1822 he exposed two portraits at the Royal Academy of London. Alken explores the comic side of riding in a series of prints depicting the follies and foibles of aristocrats on their weekend outings. He worked in London and the provinces and was prolific in a variety of media, including painting, etching and watercolor. Trained as a miniature painter, his works always had a graphic precision. He was employed by sporting periodicals as an illustrator and provided plates for the “National Sports of Great Britain” (London, 1821) (Benezit I, 116).\nJohn or Johann Christian Zeitter (¿? – London, 1862): Genre painter. Between 1824 and 1862 he exposed at London. He was known because of his Polish and Hungarian genre scenes, as “The Hungarian tinkers wedding”. He was a member of the Society of British Artists (1841) (Benezit X, 880)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#8\">Henry Alken</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#221\">John Christian Zeitter</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>Frontispiece<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote at his library, dressed with part of his armor and with his sword and surrounded by arms and books. He looks with mad eyes the book \"Feliciano de Silva Don Belianis\" (wrong title; Feliciano de Silva was the author of \"Amadís de Grecia\", not of \"Historia del magnánimo, valiente e invencible don Belianís de Grecia\", written by Jerónimo Hernández). <br/>Beginning of the Romantic image of don Quixote. <br/>Illustration of great pictorial valor; agile and spontaneous engraving.",
+    "Notes": "The engraver has used roulettes. <br/>Used as a frontispiece. <br/>Illustration from the set \"Illustrations of Don Quixote: Designed by Henry Alken Engraved by John Zeitter. And Dedicated to the Memory of Cervantes\", London: S. H. Hawkins, 1831. <br/> <br/>Sir Henry Alken (1785 – 1851): English painter, engraver and acquafortist. Son of artist Samuel Alken, he was specialized in hunting and sporting scenes. In 1801 and 1822 he exposed two portraits at the Royal Academy of London. Alken explores the comic side of riding in a series of prints depicting the follies and foibles of aristocrats on their weekend outings. He worked in London and the provinces and was prolific in a variety of media, including painting, etching and watercolor. Trained as a miniature painter, his works always had a graphic precision. He was employed by sporting periodicals as an illustrator and provided plates for the “National Sports of Great Britain” (London, 1821) (Benezit I, 116). <br/> <br/>John or Johann Christian Zeitter (¿? – London, 1862): Genre painter. Between 1824 and 1862 he exposed at London. He was known because of his Polish and Hungarian genre scenes, as “The Hungarian tinkers wedding”. He was a member of the Society of British Artists (1841) (Benezit X, 880)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1781London-Salisbury-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "Page",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Landscape with the coat of arms of Right Honorable Francis Earl of Huntington",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "after title page",
+    "Image Dimension": "93 x 158",
+    "Page Dimension": "240 x 175",
+    "Commentary": "Landscape with a castle and a coat or arms (inscription \"In Veritate Victoria\").\nGood engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Landscape with a castle and a coat or arms (inscription \"In Veritate Victoria\"). <br/>Good engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1781London-Salisbury-01-004-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-01-004-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-01-004-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-01-004-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-01-004-t.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-01-004-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote de la Mancha title page",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page",
+    "Technique": "Woodcut",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 256",
+    "Image Dimension": "182 x 138",
+    "Page Dimension": "240 x 175",
+    "Commentary": "Title page for I Part, II Tome. It includes two medallions: one circular medallion with Juan de la Cuesta's printing emblem (lion, hawk and inscription \"Post tenebras spero lucem\"); and one oval medallion (don Quixote talks to the priest).\nFrame with two trees and hanged arms (lance, armor, sword, basin...).",
+    "Notes": "1 - The other five title pages have the same frame, but the medallions change."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Woodcut<br/>",
+    "Commentary": "Title page for I Part, II Tome. It includes two medallions: one circular medallion with Juan de la Cuesta's printing emblem (lion, hawk and inscription \"Post tenebras spero lucem\"); and one oval medallion (don Quixote talks to the priest). <br/>Frame with two trees and hanged arms (lance, armor, sword, basin...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1781London-Salisbury-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-02-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-02-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote title page",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Woodcut",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "title page",
+    "Image Dimension": "182 x 138",
+    "Page Dimension": "240 x 175",
+    "Commentary": "Title page for II Part, III Tome. It includes two medallions: one circular medallion with Juan de la Cuesta's printing emblem (lion, hawk and inscription \"Post tenebras spero lucem\"); and one oval medallion (don Quixote, Sancho Panza, Rocinante and the donkey sleep).\nFrame with two trees and hanged arms (lance, armor, sword, basin...).",
+    "Notes": "1 - The other five title pages have the same frame, but the medallions change."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Woodcut<br/>",
+    "Commentary": "Title page for II Part, III Tome. It includes two medallions: one circular medallion with Juan de la Cuesta's printing emblem (lion, hawk and inscription \"Post tenebras spero lucem\"); and one oval medallion (don Quixote, Sancho Panza, Rocinante and the donkey sleep). <br/>Frame with two trees and hanged arms (lance, armor, sword, basin...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1781London-Salisbury-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-02-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-02-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote de la Mancha title page",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Woodcut",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 274",
+    "Image Dimension": "182 x 138",
+    "Page Dimension": "240 x 175",
+    "Commentary": "Title page for II Part, IV Tome. It includes two medallions: one circular medallion with Juan de la Cuesta's printing emblem (lion, hawk and inscription \"Post tenebras spero lucem\"); and one oval medallion (don Quixote and Sancho Panza contemplate their village or El Toboso).\nFrame with two trees and hanged arms (lance, armor, sword, basin...).",
+    "Notes": "1 - The other five title pages have the same frame, but the medallions change."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Woodcut<br/>",
+    "Commentary": "Title page for II Part, IV Tome. It includes two medallions: one circular medallion with Juan de la Cuesta's printing emblem (lion, hawk and inscription \"Post tenebras spero lucem\"); and one oval medallion (don Quixote and Sancho Panza contemplate their village or El Toboso). <br/>Frame with two trees and hanged arms (lance, armor, sword, basin...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1781London-Salisbury-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-03-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-03-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote de la Mancha title page",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Woodcut",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "title page",
+    "Image Dimension": "182 x 138",
+    "Page Dimension": "240 x 175",
+    "Commentary": "Title page for \"ANOTACIONES\". It includes only one oval medallion (don Quixote talks to the priest and the barber or to Sansón Carrasco and Sancho Panza).\nFrame with two trees and hanged arms (lance, armor, sword, basin...).",
+    "Notes": "1 - The other five title pages have the same frame, but the medallions change."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Woodcut<br/>",
+    "Commentary": "Title page for \"ANOTACIONES\". It includes only one oval medallion (don Quixote talks to the priest and the barber or to Sansón Carrasco and Sancho Panza). <br/>Frame with two trees and hanged arms (lance, armor, sword, basin...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1781London-Salisbury-03-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-03-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-03-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-03-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-03-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-03-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote de la Mancha title page",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Woodcut",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "title page",
+    "Image Dimension": "182 x 138",
+    "Page Dimension": "240 x 175",
+    "Commentary": "Title page for \"INDICES\". It includes only one oval medallion (don Quixote and Sancho Panza contemplate their village or El Toboso).\nFrame with two trees and hanged arms (lance, armor, sword, basin...).",
+    "Notes": "1 - The other five title pages have the same frame, but the medallions change."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Woodcut<br/>",
+    "Commentary": "Title page for \"INDICES\". It includes only one oval medallion (don Quixote and Sancho Panza contemplate their village or El Toboso). <br/>Frame with two trees and hanged arms (lance, armor, sword, basin...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1781London-Salisbury-03-003-m.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-03-003-m.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-03-003-m.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-03-003-m.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-03-003-m.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-03-003-m",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Map",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Map<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1781London-Salisbury-i-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-01-002.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-01-002",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Gerard van der Gucht (?)",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot belives he is to Receive in the Inn the Order of Knighthood",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 12",
+    "Image Dimension": "271 x 287",
+    "Page Dimension": "329 x 333",
+    "Commentary": "Accurate to Cervantes' text, the innkeeper, holding a sword and a book, knights don Quixote, fallen on his knees before him.\nDoña Tolosa (figure of great beauty) holds don Quixote's sword and doña Molinera a shield (it should be the spurs. It also appears the boy with a candle.\nThe other two women (the one next to a well is remarkable), do not belong to Cervantes' text.\nDrawing and engraving of excellent quality; female figures of great beauty; precise burin lines.",
+    "Notes": "1 - Wrongly-placed in chapter 2:1; it belongs to 3:1.\n2 - From set \"Sold by G. Vander Gucht in Queen Street Bloomsbury\" (London, c. 1725 or later).\n3 - Copy engraved by Gerard van der Gucht? after Coypel's illustration (Paris: Surugue, 1724); the composition has been turned in comparison with Coypel's, but they both have the same large horizontal format.\nCharles-Antoine Coypel (Paris, 1694 - Paris, 1752): History and genre painter and engraver. Antoine Coypel's son. Due to his early interest in painting, he was 20 years old when he was accepted into the French \"Académie\". He made his debut as history painter, but he succeeded as genre painter. \"Les jeux d'enfants\", his canvases about \"Don Quixote\" and his illustrations for Molière's works must been highlighted. In 1772, after his father’s death, he inherited his posts as royal \"directeur des tableaux\" and Duke of Orleans' first painter. In 1747, he was appointed as first painter of the King and director of the Academy. He was also a great writer of several successful comedies and tragedies. As an engraver, he was charming, amusing and satirical. His works are in Besançon, Chartres, Fontainebleau, Nantes, Paris and Toulouse (Benezit III, 247-248).\nGerard van der Gucht (London, 1696 - London, 1776): Engraver and art dealer. Jan van der Gucht's brother and Louis Cheron's disciple. His father and master, Michael van der Gucht, engraved for London: Chiswell, 1700. He worked as engraver for several booksellers and for sir Hans Sloane. In Sloane's work \"The Four Seasons\", Gerard van der Gucht is mentioned after Coypel. He had thirty sons (Benezit V, 260-261)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Accurate to Cervantes' text, the innkeeper, holding a sword and a book, knights don Quixote, fallen on his knees before him. <br/>Doña Tolosa (figure of great beauty) holds don Quixote's sword and doña Molinera a shield (it should be the spurs. It also appears the boy with a candle. <br/>The other two women (the one next to a well is remarkable), do not belong to Cervantes' text. <br/>Drawing and engraving of excellent quality; female figures of great beauty; precise burin lines.",
+    "Notes": "1 - Wrongly-placed in chapter 2:1; it belongs to 3:1. <br/>2 - From set \"Sold by G. Vander Gucht in Queen Street Bloomsbury\" (London, c. 1725 or later). <br/>3 - Copy engraved by Gerard van der Gucht? after Coypel's illustration (Paris: Surugue, 1724); the composition has been turned in comparison with Coypel's, but they both have the same large horizontal format. <br/> <br/> Charles-Antoine Coypel (Paris, 1694 - Paris, 1752): History and genre painter and engraver. Antoine Coypel's son. Due to his early interest in painting, he was 20 years old when he was accepted into the French \"Académie\". He made his debut as history painter, but he succeeded as genre painter. \"Les jeux d'enfants\", his canvases about \"Don Quixote\" and his illustrations for Molière's works must been highlighted. In 1772, after his father’s death, he inherited his posts as royal \"directeur des tableaux\" and Duke of Orleans' first painter. In 1747, he was appointed as first painter of the King and director of the Academy. He was also a great writer of several successful comedies and tragedies. As an engraver, he was charming, amusing and satirical. His works are in Besançon, Chartres, Fontainebleau, Nantes, Paris and Toulouse (Benezit III, 247-248). <br/> <br/>Gerard van der Gucht (London, 1696 - London, 1776): Engraver and art dealer. Jan van der Gucht's brother and Louis Cheron's disciple. His father and master, Michael van der Gucht, engraved for London: Chiswell, 1700. He worked as engraver for several booksellers and for sir Hans Sloane. In Sloane's work \"The Four Seasons\", Gerard van der Gucht is mentioned after Coypel. He had thirty sons (Benezit V, 260-261)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1781London-Salisbury-i-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre-Charles Trémolières",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho Panza's blanketing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 116",
+    "Image Dimension": "268 x 327",
+    "Page Dimension": "303 x 352",
+    "Commentary": "Conventional composition.\nIn the foreground, Sancho's blanketing at the courtyard of Juan Palomeque's inn, while, from the background, don Quixote observes him.\nThe quality of this illustration is due to the richness of details (see saint Jacob´s image, pilgrim's patron) and the diversity of gestures.\nDrawing and engraving are excellent (see Sancho's figure); more realistic than Coypel's designs.\nTrémolières' style is very close to Vanderbank or Van der Gucht's English styles.\nThe figure of Maritornes (in the foreground with a bucket) has been copied from Coypel´s illustration \"Don Quichotte attaché a une fenestre par la malice de Maritorme\" (included in this copy).",
+    "Notes": "1 - Wrongly-placed in chapter 16:1; it belongs to 17:1.\n2 - The plate has no indications. It may be a copy after Aubert's engraving (Paris: chez Dupuis, c. 1733-39).\n3 - Ashbee (art. 25) considers it as part of Gerard van der Gucht's set (London: since 1725).\n4 - Schley engraved it again in a vertical format for La Haye: Hondt, 1746."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#266\">Pierre-Charles Trémolières</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Conventional composition. <br/>In the foreground, Sancho's blanketing at the courtyard of Juan Palomeque's inn, while, from the background, don Quixote observes him. <br/>The quality of this illustration is due to the richness of details (see saint Jacob´s image, pilgrim's patron) and the diversity of gestures. <br/>Drawing and engraving are excellent (see Sancho's figure); more realistic than Coypel's designs. <br/>Trémolières' style is very close to Vanderbank or Van der Gucht's English styles. <br/>The figure of Maritornes (in the foreground with a bucket) has been copied from Coypel´s illustration \"Don Quichotte attaché a une fenestre par la malice de Maritorme\" (included in this copy).",
+    "Notes": "1 - Wrongly-placed in chapter 16:1; it belongs to 17:1. <br/>2 - The plate has no indications. It may be a copy after Aubert's engraving (Paris: chez Dupuis, c. 1733-39). <br/>3 - Ashbee (art. 25) considers it as part of Gerard van der Gucht's set (London: since 1725). <br/>4 - Schley engraved it again in a vertical format for La Haye: Hondt, 1746."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1781London-Salisbury-i-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Gerard van der Gucht (?)",
+    "Lithographer": "",
+    "Title Caption": "The pretended Princess of Micomicon petitions Don Quixote to restore her to her Kingdom",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 273",
+    "Image Dimension": "271 x 285",
+    "Page Dimension": "303 x 291",
+    "Commentary": "The scene is resolved with the basic composition.\nMicomicona (Dorotea) falls on her knees before don Quixote and he tries to stand her up.\nThe barber, disguised with a beard (ox tail), laughs, while Sancho holds the basin.\nBehind the trees, the priest and Cardenio are hidden.\nWell-detailed engraving (see Micomicona's dress, trees, cascade...); drawing and engraving are excellent.",
+    "Notes": "1 - Wrongly-placed in chapter 28:1; it belongs to 29:1.\n2 - From set \"Sold by G. Vander Gucht in Queen Street Bloomsbury\" (London, c. 1725 or later); numbered as plate 6.\n3 - Copy engraved by Gerard van der Gucht? after Coypel's illustration (Paris: Surugue, c. 1724); the composition has been turned in comparison with Coypel's, but they both have the same large horizontal format."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The scene is resolved with the basic composition. <br/>Micomicona (Dorotea) falls on her knees before don Quixote and he tries to stand her up. <br/>The barber, disguised with a beard (ox tail), laughs, while Sancho holds the basin. <br/>Behind the trees, the priest and Cardenio are hidden. <br/>Well-detailed engraving (see Micomicona's dress, trees, cascade...); drawing and engraving are excellent.",
+    "Notes": "1 - Wrongly-placed in chapter 28:1; it belongs to 29:1. <br/>2 - From set \"Sold by G. Vander Gucht in Queen Street Bloomsbury\" (London, c. 1725 or later); numbered as plate 6. <br/>3 - Copy engraved by Gerard van der Gucht? after Coypel's illustration (Paris: Surugue, c. 1724); the composition has been turned in comparison with Coypel's, but they both have the same large horizontal format."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1781London-Salisbury-i-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "François Joullain",
+    "Lithographer": "",
+    "Title Caption": "Dom Quichotte attaché a une fenestre par la malice de Maritorne",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 456",
+    "Image Dimension": "272 x 283",
+    "Page Dimension": "318 x 301",
+    "Commentary": "Rocinante begins to move closer to one of the travelers' mares (four in the text, only two in the illustration), leaving don Quixote almost hold by his hand, but he has not fallen yet.\nThe innkeeper, his daughter and Maritornes should not appear yet, but Coypel prefers theatrical compositions plenty of figures.\nExcellent composition; drawing, engraving and shading of great quality.",
+    "Notes": "1 - From set sold \"A Paris chez Surugue rue des Noyers vis-a-vis S. Yves\" (Paris: Surugue, c. 1728-30)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#107\">François Joullain</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Rocinante begins to move closer to one of the travelers' mares (four in the text, only two in the illustration), leaving don Quixote almost hold by his hand, but he has not fallen yet. <br/>The innkeeper, his daughter and Maritornes should not appear yet, but Coypel prefers theatrical compositions plenty of figures. <br/>Excellent composition; drawing, engraving and shading of great quality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1781London-Salisbury-i-02-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-02-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-02-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-02-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-02-001.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-02-001",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Jean Daullé",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "La Doloride affligée de sa barbe vient prier Don Quichotte de la Venger",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 39",
+    "Subject": "39.2 The “dueñas” showing their beards",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f. title page",
+    "Image Dimension": "182 x 138",
+    "Page Dimension": "240 x 175",
+    "Commentary": "In a French court garden, countess Trifaldi shows her beard to don Quixote, amazing him and Sancho.\nThe composition is created with gestures and looks: the Duchess orders two maidens to be quiet; the Duke laughs; Sancho's surprise; don Quixote's astonishment. Trifaldín's figure is remarkable, although he should hold a scimitar, not a mace.\nDrawing and engraving are excellent; detailed faces and good gestures (see Duchess and servants).",
+    "Notes": "1 - Placed as a frontispiece.\n2 - Jean Daullé signs as J. D.\n3 - Turned copy after Coypel's illustration (Paris: Surugue, 1724). It may belong to some French set engraved after 1744, when Surugue's privilege expired, or after Coypel's death (1752).\nJean Daullé (Abbeville, 1703 – Paris, 1763): Engraver of portraits and History and religious scenes. He was instructed in design and engraving in Abbeville and, then, was a disciple of Hecquet in Paris. In 1742, he was admitted at the Academy. Daullé became one of the most important engravers in 18th century. He copied masterly designs after François Boucher, Poussin, Coypel, Ernst Dietrich, Allegri, Albano, Raoux, Jouvenet, Ribera, Charles-Nicolas Cochin “the young”, Vernet and others (Benezit III, 375)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#53\">Jean Daullé</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "39.2 The “dueñas” showing their beards<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In a French court garden, countess Trifaldi shows her beard to don Quixote, amazing him and Sancho. <br/>The composition is created with gestures and looks: the Duchess orders two maidens to be quiet; the Duke laughs; Sancho's surprise; don Quixote's astonishment. Trifaldín's figure is remarkable, although he should hold a scimitar, not a mace. <br/>Drawing and engraving are excellent; detailed faces and good gestures (see Duchess and servants).",
+    "Notes": "1 - Placed as a frontispiece. <br/>2 - Jean Daullé signs as J. D. <br/>3 - Turned copy after Coypel's illustration (Paris: Surugue, 1724). It may belong to some French set engraved after 1744, when Surugue's privilege expired, or after Coypel's death (1752). <br/> <br/> <br/>Jean Daullé (Abbeville, 1703 – Paris, 1763): Engraver of portraits and History and religious scenes. He was instructed in design and engraving in Abbeville and, then, was a disciple of Hecquet in Paris. In 1742, he was admitted at the Academy. Daullé became one of the most important engravers in 18th century. He copied masterly designs after François Boucher, Poussin, Coypel, Ernst Dietrich, Allegri, Albano, Raoux, Jouvenet, Ribera, Charles-Nicolas Cochin “the young”, Vernet and others (Benezit III, 375)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1781London-Salisbury-i-02-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-02-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-02-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-02-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-02-002.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-02-002",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Nicolas Charles de Silvestre",
+    "Lithographer": "",
+    "Title Caption": "Le Bachelier Sanson Carasco, sous le nom du Chevalier des Miroirs, est vaincu par Don Quichotte qui lui ordenne d'aller se jetter aux pieds de Dulcinée",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 82",
+    "Image Dimension": "262 x 291",
+    "Page Dimension": "304 x 310",
+    "Commentary": "Perfectly-balanced composition.\nDon Quixote, with a clemency gesture, orders the Knight of the Mirrors (Sansón Carrasco) to go and prostrate himself at the feet of Dulcinea.\nHis squire, Tomé Cecial (right), takes off his false big nose to show don Quixote who they really are, amazing Sancho.\nWell-detailed engraving (see don Quixote's right hand gesture, clothes, armors); large plate of excellent drawing and engraving.",
+    "Notes": "1 - Wrongly placed in chapter 12:2; it belongs to 14:2.\n2 - From set sold \"A Paris chez Surugue rue des Noyers vis-a-vis S. Yves\" (Paris: Surugue, c. 1728-30)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#190\">Nicolas Charles de Silvestre</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Perfectly-balanced composition. <br/>Don Quixote, with a clemency gesture, orders the Knight of the Mirrors (Sansón Carrasco) to go and prostrate himself at the feet of Dulcinea. <br/>His squire, Tomé Cecial (right), takes off his false big nose to show don Quixote who they really are, amazing Sancho. <br/>Well-detailed engraving (see don Quixote's right hand gesture, clothes, armors); large plate of excellent drawing and engraving.",
+    "Notes": "1 - Wrongly placed in chapter 12:2; it belongs to 14:2. <br/>2 - From set sold \"A Paris chez Surugue rue des Noyers vis-a-vis S. Yves\" (Paris: Surugue, c. 1728-30)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1781London-Salisbury-i-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Ricar (?)",
+    "Engraver": "Antoine Radigues (?)",
+    "Lithographer": "",
+    "Title Caption": "Don Chichotte Ch. dernier de la Seconde partie",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 120",
+    "Image Dimension": "245 x 367",
+    "Page Dimension": "316 x 402",
+    "Commentary": "Explanation in French: \"Le Curé et le Barbier du village de Don Quichotte l'ayant enfin trouvé dans un état déplorable, accablé de fatigues, et de miséres ou il s'etoit précipite lui même par sa folie, l'enfermerent dans un cage, et l'ayant mis sur un charette, le ramenerent ainsi dans sa maison pour le faire medicamenter selon que l'éxigeoit le dérangement de son esprit, et l'affoiblissement de son corp\".\nExplanation in Spanish: \"El Cura y el Barbero del Aldea de Don Quixote haviendole hallado en estado muy triste y lastimoso ahogado de fatigas y de miserias, donde el mismo con sus locuras se havía precipitado serrandole en una gavia y despues haviendo le puesto sobre una carreta bolvieron le á su casa, para medicar le conforme a lo que Pedía el desvaneciemiento de su ingenio y la debilidad del Cuerpo\".\nLarge plate that allows the representation of this \"procession\": don Quixote \"enchanted\" in the oxcart (center), Sancho next to him, the officers of justice (left), the barber and the priest disguised (right). The innkeeper's wife \"cries\" after saying goodbye to don Quixote.\nBad drawing; forced gestures (don Quixote, Rocinante and officers), bad perspective (cage) and disproportioned figures (innkeeper's wife).",
+    "Notes": "1 - Wrongly-placed in chapter 17:2; it belongs to 47:1.\n2 - Plate 15 from set Paris: chez Jacque Radigues, w/d. Plate 16 of this set is signed by Ricar delineavit and Antonius Radigues Minor Sculpsit.\n3 - \"Rarity is the exclusive merit of this series, of which the drawing is bad, the engraving worse, and the paper used of the vilest description\" (Ashbee 49)"
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Explanation in French: \"Le Curé et le Barbier du village de Don Quichotte l'ayant enfin trouvé dans un état déplorable, accablé de fatigues, et de miséres ou il s'etoit précipite lui même par sa folie, l'enfermerent dans un cage, et l'ayant mis sur un charette, le ramenerent ainsi dans sa maison pour le faire medicamenter selon que l'éxigeoit le dérangement de son esprit, et l'affoiblissement de son corp\". <br/>Explanation in Spanish: \"El Cura y el Barbero del Aldea de Don Quixote haviendole hallado en estado muy triste y lastimoso ahogado de fatigas y de miserias, donde el mismo con sus locuras se havía precipitado serrandole en una gavia y despues haviendo le puesto sobre una carreta bolvieron le á su casa, para medicar le conforme a lo que Pedía el desvaneciemiento de su ingenio y la debilidad del Cuerpo\". <br/>Large plate that allows the representation of this \"procession\": don Quixote \"enchanted\" in the oxcart (center), Sancho next to him, the officers of justice (left), the barber and the priest disguised (right). The innkeeper's wife \"cries\" after saying goodbye to don Quixote. <br/>Bad drawing; forced gestures (don Quixote, Rocinante and officers), bad perspective (cage) and disproportioned figures (innkeeper's wife).",
+    "Notes": "1 - Wrongly-placed in chapter 17:2; it belongs to 47:1. <br/>2 - Plate 15 from set Paris: chez Jacque Radigues, w/d. Plate 16 of this set is signed by Ricar delineavit and Antonius Radigues Minor Sculpsit. <br/>3 - \"Rarity is the exclusive merit of this series, of which the drawing is bad, the engraving worse, and the paper used of the vilest description\" (Ashbee 49)"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1781London-Salisbury-i-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Jean Daullé",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte prenant des Marionnettes pour des Maures croiten les combattant secourir deux Amans",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 210",
+    "Image Dimension": "267 x 282",
+    "Page Dimension": "328 x 326",
+    "Commentary": "Theatrical and baroque composition; all the characters are placed looking at the viewer and before a big curtain (backdrop).\nCentrifugal composition (more movement) where don Quixote is the center and the other figures form a \"V\". On the left, the innkeeper and others; on the right, Sancho, the broken theater and others.\nExcellent drawing and engraving; each face is a detailed portrait.\nLarge plate.",
+    "Notes": "1 - Jean Daullé signs as J. D.\n2 - Turned copy after Coypel's illustration (Paris: Surugue, c. 1723). It may belong to some French set engraved after 1744, when Surugue's privilege expired, or after Coypel's death (1752)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#53\">Jean Daullé</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Theatrical and baroque composition; all the characters are placed looking at the viewer and before a big curtain (backdrop). <br/>Centrifugal composition (more movement) where don Quixote is the center and the other figures form a \"V\". On the left, the innkeeper and others; on the right, Sancho, the broken theater and others. <br/>Excellent drawing and engraving; each face is a detailed portrait. <br/>Large plate.",
+    "Notes": "1 - Jean Daullé signs as J. D. <br/>2 - Turned copy after Coypel's illustration (Paris: Surugue, c. 1723). It may belong to some French set engraved after 1744, when Surugue's privilege expired, or after Coypel's death (1752)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1781London-Salisbury-i-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Louis Surugue père",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 231",
+    "Image Dimension": "278 x 292",
+    "Page Dimension": "327 x 307",
+    "Commentary": "Since Paris: Surugue, 1723, this gallant scene, with not many changes, is habitual in 18th and 19th centuries editions.\nSancho speaks to the Duchess, who rides a white horse and holds a goshawk (accurate to Cervantes' text), and points to don Quixote (in the background). Just one maiden accompanies the Duchess; in other illustrations, her retinue is larger.\nEngraving of great quality; Duchess' figure is excellent (face, gesture, clothes , horse...); remarkable lighting.",
+    "Notes": "1 - From set \"Se vend a paris chez Surugue au bas de la Montagne Ste. Genvieve avec privilege du Roi\" (Paris: Surugue, 1723)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#201\">Louis Surugue père</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Since Paris: Surugue, 1723, this gallant scene, with not many changes, is habitual in 18th and 19th centuries editions. <br/>Sancho speaks to the Duchess, who rides a white horse and holds a goshawk (accurate to Cervantes' text), and points to don Quixote (in the background). Just one maiden accompanies the Duchess; in other illustrations, her retinue is larger. <br/>Engraving of great quality; Duchess' figure is excellent (face, gesture, clothes , horse...); remarkable lighting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1781London-Salisbury-i-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Charles-Nicolas Cochin père",
+    "Lithographer": "",
+    "Title Caption": "Poltronerie de sancho a la Chasse",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 268",
+    "Image Dimension": "272 x 330",
+    "Page Dimension": "327 x 344",
+    "Commentary": "Coypel emphasizes drama in this scene.\nAn enormous wild boar, surrounded by hunting dogs, is in the composition center; don Quixote's figure, driving his sword into the animal, is highlighted with dignity.\nIn the background, the Duke embraces the Duchess; she seems a new Diana.\nIn the foreground, but just in one side, the humorous part: Sancho flees away climbing a tree.\nIn keeping with 17th and 18th centuries liking for hunting paintings.\nDrawing and engraving are excellent; detailed faces (don Quixote and frightened Sancho); figures of great beauty (servants, Duke and Duchess); variety of positions; well resolved movement and drama (dogs); detailed nature.",
+    "Notes": "1 - From set \"Se vend a Paris chez Surugue rüe des Noyer avec Privilege\" (Paris: Surugue, c. 1728-30)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#40\">Charles-Nicolas Cochin père</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Coypel emphasizes drama in this scene. <br/>An enormous wild boar, surrounded by hunting dogs, is in the composition center; don Quixote's figure, driving his sword into the animal, is highlighted with dignity. <br/>In the background, the Duke embraces the Duchess; she seems a new Diana. <br/>In the foreground, but just in one side, the humorous part: Sancho flees away climbing a tree. <br/>In keeping with 17th and 18th centuries liking for hunting paintings. <br/>Drawing and engraving are excellent; detailed faces (don Quixote and frightened Sancho); figures of great beauty (servants, Duke and Duchess); variety of positions; well resolved movement and drama (dogs); detailed nature."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1781London-Salisbury-i-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "François Joullain",
+    "Lithographer": "",
+    "Title Caption": "Memorable Jugement de Sancho",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 SP’s judgments at Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 342",
+    "Image Dimension": "276 x 332",
+    "Page Dimension": "321 x 337",
+    "Commentary": "Great and theatrical setting (Sancho is highlighted between two columns and before one curtain).\nPerfectly-balanced composition.\nIn the center, Sancho with the secretary and the steward.\nAt each side, one group of characters (one with the accused and other with the accusing man).\nThe stolen coins have just been discovered into a walking stick; Sancho looks at the accused man (left) out of the corner of his eye.\nLarge plate of excellent drawing, engraving and shading.\nReal portraits (old men on the left, Sancho and figures at the right).",
+    "Notes": "1 - From set sold \"A Paris chez Surugue graveur du Roi rüe des Noyers vis-a-vis S. Yves avec privilege du Roi\" (Paris: Surugue, c. 1731-43)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#107\">François Joullain</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 SP’s judgments at Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Great and theatrical setting (Sancho is highlighted between two columns and before one curtain). <br/>Perfectly-balanced composition. <br/>In the center, Sancho with the secretary and the steward. <br/>At each side, one group of characters (one with the accused and other with the accusing man). <br/>The stolen coins have just been discovered into a walking stick; Sancho looks at the accused man (left) out of the corner of his eye. <br/>Large plate of excellent drawing, engraving and shading. <br/>Real portraits (old men on the left, Sancho and figures at the right)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1781London-Salisbury-i-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Ricar (?)",
+    "Engraver": "Antoine Radigues",
+    "Lithographer": "",
+    "Title Caption": "Come Sanchot Revient du Gouvernement dune Ile",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 416",
+    "Image Dimension": "270 x 373",
+    "Page Dimension": "329 x 418",
+    "Commentary": "Large plate, which allows figures of great size, but drawing and engraving are not too much good.\nAt a stable, Sancho, decided to leave Barataria Island, meets with his donkey; Sancho in the center observed by groups of figures on the left and right (theatrical); on the right, the steward, the secretary and Pedro Recio.\nTender image of Sancho with his donkey, in keeping with 18th and 19th centuries liking.\nExplanation in French: \"Sancho se trouvant accompagné de son Medecin et son Maistre dautel Pedro Rezio et tous ceux de san maison Rejouy de Revoir son Grison lEmbrasse la larme a loeil et luy fait son Compliment en luy dis ant venez mon cheret fid el amy, mon Compagnon et le Soulagement de mes travaux et misaires quand nous marchions tous deux ensemble en bonne intelligence, Je ne pensois a autre chose que davoir Soint de Vous, et de nostre harnois, son grison atant d honesteté ne pût que hanir et ouvrir les aureilles bien grande\".\nExplanation in Spanish: \"Sancho con el médico y mayordomo Pedro rezío y Los otros de su Casa abraca a Su grison derramando tiernas Lagrimas, y le haze fiesta diziendole Ven a Ca querido y Leal amigo de mis entrañas, Compañero y alivio de mis trabajos y miserias quando Caminavamos Juntos y muy Conformes, yo no tenía entonces otra ansiedad, Sino de nuestras dos pansas, y de tus arnezes alzando Sus orejas, Con gratitud admirable rebuzno El Grison para festejar a Su Dueño\".\nThis plate is better drawn and engraved than plate 15 from the same set: \"Don Quichotte Ch. dernier de la Seconde partie\" (included in this copy too).",
+    "Notes": "1 - Plate from set \"A Paris chez Radigue Rüe St. Jacque avec privilege du Roy\" (Paris: chez Jacque Radigues, w/d). Plate 16 of this set is signed by Ricar delineavit and Antonius Radigues Minor Sculpsit.\n2 - \"Rarity is the exclusive merit of this series, of which the drawing is bad, the engraving worse, and the paper used of the vilest description\" (Ashbee 49)"
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#168\">Antoine Radigues</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Large plate, which allows figures of great size, but drawing and engraving are not too much good. <br/>At a stable, Sancho, decided to leave Barataria Island, meets with his donkey; Sancho in the center observed by groups of figures on the left and right (theatrical); on the right, the steward, the secretary and Pedro Recio. <br/>Tender image of Sancho with his donkey, in keeping with 18th and 19th centuries liking. <br/>Explanation in French: \"Sancho se trouvant accompagné de son Medecin et son Maistre dautel Pedro Rezio et tous ceux de san maison Rejouy de Revoir son Grison lEmbrasse la larme a loeil et luy fait son Compliment en luy dis ant venez mon cheret fid el amy, mon Compagnon et le Soulagement de mes travaux et misaires quand nous marchions tous deux ensemble en bonne intelligence, Je ne pensois a autre chose que davoir Soint de Vous, et de nostre harnois, son grison atant d honesteté ne pût que hanir et ouvrir les aureilles bien grande\". <br/>Explanation in Spanish: \"Sancho con el médico y mayordomo Pedro rezío y Los otros de su Casa abraca a Su grison derramando tiernas Lagrimas, y le haze fiesta diziendole Ven a Ca querido y Leal amigo de mis entrañas, Compañero y alivio de mis trabajos y miserias quando Caminavamos Juntos y muy Conformes, yo no tenía entonces otra ansiedad, Sino de nuestras dos pansas, y de tus arnezes alzando Sus orejas, Con gratitud admirable rebuzno El Grison para festejar a Su Dueño\". <br/>This plate is better drawn and engraved than plate 15 from the same set: \"Don Quichotte Ch. dernier de la Seconde partie\" (included in this copy too).",
+    "Notes": "1 - Plate from set \"A Paris chez Radigue Rüe St. Jacque avec privilege du Roy\" (Paris: chez Jacque Radigues, w/d). Plate 16 of this set is signed by Ricar delineavit and Antonius Radigues Minor Sculpsit. <br/>2 - \"Rarity is the exclusive merit of this series, of which the drawing is bad, the engraving worse, and the paper used of the vilest description\" (Ashbee 49)"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1781London-Salisbury-i-03-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-03-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-03-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-03-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-03-001.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-03-001",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Jean Daullé",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte conduit par la Folie et Embrasé de l'amour extravaguant de Dulcinée sort de chez luy pour estre Chevalier Errant",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f. title page",
+    "Image Dimension": "272 x 288",
+    "Page Dimension": "319 x 320",
+    "Commentary": "Don Quixote's first sally allegorical representation.\nDon Quixote, with Rocinante, protected by Folly (with the basin and a jester scepter) and Love (Cupid holding a torch touching don Quixote's heart and pointing to Dulcinea).\nDulcinea appears as a French Lady carrying wheat, as Sancho refers in chapter 31:1.\nIn the background, a windmill transformed into a giant (episode 8:1) and a flock of sheep (episode 18:1).\nDrawing and engraving are excellent (just some slight disproportions in Folly's figure and Rocinante).",
+    "Notes": "1 - Placed as a frontispiece.\n2 - Jean Daullé signs as J. D.\n3 - Turned and masterly copy after Coypel's illustration (Paris: Surugue, c. 1724). It may belong to some French set engraved after 1744, when Surugue's privilege expired, or after Coypel's death (1752)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#53\">Jean Daullé</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote's first sally allegorical representation. <br/>Don Quixote, with Rocinante, protected by Folly (with the basin and a jester scepter) and Love (Cupid holding a torch touching don Quixote's heart and pointing to Dulcinea). <br/>Dulcinea appears as a French Lady carrying wheat, as Sancho refers in chapter 31:1. <br/>In the background, a windmill transformed into a giant (episode 8:1) and a flock of sheep (episode 18:1). <br/>Drawing and engraving are excellent (just some slight disproportions in Folly's figure and Rocinante).",
+    "Notes": "1 - Placed as a frontispiece. <br/>2 - Jean Daullé signs as J. D. <br/>3 - Turned and masterly copy after Coypel's illustration (Paris: Surugue, c. 1724). It may belong to some French set engraved after 1744, when Surugue's privilege expired, or after Coypel's death (1752)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1781London-Salisbury-i-03-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/41/1781London-Salisbury-i-03-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/41/1781London-Salisbury-i-03-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/41/1781London-Salisbury-i-03-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=41&image=1781London-Salisbury-i-03-002.jpg"
+   },
+   "fields": {
+    "Image": "1781London-Salisbury-i-03-002",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Louise-Magdeleine Cochin Horthemels",
+    "Lithographer": "",
+    "Title Caption": "Entrée de L´amour et de la Richesse aux Noces de Gamache",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Wedding of Camacho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f. title page",
+    "Image Dimension": "273 x 300",
+    "Page Dimension": "296 x 327",
+    "Commentary": "Rich and great scene where it is reflected 18th century liking for court theater and allegorical and symbolic literature.\nIn the well-balanced composition, the center is Cupid, dancing in front of a castle where a Virgin is protected.\nOn the right, as part of Cupid's retinue, Poetry (with Fame's trumpet), Prudence (as a prudent virgin with a small oil lamp), Nobility/Valor (with a crown) and Wisdom (Athena); Wisdom doesn't appear in Cervantes' text, but she does in the French translations (Sagesse).\nOn the right, Wealth's retinue: Liberality (with the cornucopia and a pair of compasses) and Largesse.\nThey should also appear Treasure and Quiet Possession, but they have not been represented.\nThe first retinue refers to Basilio, the second one to Camacho.\nSancho only eats while don Quixote observes this performance.\nDrawing, engraving, shading and details are of excellent quality.\nAllegorical figures of great beauty.",
+    "Notes": "1 - From set Paris: Surugue, c. 1724."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#42\">Louise-Magdeleine Cochin Horthemels</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Wedding of Camacho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Rich and great scene where it is reflected 18th century liking for court theater and allegorical and symbolic literature. <br/>In the well-balanced composition, the center is Cupid, dancing in front of a castle where a Virgin is protected. <br/>On the right, as part of Cupid's retinue, Poetry (with Fame's trumpet), Prudence (as a prudent virgin with a small oil lamp), Nobility/Valor (with a crown) and Wisdom (Athena); Wisdom doesn't appear in Cervantes' text, but she does in the French translations (Sagesse). <br/>On the right, Wealth's retinue: Liberality (with the <i>cornucopia<i> and a pair of compasses) and Largesse. <br/>They should also appear Treasure and Quiet Possession, but they have not been represented. <br/>The first retinue refers to Basilio, the second one to Camacho. <br/>Sancho only eats while don Quixote observes this performance. <br/>Drawing, engraving, shading and details are of excellent quality. <br/>Allegorical figures of great beauty. </i></i>"
+   },
+   "has_detail_table": true
+  }
+ ]
+}

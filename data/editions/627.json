@@ -1,0 +1,1990 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=45&orderBy=1",
+  "listing_page": 45,
+  "listing_position": 888,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=627&orderBy=1&page=1",
+  "gallery_image_count": 49
+ },
+ "edition_id": "627",
+ "fields": {
+  "Year": "1939",
+  "Place": "Barcelona y Buenos Aires",
+  "Publisher": "José Ballesta",
+  "Title": "Don Quijote",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Juan G. Olmedilla",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "BN898",
+  "Library": "TAMU",
+  "Illustrations": "Includes 36 chapter illustrations (6 in color + 30 b&w), 10 headpieces, and a pictorial front cover in color by Hérmenlin.",
+  "Description": "Abridged adaptation for children by Juan G. Olmedilla in 17 chapters. Although edited in Barcelona, it appeared in Buenos Aires because of the Spanish Civil War."
+ },
+ "fields_html": {
+  "Year": "<b>1939</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quijote</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=627&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/627.gif"
+ },
+ "edition_key": "627",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1939-Buenos-Aires-Ballesta-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Avanzaba lentamente.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Front cover",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "126 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Canonical image on don Quixote fully armed and mounted on Rocinante; first sally through Campo de Montiel.\nGood illustration for an abridged children's edition.",
+    "Notes": "1 - Same illus. in b/w in p. 22 and in color f.p. 128."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Canonical image on don Quixote fully armed and mounted on Rocinante; first sally through Campo de Montiel. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1939-Buenos-Aires-Ballesta-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1939-Buenos-Aires-Ballesta-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1939-Buenos-Aires-Ballesta-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The village in La Mancha",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "11",
+    "Image Dimension": "30 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "The village in La Mancha.\nGood illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The village in La Mancha. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1939-Buenos-Aires-Ballesta-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "A veces discutía con el cura",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "13",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote (Alonso Quijano) discussing with the priest about chivalric books at his library.\nGood illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote (Alonso Quijano) discussing with the priest about chivalric books at his library. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1939-Buenos-Aires-Ballesta-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DE RODILLAS ANTE EL VENTERO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.2. DQ arrives at inn (castle)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 16",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "At the inn, don Quixote, knelt, asking the innkeeper to knight him.\nComical illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.2. DQ arrives at inn (castle)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "At the inn, don Quixote, knelt, asking the innkeeper to knight him. <br/>Comical illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1939-Buenos-Aires-Ballesta-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Lo llamó Rocinante",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "17",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Rocinante at the stable.\nComical illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Rocinante at the stable. <br/>Comical illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1939-Buenos-Aires-Ballesta-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "A merced del azar",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "22",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote fully armed and mounted on Rocinante in search of adventure through Campo de Montiel.\nGood illustration for an abridged children's edition.",
+    "Notes": "1 - Same illus. in color in front cover and f.p. 128."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote fully armed and mounted on Rocinante in search of adventure through Campo de Montiel. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1939-Buenos-Aires-Ballesta-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Y a cada azote, un consejo",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "31",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote, mounted on Rocinante, encounters Juan Haldudo lashing Andrés, tied to a tree.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, encounters Juan Haldudo lashing Andrés, tied to a tree. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1939-Buenos-Aires-Ballesta-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Arremetió lanza en ristre",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.4 Adventure of the merchants from Toledo\n4.5 DQ attacks the merchants from Toledo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "34",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a group of silk merchants.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.4 Adventure of the merchants from Toledo<br/>4.5 DQ attacks the merchants from Toledo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a group of silk merchants. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1939-Buenos-Aires-Ballesta-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho sleeping",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "37",
+    "Image Dimension": "30 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote and Sancho sleeping after the adventure of the windmills.\nGood illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho sleeping after the adventure of the windmills. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1939-Buenos-Aires-Ballesta-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Y tales promesas le hizo...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "7.3 Preparations for second sally\n7.4 Sancho Panza agrees to be his squire\n7.5 Promise of an island (insula)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "41",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote convincing Sancho to be his squire.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.3 Preparations for second sally<br/>7.4 Sancho Panza agrees to be his squire<br/>7.5 Promise of an island (insula)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote convincing Sancho to be his squire. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1939-Buenos-Aires-Ballesta-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Llevose en vilo caballo y caballero",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "47",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote and Rocinante lifted up by the windmill sail.\nWell-known scene; good and comical illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Rocinante lifted up by the windmill sail. <br/>Well-known scene; good and comical illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1939-Buenos-Aires-Ballesta-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Para apropiarse de sus hábitos",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.3 Episode with friars of St. Benedict",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "50",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Sancho trying to rob the habit of one of the Benedictine monks.\nComical illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.3 Episode with friars of St. Benedict<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho trying to rob the habit of one of the Benedictine monks. <br/>Comical illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1939-Buenos-Aires-Ballesta-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho with the shepherds",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Encounter with shepherds, real and pretended",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "53",
+    "Image Dimension": "30 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote and Sancho eating and drinking with a group of shepherds and goatherds; aside, Rocinante and Sancho's donkey.\nGood illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Encounter with shepherds, real and pretended<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho eating and drinking with a group of shepherds and goatherds; aside, Rocinante and Sancho's donkey. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1939-Buenos-Aires-Ballesta-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Los invitaron a cenar",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Encounter with shepherds, real and pretended",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "55",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote and Sancho eating and drinking with a group of shepherds and goatherds.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Encounter with shepherds, real and pretended<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho eating and drinking with a group of shepherds and goatherds. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1939-Buenos-Aires-Ballesta-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "La propia pastora Marcela",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation\n14.3 Marcela’s appearance and speech",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "59",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Appearance of Marcela to defend herself before don Quixote, Sancho, Ambrosio, Vivaldo, and several shepherds and goatherds.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation<br/>14.3 Marcela’s appearance and speech<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Appearance of Marcela to defend herself before don Quixote, Sancho, Ambrosio, Vivaldo, and several shepherds and goatherds. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1939-Buenos-Aires-Ballesta-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Le arremetieron a palos",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.1 Episode of Rocinante and the mares\n15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "63",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Rocinante beaten by a group of Yangüeses.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.1 Episode of Rocinante and the mares<br/>15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Rocinante beaten by a group of Yangüeses. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1939-Buenos-Aires-Ballesta-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "¡QUE MAL LO ENTIENDES, SANCHO!",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.3 DQ and SP dialogue about adventures",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 64",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote and Sancho resting and talking about the adventure of the Yangüeses.\nGood illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.3 DQ and SP dialogue about adventures<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho resting and talking about the adventure of the Yangüeses. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1939-Buenos-Aires-Ballesta-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Caminó al lado de Don Quijote",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "67",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote and Sancho arrive to the top of a hill (from where they observe a cloud of dust).\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho arrive to the top of a hill (from where they observe a cloud of dust). <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1939-Buenos-Aires-Ballesta-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Viéndolo subir y bajar en el espacio",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "71",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Juan Palomeque and several inn guests blanketing Sancho; don Quixote observes the scene from behind the inn wall.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Juan Palomeque and several inn guests blanketing Sancho; don Quixote observes the scene from behind the inn wall. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1939-Buenos-Aires-Ballesta-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A flock of sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "73",
+    "Image Dimension": "30 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "A flock of sheep.\nGood illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "A flock of sheep. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1939-Buenos-Aires-Ballesta-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Y clavaba su lanza aquí y allá",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "74",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacking a flock of sheep.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacking a flock of sheep. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1939-Buenos-Aires-Ballesta-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "¿Quién sois, de dónde venís?...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "79",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote, mounted on Rocinante, talking to one of the ecclesiastics (as a penitent).\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, talking to one of the ecclesiastics (as a penitent). <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1939-Buenos-Aires-Ballesta-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "ES EL MIEDO QUE TIENES",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 80",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote and Sancho talking about the procession of ecclesiastics; Sancho is frightened.\nPoor illustration; it should be at night.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho talking about the procession of ecclesiastics; Sancho is frightened. <br/>Poor illustration; it should be at night."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1939-Buenos-Aires-Ballesta-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The goat crossing the river",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.2 Torralba’s tale by SP",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "85",
+    "Image Dimension": "30 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "One of Lope Ruiz' goats into a bark crossing the Guadiana river.\nGood illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.2 Torralba’s tale by SP<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "One of Lope Ruiz' goats into a bark crossing the Guadiana river. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1939-Buenos-Aires-Ballesta-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-027.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Trató de disuadir a su señor",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "89",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote and Sancho discover the fulling mills.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho discover the fulling mills. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1939-Buenos-Aires-Ballesta-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-028.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Le amenazó con el lanzón",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "93",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote tries to hit Sancho with his lance when the squire begins to laugh after discovering the fulling mills.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote tries to hit Sancho with his lance when the squire begins to laugh after discovering the fulling mills. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1939-Buenos-Aires-Ballesta-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-029.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The galley-slaves",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "95",
+    "Image Dimension": "30 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "The chain of galley-slaves.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The chain of galley-slaves. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1939-Buenos-Aires-Ballesta-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-030.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "ALCESE VUESTRA MERCED",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 96",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Sancho helping the bachelor Alonso López.\nComical illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho helping the bachelor Alonso López. <br/>Comical illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1939-Buenos-Aires-Ballesta-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-031.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-031",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Y echó a correr como un gamo",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.2 Encounter with barber\n21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "98",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against the barber, who runs away leaving his basin (Mambrino's helmet) behind; aside, Sancho on his donkey.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.2 Encounter with barber<br/>21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against the barber, who runs away leaving his basin (Mambrino's helmet) behind; aside, Sancho on his donkey. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1939-Buenos-Aires-Ballesta-01-032.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-032.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-032.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-032.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-032.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-032",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "En eso no estoy muy cierto",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "101",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote holding and observing Mambrino's helmet (a barber basin) while Sancho places the barber's packsaddle on his donkey.\nGood illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote holding and observing Mambrino's helmet (a barber basin) while Sancho places the barber's packsaddle on his donkey. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "1939-Buenos-Aires-Ballesta-01-033.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-033.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-033.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-033.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-033.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-033",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Derribándole en tierra",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)\n22.4 Liberation of galeotes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "103",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote defeats one of the guards of the galley-slaves.\nGood illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>22.4 Liberation of galeotes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote defeats one of the guards of the galley-slaves. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "1939-Buenos-Aires-Ballesta-01-034.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-034.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-034.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-034.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-034.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-034",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Camisas de finísima tela",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ and SP enter Sierra Morena\n23.3 Finding of suitcase",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "106",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "In Sierra Morena, Sancho encounter a portmanteau with fine clothes; in the background, the dead mule.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ and SP enter Sierra Morena<br/>23.3 Finding of suitcase<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, Sancho encounter a portmanteau with fine clothes; in the background, the dead mule. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1939-Buenos-Aires-Ballesta-01-035.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-035.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-035.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-035.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-035.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-035",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Entre una peñas, dando saltos",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea\n25.5 DQ performs mad acts",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "109",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "In Sierra Morena, Sancho observing don Quixote's love penance (some somersaults half-naked).\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, Sancho observing don Quixote's love penance (some somersaults half-naked). <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1939-Buenos-Aires-Ballesta-01-036.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-036.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-036.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-036.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-036.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-036",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quioxte in bed",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.5 Housekeeper and niece put DQ to bed",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "111",
+    "Image Dimension": "30 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote resting and reading in bed.\nGood illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.5 Housekeeper and niece put DQ to bed<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote resting and reading in bed. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "1939-Buenos-Aires-Ballesta-01-037.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-037.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-037.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-037.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-037.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-037",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Ordenó al ventero",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 32",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "118",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote asks the innkeeper to give him a better bed than the previous time.\nGood illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote asks the innkeeper to give him a better bed than the previous time. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "1939-Buenos-Aires-Ballesta-01-038.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-038.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-038.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-038.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-038.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-038",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Fué a hincarse de rodillas",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "124",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Princess Micomicona (Dorotea) knelt before don Quixote in Sierra Morena.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Princess Micomicona (Dorotea) knelt before don Quixote in Sierra Morena. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "1939-Buenos-Aires-Ballesta-01-039.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-039.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-039.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-039.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-039.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-039",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "AL PASO DE SU CABALLO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 128",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Canonical image on don Quixote fully armed and mounted on Rocinante; first sally through Campo de Montiel at dawn.\nGood illustration for an abridged children's edition.",
+    "Notes": "1 - Same illus. in color in front cover and in b/w in p. 22."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Canonical image on don Quixote fully armed and mounted on Rocinante; first sally through Campo de Montiel at dawn. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "1939-Buenos-Aires-Ballesta-01-040.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-040.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-040.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-040.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-040.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-040",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Y lo besaba y acariciaba",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.2 Recovery of Sancho´s donkey",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "131",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Sancho embracing and kissing his donkey after recovering it.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.2 Recovery of Sancho´s donkey<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho embracing and kissing his donkey after recovering it. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "1939-Buenos-Aires-Ballesta-01-041.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-041.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-041.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-041.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-041.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-041",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Dando grandes cuchilladas",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "135",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote (asleep, in shirt, with a blanket around his arm, and a night cap on his head) attacking several wineskins with his sword at the inn.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote (asleep, in shirt, with a blanket around his arm, and a night cap on his head) attacking several wineskins with his sword at the inn. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "1939-Buenos-Aires-Ballesta-01-042.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-042.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-042.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-042.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-042.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-042",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho encounters the priest and the barber",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 26",
+    "Subject": "26.2 SP encounters priest and barber",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "137",
+    "Image Dimension": "30 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Sancho returns to Juan Palomeque's inn and encounters the priest and the barber.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.2 SP encounters priest and barber<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho returns to Juan Palomeque's inn and encounters the priest and the barber. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "1939-Buenos-Aires-Ballesta-01-043.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-043.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-043.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-043.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-043.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-043",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Quedó colgando del brazo",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "141",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote hanging by his hand tied to the inn window; Rocinante has already moved aside.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote hanging by his hand tied to the inn window; Rocinante has already moved aside. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 44,
+   "filename": "1939-Buenos-Aires-Ballesta-01-044.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-044.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-044.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-044.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-044.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-044",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The inn",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 32",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "143",
+    "Image Dimension": "30 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Juan Palomeque's inn.\nGood illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Juan Palomeque's inn. <br/>Good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 45,
+   "filename": "1939-Buenos-Aires-Ballesta-01-045.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-045.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-045.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-045.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-045.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-045",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "ARREMETIO CONTRA DON QUIJOTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.3 DQ fights with muleteer",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 144",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote trampled by the muleteer, breaking his bed.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.3 DQ fights with muleteer<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote trampled by the muleteer, breaking his bed. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 46,
+   "filename": "1939-Buenos-Aires-Ballesta-01-046.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-046.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-046.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-046.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-046.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-046",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Vió a su señor enjaulado",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "150",
+    "Image Dimension": "100 x 130",
+    "Page Dimension": "135 x 176",
+    "Commentary": "Don Quixote enchanted into a cage on an ox-cart; Sancho follows him.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote enchanted into a cage on an ox-cart; Sancho follows him. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 47,
+   "filename": "1939-Buenos-Aires-Ballesta-01-047.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-047.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-047.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-047.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-047.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-047",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Que lo tumbó sobre el santo suelo",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "153",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote beaten and defeated by a penitent.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote beaten and defeated by a penitent. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 48,
+   "filename": "1939-Buenos-Aires-Ballesta-01-048.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-048.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-048.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-048.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-048.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-048",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote enchanted",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "155",
+    "Image Dimension": "30 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Don Quixote taken back home enchanted into a cage on an-cart; Sancho follows him with his donkey and Rocinante.\nWell-known scene; good illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote taken back home enchanted into a cage on an-cart; Sancho follows him with his donkey and Rocinante. <br/>Well-known scene; good illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 49,
+   "filename": "1939-Buenos-Aires-Ballesta-01-049.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/627/1939-Buenos-Aires-Ballesta-01-049.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/627/1939-Buenos-Aires-Ballesta-01-049.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/627/1939-Buenos-Aires-Ballesta-01-049.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=627&image=1939-Buenos-Aires-Ballesta-01-049.jpg"
+   },
+   "fields": {
+    "Image": "1939-Buenos-Aires-Ballesta-01-049",
+    "Illustration No.": "1",
+    "Illustrator": "Hérmenlin",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Sancho abrazó a su mujer",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.4 Reunion of SP and wife",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "157",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "176 x 135",
+    "Commentary": "Sancho returns with his wife Teresa and children.\nWell-known scene; good and tender illustration for an abridged children's edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#661\">Hérmenlin</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.4 Reunion of SP and wife<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho returns with his wife Teresa and children. <br/>Well-known scene; good and tender illustration for an abridged children's edition."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

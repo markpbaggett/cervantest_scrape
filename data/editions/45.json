@@ -1,0 +1,737 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=11&orderBy=1",
+  "listing_page": 11,
+  "listing_position": 216,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=45&orderBy=1&page=1",
+  "gallery_image_count": 18
+ },
+ "edition_id": "45",
+ "fields": {
+  "Year": "1792",
+  "Place": "London",
+  "Publisher": "Printed for Harrison and Co.",
+  "Title": "The History and Adventures of the Renowned Don Quixote",
+  "Author": "",
+  "Translator": "Tobias Smollett",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "A81; S378",
+  "Library": "TAMU",
+  "Illustrations": "Has 16 illustrations designed by Thomas Stothard and engraved by Walker (5), James Heath (3), William Angus (3), Grignion (2), William Blake (2) and O. Birrel (1).\nContains the same illustrations from London: Harrison, 1782 (reprinted in 1784).\n\"A very pretty set, although quite English in character\" (Ashbee 81).",
+  "Description": "Part of the Novelist's Magazine. Four volumes in one."
+ },
+ "fields_html": {
+  "Year": "<b>1792</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-001-t.jpg\" target=\"_blank\">\n<i>The History and Adventures of the Renowned Don Quixote </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=45&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/45.gif"
+ },
+ "edition_key": "45",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1792-London-Harrison-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1792-London-Harrison-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1792-London-Harrison-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "William Angus",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's vigil of arms",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.2 Vigil of arms\n3.3 Fight with muleteer",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 34",
+    "Image Dimension": "157 x 96",
+    "Page Dimension": "206 x 123",
+    "Commentary": "At night, in the inn courtyard, don Quixote continues veiling his arms after having defeated one of the muleteers (on the ground by the well); another muleteer observes him from the background and two figures from the inn window.\nDon Quixote's figure is firm; he looks like an English youth.\nGood and detailed engraving; drawing seems imprecise to suggest a picturesque effect.",
+    "Notes": "1 - Plate XII according to the order of publishing (May, 25, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\">William Angus</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.2 Vigil of arms<br/>3.3 Fight with muleteer<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At night, in the inn courtyard, don Quixote continues veiling his arms after having defeated one of the muleteers (on the ground by the well); another muleteer observes him from the background and two figures from the inn window. <br/>Don Quixote's figure is firm; he looks like an English youth. <br/>Good and detailed engraving; drawing seems imprecise to suggest a picturesque effect.",
+    "Notes": "1 - Plate XII according to the order of publishing (May, 25, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1792-London-Harrison-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "James Heath",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's second sally",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 DQ’s second sally with Sancho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 48",
+    "Image Dimension": "153 x 95",
+    "Page Dimension": "206 x 123",
+    "Commentary": "Canonical image of don Quixote on Rocinante and Sancho on his donkey in their first sally together (don Quixote's second sally).\nGood engraving of short burin lines; it suggests an imprecise and picturesque effect (notice their faces).",
+    "Notes": "1 - Plate III according to the order of publishing (March 23, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#98\">James Heath</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 DQ’s second sally with Sancho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Canonical image of don Quixote on Rocinante and Sancho on his donkey in their first sally together (don Quixote's second sally). <br/>Good engraving of short burin lines; it suggests an imprecise and picturesque effect (notice their faces).",
+    "Notes": "1 - Plate III according to the order of publishing (March 23, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1792-London-Harrison-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "Grignion",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's blanketing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 89",
+    "Image Dimension": "151 x 95",
+    "Page Dimension": "206 x 123",
+    "Commentary": "In the foreground, Sancho's blanketing observed by don Quixote from behind the inn wall in the background.\nWell-known scene; the illustration follows a conventional composition with little novelty.\nDrawing and engraving are acceptable, but some figures (the ones blanketing Sancho) are lightly forced.",
+    "Notes": "1 - Plate I according to the order of publishing (March 9, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect.\n3 - In 1801 (London: Miller), Stothard represented this episode again; this second illustration is more realistic, but the composition does not change too much.\n4 - In 1782, there are three English engravers called Grignion (Gregnion sometimes). Probably, it was Charles Grignion I or \"the elder\" who took part in this edition."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Grignion</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, Sancho's blanketing observed by don Quixote from behind the inn wall in the background. <br/>Well-known scene; the illustration follows a conventional composition with little novelty. <br/>Drawing and engraving are acceptable, but some figures (the ones blanketing Sancho) are lightly forced.",
+    "Notes": "1 - Plate I according to the order of publishing (March 9, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect. <br/>3 - In 1801 (London: Miller), Stothard represented this episode again; this second illustration is more realistic, but the composition does not change too much. <br/>4 - In 1782, there are three English engravers called Grignion (Gregnion sometimes). Probably, it was Charles Grignion I or \"the elder\" who took part in this edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1792-London-Harrison-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "William Angus",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking the flock of sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 93",
+    "Image Dimension": "157 x 96",
+    "Page Dimension": "206 x 123",
+    "Commentary": "In the foreground, don Quixote attacks the flock of sheep (figures drawn and engraved with detail) while, from the background, the shepherds and Sancho observe him (figures more sketched).\nThe action (drama) and movement have been resolved well (sheep, Rocinante...), but the composition is quite conventional and with little novelty.",
+    "Notes": "1 - Plate VIII according to the order of publishing (April 27, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\">William Angus</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote attacks the flock of sheep (figures drawn and engraved with detail) while, from the background, the shepherds and Sancho observe him (figures more sketched). <br/>The action (drama) and movement have been resolved well (sheep, Rocinante...), but the composition is quite conventional and with little novelty.",
+    "Notes": "1 - Plate VIII according to the order of publishing (April 27, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1792-London-Harrison-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "James Heath",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's donkey stolen",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.2 SP’s donkey is stolen",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 120",
+    "Image Dimension": "160 x 96",
+    "Page Dimension": "206 x 123",
+    "Commentary": "Well-known scene since Coypel (Paris: Surugue, c. 1726); don Quixote and Sancho remain asleep (don Quixote on Rocinante and Sancho on his packsaddle on four stakes) while Ginés de Pasamonte flees away with Sancho's donkey (according to Sancho's explanation in chapter 4:2).\nDrawing and engraving with good quality; picturesque effects.",
+    "Notes": "1 - Plate XI according to the order of publishing (May 18, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#98\">James Heath</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.2 SP’s donkey is stolen<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Well-known scene since Coypel (Paris: Surugue, c. 1726); don Quixote and Sancho remain asleep (don Quixote on Rocinante and Sancho on his packsaddle on four stakes) while Ginés de Pasamonte flees away with Sancho's donkey (according to Sancho's explanation in chapter 4:2). <br/>Drawing and engraving with good quality; picturesque effects.",
+    "Notes": "1 - Plate XI according to the order of publishing (May 18, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1792-London-Harrison-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "James Heath",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dialogue among don Quixote, Sancho, Cardenio and the goatherd",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.1 Story of Cardenio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 126",
+    "Image Dimension": "156 x 94",
+    "Page Dimension": "206 x 123",
+    "Commentary": "At Sierra Morena, Cardenio tells his story to don Quixote, Sancho and a goatherd.\nIllustration in keeping with 18th century English liking for dialogues and bucolic scenes; it is not represented the next fight among these same characters.\nThe quality of drawing and engraving is unequal; don Quixote's figure is remarkable, but Cardenio, Sancho and the goatherd are clumsier.",
+    "Notes": "1 - Plate XIV according to the order of publishing (June 8, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#98\">James Heath</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.1 Story of Cardenio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At Sierra Morena, Cardenio tells his story to don Quixote, Sancho and a goatherd. <br/>Illustration in keeping with 18th century English liking for dialogues and bucolic scenes; it is not represented the next fight among these same characters. <br/>The quality of drawing and engraving is unequal; don Quixote's figure is remarkable, but Cardenio, Sancho and the goatherd are clumsier.",
+    "Notes": "1 - Plate XIV according to the order of publishing (June 8, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1792-London-Harrison-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "William Blake",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dispute at the inn about Mambrino's helmet",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 256",
+    "Image Dimension": "156 x 97",
+    "Page Dimension": "206 x 123",
+    "Commentary": "The barber Maese Nicolás (or don Quixote without his armour?) tries to convince the other barber that the basin is Mambrino's helmet; Sancho (holding the packsaddle tight), the priest, don Fernando and his companions oberve them.\nThe illustration is based on Vanderbank's (London: Tonson, 1738) or Hayman's (London: Millar, 1755).\nGood group representation; drawing and engraving are good as a whole, but not in detail.",
+    "Notes": "1 - Plate IX according to the order of publishing (May 4, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#7\">William Blake</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The barber Maese Nicolás (or don Quixote without his armour?) tries to convince the other barber that the basin is Mambrino's helmet; Sancho (holding the packsaddle tight), the priest, don Fernando and his companions oberve them. <br/>The illustration is based on Vanderbank's (London: Tonson, 1738) or Hayman's (London: Millar, 1755). <br/>Good group representation; drawing and engraving are good as a whole, but not in detail.",
+    "Notes": "1 - Plate IX according to the order of publishing (May 4, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1792-London-Harrison-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "Walker",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the enchanted Dulcinea",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 334",
+    "Image Dimension": "157 x 96",
+    "Page Dimension": "206 x 123",
+    "Commentary": "On the left, don Quixote and Sancho knelt down before the enchanted Dulcinea and her two \"maidens\"; the three peasant girls on muleback on the right.\nThe composition of this illustration can be compared with the one for Madrid: Ibarra, 1780, although both images are different.\nThe plate is acceptable as a whole, but drawing and engraving are not too much good in detail (notices the faces).",
+    "Notes": "1 - Plate II according to the order of publishing (March 16, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#216\">Walker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "On the left, don Quixote and Sancho knelt down before the enchanted Dulcinea and her two \"maidens\"; the three peasant girls on muleback on the right. <br/>The composition of this illustration can be compared with the one for Madrid: Ibarra, 1780, although both images are different. <br/>The plate is acceptable as a whole, but drawing and engraving are not too much good in detail (notices the faces).",
+    "Notes": "1 - Plate II according to the order of publishing (March 16, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1792-London-Harrison-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "Walker",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 361",
+    "Image Dimension": "157 x 94",
+    "Page Dimension": "206 x 123",
+    "Commentary": "Well-known scene since Savery (Dordrecht: Savery, 1657); don Quixote prepares to fight against a lion, which remains inside the cage opened by the lionkeeper; in the background, Sancho, don Diego and the carter flee away.\nThe figures appear diffuse due to a bad printing.",
+    "Notes": "1 - Plate XIII according to the order of publishing (June 1, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#216\">Walker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Well-known scene since Savery (Dordrecht: Savery, 1657); don Quixote prepares to fight against a lion, which remains inside the cage opened by the lionkeeper; in the background, Sancho, don Diego and the carter flee away. <br/>The figures appear diffuse due to a bad printing.",
+    "Notes": "1 - Plate XIII according to the order of publishing (June 1, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1792-London-Harrison-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "William Angus",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the braying mayors squadron",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 27",
+    "Subject": "27.2 Episode of braying mayors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 407",
+    "Image Dimension": "157 x 94",
+    "Page Dimension": "206 x 123",
+    "Commentary": "Don Quixote dialogues with the members of the braying mayors squadron; Sancho remains in the background.\nScene represented in England since Vanderbank (London: Tonson, 1738; in this case, Sancho appears braying).\nIllustration in keeping with 18th century English liking for scenes about dialogue, without violence.\nAs a whole, drawing and engraving are good, but the inking and printing process has been deficient.",
+    "Notes": "1 - Plate IV according to the order of publishing (March 30, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect.\n3 - This illustration was copied (newly engraved with less quality) in London: F. and C. Rivington, 1792."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\">William Angus</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "27.2 Episode of braying mayors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote dialogues with the members of the braying mayors squadron; Sancho remains in the background. <br/>Scene represented in England since Vanderbank (London: Tonson, 1738; in this case, Sancho appears braying). <br/>Illustration in keeping with 18th century English liking for scenes about dialogue, without violence. <br/>As a whole, drawing and engraving are good, but the inking and printing process has been deficient.",
+    "Notes": "1 - Plate IV according to the order of publishing (March 30, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect. <br/>3 - This illustration was copied (newly engraved with less quality) in London: F. and C. Rivington, 1792."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1792-London-Harrison-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "Walker",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho Panza talking with the Duchess",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 33",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 431",
+    "Image Dimension": "157 x 96",
+    "Page Dimension": "206 x 123",
+    "Commentary": "Sancho talks with the Duchess and reveals her the reality of Dulcinea's enchantment; also two maidens and doña Rodríguez(?).\nGood and elegant setting.\nAs a whole, the illustration has been drawn and engraved well; notice the use of stipple for shading the faces.",
+    "Notes": "1 - Plate VII according to the order of publishing (April 20, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#216\">Walker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Sancho talks with the Duchess and reveals her the reality of Dulcinea's enchantment; also two maidens and doña Rodríguez(?). <br/>Good and elegant setting. <br/>As a whole, the illustration has been drawn and engraved well; notice the use of stipple for shading the faces.",
+    "Notes": "1 - Plate VII according to the order of publishing (April 20, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1792-London-Harrison-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "Grignion",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho judging between a woman and a man accused of rape",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 SP’s judgments at Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 475",
+    "Image Dimension": "152 x 94",
+    "Page Dimension": "206 x 123",
+    "Commentary": "Governor Sancho, accompanied by the secretary and others, judges between a woman and the man that she accuses of raping her (both fighting in the foreground).\nExcellent composition in diagonal (from the accused man to Sancho).\nThe engraver Grignion has got a very characteristic style; notice the well-marked drawing lines.\nRemarkable drawing and engraving; this is one of the best illustrations in this edition.",
+    "Notes": "1 - Plate VI according to the order of publishing (April 13, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#86\">Grignion</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 SP’s judgments at Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Governor Sancho, accompanied by the secretary and others, judges between a woman and the man that she accuses of raping her (both fighting in the foreground). <br/>Excellent composition in diagonal (from the accused man to Sancho). <br/>The engraver Grignion has got a very characteristic style; notice the well-marked drawing lines. <br/>Remarkable drawing and engraving; this is one of the best illustrations in this edition.",
+    "Notes": "1 - Plate VI according to the order of publishing (April 13, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1792-London-Harrison-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "Walker",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho with two shepherdesses",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 527",
+    "Image Dimension": "158 x 95",
+    "Page Dimension": "206 x 123",
+    "Commentary": "After getting entangled in a bird net, don Quixote encounters two shepherdesses; also Sancho.\nIn the background, the tent where don Quixote and Sancho eat with some shepherds.\nThe quality of drawing and engraving is unequal; both shepherdesses are remarkable, but don Quixote's head is disproportionate.\nNotice the pictorial effect in the faces (by stipple).",
+    "Notes": "1 - Plate V according to the order of publishing (April 6, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#216\">Walker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "After getting entangled in a bird net, don Quixote encounters two shepherdesses; also Sancho. <br/>In the background, the tent where don Quixote and Sancho eat with some shepherds. <br/>The quality of drawing and engraving is unequal; both shepherdesses are remarkable, but don Quixote's head is disproportionate. <br/>Notice the pictorial effect in the faces (by stipple).",
+    "Notes": "1 - Plate V according to the order of publishing (April 6, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1792-London-Harrison-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "Walker",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote tries to whip Sancho",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 60",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 535",
+    "Image Dimension": "158 x 94",
+    "Page Dimension": "206 x 123",
+    "Commentary": "Don Quixote tries to whip Sancho while the squire is asleep, but Sancho wakes up and stops don Quixote.\nThe illustration has not represented the action too much well; the characters' expressions are quite neutral.\nIn the background, the hanged bandits.\nDon Quixote's figure has been drawn and engraved better than Sancho's.",
+    "Notes": "1 - Plate XVI according to the order of publishing (June 22, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#216\">Walker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote tries to whip Sancho while the squire is asleep, but Sancho wakes up and stops don Quixote. <br/>The illustration has not represented the action too much well; the characters' expressions are quite neutral. <br/>In the background, the hanged bandits. <br/>Don Quixote's figure has been drawn and engraved better than Sancho's.",
+    "Notes": "1 - Plate XVI according to the order of publishing (June 22, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1792-London-Harrison-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "O. Birrel",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote dancing in don Antonio Moreno's house",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 546",
+    "Image Dimension": "153 x 94",
+    "Page Dimension": "206 x 123",
+    "Commentary": "Don Quixote dancing in don Antonio Moreno's house with some ladies.\nRemarkable setting (chandeliers, gallery with musicians, dancers...), but drawing and engraving are not good enough.",
+    "Notes": "1 - Plate X according to the order of publishing (May 11, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#25\">O. Birrel</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote dancing in don Antonio Moreno's house with some ladies. <br/>Remarkable setting (chandeliers, gallery with musicians, dancers...), but drawing and engraving are not good enough.",
+    "Notes": "1 - Plate X according to the order of publishing (May 11, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1792-London-Harrison-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/45/1792-London-Harrison-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/45/1792-London-Harrison-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/45/1792-London-Harrison-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=45&image=1792-London-Harrison-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Harrison-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard",
+    "Engraver": "William Blake",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's last will",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.2 DQ makes his will",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 587",
+    "Image Dimension": "156 x 95",
+    "Page Dimension": "206 x 123",
+    "Commentary": "Don Quixote, in bed, makes his will; in the foreground, the notary.\nOn the left, the housekeeper and the niece; on the right, Sancho Panza, the priest, the barber and Sansón Carrasco.\nDon Quixote's arms remain hanged over the bed.\nScene with good composition and perspective.\nThe illustration, as a whole, has been drawn and engraved well.",
+    "Notes": "1 - Plate XV according to the order of publishing (June 15, 1782), not the chapter order.\n2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#200\">Thomas Stothard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#7\">William Blake</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.2 DQ makes his will<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote, in bed, makes his will; in the foreground, the notary. <br/>On the left, the housekeeper and the niece; on the right, Sancho Panza, the priest, the barber and Sansón Carrasco. <br/>Don Quixote's arms remain hanged over the bed. <br/>Scene with good composition and perspective. <br/>The illustration, as a whole, has been drawn and engraved well.",
+    "Notes": "1 - Plate XV according to the order of publishing (June 15, 1782), not the chapter order. <br/>2 - All the plates with the same Empire style frame; good decorative effect."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

@@ -1,0 +1,684 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=29&orderBy=1",
+  "listing_page": 29,
+  "listing_position": 565,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=504&orderBy=1&page=1",
+  "gallery_image_count": 19
+ },
+ "edition_id": "504",
+ "fields": {
+  "Year": "1887-1894",
+  "Place": "Madrid",
+  "Publisher": "Felipe González Rojas",
+  "Title": "El ingenioso hidalgo Don Quijote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "2",
+  "Size": "F",
+  "Index": "b. Editions",
+  "References": "S249; P52208; RR206; BN218",
+  "Library": "TAMU",
+  "Illustrations": "Contains 14 chapter illustrations in color designed by Juan Alaminos (9; some after or based on José Rivelles' illustrations for Madrid: Imprenta Real, 1819) and Eusebio Zarza (five after his own designs for Barcelona/Madrid: La Maravilla, 1863) and chromolithographed by C. B. and T. R. (Lit. de J. M. Mateu and Lit. de Felipe González Rojas). The edition also includes a map.",
+  "Description": "Follows the text from the 1819 Madrid RAE edition. Includes Vida de Cervantes by Navarrete. Volume I, 1894; volume II, 1887."
+ },
+ "fields_html": {
+  "Year": "<b>1887-1894</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-01-001-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo Don Quijote de la Mancha </i></a>",
+  "Description": "Follows the text from the 1819 Madrid RAE edition. Includes <i>Vida de Cervantes</i> by Navarrete. Volume I, 1894; volume II, 1887."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=504&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/504.gif"
+ },
+ "edition_key": "504",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1887-1894-Madrid-Rojas-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1887-1894-Madrid-Rojas-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1887-1894-Madrid-Rojas-01-003-m.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-01-003-m.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-01-003-m.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-01-003-m.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-01-003-m.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-01-003-m",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "MAPA DE UNA PORCION DEL REYNO DE ESPAÑA que comprenden los parages por donde anduvo DON QUIJOTE y los sitios de sus aventuras.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Map",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Between pages 8 and 9",
+    "Image Dimension": "275 x 418",
+    "Page Dimension": "315 x 440",
+    "Commentary": "Map of Central and East Spain including don Quixote's route and places of his adventures (first sally: 1-4; second sally: 5-16; third sally: 17-35).",
+    "Notes": "1 - Based on Tomás López' map for Madrid: Ibarra, 1780."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Map<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1887-1894-Madrid-Rojas-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "",
+    "Lithographer": "C. B.",
+    "Title Caption": "POR EL SOL QUE NOS ALUMBRA QUE ESTOY POR PASAROS DE PARTE A PARTE CON ESTA LANZA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés\n4.3 DQ frees Andrés from Juan Haldudo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 37",
+    "Image Dimension": "195 x 290",
+    "Page Dimension": "225 x 315",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders Juan Haldudo to stop whipping Andrés, tied to a tree.\nAcceptable drawing and good coloring.",
+    "Notes": "1 - Based on Zarza's own design for Madrid/Barcelona: La Maravilla, 1863; now modified to fit a horizontal format."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>4.3 DQ frees Andrés from Juan Haldudo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders Juan Haldudo to stop whipping Andrés, tied to a tree. <br/>Acceptable drawing and good coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1887-1894-Madrid-Rojas-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Juan Alaminos",
+    "Engraver": "",
+    "Lithographer": "Lit. de J. M. Mateu",
+    "Title Caption": ".... Y ASÍ LE AGUARDÓ BIEN CUBIERTO DE SU ALMOHADA....",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.4 Adventure with the Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 73",
+    "Image Dimension": "195 x 283",
+    "Page Dimension": "225 x 315",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against the Basque, who protects himself with a sword and a cushion (accurate to Cervantes' text).\nIn the background, the carriage with the basque ladies and Sancho.\nAcceptable drawing and good coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#541\">Juan Alaminos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against the Basque, who protects himself with a sword and a cushion (accurate to Cervantes' text). <br/>In the background, the carriage with the basque ladies and Sancho. <br/>Acceptable drawing and good coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1887-1894-Madrid-Rojas-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Juan Alaminos",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "....POR MEDIO DEL ESCUADRON DE LAS OVEJAS, Y COMENZÓ DE ALANCEALLAS CON TANTO CORAGE....",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 158",
+    "Image Dimension": "193 x 290",
+    "Page Dimension": "225 x 315",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against the flock of sheep; in the background, Sancho (left) and the shepherds stoning don Quixote (right).\nAcceptable drawing and good coloring; composition with little originality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#541\">Juan Alaminos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against the flock of sheep; in the background, Sancho (left) and the shepherds stoning don Quixote (right). <br/>Acceptable drawing and good coloring; composition with little originality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1887-1894-Madrid-Rojas-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "",
+    "Lithographer": "Lit. de J. M. Mateu",
+    "Title Caption": ".... Y APARTANDOSE LOS CABELLOS CON ENTRAMBAS MANOS MIRÓ LOS QUE EL RUIDO HACIAN....",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 286",
+    "Image Dimension": "193 x 290",
+    "Page Dimension": "225 x 315",
+    "Commentary": "In Sierra Morena, the priest, the barber and Cardenio encounter Dorotea, in man clothes and washing her feet in a stream.\nAcceptable drawing and good coloring; composition with little originality.",
+    "Notes": "1 - Based on Zarza's own design for Madrid/Barcelona: La Maravilla, 1863; now modified to fit the horizontal format."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "In Sierra Morena, the priest, the barber and Cardenio encounter Dorotea, in man clothes and washing her feet in a stream. <br/>Acceptable drawing and good coloring; composition with little originality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1887-1894-Madrid-Rojas-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1887-1894-Madrid-Rojas-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 10,
+   "filename": "1887-1894-Madrid-Rojas-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Juan Alaminos (copied after José Rivelles)",
+    "Engraver": "",
+    "Lithographer": "T. R. (Lit. Felipe González Rojas)",
+    "Title Caption": "DE LA DISCRETA Y GRACIOSA PLÁTICA QUE PASÓ ENTRE SANCHO PANZA Y SU MUGER TERESA PANZA,",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 52",
+    "Image Dimension": "273 x 187",
+    "Page Dimension": "315 x 225",
+    "Commentary": "Sancho talking to his wife Teresa.\nAcceptable drawing and setting and good coloring; composition with little originality.",
+    "Notes": "1 - Turned and lightly-modified copy after José Rivelle's illustration for Madrid: Imprenta Real, 1819."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Sancho talking to his wife Teresa. <br/>Acceptable drawing and setting and good coloring; composition with little originality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1887-1894-Madrid-Rojas-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": ".... MUERTO SOIS, CABALLERO, SI NO CONFESAIS QUE LA SIN PAR DULCINEA DEL TOBOSO....",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 134",
+    "Image Dimension": "193 x 290",
+    "Page Dimension": "225 x 315",
+    "Commentary": "After defeating the Knight of the Mirrors, don Quixote discovers the face of the knight (Sansón Carrasco); also in the scene, Sancho and the Knight of the Mirrors' squire (Tomé Cecial, taking off his fake big nose).\nAcceptable drawing and good coloring; composition with little originality.",
+    "Notes": "1 - Based on Zarza's own design for Madrid/Barcelona: La Maravilla, 1863; now modified to fit the horizontal format."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "After defeating the Knight of the Mirrors, don Quixote discovers the face of the knight (Sansón Carrasco); also in the scene, Sancho and the Knight of the Mirrors' squire (Tomé Cecial, taking off his fake big nose). <br/>Acceptable drawing and good coloring; composition with little originality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1887-1894-Madrid-Rojas-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": ".... DESEANDO QUE SALTASE YA DEL CARRO Y VINIESE CON EL Á LAS MANOS.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 156",
+    "Image Dimension": "191 x 290",
+    "Page Dimension": "225 x 315",
+    "Commentary": "Don Quixote, standing, stays still before the cage with the lion while the lion keeper opens the door and Sancho, the carter, and don Diego de Miranda run away.\nAcceptable drawing and good coloring; composition with little originality.",
+    "Notes": "1 - Based on Zarza's own design for Madrid/Barcelona: La Maravilla, 1863; now modified to fit the horizontal format."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote, standing, stays still before the cage with the lion while the lion keeper opens the door and Sancho, the carter, and don Diego de Miranda run away. <br/>Acceptable drawing and good coloring; composition with little originality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1887-1894-Madrid-Rojas-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Juan Alaminos (after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "Lit. Felipe González Rojas",
+    "Title Caption": ".... DERRIBANDO Á UNOS, DESCABEZANDO Á OTROS, ESTROPEANDO Á ESTE....",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 244",
+    "Image Dimension": "193 x 290",
+    "Page Dimension": "225 x 315",
+    "Commentary": "Don Quixote stands up to attack maese Pedro's theater and puppets; Maese Pedro appears from inside the theater to stop him; his servant, holding a wand, and several inn guests observe them.\nAcceptable drawing and good coloring; composition with little originality.",
+    "Notes": "1 - Turned and lightly-modified copy after Zarza's design for Madrid/Barcelona: La Maravilla, 1863; now modified to fit the horizontal format.\n2 - Badly-torn in its upper half."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote stands up to attack maese Pedro's theater and puppets; Maese Pedro appears from inside the theater to stop him; his servant, holding a wand, and several inn guests observe them. <br/>Acceptable drawing and good coloring; composition with little originality.",
+    "Notes": "1 - Turned and lightly-modified copy after Zarza's design for Madrid/Barcelona: La Maravilla, 1863; now modified to fit the horizontal format. <br/>2 - Badly-torn in its upper half."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1887-1894-Madrid-Rojas-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Juan Alaminos (after José Rivelles)",
+    "Engraver": "",
+    "Lithographer": "T. R. (Lit. de J. M. Maleu)",
+    "Title Caption": ".... EL RUCIO REBUZNA CONDOLIDO DE NUESTRA AUSENCIA, Y ROCINANTE PROCURA PONERSE EN LIBERTAD PARA ARROJARSE TRAS NOSOTROS.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 264",
+    "Image Dimension": "275 x 187",
+    "Page Dimension": "315 x 225",
+    "Commentary": "Don Quixote and Sancho in the enchanted boat in the Ebro river; Rocinante and Sancho's donkey remain in the river bank.\nAcceptable drawing and good coloring; composition with little originality.",
+    "Notes": "1 - Turned and lightly-modified copy after José Rivelle's illustration for Madrid: Imprenta Real, 1819."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote and Sancho in the enchanted boat in the Ebro river; Rocinante and Sancho's donkey remain in the river bank. <br/>Acceptable drawing and good coloring; composition with little originality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1887-1894-Madrid-Rojas-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "",
+    "Lithographer": "C. B.",
+    "Title Caption": ".... HERMOSA SEÑORA, AQUEL CABALLERO QUE ALLI SE PARECE, LLAMADO EL ´´CABALLERO DE LOS LEONES´´, ES MI AMO.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 272",
+    "Image Dimension": "193 x 290",
+    "Page Dimension": "225 x 315",
+    "Commentary": "Sancho, knelt, introduces don Quixote (in the background) to the Duchess, mounted on a white horse and holding a hawk.\nAcceptable drawing and good coloring; composition with little originality.",
+    "Notes": "1 - Based on Zarza's own design for Madrid/Barcelona: La Maravilla, 1863; now modified to fit the horizontal format."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Sancho, knelt, introduces don Quixote (in the background) to the Duchess, mounted on a white horse and holding a hawk. <br/>Acceptable drawing and good coloring; composition with little originality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1887-1894-Madrid-Rojas-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-02-009.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-02-009",
+    "Illustration No.": "1",
+    "Illustrator": "Juan Alaminos (after José Rivelles)",
+    "Engraver": "",
+    "Lithographer": "T. R. (Lit. de J. M. Mateu)",
+    "Title Caption": "CON EL TEMOR LES COGIÓ EL SILENCIO, Y UN POSTILLON QUE EN TRAJE DE DEMONIO LES PASÓ POR DELANTE TOCANDO EN VEZ DE CORNETA UN HUECO Y DESMESURADO CUERNO....",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 315",
+    "Image Dimension": "189 x 277",
+    "Page Dimension": "225 x 315",
+    "Commentary": "Arrival of a devil on horseback and blowing a horn before don Quixote, Sancho, the Duke and Duchess.\nAcceptable drawing and good coloring (setting light); composition with little originality.",
+    "Notes": "1 - Copy after José Rivelle's illustration for Madrid: Imprenta Real, 1819; now quite modified to fit the horizontal format."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Arrival of a devil on horseback and blowing a horn before don Quixote, Sancho, the Duke and Duchess. <br/>Acceptable drawing and good coloring (setting light); composition with little originality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1887-1894-Madrid-Rojas-02-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-02-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-02-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-02-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-02-010.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-02-010",
+    "Illustration No.": "1",
+    "Illustrator": "Juan Alaminos (after Eusebio Zarza)",
+    "Engraver": "",
+    "Lithographer": "Lit. de J. M. Mateu",
+    "Title Caption": "AL DESPEDIRSE DE LOS DUQUES LES BESÓ LAS MANOS Y TOMÓ LA BENDICION DE SU SEÑOR.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 44",
+    "Subject": "44.1 SP departs for Barataria;",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 384",
+    "Image Dimension": "280 x 187",
+    "Page Dimension": "315 x 225",
+    "Commentary": "Sancho, knelt, receives don Quixote's blessing before leaving for Barataria Island; the Duke and Duchess observe the scene.\nAcceptable drawing and good coloring.",
+    "Notes": "1 - Turned copy after Zarza's design for Madrid/Barcelona: La Maravilla, 1863."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "44.1 SP departs for Barataria;<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Sancho, knelt, receives don Quixote's blessing before leaving for Barataria Island; the Duke and Duchess observe the scene. <br/>Acceptable drawing and good coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1887-1894-Madrid-Rojas-02-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-02-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-02-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-02-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-02-011.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-02-011",
+    "Illustration No.": "1",
+    "Illustrator": "Juan Alaminos (after José Rivelles)",
+    "Engraver": "",
+    "Lithographer": "Lit. de J. M. Mateu",
+    "Title Caption": "RECORRIDA PUES Y AFINADA LA ARPA, ALTISIDORA DIÓ PRINCIPIO Á ESTE ROMANCE.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 44",
+    "Subject": "44.3 DQ alone at palace is accosted by Altisidora",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 389",
+    "Image Dimension": "275 x 185",
+    "Page Dimension": "315 x 225",
+    "Commentary": "Don Quixote listening to Altisidora's song from the window of his room; Altisidora appears singing and playing the harp accompanied by Emerencia.\nAcceptable drawing and good coloring.",
+    "Notes": "1 - Copy after José Rivelle's illustration for Madrid: Imprenta Real, 1819.\n2 - \"Fotocromozincografía\"."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "44.3 DQ alone at palace is accosted by Altisidora<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote listening to Altisidora's song from the window of his room; Altisidora appears singing and playing the harp accompanied by Emerencia. <br/>Acceptable drawing and good coloring.",
+    "Notes": "1 - Copy after José Rivelle's illustration for Madrid: Imprenta Real, 1819. <br/>2 - \"Fotocromozincografía\"."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1887-1894-Madrid-Rojas-02-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/504/1887-1894-Madrid-Rojas-02-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/504/1887-1894-Madrid-Rojas-02-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/504/1887-1894-Madrid-Rojas-02-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=504&image=1887-1894-Madrid-Rojas-02-012.jpg"
+   },
+   "fields": {
+    "Image": "1887-1894-Madrid-Rojas-02-012",
+    "Illustration No.": "1",
+    "Illustrator": "Juan Alaminos (after José Rivelles)",
+    "Engraver": "",
+    "Lithographer": "Lit. Felipe González Rojas",
+    "Title Caption": "DETENED, SEÑOR CABALLERO, EL PASO, Y NO ROMPAIS LAS REDES.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 506",
+    "Image Dimension": "197 x 284",
+    "Page Dimension": "225 x 315",
+    "Commentary": "Don Quixote and Sancho encounter two shepherdesses catching birds with nets.\nAcceptable drawing and good coloring.",
+    "Notes": "1 - Based on José Rivelle's illustration for Madrid: Imprenta Real, 1819; now modified to fit the horizontal format."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote and Sancho encounter two shepherdesses catching birds with nets. <br/>Acceptable drawing and good coloring."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

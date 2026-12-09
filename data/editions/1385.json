@@ -1,0 +1,66 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=32&orderBy=1",
+  "listing_page": 32,
+  "listing_position": 636,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1385&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "1385",
+ "fields": {
+  "Year": "1901-1903",
+  "Place": "Glasgow",
+  "Publisher": "Gowans & Gray",
+  "Title": "The Complete Works in Twelve Volumes",
+  "Author": "",
+  "Translator": "J. Ormsby, N. Maccoll, H. Oelsner and A. B. Welford",
+  "Editor": "James Fitzmaurice-Kelly",
+  "Lang.": "ENG",
+  "Vol.": "7",
+  "Size": "8vo small",
+  "Index": "I. Complete Works",
+  "References": "P51926",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Printed at the University Press: only 7 volumes were published. Vol. II, La Galatea, wanting; vols. III-VI Don Quixote and vols. VII-VIII Novelas ejemplares."
+ },
+ "fields_html": {
+  "Year": "<b>1901-1903</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1385/1901-1903-Glasgow-Gowans-01-001-t.jpg\" target=\"_blank\">\n<i>The Complete Works in Twelve Volumes</i></a>",
+  "Description": "Printed at the University Press: only 7 volumes were published. Vol. II, <i>La Galatea</i>, wanting; vols. III-VI <i>Don Quixote</i> and vols. VII-VIII <i>Novelas ejemplares</i>."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1385/1901-1903-Glasgow-Gowans-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1385&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1385.gif"
+ },
+ "edition_key": "1385",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1901-1903-Glasgow-Gowans-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1385/1901-1903-Glasgow-Gowans-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1385/1901-1903-Glasgow-Gowans-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1385/1901-1903-Glasgow-Gowans-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1385&image=1901-1903-Glasgow-Gowans-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1901-1903-Glasgow-Gowans-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1385/1901-1903-Glasgow-Gowans-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1385/1901-1903-Glasgow-Gowans-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1385/1901-1903-Glasgow-Gowans-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1385&image=1901-1903-Glasgow-Gowans-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

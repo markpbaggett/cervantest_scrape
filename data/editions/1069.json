@@ -1,0 +1,78 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=75&orderBy=1",
+  "listing_page": 75,
+  "listing_position": 1488,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1069&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "1069",
+ "fields": {
+  "Year": "2008",
+  "Place": "Madrid",
+  "Publisher": "Real Academia Española",
+  "Title": "El Quijote antes del cinema",
+  "Author": "Darío Villanueva",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Criticism",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains a frontis with an illustration by A. Carnicero and J. Fabregat from the RAE edition, Madrid 1780.",
+  "Description": "Includes a lecture presented at the Real Academia de la Lengua on the occasion of his entrance, June 8, 2008, with a response by Pere Gimferrer."
+ },
+ "fields_html": {
+  "Year": "<b>2008</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1069/2008-Madrid-Academia-01-001-t.jpg\" target=\"_blank\">\n<i>El Quijote antes del cinema</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1069/2008-Madrid-Academia-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1069&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1069.gif"
+ },
+ "edition_key": "1069",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "2008-Madrid-Academia-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1069/2008-Madrid-Academia-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1069/2008-Madrid-Academia-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1069/2008-Madrid-Academia-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1069&image=2008-Madrid-Academia-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "2008-Madrid-Academia-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1069/2008-Madrid-Academia-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1069/2008-Madrid-Academia-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1069/2008-Madrid-Academia-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1069&image=2008-Madrid-Academia-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "2008-Madrid-Academia-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1069/2008-Madrid-Academia-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1069/2008-Madrid-Academia-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1069/2008-Madrid-Academia-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1069&image=2008-Madrid-Academia-01-003.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

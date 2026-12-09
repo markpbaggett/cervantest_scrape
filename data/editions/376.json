@@ -1,0 +1,66 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=48&orderBy=1",
+  "listing_page": 48,
+  "listing_position": 949,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=376&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "376",
+ "fields": {
+  "Year": "1948",
+  "Place": "Barcelona",
+  "Publisher": "Casa Provincial de Caridad",
+  "Title": "Dircurso...II Exposición Bibliográfica Cervantina...",
+  "Author": "Juan Sedó Peris-Mencheta",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "V. Bibliographies and Catalogues",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "With ex libris of Juan Sedó on the title page.",
+  "Description": "\"Edición no venal.\" Exhibit at the Biblioteca Nacional, April 19, 1948."
+ },
+ "fields_html": {
+  "Year": "<b>1948</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/376/1948-Barcelona-Caridad-01-001-t.jpg\" target=\"_blank\">\n<i>Dircurso...II Exposición Bibliográfica Cervantina...</i></a>",
+  "Illustrations": "With <i>ex libris</i> of Juan Sedó on the title page."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/376/1948-Barcelona-Caridad-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=376&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/376.gif"
+ },
+ "edition_key": "376",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1948-Barcelona-Caridad-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/376/1948-Barcelona-Caridad-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/376/1948-Barcelona-Caridad-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/376/1948-Barcelona-Caridad-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=376&image=1948-Barcelona-Caridad-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1948-Barcelona-Caridad-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/376/1948-Barcelona-Caridad-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/376/1948-Barcelona-Caridad-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/376/1948-Barcelona-Caridad-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=376&image=1948-Barcelona-Caridad-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=42&orderBy=1",
+  "listing_page": 42,
+  "listing_position": 822,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=698&orderBy=1&page=1",
+  "gallery_image_count": 11
+ },
+ "edition_id": "698",
+ "fields": {
+  "Year": "1928",
+  "Place": "Madrid",
+  "Publisher": "Richard Gans; Fundición Tipográfica",
+  "Title": "Miguel de Cervantes: Homenaje al príncipe de los ingenios españoles",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Biography",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains 10 illustrations drawn by G. Pérez Duriaz (a Cervantes' portrait after Juan de Jáuregui, and four chapter illustrations after Juan Francés y Mexia, Manuel García Hispaleto, José Moreno Carbonero, and Miguel Jadraque y Sánchez de Ocaña; plus 2 illustrated title pages, 2 tailpieces, and 1 headpiece).",
+  "Description": "Introduction and biography of Cervantes by Estanislao Maestre. Limited edition printed in black and red \"Cervantes Gothic\" typeface, with a front wrap and ornately decorated cover."
+ },
+ "fields_html": {
+  "Year": "<b>1928</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/698/1928-Madrid-Gans-01-002-t.jpg\" target=\"_blank\">\n<i>Miguel de Cervantes: Homenaje al príncipe de los ingenios españoles </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/698/1928-Madrid-Gans-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=698&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/698.gif"
+ },
+ "edition_key": "698",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1928-Madrid-Gans-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/698/1928-Madrid-Gans-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/698/1928-Madrid-Gans-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/698/1928-Madrid-Gans-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=698&image=1928-Madrid-Gans-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1928-Madrid-Gans-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "G. Pérez Duriaz (after Juan de Jáuregui)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Miguel de Cervantes Saavedra",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "130 x 100",
+    "Page Dimension": "232 x 155",
+    "Commentary": "The so-called portrait of Cervantes by Juan de Jáuregui (1600 or 1606), given by José Albiol to the Spanish Royal Academy in 1911; it is considered a fake.\nDetailed drawing imitating engraving lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The so-called portrait of Cervantes by Juan de Jáuregui (1600 or 1606), given by José Albiol to the Spanish Royal Academy in 1911; it is considered a fake. <br/>Detailed drawing imitating engraving lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1928-Madrid-Gans-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/698/1928-Madrid-Gans-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/698/1928-Madrid-Gans-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/698/1928-Madrid-Gans-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=698&image=1928-Madrid-Gans-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1928-Madrid-Gans-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "G. Pérez Duriaz",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page\nVignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "70 x 75",
+    "Page Dimension": "232 x 155",
+    "Commentary": "Don Quixote armed and mounted on Rocinante; canonical image.\nDetailed drawing imitating engraving lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#632\">G. Pérez Duriaz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote armed and mounted on Rocinante; canonical image. <br/>Detailed drawing imitating engraving lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1928-Madrid-Gans-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/698/1928-Madrid-Gans-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/698/1928-Madrid-Gans-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/698/1928-Madrid-Gans-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=698&image=1928-Madrid-Gans-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1928-Madrid-Gans-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/698/1928-Madrid-Gans-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/698/1928-Madrid-Gans-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/698/1928-Madrid-Gans-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=698&image=1928-Madrid-Gans-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1928-Madrid-Gans-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "G. Pérez Duriaz",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page\nVignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page 'Fragmentos'",
+    "Image Dimension": "30 x 30",
+    "Page Dimension": "232 x 155",
+    "Commentary": "Don Quixote's portrait in a medallion.\nDetailed drawing imitating engraving lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#632\">G. Pérez Duriaz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote's portrait in a medallion. <br/>Detailed drawing imitating engraving lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1928-Madrid-Gans-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/698/1928-Madrid-Gans-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/698/1928-Madrid-Gans-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/698/1928-Madrid-Gans-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=698&image=1928-Madrid-Gans-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1928-Madrid-Gans-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "G. Pérez Duriaz",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho leaving the printing-shop",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.3 DQ visits a printing-shop",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "n/p",
+    "Image Dimension": "45 x 105",
+    "Page Dimension": "232 x 155",
+    "Commentary": "Don Quixote and Sancho leaving the printing/shop; used to symbolize Don Quixote printing.\nOrnamental frame.\nDetailed drawing imitating engraving lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#632\">G. Pérez Duriaz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.3 DQ visits a printing-shop<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho leaving the printing/shop; used to symbolize <i>Don Quixote</i> printing. <br/>Ornamental frame. <br/>Detailed drawing imitating engraving lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1928-Madrid-Gans-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/698/1928-Madrid-Gans-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/698/1928-Madrid-Gans-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/698/1928-Madrid-Gans-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=698&image=1928-Madrid-Gans-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1928-Madrid-Gans-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "G. Pérez Duriaz (after Juan Francés y Mexia)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's Golden Age speech",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Encounter with shepherds, real and pretended\n11.2 Golden Age speech",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "n/p",
+    "Image Dimension": "100 x 160",
+    "Page Dimension": "155 x 232",
+    "Commentary": "Don Quixote, holding some acorns, begins his speech about the Golden Age; around, Sancho and shepherds.\nBucolic setting.\nDetailed drawing imitating engraving lines.",
+    "Notes": "1 - After original painting La Edad de Oro by Juan Francés y Mexia (1901, Museo del Prado, Madrid)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Encounter with shepherds, real and pretended<br/>11.2 Golden Age speech<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, holding some acorns, begins his speech about the Golden Age; around, Sancho and shepherds. <br/>Bucolic setting. <br/>Detailed drawing imitating engraving lines.",
+    "Notes": "1 - After original painting <i>La Edad de Oro</i> by Juan Francés y Mexia (1901, Museo del Prado, Madrid)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1928-Madrid-Gans-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/698/1928-Madrid-Gans-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/698/1928-Madrid-Gans-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/698/1928-Madrid-Gans-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=698&image=1928-Madrid-Gans-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1928-Madrid-Gans-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "G. Pérez Duriaz (after Manuel García y García Hispaleto)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quxiote's speech about arms and letters",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 37",
+    "Subject": "37.3 DQ speech of arms and letters",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "n/p",
+    "Image Dimension": "100 x 145",
+    "Page Dimension": "155 x 232",
+    "Commentary": "Don Quixote begins his speech about arms and letters; listening to him, Dorotea and don Fernando, Luscinda and Cardenio, Sancho, the Captive and Zoraida, the priest, barber, and innkeeper.\nPicturesque setting.\nDetailed drawing imitating engraving lines.",
+    "Notes": "1 - After original painting Discurso que hizo don Quijote sobre las armas y las letras by Manuel García y García Hispaleto (1884, Museo del Prado, Madrid)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "37.3 DQ speech of arms and letters<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote begins his speech about arms and letters; listening to him, Dorotea and don Fernando, Luscinda and Cardenio, Sancho, the Captive and Zoraida, the priest, barber, and innkeeper. <br/>Picturesque setting. <br/>Detailed drawing imitating engraving lines.",
+    "Notes": "1 - After original painting <i>Discurso que hizo don Quijote sobre las armas y las letras</i> by Manuel García y García Hispaleto (1884, Museo del Prado, Madrid)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1928-Madrid-Gans-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/698/1928-Madrid-Gans-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/698/1928-Madrid-Gans-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/698/1928-Madrid-Gans-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=698&image=1928-Madrid-Gans-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1928-Madrid-Gans-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "G. Pérez Duriaz",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Ornamental tailpiece with a galley",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 63",
+    "Subject": "63.1 Episode of galleys at sea",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "n/p",
+    "Image Dimension": "37 x 70",
+    "Page Dimension": "232 x 155",
+    "Commentary": "Ornamental tailpiece with a galley.\nDetailed drawing imitating engraving lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#632\">G. Pérez Duriaz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "63.1 Episode of galleys at sea<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Ornamental tailpiece with a galley. <br/>Detailed drawing imitating engraving lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1928-Madrid-Gans-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/698/1928-Madrid-Gans-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/698/1928-Madrid-Gans-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/698/1928-Madrid-Gans-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=698&image=1928-Madrid-Gans-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1928-Madrid-Gans-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "G. Pérez Duriaz (after José Moreno Carbonero)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's dinner",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "n/p",
+    "Image Dimension": "96 x 156",
+    "Page Dimension": "232 x 155",
+    "Commentary": "At Barataria Island, doctor Pedro Recio does not allow Sancho to eat, and points with his wand the dishes that the pages must take away.\nDetailed drawing imitating engraving lines.",
+    "Notes": "1 - After original painting Festín de Sancho Panza en la Insula Barataria by José Moreno Carbonero."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At Barataria Island, doctor Pedro Recio does not allow Sancho to eat, and points with his wand the dishes that the pages must take away. <br/>Detailed drawing imitating engraving lines.",
+    "Notes": "1 - After original painting <i>Festín de Sancho Panza en la Insula Barataria</i> by José Moreno Carbonero."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1928-Madrid-Gans-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/698/1928-Madrid-Gans-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/698/1928-Madrid-Gans-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/698/1928-Madrid-Gans-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=698&image=1928-Madrid-Gans-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1928-Madrid-Gans-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "G. Pérez Duriaz (after Miguel Jadraque y Sánchez de Ocaña)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote talking to the priest and the barber",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "n/p",
+    "Image Dimension": "100 x 143",
+    "Page Dimension": "155 x 232",
+    "Commentary": "Don Quixote, in bed after his second sally, talking to the priest and the barber; also in the scene, the housekeeper and the niece.\nDetailed period setting; remarkable gestures and expressions, although a it theatrical.\nDetailed drawing imitating engraving lines.",
+    "Notes": "1 - After original painting Don Quijote, enfermo, recibe la visita del cura y el barbero by Miguel Jadraque y Sánchez de Ocaña (1880, Museo del Prado, Madrid)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, in bed after his second sally, talking to the priest and the barber; also in the scene, the housekeeper and the niece. <br/>Detailed period setting; remarkable gestures and expressions, although a it theatrical. <br/>Detailed drawing imitating engraving lines.",
+    "Notes": "1 - After original painting <i>Don Quijote, enfermo, recibe la visita del cura y el barbero</i> by Miguel Jadraque y Sánchez de Ocaña (1880, Museo del Prado, Madrid)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1928-Madrid-Gans-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/698/1928-Madrid-Gans-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/698/1928-Madrid-Gans-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/698/1928-Madrid-Gans-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=698&image=1928-Madrid-Gans-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1928-Madrid-Gans-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "G. Pérez Duriaz",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Ornamental tailpiece with Sancho and his donkey",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.2 Recovery of Sancho´s donkey",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "n/p",
+    "Image Dimension": "50 x 70",
+    "Page Dimension": "232 x 155",
+    "Commentary": "Ornamental tailpiece with Sancho embracing his donkey.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#632\">G. Pérez Duriaz</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.2 Recovery of Sancho´s donkey<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  }
+ ]
+}

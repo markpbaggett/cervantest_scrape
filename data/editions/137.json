@@ -1,0 +1,2140 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=24&orderBy=1",
+  "listing_page": 24,
+  "listing_position": 462,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=137&orderBy=1&page=1",
+  "gallery_image_count": 53
+ },
+ "edition_id": "137",
+ "fields": {
+  "Year": "c1863",
+  "Place": "Paris",
+  "Publisher": "H. Delarue",
+  "Title": "L´ingénieux chevalier Don Quichotte de la Manche",
+  "Author": "",
+  "Translator": "Rémond",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo small",
+  "Index": "b. Editions",
+  "References": "A248; S668; RR377; P52855",
+  "Library": "TAMU",
+  "Illustrations": "Contains a frontispiece, two chapter illustrations, two illustrated initials and 46 vignettes designed by Armand-Louis-Henri Telory, known as Henry Emy, and engraved by Coste and Henri Delaville (not all signed).\nThis is the same edition in one volume as Delarue's in two volumes (Paris, w/d; with 120 wood-engravings according to Ashbee).",
+  "Description": "Abbreviated text in 50 chapters (only three for part II)."
+ },
+ "fields_html": {
+  "Year": "<b>c1863 </b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-002-t.jpg\" target=\"_blank\">\n<i>L´ingénieux chevalier Don Quichotte de la Manche </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=137&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/137.gif"
+ },
+ "edition_key": "137",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1863-Paris-Delarue-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote reading chivalry books at his library",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "126 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote, reading chivalry books at his library, becomes mad; notice the expression of his face and eyes.\nBooks and arms (shield, sword...) all around the room.\nRemarkable quick drawing style, like sketching; good engraving.",
+    "Notes": "1 - Telory's style is quite in keeping with Tony Johannot's (Paris: Dubochet, 1836-37)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, reading chivalry books at his library, becomes mad; notice the expression of his face and eyes. <br/>Books and arms (shield, sword...) all around the room. <br/>Remarkable quick drawing style, like sketching; good engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1863-Paris-Delarue-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1863-Paris-Delarue-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1863-Paris-Delarue-01-004-i.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-004-i.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-004-i.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-004-i.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-004-i.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-004-i",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial D with don Quixote polishing his armour",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Initial",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "1",
+    "Image Dimension": "45 x 43",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Alonso Quijano becomes don Quixote and he decides to polish the old arms and armour of his ancestors to use them.\nGood quick style drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Alonso Quijano becomes don Quixote and he decides to polish the old arms and armour of his ancestors to use them. <br/>Good quick style drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1863-Paris-Delarue-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Aldonza Lorenzo or Dulcinea",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "5",
+    "Image Dimension": "74 x 57",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Portrait of Aldonza Lorenzo (Dulcinea) as a peasant girl lightly idealized.\nGood and detailed drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Portrait of Aldonza Lorenzo (Dulcinea) as a peasant girl lightly idealized. <br/>Good and detailed drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1863-Paris-Delarue-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote arrives at the first inn",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.2. DQ arrives at inn (castle)\n2.3. DQ received by ”ladies”",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "9",
+    "Image Dimension": "82 x 60",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote, completely armed and mounted on Rocinante, arrives at an inn that he believes to be a castle; there he finds two \"ladies\" (party girls).\nAcceptable drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.2. DQ arrives at inn (castle)<br/>2.3. DQ received by ”ladies”<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, completely armed and mounted on Rocinante, arrives at an inn that he believes to be a castle; there he finds two \"ladies\" (party girls). <br/>Acceptable drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1863-Paris-Delarue-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Doña Tolosa and doña Molinera fitting don Quixote's sword and spurs",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "17",
+    "Image Dimension": "78 x 58",
+    "Page Dimension": "177 x 114",
+    "Commentary": "At the inn, after having been knighted by the innkeeper, don Quixote receives his sword from doña Tolosa and his spurs from doña Molinera.\nGood quick style drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At the inn, after having been knighted by the innkeeper, don Quixote receives his sword from doña Tolosa and his spurs from doña Molinera. <br/>Good quick style drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1863-Paris-Delarue-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote encounters some silk merchants from Toledo",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.4 Adventure of the merchants from Toledo",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "21",
+    "Image Dimension": "43 x 60",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote encounters some silk merchants with parasols on their way from Toledo to Murcia.\nSmall vignette with quick style drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.4 Adventure of the merchants from Toledo<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote encounters some silk merchants with parasols on their way from Toledo to Murcia. <br/>Small vignette with quick style drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1863-Paris-Delarue-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The scrutiny of don Quixote's library",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 6",
+    "Subject": "6.2 Scrutiny of DQ’s library",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "29",
+    "Image Dimension": "132 x 82",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Three different details of the same scene forming a whole vignette:\n1) Detail of some chivalry books at don Quixote's library.\n2) The priest and barber reading and selecting the books that can be saved.\n3) The housekeeper throwing into the fire the books that must be burnt.\nVignette with an original format framing the text; good drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "6.2 Scrutiny of DQ’s library<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Three different details of the same scene forming a whole vignette: <br/>1) Detail of some chivalry books at don Quixote's library. <br/>2) The priest and barber reading and selecting the books that can be saved. <br/>3) The housekeeper throwing into the fire the books that must be burnt. <br/>Vignette with an original format framing the text; good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1863-Paris-Delarue-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho encounter two friars of Saint Benedict",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.3 Episode with friars of St. Benedict",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "41",
+    "Image Dimension": "62 x 82",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote and Sancho encounter two friars of Saint Benedict mounted on mules, holding parasols and wearing spectacles.\nGood quick style drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.3 Episode with friars of St. Benedict<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho encounter two friars of Saint Benedict mounted on mules, holding parasols and wearing spectacles. <br/>Good quick style drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1863-Paris-Delarue-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The author finds the manuscript with the continuation of don Quixote and the Basque",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 9",
+    "Subject": "9.1 Finding of manuscript with continuation of DQ’s story",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "45",
+    "Image Dimension": "63 x 81",
+    "Page Dimension": "177 x 114",
+    "Commentary": "At the Alcaná of Toledo, the author finds the manuscript with the continuation of don Quixote's story (fighting against the Basque) by Cide Hamete Benengeli; the author asks a Morisco to translate it for him.\nGood drawing and engraving; original illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "9.1 Finding of manuscript with continuation of DQ’s story<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At the Alcaná of Toledo, the author finds the manuscript with the continuation of don Quixote's story (fighting against the Basque) by Cide Hamete Benengeli; the author asks a Morisco to translate it for him. <br/>Good drawing and engraving; original illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1863-Paris-Delarue-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho talking about Fierabás' balsam and the life of errant knights",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 10",
+    "Subject": "10.3 DQ and SP talking about Fierabrás’ balsam",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "53",
+    "Image Dimension": "80 x 60",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote and Sancho talk about Fierabrás' balsam and about the rules of the profession of chivalry; a knight can survive eating fruits and certain herbs only.\nDrawing and engraving are acceptable, but not too much good.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.3 DQ and SP talking about Fierabrás’ balsam<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho talk about Fierabrás' balsam and about the rules of the profession of chivalry; a knight can survive eating fruits and certain herbs only. <br/>Drawing and engraving are acceptable, but not too much good."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1863-Paris-Delarue-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's speech about the Golden Age",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 11",
+    "Subject": "11.2 Golden Age speech",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "57",
+    "Image Dimension": "63 x 82",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote making his speech about the Golden Age before some shepherds.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.2 Golden Age speech<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote making his speech about the Golden Age before some shepherds. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1863-Paris-Delarue-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A young shepherd arrives with the news of Grisóstomo´s death",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 12",
+    "Subject": "12.1 Start of episode and story of Grisóstomo and Marcela",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "61",
+    "Image Dimension": "60 x 78",
+    "Page Dimension": "177 x 114",
+    "Commentary": "At dawn, a young shepherd arrives with provisions from the village for the shepherds and goatherds and inform them about Grisóstomo's death.\nGood drawing and engraving; original choice.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "12.1 Start of episode and story of Grisóstomo and Marcela<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At dawn, a young shepherd arrives with provisions from the village for the shepherds and goatherds and inform them about Grisóstomo's death. <br/>Good drawing and engraving; original choice."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1863-Paris-Delarue-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote meets Vivaldo",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 13",
+    "Subject": "13.2 Encounter with Vivaldo and Ambrosio",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "69",
+    "Image Dimension": "91 x 63",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote encounters some shepherds and a pair of gentlemen going to Grisóstomo's burial; one of the gentlemen is Vivaldo.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "13.2 Encounter with Vivaldo and Ambrosio<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote encounters some shepherds and a pair of gentlemen going to Grisóstomo's burial; one of the gentlemen is Vivaldo. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1863-Paris-Delarue-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Henri Delaville",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the innkeeper's wife",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.1 DQ and SP arrival at second inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "81",
+    "Image Dimension": "90 x 81",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote takes the hand of the innkeeper's wife and he thanks her for taking care of him.\nIn the background, Maritornes.\nGood drawing and engraving; the figures of the innkeeper's wife and Maritornes are quite remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#277\">Henri Delaville</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.1 DQ and SP arrival at second inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote takes the hand of the innkeeper's wife and he thanks her for taking care of him. <br/>In the background, Maritornes. <br/>Good drawing and engraving; the figures of the innkeeper's wife and Maritornes are quite remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1863-Paris-Delarue-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The officer of the Holy Brotherhood trying to light his lamp",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.2 Episode of Maritornes",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "83",
+    "Image Dimension": "57 x 51",
+    "Page Dimension": "177 x 114",
+    "Commentary": "An officer of the Holy Brotherhood tries to light his lamp to discover what has happened with don Quixote.\nGood drawing and engraving; original choice.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.2 Episode of Maritornes<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "An officer of the Holy Brotherhood tries to light his lamp to discover what has happened with don Quixote. <br/>Good drawing and engraving; original choice."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1863-Paris-Delarue-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Henri Delaville",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho takes the officer of the Holy Brotherhood for an enchanted Moor",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "85",
+    "Image Dimension": "80 x 60",
+    "Page Dimension": "177 x 114",
+    "Commentary": "The officer of the Holy Brotherhood, after succeeding in lighting his lamp, returns to don Quixote's room to see if don Quixote has been killed.\nThe officer, in his shirt and with a cloth on his head, is taken by Sancho for the enchanted Moor that has beaten them.\nGood drawing and engraving; original choice.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#277\">Henri Delaville</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The officer of the Holy Brotherhood, after succeeding in lighting his lamp, returns to don Quixote's room to see if don Quixote has been killed. <br/>The officer, in his shirt and with a cloth on his head, is taken by Sancho for the enchanted Moor that has beaten them. <br/>Good drawing and engraving; original choice."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1863-Paris-Delarue-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote leaves the inn and refuses to pay",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "88",
+    "Image Dimension": "80 x 60",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote, mounted on Rocinante, leaves Juan Palomeque's inn and refuses to pay him according to the rules of chivalry; notice the gestures of the dialogue.\nGood drawing and engraving; original choice.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, leaves Juan Palomeque's inn and refuses to pay him according to the rules of chivalry; notice the gestures of the dialogue. <br/>Good drawing and engraving; original choice."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1863-Paris-Delarue-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's blanketing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 88",
+    "Image Dimension": "125 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "At the inn courtyard, Sancho is blanketed by the innkeeper, Juan Palomeque, and others.\nGood drawing and engraving; well-known scene.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At the inn courtyard, Sancho is blanketed by the innkeeper, Juan Palomeque, and others. <br/>Good drawing and engraving; well-known scene."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1863-Paris-Delarue-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho counting don Quixote's teeth",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.2 SP counting DQ’s teeth",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "97",
+    "Image Dimension": "80 x 60",
+    "Page Dimension": "177 x 114",
+    "Commentary": "After having been stoned by some shepherds (episode of the flock of sheep), don Quixote asks Sancho to count how many teeth remain into his mouth.\nGood drawing and engraving; notice don Quixote's expression.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.2 SP counting DQ’s teeth<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "After having been stoned by some shepherds (episode of the flock of sheep), don Quixote asks Sancho to count how many teeth remain into his mouth. <br/>Good drawing and engraving; notice don Quixote's expression."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1863-Paris-Delarue-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Henri Delaville",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Alonso López defeated by don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "101",
+    "Image Dimension": "80 x 62",
+    "Page Dimension": "177 x 114",
+    "Commentary": "One of the ecclesiastics that were carrying a dead body, Alonso López, is defeated by don Quixote, who aims his lance against him.\nAccurate to Cervantes' text, Alonso López has fallen from his mule on the ground and a torch is lighting him.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#277\">Henri Delaville</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "One of the ecclesiastics that were carrying a dead body, Alonso López, is defeated by don Quixote, who aims his lance against him. <br/>Accurate to Cervantes' text, Alonso López has fallen from his mule on the ground and a torch is lighting him. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1863-Paris-Delarue-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Torralba",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.2 Torralba’s tale by SP",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "109",
+    "Image Dimension": "80 x 60",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Torralba's portrait accurate to Sancho's description: a shepherdess who was a wild buxom lass with something of the look of a man about her, for she\nhad little moustaches.\nGood drawing and engraving; remarkable image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.2 Torralba’s tale by SP<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Torralba's portrait accurate to Sancho's description: a shepherdess who was a wild buxom lass with something of the look of a man about her, for she <br/>had little moustaches. <br/>Good drawing and engraving; remarkable image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1863-Paris-Delarue-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's mishap",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.4 SP’s mishap (cagada)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "112",
+    "Image Dimension": "90 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "During the night, Sancho needs to relieve himself, but he is too frightened as to go away from don Quixote.\nDon Quixote, mounted on Rocinante, covers his nose with his hand when he smells Sancho's \"fear\".\nAccurate to Cervantes' text, Rocinante's legs are tied (Sancho's trick).\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.4 SP’s mishap (cagada)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "During the night, Sancho needs to relieve himself, but he is too frightened as to go away from don Quixote. <br/>Don Quixote, mounted on Rocinante, covers his nose with his hand when he smells Sancho's \"fear\". <br/>Accurate to Cervantes' text, Rocinante's legs are tied (Sancho's trick). <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1863-Paris-Delarue-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho encounter a barber",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.2 Encounter with barber\n21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "117",
+    "Image Dimension": "62 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote and Sancho encounter a barber on a mule and wearing his basin on his head.\nDon Quixote takes the barber basin for Mambrino's helmet.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.2 Encounter with barber<br/>21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho encounter a barber on a mule and wearing his basin on his head. <br/>Don Quixote takes the barber basin for Mambrino's helmet. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1863-Paris-Delarue-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Henri Delaville",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A knight arrives to a city andf he is surrounded by children",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.1 Discourse of DQ about ideal knight",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "121",
+    "Image Dimension": "93 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Reference to don Quixote´s speech about the ideal knight; a knight has to be known because of his deeds, in such a way that, arriving to a city, the children will surround him and follow him.\nDon Quixote represented as Knight of the Sad Countenance.\nGood drawing and engraving.",
+    "Notes": "1 - Compare with Johannot's illustration (Paris: Dubochet, 1836-37)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#277\">Henri Delaville</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.1 Discourse of DQ about ideal knight<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Reference to don Quixote´s speech about the ideal knight; a knight has to be known because of his deeds, in such a way that, arriving to a city, the children will surround him and follow him. <br/>Don Quixote represented as Knight of the Sad Countenance. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1863-Paris-Delarue-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-027.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Henri Delaville",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho dresses as a beadle",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "125",
+    "Image Dimension": "60 x 50",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Sancho dressed as a beadle of a brotherhood; reference to his dialogue with don Quixote: \"and the beadle's gown sat so well on me that all said I looked as if I was to be steward of the same brotherhood\" (21:1).\nGood drawing and engraving; original image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#277\">Henri Delaville</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho dressed as a beadle of a brotherhood; reference to his dialogue with don Quixote: \"and the beadle's gown sat so well on me that all said I looked as if I was to be steward of the same brotherhood\" (21:1). <br/>Good drawing and engraving; original image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1863-Paris-Delarue-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-028.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the galley slaves",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Dialogue with galeotes",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "133",
+    "Image Dimension": "90 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "After releasing a group of galley slaves, don Quixote asks them to go to El Toboso to prostrate themselves before Dulcinea.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Dialogue with galeotes<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "After releasing a group of galley slaves, don Quixote asks them to go to El Toboso to prostrate themselves before Dulcinea. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1863-Paris-Delarue-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-029.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote finds a suitcase",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ and SP enter Sierra Morena\n23.3 Finding of suitcase",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "138",
+    "Image Dimension": "50 x 78",
+    "Page Dimension": "177 x 114",
+    "Commentary": "In Sierra Morena, while Sancho is searching something to eat into his bag, don Quixote finds a suitcase (Cardenio's portmanteau) and tries to catch it with his lance.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ and SP enter Sierra Morena<br/>23.3 Finding of suitcase<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In Sierra Morena, while Sancho is searching something to eat into his bag, don Quixote finds a suitcase (Cardenio's portmanteau) and tries to catch it with his lance. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1863-Paris-Delarue-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-030.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Mad Cardenio",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.5 Encounter with Cardenio",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "141",
+    "Image Dimension": "80 x 57",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote and Sancho discover mad Cardenio jumping from one rock to another in Sierra Morena.\nGood drawing and engraving; well-known image of Cardenio as a savege man.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.5 Encounter with Cardenio<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho discover mad Cardenio jumping from one rock to another in Sierra Morena. <br/>Good drawing and engraving; well-known image of Cardenio as a savege man."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1863-Paris-Delarue-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-031.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-031",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Cardenio fighting with Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.3 Cardenio attacks DQ and SP",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "150",
+    "Image Dimension": "60 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Cardenio attacks and defeats don Quixote, fallen on the ground, and then he attacks also Sancho; the goatherd observes the scene.\nDrawing and engraving are acceptable; quick sketching style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.3 Cardenio attacks DQ and SP<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Cardenio attacks and defeats don Quixote, fallen on the ground, and then he attacks also Sancho; the goatherd observes the scene. <br/>Drawing and engraving are acceptable; quick sketching style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1863-Paris-Delarue-01-032.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-032.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-032.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-032.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-032.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-032",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Henri Delaville",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote decides to do penance as Beltenebros",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "453",
+    "Image Dimension": "60 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Dialogue between don Quixote and Sancho; don Quixote tells Sancho that he has decided to do penance for Dulcinea in Sierra Morena as Beltenebros (Amadis on Pena Pobre).\nGood drawing and engraving; detailed portrait of both characters.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#277\">Henri Delaville</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Dialogue between don Quixote and Sancho; don Quixote tells Sancho that he has decided to do penance for Dulcinea in Sierra Morena as Beltenebros (Amadis on Pena Pobre). <br/>Good drawing and engraving; detailed portrait of both characters."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "1863-Paris-Delarue-01-033.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-033.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-033.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-033.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-033.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-033",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Henri Delaville",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote frees Rocinante",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea\n25.6 DQ frees Rocinante",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "157",
+    "Image Dimension": "80 x 62",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote decides to free Rocinante before beginning his love penance in Sierra Morena.\nGood drawing and engraving: original choice.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#277\">Henri Delaville</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>25.6 DQ frees Rocinante<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote decides to free Rocinante before beginning his love penance in Sierra Morena. <br/>Good drawing and engraving: original choice."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "1863-Paris-Delarue-01-034.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-034.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-034.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-034.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-034.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-034",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Henri Delaville",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's love penance",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 DQ love madness",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "165",
+    "Image Dimension": "60 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "As part of his love penance in Sierra Morena, don Quixote writes some love poems to Dulcinea on the trunks of the trees.\nGood drawing and engraving; original image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#277\">Henri Delaville</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 DQ love madness<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "As part of his love penance in Sierra Morena, don Quixote writes some love poems to Dulcinea on the trunks of the trees. <br/>Good drawing and engraving; original image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1863-Paris-Delarue-01-035.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-035.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-035.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-035.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-035.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-035",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho encounters the priest and barber and tells them about don Quixote's penance",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 DQ love madness\n26.2 SP encounters priest and barber",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "468",
+    "Image Dimension": "120 x 45",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Three different moments of Sancho's story forming a whole vignette:\nSancho encounters the priest and barber (down) and tells them about don Quixote doing penance alone in Sierra Morena (up) and about his embassy to El Toboso; then, he discovers that he has lost the letter given by don Quixote and he despairs (center).\nGood drawing and engraving; original composition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 DQ love madness<br/>26.2 SP encounters priest and barber<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Three different moments of Sancho's story forming a whole vignette: <br/>Sancho encounters the priest and barber (down) and tells them about don Quixote doing penance alone in Sierra Morena (up) and about his embassy to El Toboso; then, he discovers that he has lost the letter given by don Quixote and he despairs (center). <br/>Good drawing and engraving; original composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1863-Paris-Delarue-01-036.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-036.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-036.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-036.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-036.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-036",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The priest and barber hearing Cardenio's voice",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 27",
+    "Subject": "27.1 Priest and barber encounter wild man Cardenio\n27.4 Priest and barber disguise",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "173",
+    "Image Dimension": "60 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "While the priest and barber await for Sancho, who has gone to find don Quixote, they hear the voice of a man singing some poems (Cardenio).\nAccurate to Cervantes' text, the barber is disguised with woman clothes and the priest with a beard.\nGood drawing and engraving; original image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "27.1 Priest and barber encounter wild man Cardenio<br/>27.4 Priest and barber disguise<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "While the priest and barber await for Sancho, who has gone to find don Quixote, they hear the voice of a man singing some poems (Cardenio). <br/>Accurate to Cervantes' text, the barber is disguised with woman clothes and the priest with a beard. <br/>Good drawing and engraving; original image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "1863-Paris-Delarue-01-037.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-037.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-037.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-037.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-037.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-037",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The priest, barber and Cardenio observing Dorotea",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "181",
+    "Image Dimension": "90 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "In the foreground, Dorotea in man clothes and washing her feet into a little river.\nFrom the background, the priest, barber and Cardenio observe her.\nDorotea's figure is quite remarkable.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In the foreground, Dorotea in man clothes and washing her feet into a little river. <br/>From the background, the priest, barber and Cardenio observe her. <br/>Dorotea's figure is quite remarkable. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "1863-Paris-Delarue-01-038.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-038.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-038.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-038.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-038.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-038",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote, princess Micomicona (Dorotea), the priest, barber, Cardenio and Sancho leaving Sierra Morena",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 Micomicona’s tale to DQ",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "492",
+    "Image Dimension": "42 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote, princess Micomicona (Dorotea), the priest, barber, Cardenio and Sancho leave Sierra Morena.\nPrincess Micomicona (Dorotea) tells her story to don Quixote.\nSmall size vignette; acceptable drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 Micomicona’s tale to DQ<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, princess Micomicona (Dorotea), the priest, barber, Cardenio and Sancho leave Sierra Morena. <br/>Princess Micomicona (Dorotea) tells her story to don Quixote. <br/>Small size vignette; acceptable drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "1863-Paris-Delarue-01-039.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-039.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-039.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-039.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-039.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-039",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho embracing his donkey",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.2 Recovery of Sancho´s donkey",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "199",
+    "Image Dimension": "90 x 85",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Sancho recovers his donkey and embraces it.\nGood drawing and engraving; detailed representation of Sancho; quick sketching style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.2 Recovery of Sancho´s donkey<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho recovers his donkey and embraces it. <br/>Good drawing and engraving; detailed representation of Sancho; quick sketching style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "1863-Paris-Delarue-01-040.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-040.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-040.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-040.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-040.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-040",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rocinante browsing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "205",
+    "Image Dimension": "60 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Rocinante grazing.\nDuring the episode of Andrés' reappearance, don Quixote orders Sancho to bridle Rocinante, \"que estaba paciendo en tanto que ellos comían\" (31:1).\nQuick sketching style; caricature drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Rocinante grazing. <br/>During the episode of Andrés' reappearance, don Quixote orders Sancho to bridle Rocinante, \"que estaba paciendo en tanto que ellos comían\" (31:1). <br/>Quick sketching style; caricature drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "1863-Paris-Delarue-01-041.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-041.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-041.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-041.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-041.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-041",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's speech about arms and letters",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 37",
+    "Subject": "37.3 DQ speech of arms and letters",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "225",
+    "Image Dimension": "90 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "At Juan Palomeque's inn, don Quixote makes a speech about arms and letters; princess Micomicona (Dorotea), Cardenio, Luscinda, don Fernando, the innkeeper's wife and others listen to him.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "37.3 DQ speech of arms and letters<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At Juan Palomeque's inn, don Quixote makes a speech about arms and letters; princess Micomicona (Dorotea), Cardenio, Luscinda, don Fernando, the innkeeper's wife and others listen to him. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "1863-Paris-Delarue-01-042.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-042.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-042.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-042.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-042.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-042",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Arrival of Juan Pérez de Viedma with her daughter",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 42",
+    "Subject": "42.1 Arrival of judge (oidor) and lady (Clara) at inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "237",
+    "Image Dimension": "93 x 82",
+    "Page Dimension": "177 x 114",
+    "Commentary": "The judge Juan Pérez de Viedma and her daughter, doña Clara, arrive to Juan Palomeque's inn, where they encounter don Quixote; the knight welcomes them to the \"castle\".\nGood drawing and engraving; original image; remarkable figures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "42.1 Arrival of judge (oidor) and lady (Clara) at inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The judge Juan Pérez de Viedma and her daughter, doña Clara, arrive to Juan Palomeque's inn, where they encounter don Quixote; the knight welcomes them to the \"castle\". <br/>Good drawing and engraving; original image; remarkable figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "1863-Paris-Delarue-01-043.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-043.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-043.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-043.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-043.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-043",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Maritornes and the innkeeper's daughter calling don Quixote's attention from a window",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "215",
+    "Image Dimension": "95 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "While don Quixote is doing his night round at the inn, Maritornes and the innkeeper's daughter call his attention from a window.\nGood drawing and engraving; sketched setting; original choice (not the well-known later instant).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "While don Quixote is doing his night round at the inn, Maritornes and the innkeeper's daughter call his attention from a window. <br/>Good drawing and engraving; sketched setting; original choice (not the well-known later instant)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 44,
+   "filename": "1863-Paris-Delarue-01-044.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-044.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-044.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-044.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-044.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-044",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Henri Delaville",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote stops the fight between Sancho and a barber for the packsaddle",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 44",
+    "Subject": "44.3 Beginning of the dispute about the packsaddle",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "253",
+    "Image Dimension": "80 x 62",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote discovers Sancho fighting with a barber at the inn stable for the packsaddle.\nGood drawing and engraving; notice the expressions and gestures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#277\">Henri Delaville</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.3 Beginning of the dispute about the packsaddle<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote discovers Sancho fighting with a barber at the inn stable for the packsaddle. <br/>Good drawing and engraving; notice the expressions and gestures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 45,
+   "filename": "1863-Paris-Delarue-01-045.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-045.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-045.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-045.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-045.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-045",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Fernando, don Quixote, the priest and barber talking about the barber basin (Mambrino's helmet)",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "256",
+    "Image Dimension": "126 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Barber Nicolás, don Fernando and the priest (down) try to persuade the barber (owner of the basin; up) that the basin is really Mambrino's helmet; don Quixote maintains that everything is due to enchanters, as when he remained hanged by his hand.\nGood drawing and engraving; original composition with different moments of the dialogue.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Barber Nicolás, don Fernando and the priest (down) try to persuade the barber (owner of the basin; up) that the basin is really Mambrino's helmet; don Quixote maintains that everything is due to enchanters, as when he remained hanged by his hand. <br/>Good drawing and engraving; original composition with different moments of the dialogue."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 46,
+   "filename": "1863-Paris-Delarue-01-046.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-046.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-046.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-046.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-046.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-046",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The priest talking to the officers of the Holy Brotherhood",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 DQ being arrested",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "261",
+    "Image Dimension": "95 x 82",
+    "Page Dimension": "177 x 114",
+    "Commentary": "The priest tries to persuade the officers of the Holy Brotherhood out of arresting don Quixote beacause he is mad.\nIn the background, don Quixote still arguing.\nGood drawing and engraving; original choice.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 DQ being arrested<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The priest tries to persuade the officers of the Holy Brotherhood out of arresting don Quixote beacause he is mad. <br/>In the background, don Quixote still arguing. <br/>Good drawing and engraving; original choice."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 47,
+   "filename": "1863-Paris-Delarue-01-047.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-047.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-047.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-047.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-047.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-047",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Henri Delaville",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Princess Micomicona explaining her enchantment to don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 46",
+    "Subject": "46.1 DQ proposes Micomicona to continue the journey\n46.2 SP argues with DQ and DQ forgives him",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "265",
+    "Image Dimension": "60 x 82",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Princess Micomicona explains to don Quixote why Sancho believes that she is not a princess any longer, but only a maiden; everything is due to the enchanters of the castle.\nGood drawing and engraving; remarkable figures; original choice.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#277\">Henri Delaville</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.1 DQ proposes Micomicona to continue the journey<br/>46.2 SP argues with DQ and DQ forgives him<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Princess Micomicona explains to don Quixote why Sancho believes that she is not a princess any longer, but only a maiden; everything is due to the enchanters of the castle. <br/>Good drawing and engraving; remarkable figures; original choice."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 48,
+   "filename": "1863-Paris-Delarue-01-048.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-048.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-048.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-048.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-048.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-048",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Henri Delaville",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote enchanted into a cage",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 46",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "268",
+    "Image Dimension": "80 x 60",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote is \"enchanted\" into a cage by some ghosts (don Fernando and his companions, the innkeeper, the officers and others, all disguised) and taken out of the inn.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#277\">Henri Delaville</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote is \"enchanted\" into a cage by some ghosts (don Fernando and his companions, the innkeeper, the officers and others, all disguised) and taken out of the inn. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 49,
+   "filename": "1863-Paris-Delarue-01-049.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-049.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-049.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-049.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-049.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-049",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Duchess' maidens washing don Quixote's beard",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.3 Washing of beards episode",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 268",
+    "Image Dimension": "122 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "At the Duke's palace, some Duchess' maidens wash and soap don Quixote's beard; the knight has to remain with his beard soaped beacuse one of the maidens has gone for more water.\nThe engraving seems too hard and with some printing deficiencies.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.3 Washing of beards episode<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "At the Duke's palace, some Duchess' maidens wash and soap don Quixote's beard; the knight has to remain with his beard soaped beacuse one of the maidens has gone for more water. <br/>The engraving seems too hard and with some printing deficiencies."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 50,
+   "filename": "1863-Paris-Delarue-01-050-i.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-050-i.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-050-i.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-050-i.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-050-i.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-050-i",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Coste",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial C with don Quixote talking with the priest and barber",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness",
+    "Illustration Type": "Initial",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "269",
+    "Image Dimension": "62 x 50",
+    "Page Dimension": "177 x 114",
+    "Commentary": "The priest and barber visit don Quixote to check if he is still mad.\nGood small size vignette.\nNotice the jester scepter (Folly) with the initial C.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#112\">Coste</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The priest and barber visit don Quixote to check if he is still mad. <br/>Good small size vignette. <br/>Notice the jester scepter (Folly) with the initial C."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 51,
+   "filename": "1863-Paris-Delarue-01-051.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-051.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-051.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-051.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-051.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-051",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Henri Delaville",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sansón Carrasco tells don Quixote about the publication of his adventures",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 Sansón Carrasco visits DQ to tell him about the publication of his story, DQ Part I",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "275",
+    "Image Dimension": "76 x 60",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote and Sancho listen to the bachelor Sansón Carasco, who informs them about the publication of the first part of their adventures.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#277\">Henri Delaville</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 Sansón Carrasco visits DQ to tell him about the publication of his story, DQ Part I<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho listen to the bachelor Sansón Carasco, who informs them about the publication of the first part of their adventures. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 52,
+   "filename": "1863-Paris-Delarue-01-052.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-052.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-052.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-052.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-052.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-052",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Henri Delaville",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sansón Carrasco talking about the publication of his adventures",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 4",
+    "Subject": "4.1 Conversation among DQ, SP and Sansón Carrasco\n4.2 SP explains the robbery of his donkey",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "281",
+    "Image Dimension": "60 x 80",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote continues talking with the bachelor Sansón Carrasco about the publication of the first part of his adventures and about his plan for a thrid sally.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#277\">Henri Delaville</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.1 Conversation among DQ, SP and Sansón Carrasco<br/>4.2 SP explains the robbery of his donkey<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote continues talking with the bachelor Sansón Carrasco about the publication of the first part of his adventures and about his plan for a thrid sally. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 53,
+   "filename": "1863-Paris-Delarue-01-053.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/137/1863-Paris-Delarue-01-053.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/137/1863-Paris-Delarue-01-053.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/137/1863-Paris-Delarue-01-053.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=137&image=1863-Paris-Delarue-01-053.jpg"
+   },
+   "fields": {
+    "Image": "1863-Paris-Delarue-01-053",
+    "Illustration No.": "1",
+    "Illustrator": "Armand-Louis-Henri Telory (Henry Emy)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho return to their village",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 73",
+    "Subject": "73.3 DQ and SP returns to their houses",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "306",
+    "Image Dimension": "52 x 58",
+    "Page Dimension": "177 x 114",
+    "Commentary": "Don Quixote, mounted on Rocinante and completely armed, and Sancho, on his donkey, arrive to their village.\nNot accurate to Cervantes' text; don Quixote should appear disarmed and Sancho's donkey with the clothes from Altisidora's adventure.\nDrawing and engraving are acceptable, but simple; small size vignette.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#276\">Armand-Louis-Henri Telory (Henry Emy)</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "73.3 DQ and SP returns to their houses<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante and completely armed, and Sancho, on his donkey, arrive to their village. <br/>Not accurate to Cervantes' text; don Quixote should appear disarmed and Sancho's donkey with the clothes from Altisidora's adventure. <br/>Drawing and engraving are acceptable, but simple; small size vignette."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=17&orderBy=1",
+  "listing_page": 17,
+  "listing_position": 334,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=352&orderBy=1&page=1",
+  "gallery_image_count": 4
+ },
+ "edition_id": "352",
+ "fields": {
+  "Year": "1829-1831",
+  "Place": "Copenhaguen",
+  "Publisher": "Jens Zostrup Schultz",
+  "Title": "Den sindrige adelsmand Don Quixote af Mancha’s levnet og bedrifter",
+  "Author": "",
+  "Translator": "Frederik Schaldemose",
+  "Editor": "",
+  "Lang.": "DAN",
+  "Vol.": "4",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "S901; LC316",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "First edition of second translation of the Quixote in Danish."
+ },
+ "fields_html": {
+  "Year": "<b>1829-1831</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/352/1829-Copenhaguen-01-001-t.jpg\" target=\"_blank\">\n<i>Den sindrige adelsmand Don Quixote af Mancha’s levnet og bedrifter </i></a>",
+  "Description": "First edition of second translation of the <i>Quixote</i> in Danish."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/352/1829-Copenhaguen-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=352&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/352.gif"
+ },
+ "edition_key": "352",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1829-Copenhaguen-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/352/1829-Copenhaguen-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/352/1829-Copenhaguen-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/352/1829-Copenhaguen-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=352&image=1829-Copenhaguen-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1829-Copenhaguen-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/352/1829-Copenhaguen-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/352/1829-Copenhaguen-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/352/1829-Copenhaguen-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=352&image=1829-Copenhaguen-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1829-Copenhaguen-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/352/1829-Copenhaguen-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/352/1829-Copenhaguen-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/352/1829-Copenhaguen-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=352&image=1829-Copenhaguen-03-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1829-Copenhaguen-04-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/352/1829-Copenhaguen-04-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/352/1829-Copenhaguen-04-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/352/1829-Copenhaguen-04-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=352&image=1829-Copenhaguen-04-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

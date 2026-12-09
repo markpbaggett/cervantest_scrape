@@ -1,0 +1,1480 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=44&orderBy=1",
+  "listing_page": 44,
+  "listing_position": 862,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=597&orderBy=1&page=1",
+  "gallery_image_count": 36
+ },
+ "edition_id": "597",
+ "fields": {
+  "Year": "1934",
+  "Place": "Paris",
+  "Publisher": "E. Flammarion",
+  "Title": "Don Quichotte",
+  "Author": "Paul Reboux",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "12mo",
+  "Index": "d. Children's Editions",
+  "References": "P53008",
+  "Library": "TAMU",
+  "Illustrations": "Illustrated front and back covers in color, an illustrated title page, a headpiece, 30 vignettes and a tailpiece designed by Felix Lorioux.",
+  "Description": "Adaptation for young readers."
+ },
+ "fields_html": {
+  "Year": "<b>1934</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quichotte</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=597&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/597.gif"
+ },
+ "edition_key": "597",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1934-Paris-Flammarion-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote standing and bandaged",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Front cover",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "172 x 130",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote standing, holding his lance and bandaged (windmills in background continue in spine and back cover).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1934-Paris-Flammarion-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho frightened",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "37 x 27",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Sancho frightened by the big nose of the Knight of the Mirrors' squire.\nFine drawing with good expression.",
+    "Notes": "1 - Same vignette in p. 113."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho frightened by the big nose of the Knight of the Mirrors' squire. <br/>Fine drawing with good expression."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1934-Paris-Flammarion-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1934-Paris-Flammarion-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Toute sa distraction était de lire de vieux livres.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "5",
+    "Image Dimension": "65 x 107",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote reading a chivalric book among giant books.\nVery original vision of this well-known scene.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote reading a chivalric book among giant books. <br/>Very original vision of this well-known scene. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1934-Paris-Flammarion-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Au casque manquait la visière de métal.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)\n1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "10",
+    "Image Dimension": "70 x 70",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote, proud of himself, observes his new helmet visor made of pasteboard.\nVery original vision of this scene; excellent expression.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, proud of himself, observes his new helmet visor made of pasteboard. <br/>Very original vision of this scene; excellent expression. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1934-Paris-Flammarion-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... monté sur sa vieille jument blanche...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "12",
+    "Image Dimension": "70 x 100",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote, armed and mounted on Rocinante, leaves his house in search of adventures; the greyhound runs beside him.\nOriginal image of Rocinante.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, armed and mounted on Rocinante, leaves his house in search of adventures; the greyhound runs beside him. <br/>Original image of Rocinante. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1934-Paris-Flammarion-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "- Dieu fasse de Votre Grâce un très heureux chevalier.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "18",
+    "Image Dimension": "63 x 67",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote, knelt, is knighted by the innkeeper in the inn court; in the background, several inn guests.\nOriginal vision of this well-known scene.\nRemarkable detailed line drawing; good setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, knelt, is knighted by the innkeeper in the inn court; in the background, several inn guests. <br/>Original vision of this well-known scene. <br/>Remarkable detailed line drawing; good setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1934-Paris-Flammarion-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Il était aussi rond que l'autre était pointu.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "7.3 Preparations for second sally\n7.4 Sancho Panza agrees to be his squire",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "25",
+    "Image Dimension": "73 x 100",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Sancho Panza with his donkey in the village.\nOriginal representation.\nRemarkable detailed line drawing; good setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.3 Preparations for second sally<br/>7.4 Sancho Panza agrees to be his squire<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho Panza with his donkey in the village. <br/>Original representation. <br/>Remarkable detailed line drawing; good setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1934-Paris-Flammarion-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "- Ce sont des géants, te dis-je!",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "31",
+    "Image Dimension": "70 x 70",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Despite Sancho's advice, don Quixote, mounted on Rocinante, charges against one windmill.\nOriginal vision of this well-known scene; resolved with good humor.\nRemarkable detailed line drawing; good setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Despite Sancho's advice, don Quixote, mounted on Rocinante, charges against one windmill. <br/>Original vision of this well-known scene; resolved with good humor. <br/>Remarkable detailed line drawing; good setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1934-Paris-Flammarion-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "L'hôtelier, s'inclina si profondément que son nez piqua le sol.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.4 DQ and SP arrive at the second inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "39",
+    "Image Dimension": "65 x 70",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Juan Palomeque welcomes don Quixote to the inn (according to this abridged edition); in the background, Sancho with his donkey.\nRemarkable detailed line drawing; good setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.4 DQ and SP arrive at the second inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Juan Palomeque welcomes don Quixote to the inn (according to this abridged edition); in the background, Sancho with his donkey. <br/>Remarkable detailed line drawing; good setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1934-Paris-Flammarion-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Par-dessus le mur il le voyait apparaître, disparaître...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "41",
+    "Image Dimension": "70 x 57",
+    "Page Dimension": "172 x 130",
+    "Commentary": "From behind the inn wall, don Quixote observes Sancho's blanketing.\nOriginal and personal vision of this well-known scene.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "From behind the inn wall, don Quixote observes Sancho's blanketing. <br/>Original and personal vision of this well-known scene. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1934-Paris-Flammarion-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... il coucha dix moutons sous les sabots de Rossinante.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "45",
+    "Image Dimension": "70 x 98",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote, mounted on Rocinante, charging against a flock of sheep (one pierced by his lance).\nOriginal vision of this well-known scene.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charging against a flock of sheep (one pierced by his lance). <br/>Original vision of this well-known scene. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1934-Paris-Flammarion-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... l'écuyer s'attaquait à un os de jambon...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ and SP enter Sierra Morena",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "52",
+    "Image Dimension": "68 x 95",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote and Sancho having dinner according to this abridged edition (night when Sancho's donkey is stolen in Sierra Morena).\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ and SP enter Sierra Morena<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho having dinner according to this abridged edition (night when Sancho's donkey is stolen in Sierra Morena). <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1934-Paris-Flammarion-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "La belle Dulcinée de Toboso.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.2 Aldonza Lorenzo’s identity (Dulcinea)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "61",
+    "Image Dimension": "67 x 95",
+    "Page Dimension": "172 x 130",
+    "Commentary": "The real Dulcinea del Toboso (Aldonza Lorenzo).\nOriginal representation, with fine humor.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.2 Aldonza Lorenzo’s identity (Dulcinea)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The real Dulcinea del Toboso (Aldonza Lorenzo). <br/>Original representation, with fine humor. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1934-Paris-Flammarion-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Alors, du sang gicla si violemment...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "65",
+    "Image Dimension": "55 x 73",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote attacking several wineskins (drawn as faces).\nOriginal vision of this well-known scene.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote attacking several wineskins (drawn as faces). <br/>Original vision of this well-known scene. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1934-Paris-Flammarion-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "- Rossinante! Où est Rossinante?",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "69",
+    "Image Dimension": "67 x 100",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Reference to an apocryphal episode (not Cervantes'); the innkeeper hides Rocinante.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1934-Paris-Flammarion-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... il vit arriver une charrette traînée par deux boeufs...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "77",
+    "Image Dimension": "67 x 70",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote leaves the inn enchanted into a cage on an ox-cart; the priest, barber and officers (all disguised as enchanters) follow him; the innkeeper, his wife, Maritornes and guests bid him farewell.\nOriginal vision of this well-known scene.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote leaves the inn enchanted into a cage on an ox-cart; the priest, barber and officers (all disguised as enchanters) follow him; the innkeeper, his wife, Maritornes and guests bid him farewell. <br/>Original vision of this well-known scene. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1934-Paris-Flammarion-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte et Sancho prirent la route de Toboso.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 Third sally\n8.3 DQ and SP on the road to El Toboso to visit Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "90",
+    "Image Dimension": "77 x 95",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote and Sancho on the road to El Toboso.\nOriginal setting.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 Third sally<br/>8.3 DQ and SP on the road to El Toboso to visit Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho on the road to El Toboso. <br/>Original setting. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1934-Paris-Flammarion-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Il aperçut des paysannes juchées sur des ânes.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "96",
+    "Image Dimension": "66 x 100",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Two (they should be three) peasant girls on donkeys from El Toboso.\nVery original vision of this well-known scene, resolved with fine humor.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Two (they should be three) peasant girls on donkeys from El Toboso. <br/>Very original vision of this well-known scene, resolved with fine humor. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1934-Paris-Flammarion-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "- Mon âne! mon âne chéri!",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "101",
+    "Image Dimension": "95 x 96",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Sancho embraces and kisses his donkey after recovering it (stolen by the bojiganga).\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho embraces and kisses his donkey after recovering it (stolen by the <i>bojiganga</i>). <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1934-Paris-Flammarion-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... il s'écroula plus ivre qu'une grive.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 13",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "105",
+    "Image Dimension": "65 x 100",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Sancho sleeps after having dinner with the Knight of the Mirrors' squire (not included in the illustration).\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho sleeps after having dinner with the Knight of the Mirrors' squire (not included in the illustration). <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1934-Paris-Flammarion-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "- Et de nous battre aussi.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "112",
+    "Image Dimension": "80 x 55",
+    "Page Dimension": "172 x 130",
+    "Commentary": "The Knight of the Mirrors' squire (Tomé Cecial disguised with a fake big nose) proposes Sancho that they must fight too.\nVery original representation.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The Knight of the Mirrors' squire (Tomé Cecial disguised with a fake big nose) proposes Sancho that they must fight too. <br/>Very original representation. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1934-Paris-Flammarion-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "- Y songez-vous?",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "113",
+    "Image Dimension": "60 x 45",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Sancho frightened by the big nose of the Knight of the Mirrors' squire (previous vignette), who wants to fight against him.\nRemarkable line drawing and good expression.",
+    "Notes": "1 - Same vignette in title page."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho frightened by the big nose of the Knight of the Mirrors' squire (previous vignette), who wants to fight against him. <br/>Remarkable line drawing and good expression."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1934-Paris-Flammarion-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "- Ah! s'écria-t-il avec doleur, ma cervelle qui coule!",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.1 The cheese in DQ’s helmet",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "118",
+    "Image Dimension": "70 x 100",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote squeezes on his head the curds that Sancho had placed into his helmet.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.1 The cheese in DQ’s helmet<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote squeezes on his head the curds that Sancho had placed into his helmet. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1934-Paris-Flammarion-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "- Qui que tu sois, je t'attends de pied ferme!",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "123",
+    "Image Dimension": "67 x 100",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote gets ready to fight against a lion; in the background, Sancho, don Diego and the carter.\nVery original vision of this well-known scene; notice the lion, resolved as a cartoon.\nRemarkable line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote gets ready to fight against a lion; in the background, Sancho, don Diego and the carter. <br/>Very original vision of this well-known scene; notice the lion, resolved as a cartoon. <br/>Remarkable line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1934-Paris-Flammarion-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... lancés dans le fleuve comme deux grosses grenouilles...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "128",
+    "Image Dimension": "60 x 70",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote and Sancho fallen into the river; in this abridged edition, there are no mill neither millers (the boat crashes against an island).\nVery original vision of this well-known scene.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho fallen into the river; in this abridged edition, there are no mill neither millers (the boat crashes against an island). <br/>Very original vision of this well-known scene. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1934-Paris-Flammarion-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-027.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Ils descendirent à la grande salle du château.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "134",
+    "Image Dimension": "55 x 60",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote and Sancho, wearing their new clothes, enter the dinning room in the Duke's palace.\nScene resolved with fine humour.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho, wearing their new clothes, enter the dinning room in the Duke's palace. <br/>Scene resolved with fine humour. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1934-Paris-Flammarion-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-028.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "- Je suis le Diable, répond le courrier.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "140",
+    "Image Dimension": "68 x 105",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Appearance of a devil (announcing Merlin`s arrival).\nRemarkable drawing style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Appearance of a devil (announcing Merlin`s arrival). <br/>Remarkable drawing style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1934-Paris-Flammarion-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-029.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "- Quel vent terrible! s'écria Sancho.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "151",
+    "Image Dimension": "77 x 70",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, fly mounted on the wooden horse Clavileño.\nOriginal vision of this well-known scene.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, fly mounted on the wooden horse Clavileño. <br/>Original vision of this well-known scene. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1934-Paris-Flammarion-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-030.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Il marchait vers sa capitale, plus solennel qu'un empereur.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 44",
+    "Subject": "44.1 SP departs for Barataria;",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "154",
+    "Image Dimension": "67 x 97",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Sancho, dressed as a lawyer, on his way to Barataria Island followed by his donkey and several Duke's servants.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.1 SP departs for Barataria;<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho, dressed as a lawyer, on his way to Barataria Island followed by his donkey and several Duke's servants. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1934-Paris-Flammarion-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-031.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-031",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Il allait y goûter, quand la baguette s'abaissa de nouveau.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "162",
+    "Image Dimension": "73 x 100",
+    "Page Dimension": "172 x 130",
+    "Commentary": "In Barataria Island, doctor Pedro Recio does not allow governor Sancho to eat the dishes from his table.\nThe image of doctor Pedro Recio hitting Sancho with his wand is not in Cervantes' text or this abridged edition.\nOriginal vision of this well-known scene.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Barataria Island, doctor Pedro Recio does not allow governor Sancho to eat the dishes from his table. <br/>The image of doctor Pedro Recio hitting Sancho with his wand is not in Cervantes' text or this abridged edition. <br/>Original vision of this well-known scene. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1934-Paris-Flammarion-01-032.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-032.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-032.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-032.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-032.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-032",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "- Oh! là là... gemit-il. On m'étouffe!",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.1 Invasion of Barataria",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "169",
+    "Image Dimension": "60 x 70",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Governor Sancho tied between two shields and given a lance to defend Barataria Island; around him, several soldiers.\nOriginal vision of this well-known scene.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.1 Invasion of Barataria<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Governor Sancho tied between two shields and given a lance to defend Barataria Island; around him, several soldiers. <br/>Original vision of this well-known scene. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "1934-Paris-Flammarion-01-033.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-033.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-033.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-033.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-033.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-033",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Tant bien que mal, les quatre compagnons gagnèrent un ravin.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.3 DQ is trampled by bulls",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "179",
+    "Image Dimension": "73 x 110",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote and Sancho, after being trampled by a herd of bulls, arrive at a ravine (according to this abridged edition.\nRemarkable drawing style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.3 DQ is trampled by bulls<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho, after being trampled by a herd of bulls, arrive at a ravine (according to this abridged edition. <br/>Remarkable drawing style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "1934-Paris-Flammarion-01-034.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-034.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-034.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-034.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-034.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-034",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "On dut le mettre au lit, et faire venir le médecin.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.1 DQ falls ill and recovers his sanity",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "190",
+    "Image Dimension": "55 x 65",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Don Quixote falls ill and the housekeeper and the niece put him in bed; also in the scene, Sancho.\nRemarkable detailed line drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.1 DQ falls ill and recovers his sanity<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote falls ill and the housekeeper and the niece put him in bed; also in the scene, Sancho. <br/>Remarkable detailed line drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1934-Paris-Flammarion-01-035.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-035.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-035.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-035.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-035.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-035",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "CI-GIT",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "192",
+    "Image Dimension": "70 x 105",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Rocinante alone; reference to don Quixte's death and epitaph by Sansón Carrasco: \"CI-GIT LE CHEVALIER REDOUTABLE L'ÉPOUVANTAIL QUI APRÈS AVOIR VÉCU EN TENTANT DE RÉFORMER LE MONDE MOURUT SAGE\".\nRemarkable drawing style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Rocinante alone; reference to don Quixte's death and epitaph by Sansón Carrasco: \"CI-GIT LE CHEVALIER REDOUTABLE L'ÉPOUVANTAIL QUI APRÈS AVOIR VÉCU EN TENTANT DE RÉFORMER LE MONDE MOURUT SAGE\". <br/>Remarkable drawing style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1934-Paris-Flammarion-01-036-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/597/1934-Paris-Flammarion-01-036-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/597/1934-Paris-Flammarion-01-036-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/597/1934-Paris-Flammarion-01-036-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=597&image=1934-Paris-Flammarion-01-036-c.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Flammarion-01-036-c",
+    "Illustration No.": "1",
+    "Illustrator": "Felix Lorioux",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Windmills",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Back cover",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Back cover",
+    "Image Dimension": "172 x 130",
+    "Page Dimension": "172 x 130",
+    "Commentary": "Several windmills (some only with three sails); continuation of illustration in front cover and spine.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#570\">Felix Lorioux</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Back cover<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  }
+ ]
+}

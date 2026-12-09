@@ -1,0 +1,586 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=22&orderBy=1",
+  "listing_page": 22,
+  "listing_position": 422,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=801&orderBy=1&page=1",
+  "gallery_image_count": 15
+ },
+ "edition_id": "801",
+ "fields": {
+  "Year": "1852",
+  "Place": "Paris and Limoges",
+  "Publisher": "Chez Martial Ardant Frères",
+  "Title": "Le Don Quichotte de Cervantes",
+  "Author": "",
+  "Translator": "H. Bouchon Dubournial",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "A222; S652; P52828",
+  "Library": "TAMU",
+  "Illustrations": "Includes a portrait engraved by Auguste Henri Berthoud (Cervantes as soldier), four chapter illustrations engraved by Clemarec and eight unsigned vignettes newly-engraved after Agustín Navarro (1), Robert Smirke (1) and Richard Westall (6) appearing in London: Hurst, Robinson and Co., 1820 and Paris: Clarey, 1847.",
+  "Description": "Ed. revised by L'Abbé Paul Jouhanneaud. Abridged edition of both parts for young readers for the \"Librairie des bons livres\"."
+ },
+ "fields_html": {
+  "Year": "<b>1852</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-002-t.jpg\" target=\"_blank\">\n<i>Le Don Quichotte de Cervantes</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=801&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/801.gif"
+ },
+ "edition_key": "801",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1852-Paris-Ardant-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1852-Paris-Ardant-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Auguste Henri Berthoud (?)",
+    "Engraver": "Auguste Henri Berthoud",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Aquatint\nBurin engraving\nStipple / Crayon manner",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "126 x 100",
+    "Page Dimension": "208 x 130",
+    "Commentary": "Portrait of Cervantes as a soldier based on the portraits of Spanish kings (Felipe II) in parade armour.\nVery remarkable engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#530\">Auguste Henri Berthoud</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Aquatint<br/>Burin engraving<br/>Stipple / Crayon manner<br/>",
+    "Commentary": "Portrait of Cervantes as a soldier based on the portraits of Spanish kings (Felipe II) in parade armour. <br/>Very remarkable engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1852-Paris-Ardant-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1852-Paris-Ardant-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1852-Paris-Ardant-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1852-Paris-Ardant-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Clemarec (?)",
+    "Engraver": "Clemarec",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's first sally",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 9",
+    "Image Dimension": "148 x 102",
+    "Page Dimension": "208 x 130",
+    "Commentary": "Don Quixote, mounted on Rocinante, leaves his house in search of adventures.\nSurrounded by an ornamental frame with arms, lances, chivalric books, Dulcinea's portrait, lion skin, windmills, swords, armours...; underneath, Sancho's blanketing.\nDrawing and engraving are acceptable, but not remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, leaves his house in search of adventures. <br/>Surrounded by an ornamental frame with arms, lances, chivalric books, Dulcinea's portrait, lion skin, windmills, swords, armours...; underneath, Sancho's blanketing. <br/>Drawing and engraving are acceptable, but not remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1852-Paris-Ardant-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1852-Paris-Ardant-01-005",
+    "Illustration No.": "1 2",
+    "Illustrator": "Agustín Navarro (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Son premier soin fut de nettoyer une veille armure.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 16",
+    "Image Dimension": "75 x 60",
+    "Page Dimension": "130 x 208",
+    "Commentary": "Don Quixote testing his arms at his library.\nDon Quixote's representation is more serious than comical.\nThe room is quite tidied up; in contrast, other illustrations represent the library in a mess as a symbol of don Quixote becoming mad.\nAcceptable engraving, but poor printing.",
+    "Notes": "1 - Copied after the illustration published in Paris: Clarey, 1847 (after Agustín Navarro's illustration for Madrid: Sancha, 1797-98)."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=801&amp;image=1852-Paris-Ardant-01-005.jpg&amp;IllNo=2\">2</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote testing his arms at his library. <br/>Don Quixote's representation is more serious than comical. <br/>The room is quite tidied up; in contrast, other illustrations represent the library in a mess as a symbol of don Quixote becoming mad. <br/>Acceptable engraving, but poor printing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1852-Paris-Ardant-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1852-Paris-Ardant-01-005",
+    "Illustration No.": "1 2",
+    "Illustrator": "Agustín Navarro (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Son premier soin fut de nettoyer une veille armure.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 16",
+    "Image Dimension": "75 x 60",
+    "Page Dimension": "130 x 208",
+    "Commentary": "Don Quixote testing his arms at his library.\nDon Quixote's representation is more serious than comical.\nThe room is quite tidied up; in contrast, other illustrations represent the library in a mess as a symbol of don Quixote becoming mad.\nAcceptable engraving, but poor printing.",
+    "Notes": "1 - Copied after the illustration published in Paris: Clarey, 1847 (after Agustín Navarro's illustration for Madrid: Sancha, 1797-98)."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=801&amp;image=1852-Paris-Ardant-01-005.jpg&amp;IllNo=2\">2</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote testing his arms at his library.\n<br/>Don Quixote's representation is more serious than comical.\n<br/>The room is quite tidied up; in contrast, other illustrations represent the library in a mess as a symbol of don Quixote becoming mad.\n<br/>Acceptable engraving, but poor printing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1852-Paris-Ardant-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1852-Paris-Ardant-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Clemarec (?)",
+    "Engraver": "Clemarec",
+    "Lithographer": "",
+    "Title Caption": "Le Paysan ne se le fit pas dire deux fois.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés\n4.3 DQ frees Andrés from Juan Haldudo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 33",
+    "Image Dimension": "120 x 80",
+    "Page Dimension": "208 x 130",
+    "Commentary": "Don Quixote orders Juan Haldudo to stop whipping Andrés, tied to a tree.\nDrawing and engraving are acceptable, but not remarkable; poor expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>4.3 DQ frees Andrés from Juan Haldudo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote orders Juan Haldudo to stop whipping Andrés, tied to a tree. <br/>Drawing and engraving are acceptable, but not remarkable; poor expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1852-Paris-Ardant-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1852-Paris-Ardant-01-007",
+    "Illustration No.": "1 2",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Le Paysan lui demanda ce qu'il avail.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 5",
+    "Subject": "5.2 DQ rescued by Pedro Alonso",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 40",
+    "Image Dimension": "74 x 61",
+    "Page Dimension": "130 x 208",
+    "Commentary": "Pedro Alonso encounters don Quixote, lying on the ground defeated by the groom of the silk merchants.\nAcceptable engraving, but very bad printing.",
+    "Notes": "1 - Copied after the illus. in Paris: Clarey, 1847 (after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820).\n2 - In previous editions, this illustration refers to chapter 29:1 (SP encounters DQ in Sierra Morena)."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=801&amp;image=1852-Paris-Ardant-01-007.jpg&amp;IllNo=2\">2</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.2 DQ rescued by Pedro Alonso<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Pedro Alonso encounters don Quixote, lying on the ground defeated by the groom of the silk merchants. <br/>Acceptable engraving, but very bad printing.",
+    "Notes": "1 - Copied after the illus. in Paris: Clarey, 1847 (after Richard Westall's illustration for London: Hurst, Robinson &amp; Co., 1820). <br/>2 - In previous editions, this illustration refers to chapter 29:1 (SP encounters DQ in Sierra Morena)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1852-Paris-Ardant-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1852-Paris-Ardant-01-007",
+    "Illustration No.": "1 2",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Le Paysan lui demanda ce qu'il avail.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 5",
+    "Subject": "5.2 DQ rescued by Pedro Alonso",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 40",
+    "Image Dimension": "74 x 61",
+    "Page Dimension": "130 x 208",
+    "Commentary": "Pedro Alonso encounters don Quixote, lying on the ground defeated by the groom of the silk merchants.\nAcceptable engraving, but very bad printing.",
+    "Notes": "1 - Copied after the illus. in Paris: Clarey, 1847 (after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820).\n2 - In previous editions, this illustration refers to chapter 29:1 (SP encounters DQ in Sierra Morena)."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=801&amp;image=1852-Paris-Ardant-01-007.jpg&amp;IllNo=2\">2</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.2 DQ rescued by Pedro Alonso<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Pedro Alonso encounters don Quixote, lying on the ground defeated by the groom of the silk merchants.\n<br/>Acceptable engraving, but very bad printing.",
+    "Notes": "1 - Copied after the illus. in Paris: Clarey, 1847 (after Richard Westall's illustration for London: Hurst, Robinson &amp; Co., 1820).\n<br/>2 - In previous editions, this illustration refers to chapter 29:1 (SP encounters DQ in Sierra Morena)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1852-Paris-Ardant-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1852-Paris-Ardant-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Clemarec (?)",
+    "Engraver": "Clemarec",
+    "Lithographer": "",
+    "Title Caption": "Tu ne vois pas ces bras dont ils ont l'air de me menacer.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 49",
+    "Image Dimension": "122 x 80",
+    "Page Dimension": "208 x 130",
+    "Commentary": "Don Quixote and Sancho encounter several windmills (notice that some are Dutch and some Spanish).\nWell-known scene, resolved with little originality.\nAcceptable engraving, but not remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho encounter several windmills (notice that some are Dutch and some Spanish). <br/>Well-known scene, resolved with little originality. <br/>Acceptable engraving, but not remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1852-Paris-Ardant-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1852-Paris-Ardant-01-009",
+    "Illustration No.": "1 2",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Payez-moi ce que vous me devez",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 72",
+    "Image Dimension": "75 x 60",
+    "Page Dimension": "130 x 208",
+    "Commentary": "Don Quixote tries to help \"Dulcinea\", who has fallen from her donkey, but she, taking a little run and clapping both hands upon the ass's crupper, jumps quickly onto the saddle; also the other two peasant girls and Sancho, still knelt .\nAcceptable engraving, but very poor printing.",
+    "Notes": "1 - Copied after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820).\n2 - Title caption refers to chapter 17:1 (SP's blanketing)."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=801&amp;image=1852-Paris-Ardant-01-009.jpg&amp;IllNo=2\">2</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote tries to help \"Dulcinea\", who has fallen from her donkey, but she, taking a little run and clapping both hands upon the ass's crupper, jumps quickly onto the saddle; also the other two peasant girls and Sancho, still knelt . <br/>Acceptable engraving, but very poor printing.",
+    "Notes": "1 - Copied after Richard Westall's illustration for London: Hurst, Robinson &amp; Co., 1820). <br/>2 - Title caption refers to chapter 17:1 (SP's blanketing)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1852-Paris-Ardant-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1852-Paris-Ardant-01-009",
+    "Illustration No.": "1 2",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Payez-moi ce que vous me devez",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 72",
+    "Image Dimension": "75 x 60",
+    "Page Dimension": "130 x 208",
+    "Commentary": "Don Quixote tries to help \"Dulcinea\", who has fallen from her donkey, but she, taking a little run and clapping both hands upon the ass's crupper, jumps quickly onto the saddle; also the other two peasant girls and Sancho, still knelt .\nAcceptable engraving, but very poor printing.",
+    "Notes": "1 - Copied after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820).\n2 - Title caption refers to chapter 17:1 (SP's blanketing)."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=801&amp;image=1852-Paris-Ardant-01-009.jpg&amp;IllNo=2\">2</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote tries to help \"Dulcinea\", who has fallen from her donkey, but she, taking a little run and clapping both hands upon the ass's crupper, jumps quickly onto the saddle; also the other two peasant girls and Sancho, still knelt .\n<br/>Acceptable engraving, but very poor printing.",
+    "Notes": "1 - Copied after Richard Westall's illustration for London: Hurst, Robinson &amp; Co., 1820).\n<br/>2 - Title caption refers to chapter 17:1 (SP's blanketing)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1852-Paris-Ardant-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1852-Paris-Ardant-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Clemarec (?)",
+    "Engraver": "Clemarec",
+    "Lithographer": "",
+    "Title Caption": "Jusqu'à sa dernière heure, entouré de ses proches, il les édifia par sa piété.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 249",
+    "Image Dimension": "120 x 80",
+    "Page Dimension": "208 x 130",
+    "Commentary": "Alonso Quijano dies sane in his bed surrounded by the priest, Sancho, the niece and the barber; notice the priest's excessive gesture of grief.\nGood drawing (although the canopy has not been resolved well) and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Alonso Quijano dies sane in his bed surrounded by the priest, Sancho, the niece and the barber; notice the priest's excessive gesture of grief. <br/>Good drawing (although the canopy has not been resolved well) and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1852-Paris-Ardant-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1852-Paris-Ardant-01-011",
+    "Illustration No.": "1 2",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Les Enchanteurs ne sont jamais embarrasés.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.2 End of SP’s government\n53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 256",
+    "Image Dimension": "76 x 60",
+    "Page Dimension": "1302 x 08",
+    "Commentary": "Accurate to Cervantes' text, Sancho reunites with his donkey and embraces it before leaving Barataria Island; from the stable door, the secretary, the steward, the majordomo and Pedro Recio observe him.\nTender scene.\nAcceptabale engraving, but bad printing.",
+    "Notes": "1 - Copied after the illus. in Paris: Clarey, 1847 (after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820).\n2 - Caption title refers to chapter 2:2 (DQ and SP dialogue about the publication of the first part)."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=801&amp;image=1852-Paris-Ardant-01-011.jpg&amp;IllNo=2\">2</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.2 End of SP’s government<br/>53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Accurate to Cervantes' text, Sancho reunites with his donkey and embraces it before leaving Barataria Island; from the stable door, the secretary, the steward, the majordomo and Pedro Recio observe him. <br/>Tender scene. <br/>Acceptabale engraving, but bad printing.",
+    "Notes": "1 - Copied after the illus. in Paris: Clarey, 1847 (after Richard Westall's illustration for London: Hurst, Robinson &amp; Co., 1820). <br/>2 - Caption title refers to chapter 2:2 (DQ and SP dialogue about the publication of the first part)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1852-Paris-Ardant-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/801/1852-Paris-Ardant-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/801/1852-Paris-Ardant-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/801/1852-Paris-Ardant-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=801&image=1852-Paris-Ardant-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1852-Paris-Ardant-01-011",
+    "Illustration No.": "1 2",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Les Enchanteurs ne sont jamais embarrasés.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.2 End of SP’s government\n53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 256",
+    "Image Dimension": "76 x 60",
+    "Page Dimension": "1302 x 08",
+    "Commentary": "Accurate to Cervantes' text, Sancho reunites with his donkey and embraces it before leaving Barataria Island; from the stable door, the secretary, the steward, the majordomo and Pedro Recio observe him.\nTender scene.\nAcceptabale engraving, but bad printing.",
+    "Notes": "1 - Copied after the illus. in Paris: Clarey, 1847 (after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820).\n2 - Caption title refers to chapter 2:2 (DQ and SP dialogue about the publication of the first part)."
+   },
+   "fields_html": {
+    "Illustration No.": "1 <a href=\"displayMidImage.jsp?edition=801&amp;image=1852-Paris-Ardant-01-011.jpg&amp;IllNo=2\">2</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.2 End of SP’s government<br/>53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Accurate to Cervantes' text, Sancho reunites with his donkey and embraces it before leaving Barataria Island; from the stable door, the secretary, the steward, the majordomo and Pedro Recio observe him.\n<br/>Tender scene.\n<br/>Acceptabale engraving, but bad printing.",
+    "Notes": "1 - Copied after the illus. in Paris: Clarey, 1847 (after Richard Westall's illustration for London: Hurst, Robinson &amp; Co., 1820).\n<br/>2 - Caption title refers to chapter 2:2 (DQ and SP dialogue about the publication of the first part)."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

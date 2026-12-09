@@ -1,0 +1,116 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=2&orderBy=1",
+  "listing_page": 2,
+  "listing_position": 40,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=3&orderBy=1&page=1",
+  "gallery_image_count": 4
+ },
+ "edition_id": "3",
+ "fields": {
+  "Year": "1655",
+  "Place": "Madrid",
+  "Publisher": "Melchor Sánchez",
+  "Title": "Parte primera y segvnda del ingenioso hidalgo D. Quixote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "S20; G97; RR41; P51992; BN18",
+  "Library": "TAMU",
+  "Illustrations": "Includes a small vignette found in the Dedication page.",
+  "Description": "Third Spanish edition in one volume of both parts of the Quixote, published after the Madrid, 1637 and 1647 editions; Cushing´s copy bound in original vellum, rare."
+ },
+ "fields_html": {
+  "Year": "<b>1655</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/3/1655-Madrid-Sanchez-01-001-t.jpg\" target=\"_blank\">\n<i>Parte primera y segvnda del ingenioso hidalgo D. Quixote de la Mancha </i></a>",
+  "Description": "Third Spanish edition in one volume of both parts of the <i>Quixote</i>, published after the Madrid, 1637 and 1647 editions; Cushing´s copy bound in original vellum, rare."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/3/1655-Madrid-Sanchez-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=3&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/3.gif"
+ },
+ "edition_key": "3",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1655-Madrid-Sanchez-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/3/1655-Madrid-Sanchez-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/3/1655-Madrid-Sanchez-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/3/1655-Madrid-Sanchez-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=3&image=1655-Madrid-Sanchez-01-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1655-Madrid-Sanchez-01-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1655-Madrid-Sanchez-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/3/1655-Madrid-Sanchez-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/3/1655-Madrid-Sanchez-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/3/1655-Madrid-Sanchez-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=3&image=1655-Madrid-Sanchez-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1655-Madrid-Sanchez-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/3/1655-Madrid-Sanchez-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/3/1655-Madrid-Sanchez-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/3/1655-Madrid-Sanchez-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=3&image=1655-Madrid-Sanchez-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1655-Madrid-Sanchez-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/3/1655-Madrid-Sanchez-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/3/1655-Madrid-Sanchez-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/3/1655-Madrid-Sanchez-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=3&image=1655-Madrid-Sanchez-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

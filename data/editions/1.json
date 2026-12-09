@@ -1,0 +1,118 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=1&orderBy=1",
+  "listing_page": 1,
+  "listing_position": 17,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "1",
+ "fields": {
+  "Year": "1612, 1620",
+  "Place": "London",
+  "Publisher": "Edward Blount",
+  "Title": "The History of Don-Quichote. The first parte. (The Second Part of the History of the Valorous and Witty Knight-Errant, Don Quixote of the Mançha.",
+  "Author": "",
+  "Translator": "Thomas Shelton",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "A4; S329-330; G57; RR439; GG95-96",
+  "Library": "TAMU",
+  "Illustrations": "Contains an engraved title page for Part I (first done for the second part and corrected to read \"first part\"). It is a partial copy of the title page in Paris: Jacques du Clou and Denis Moreau, 1618, the first well-defined known textual illustration of Don Quixote in an edition. Small loss to lower right corner. In Cushing's copy, the second part has a separate title page with the publisher's emblem.",
+  "Description": "First edition of first English translation of both parts; second edition of the first part (1612?), and first edition of the second part (1620). It is printed by William Stansby for Edward Blount, one of the two publishers of the Shakespeare First Folio (1623). Cushing´s copy is bound in contemporary if not original 17th century red morocco."
+ },
+ "fields_html": {
+  "Year": "<b>1612, 1620</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1/1620-London-Blount-Addenda-02-001-t.jpg\" target=\"_blank\">\n<i>The History of Don-Quichote. The first parte. (The Second Part of the History of the Valorous and Witty Knight-Errant, Don Quixote of the Mançha.</i></a>",
+  "Illustrations": "Contains an engraved title page for Part I (first done for the second part and corrected to read \"first part\"). It is a partial copy of the title page in Paris: Jacques du Clou and Denis Moreau, 1618, the first well-defined known textual illustration of <i>Don Quixote</i> in an edition. Small loss to lower right corner. In Cushing's copy, the second part has a separate title page with the publisher's emblem."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1/1620-London-Blount-Addenda-02-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1.gif"
+ },
+ "edition_key": "1",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1620-London-Blount-Addenda-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1/1620-London-Blount-Addenda-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1/1620-London-Blount-Addenda-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1/1620-London-Blount-Addenda-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1&image=1620-London-Blount-Addenda-01-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1620-London-Blount-Addenda-01-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "THE HISTORY OF DON QVICHOTE. The first parte",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Prev. p. 1",
+    "Image Dimension": "162 x 114",
+    "Page Dimension": "184 x 136",
+    "Commentary": "Don Quixote mounted upon Rocinante and Sancho on his donkey; both perfectly characterized. Don Quixote as a knight errant, with the basin on his head and a lance-pennant (as Knight of the Lions; detail taken from the second part). Sancho with a whip and his sword. In the background, a wind-mill.\nDon Quixote's iconography is already clearly and well-established.\nA pedestal with the title has been included in such a way that the whole representation seems an equestrian classical sculpture.\nThe engraving is of better quality than in the French title page.",
+    "Notes": "1 - Copy of the title page first appearing in Paris: Jacques du Clou et Denis Moreau, 1618 (for the second part); also reproduced in Paris: Denis Moreau, 1622.\n2 - The 1618 French title page did not include a pedestal with the title.\nBlounte first included this illustrated title page in his re-edition of the first part c. 1620 and also in some copies of the second part (1620; before the re-edition of the first part). As a result, some copies of the second part have two title pages: the illustrated one and the original one not illustrated).\nThe volumes with both parts printed together can include two illustrated frontispieces (one for each part) and others, as in Cushing's copy, just one.\nThe title page (with the right lower corner torn) has been cut and pasted on the page.\n3 - \"Este Don Quijote, más que un contemporáneo de Cervantes, parece serlo de Shakespeare. Y la cabeza de Sancho recuerda vagamente la de otro inglés famoso, el rey Enrique VIII. De suerte que, al presentarse por primera vez, gráficamente, en la escena del mundo, el caballero y su escudero habían sufrido ya una curiosa transfiguración\" (GG96)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote mounted upon Rocinante and Sancho on his donkey; both perfectly characterized. Don Quixote as a knight errant, with the basin on his head and a lance-pennant (as Knight of the Lions; detail taken from the second part). Sancho with a whip and his sword. In the background, a wind-mill.\n<br/>Don Quixote's iconography is already clearly and well-established.\n<br/>A pedestal with the title has been included in such a way that the whole representation seems an equestrian classical sculpture.\n<br/>The engraving is of better quality than in the French title page.",
+    "Notes": "1 - Copy of the title page first appearing in Paris: Jacques du Clou et Denis Moreau, 1618 (for the second part); also reproduced in Paris: Denis Moreau, 1622.\n<br/>2 - The 1618 French title page did not include a pedestal with the title.\n<br/>Blounte first included this illustrated title page in his re-edition of the first part c. 1620 and also in some copies of the second part (1620; before the re-edition of the first part). As a result, some copies of the second part have two title pages: the illustrated one and the original one not illustrated).\n<br/>The volumes with both parts printed together can include two illustrated frontispieces (one for each part) and others, as in Cushing's copy, just one.\n<br/>The title page (with the right lower corner torn) has been cut and pasted on the page.\n<br/>3 - \"Este Don Quijote, más que un contemporáneo de Cervantes, parece serlo de Shakespeare. Y la cabeza de Sancho recuerda vagamente la de otro inglés famoso, el rey Enrique VIII. De suerte que, al presentarse por primera vez, gráficamente, en la escena del mundo, el caballero y su escudero habían sufrido ya una curiosa transfiguración\" (GG96)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1620-London-Blount-Addenda-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1/1620-London-Blount-Addenda-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1/1620-London-Blount-Addenda-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1/1620-London-Blount-Addenda-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1&image=1620-London-Blount-Addenda-02-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1620-London-Blount-Addenda-02-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "THE SECOND PART OF THE HISTORY OF THE Valorous and witty KNIGHT-ERRANT, Don Quixote of the Mancha",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Title page engraving",
+    "Illustration Type": "Title page",
+    "Technique": "Woodcut",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "A",
+    "Image Dimension": "161 x 97",
+    "Page Dimension": "184 x 136",
+    "Commentary": "The image, included as publisher's emblem, is the XCI taken from Georgette Montenay's Cent Emblemes Chrestiens (c. 1571).\nA barefoot and beared venerable man (Moses or saint Paul) stands beside an olive tree from which some branches are falling; also the inscription: \"NOLI ALTUM SAPERE\", reference to \"Noli altum sapere, sed time\" (Romans XI:20) (Be not lofty, but fear).\nThe same emblem was used by the Estienne family, printers in Paris.",
+    "Notes": "1 - The title page has been cut and pasted on the page."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Title page engraving<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Woodcut<br/>",
+    "Commentary": "The image, included as publisher's emblem, is the XCI taken from Georgette Montenay's Cent Emblemes Chrestiens (c. 1571).\n<br/>A barefoot and beared venerable man (Moses or saint Paul) stands beside an olive tree from which some branches are falling; also the inscription: \"NOLI ALTUM SAPERE\", reference to \"Noli altum sapere, sed time\" (Romans XI:20) (Be not lofty, but fear).\n<br/>The same emblem was used by the Estienne family, printers in Paris."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

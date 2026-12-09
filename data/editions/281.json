@@ -1,0 +1,367 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=18&orderBy=1",
+  "listing_page": 18,
+  "listing_position": 359,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=281&orderBy=1&page=1",
+  "gallery_image_count": 12
+ },
+ "edition_id": "281",
+ "fields": {
+  "Year": "1835",
+  "Place": "Paris",
+  "Publisher": "Didot",
+  "Title": "Don Quichotte de la Manche",
+  "Author": "",
+  "Translator": "Florian",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "3",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "P52789; A156",
+  "Library": "TAMU",
+  "Illustrations": "Edition has six chapter illustrations designed by Louis Choquet and engraved by Jean François Pourvoyeur (1), Antoine-Jean-Baptiste Coupé (1), Edme Bovinet (1), Johann Baptist Pfitzer (2) and Adrien Jacques Antoine Migneret (1). These illustrations were done first for the Paris: Briand, 1830 edition.",
+  "Description": "Abbreviated edition of Don Quixote plus an adaptation of two novels: (Coloquio and La fuerza de la sangre)."
+ },
+ "fields_html": {
+  "Year": "<b>1835</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quichotte de la Manche</i></a>",
+  "Description": "Abbreviated edition of <i>Don Quixote</i> plus an adaptation of two novels: (<i>Coloquio</i> and <i>La fuerza de la sangre</i>)."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=281&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/281.gif"
+ },
+ "edition_key": "281",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1835-Paris-Didot-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/281/1835-Paris-Didot-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/281/1835-Paris-Didot-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=281&image=1835-Paris-Didot-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1835-Paris-Didot-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Jean François Pourvoyeur",
+    "Lithographer": "",
+    "Title Caption": "Il se relève sur ses étriers, saisit son épée à deux mains &a.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 9",
+    "Subject": "9.2 Conclusion of adventure with Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "118 x 80",
+    "Page Dimension": "192 x 123",
+    "Commentary": "Don Quixote raises himself in his stirrups grasping his sword firmly with both hands ready to attack the Basque (Biscayan); the Basque, accurate to Cervantes' text, tries to protect himself with a cushion.\nIn the background, observing the scene scared, Sancho and the Basque ladies of the coach.\nExcellent drawing and engraving; notice don Quixote's expression.",
+    "Notes": "1 - Placed as frontispiece.\n2 - This illustration was done first for the Paris: Briand, 1824 edition."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#243\">Jean François Pourvoyeur</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "9.2 Conclusion of adventure with Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote raises himself in his stirrups grasping his sword firmly with both hands ready to attack the Basque (Biscayan); the Basque, accurate to Cervantes' text, tries to protect himself with a cushion. <br/>In the background, observing the scene scared, Sancho and the Basque ladies of the coach. <br/>Excellent drawing and engraving; notice don Quixote's expression.",
+    "Notes": "1 - Placed as frontispiece. <br/>2 - This illustration was done first for the Paris: Briand, 1824 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1835-Paris-Didot-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/281/1835-Paris-Didot-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/281/1835-Paris-Didot-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=281&image=1835-Paris-Didot-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1835-Paris-Didot-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/281/1835-Paris-Didot-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/281/1835-Paris-Didot-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=281&image=1835-Paris-Didot-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1835-Paris-Didot-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/281/1835-Paris-Didot-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/281/1835-Paris-Didot-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=281&image=1835-Paris-Didot-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1835-Paris-Didot-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Antoine-Jean-Baptiste Coupé",
+    "Lithographer": "",
+    "Title Caption": "Et, posant ses mains sur les épaules du Chevalier, il se mit à le considérer.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.5 Encounter with Cardenio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 307",
+    "Image Dimension": "118 x 80",
+    "Page Dimension": "192 x 123",
+    "Commentary": "In Sierra Morena, don Quixote encounters mad Cardenio, who, placing his hands on don Quixote's shoulders, observes the knight.\nAlso in the scene, Sancho and the goatherd.\nExcellent drawing and engraving; notice the figure of the goatherd.",
+    "Notes": "1 - This illustration was done first for the Paris: Briand, 1824 edition."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#45\">Antoine-Jean-Baptiste Coupé</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.5 Encounter with Cardenio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "In Sierra Morena, don Quixote encounters mad Cardenio, who, placing his hands on don Quixote's shoulders, observes the knight. <br/>Also in the scene, Sancho and the goatherd. <br/>Excellent drawing and engraving; notice the figure of the goatherd."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1835-Paris-Didot-02-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-02-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/281/1835-Paris-Didot-02-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/281/1835-Paris-Didot-02-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=281&image=1835-Paris-Didot-02-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1835-Paris-Didot-02-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Edme Bovinet",
+    "Lithographer": "",
+    "Title Caption": "L'hotesse, sa fille et Maritorne vinrent prendre congé du chevalier.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f. title page",
+    "Image Dimension": "116 x 80",
+    "Page Dimension": "192 x 123",
+    "Commentary": "The innkeeper's wife, her daughter and Maritornes pretend to be very afflicted when don Quixote leaves the inn enchanted into a cage on an ox-cart.\nIn the background (left), the priest saying goodbye to don Fernando.\nClean drawing and engraving.",
+    "Notes": "1 - Placed as a frontispiece.\n2 - This illustration was done first for the Paris: Briand, 1824 edition."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#485\">Edme Bovinet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "The innkeeper's wife, her daughter and Maritornes pretend to be very afflicted when don Quixote leaves the inn enchanted into a cage on an ox-cart. <br/>In the background (left), the priest saying goodbye to don Fernando. <br/>Clean drawing and engraving.",
+    "Notes": "1 - Placed as a frontispiece. <br/>2 - This illustration was done first for the Paris: Briand, 1824 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1835-Paris-Didot-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/281/1835-Paris-Didot-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/281/1835-Paris-Didot-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=281&image=1835-Paris-Didot-02-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1835-Paris-Didot-02-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-02-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/281/1835-Paris-Didot-02-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/281/1835-Paris-Didot-02-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=281&image=1835-Paris-Didot-02-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 8,
+   "filename": "1835-Paris-Didot-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/281/1835-Paris-Didot-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/281/1835-Paris-Didot-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=281&image=1835-Paris-Didot-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1835-Paris-Didot-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Johann Baptist Pfitzer",
+    "Lithographer": "",
+    "Title Caption": "Il ouvre en plein la cage du Lion, et découvre son énorme taille.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 317",
+    "Image Dimension": "116 x 80",
+    "Page Dimension": "192 x 123",
+    "Commentary": "The lion keeper opens the cage of the lion, leaving don Quixote before it ready to fight against the animal.\nIn the background, Sancho and the carter (or don Diego de Miranda) running away.\nWell-known scene.\nGood drawing and engraving; detailed foreground figures.",
+    "Notes": "1 - This illustration was done first for the Paris: Briand, 1824 edition."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#242\">Johann Baptist Pfitzer</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "The lion keeper opens the cage of the lion, leaving don Quixote before it ready to fight against the animal. <br/>In the background, Sancho and the carter (or don Diego de Miranda) running away. <br/>Well-known scene. <br/>Good drawing and engraving; detailed foreground figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1835-Paris-Didot-03-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-03-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/281/1835-Paris-Didot-03-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/281/1835-Paris-Didot-03-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=281&image=1835-Paris-Didot-03-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1835-Paris-Didot-03-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Adrien Jacques Antoine Migneret",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte, un peu froissé de sa chûte, venait en boitant se mettre à genoux devant la duchesse.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f. title page",
+    "Image Dimension": "114 x 79",
+    "Page Dimension": "192 x 123",
+    "Commentary": "Don Quixote, after falling from Rocinante to the ground, stands up helped by the Duke and bows before the Duchess.\nIn the background, Sancho still fallen on the ground from his donkey.\nRemarkable drawing and engraving.",
+    "Notes": "1 - Placed as frontispiece.\n2 - This illustration was done first for the Paris: Briand, 1824 edition."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#486\">Adrien Jacques Antoine Migneret</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote, after falling from Rocinante to the ground, stands up helped by the Duke and bows before the Duchess. <br/>In the background, Sancho still fallen on the ground from his donkey. <br/>Remarkable drawing and engraving.",
+    "Notes": "1 - Placed as frontispiece. <br/>2 - This illustration was done first for the Paris: Briand, 1824 edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1835-Paris-Didot-03-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-03-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/281/1835-Paris-Didot-03-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/281/1835-Paris-Didot-03-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=281&image=1835-Paris-Didot-03-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1835-Paris-Didot-03-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-03-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/281/1835-Paris-Didot-03-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/281/1835-Paris-Didot-03-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=281&image=1835-Paris-Didot-03-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 12,
+   "filename": "1835-Paris-Didot-03-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/281/1835-Paris-Didot-03-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/281/1835-Paris-Didot-03-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/281/1835-Paris-Didot-03-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=281&image=1835-Paris-Didot-03-004.jpg"
+   },
+   "fields": {
+    "Image": "1835-Paris-Didot-03-004",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Johann Baptist Pfitzer",
+    "Lithographer": "",
+    "Title Caption": "A son arrivée, il apperçoit ses gens prets à dépouiller Sancho.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 60",
+    "Subject": "60.2 DQ meets Roque Guinart, the bandit, on his way to Barcelona",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 258",
+    "Image Dimension": "114 x 80",
+    "Page Dimension": "192 x 123",
+    "Commentary": "Roque Guinart, on horseback, orders his bandits to stop ransacking Sancho's clothes.\nAside, don Quixote remains upset and sad because he has been captured unarmed.\nExcellent drawing and engraving; notice Roque Guinart's figure.",
+    "Notes": "1 - This illustration was done first for the Paris: Briand, 1824 edition."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#242\">Johann Baptist Pfitzer</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "60.2 DQ meets Roque Guinart, the bandit, on his way to Barcelona<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Roque Guinart, on horseback, orders his bandits to stop ransacking Sancho's clothes. <br/>Aside, don Quixote remains upset and sad because he has been captured unarmed. <br/>Excellent drawing and engraving; notice Roque Guinart's figure."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

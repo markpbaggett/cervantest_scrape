@@ -1,0 +1,1253 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=14&orderBy=1",
+  "listing_page": 14,
+  "listing_position": 268,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=276&orderBy=1&page=1",
+  "gallery_image_count": 42
+ },
+ "edition_id": "276",
+ "fields": {
+  "Year": "1808a",
+  "Place": "Paris",
+  "Publisher": "H. Nicolle",
+  "Title": "Don Quichotte de la Manche",
+  "Author": "",
+  "Translator": "Florian",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "6",
+  "Size": "18vo",
+  "Index": "b. Editions",
+  "References": "S588; A410",
+  "Library": "TAMU",
+  "Illustrations": "The edition contains 24 illustrations designed by Jean-Jacques-François Le Barbier and Claude? Lefebvre and engraved by Louis-Michel Halbou, François Godefroy, Jacques-Joseph Coiny, Jean Dambrun, Louis-Joseph Masquelier “l’Aîné” and Charles-Etienne Stephan Gaucher. It has the same plates first engraved for Paris: Didot L'Aîné-Deterville, 1799, but now without frames.\nAlso without frames in Paris: Briand, 1810(b).",
+  "Description": "This is the third edition."
+ },
+ "fields_html": {
+  "Year": "<b>1808a</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quichotte de la Manche </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=276&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/276.gif"
+ },
+ "edition_key": "276",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1808-Paris-01-001-e.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-01-001-e.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-01-001-e.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-01-001-e.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-01-001-e.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1808-Paris-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1808-Paris-01-002a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-01-002a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-01-002a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-01-002a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-01-002a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1808-Paris-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Claude? Lefebvre",
+    "Engraver": "Louis-Joseph Masquelier l’aîné",
+    "Lithographer": "",
+    "Title Caption": "Sa pauvre tête n'étoit plus remplie que d'enchantemens, de batailles, de cartels, & c...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 23",
+    "Image Dimension": "95 x 53",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Don Quixote reading chivalry books at his library; arms on the floor and the greyhound next to him; Folly touchs don Quixote's head with her scepter and, among dark clouds, don Quixote's fantasies appear: a devil with blown bladders (like the \"bojiganga\"; 11:2), monsters, hybrid beings...\nScene conceived halfway through the 18th century allegorical frontispieces and the Romanticism imaginative illustrations.\nSmall illustration of great quality; highly-detailed drawing and engraving; good light and shadow effects.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame and the signatures have been erased."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#117\">Claude? Lefebvre</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#130\">Louis-Joseph Masquelier l’aîné</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote reading chivalry books at his library; arms on the floor and the greyhound next to him; Folly touchs don Quixote's head with her scepter and, among dark clouds, don Quixote's fantasies appear: a devil with blown bladders (like the \"bojiganga\"; 11:2), monsters, hybrid beings... <br/>Scene conceived halfway through the 18th century allegorical frontispieces and the Romanticism imaginative illustrations. <br/>Small illustration of great quality; highly-detailed drawing and engraving; good light and shadow effects."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1808-Paris-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Claude? Lefebvre",
+    "Engraver": "Louis-Joseph Masquelier l’aîné",
+    "Lithographer": "",
+    "Title Caption": "Siécle heureux, postérité fortunée, tu jouiras du récit de tant d'exploits.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 31",
+    "Image Dimension": "95 x 54",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Don Quixote's first sally accompanied by the allegory of rosy-fingered Aurora (Dawn); the allegory, that appears in Cervantes' text, is taken from Homer.\nHighly-detailed drawing and engraving; female figure (with roses among her fingers) of great beauty; good details (village in the background).",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame and the signatures have been erased."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#117\">Claude? Lefebvre</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#130\">Louis-Joseph Masquelier l’aîné</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote's first sally accompanied by the allegory of rosy-fingered Aurora (Dawn); the allegory, that appears in Cervantes' text, is taken from Homer. <br/>Highly-detailed drawing and engraving; female figure (with roses among her fingers) of great beauty; good details (village in the background)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1808-Paris-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "On parvint à s'emparer de lui et à le remettre sur son lit.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 82",
+    "Image Dimension": "94 x 53",
+    "Page Dimension": "129 x 76",
+    "Commentary": "After his first sally, don Quixote wakes up at his home shouting; the priest, the barber, the housekeeper and the niece give up the scrutiny of don Quixote's library to calm him down.\nSmall figures, but drawn and engraved with skill; good gestures (don Quixote, the housekeeper...).",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame; in 1799 it appeared unsigned too."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "After his first sally, don Quixote wakes up at his home shouting; the priest, the barber, the housekeeper and the niece give up the scrutiny of don Quixote's library to calm him down. <br/>Small figures, but drawn and engraved with skill; good gestures (don Quixote, the housekeeper...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1808-Paris-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "L'Aubergiste en le voyant placé de travers sur son âne se pressa de demander à Sancho quel mal il avoit.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.1 DQ and SP arrival at second inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 176",
+    "Image Dimension": "94 x 53",
+    "Page Dimension": "129 x 76",
+    "Commentary": "After the adventure with the \"yangüeses\", don Quixote, on Sancho's donkey, and the squire arrive to the inn and the innkeeper welcomes them.\nHis wife, his daughter and Maritornes also appear, but it would not be necessary.\nIllustration of small format, but with masterly drawing and engraving; well-detailed faces (innkeeper, Sancho...), good setting and gestures (innkeeper's wife).",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame; in 1799 it was unsigned too."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.1 DQ and SP arrival at second inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "After the adventure with the \"yangüeses\", don Quixote, on Sancho's donkey, and the squire arrive to the inn and the innkeeper welcomes them. <br/>His wife, his daughter and Maritornes also appear, but it would not be necessary. <br/>Illustration of small format, but with masterly drawing and engraving; well-detailed faces (innkeeper, Sancho...), good setting and gestures (innkeeper's wife)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1808-Paris-02-001-e.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-02-001-e.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-02-001-e.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-02-001-e.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-02-001-e.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1808-Paris-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-02-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 10,
+   "filename": "1808-Paris-02-002a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-02-002a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-02-002a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-02-002a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-02-002a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1808-Paris-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Claude? Lefebvre",
+    "Engraver": "Jacques-Joseph Coiny",
+    "Lithographer": "",
+    "Title Caption": "Sancho ramasse ce précieux armet, qui étoit le bassin du barbier.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 55",
+    "Image Dimension": "94 x 52",
+    "Page Dimension": "129 x 76",
+    "Commentary": "By order of don Quixote, Sancho picks up Mambrino's helmet (a barber basin); in the background, the barber running away.\nWell-known scene; not too much original.\nGood drawing and engraving.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#117\">Claude? Lefebvre</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#43\">Jacques-Joseph Coiny</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "By order of don Quixote, Sancho picks up Mambrino's helmet (a barber basin); in the background, the barber running away. <br/>Well-known scene; not too much original. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1808-Paris-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Claude? Lefebvre",
+    "Engraver": "Louis-Michel Halbou",
+    "Lithographer": "",
+    "Title Caption": "Ne garda que sa chemise et fit ensuite deux sauts en l'air et deux culbutes la tête en bas",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.4 SP’s embassy to Dulcinea;\n25.5 DQ performs mad acts",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 138",
+    "Image Dimension": "94 x 52",
+    "Page Dimension": "129 x 76",
+    "Commentary": "In Sierra Morena, before Sancho leaves for El Toboso mounted on Rocinante to take to Dulcinea don Quixote's love letter, the knight makes some somersaults (love penance).\nAccurate to Cervantes' text, Sancho holds a broom bunch.\nWell-known scene since Savery (Dordrecht: Savery, 1657).\nDrawing and engraving are very detailed and remarkable.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#117\">Claude? Lefebvre</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#95\">Louis-Michel Halbou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.4 SP’s embassy to Dulcinea;<br/>25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In Sierra Morena, before Sancho leaves for El Toboso mounted on Rocinante to take to Dulcinea don Quixote's love letter, the knight makes some somersaults (love penance). <br/>Accurate to Cervantes' text, Sancho holds a broom bunch. <br/>Well-known scene since Savery (Dordrecht: Savery, 1657). <br/>Drawing and engraving are very detailed and remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1808-Paris-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Claude? Lefebvre",
+    "Engraver": "Jacques-Joseph Coiny",
+    "Lithographer": "",
+    "Title Caption": "Pour démêler ses beaux cheveux dont elle fut toute couverte, elle n'employa que ses doigts.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 172",
+    "Image Dimension": "93 x 53",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Well-known scene in 18th century editions since Coypel (Paris: Surugue, c. 1734), Vanderbank (London: Tonson, 1738) or Hayman (London: Millar, 1755).\nComposition without many changes: in the foreground, Dorotea washing her feet into a stream and \"combing\" her hair.\nFrom the background, the priest, the barber and Cardenio observe her.\nSmall illustration, but with excellent drawing and engraving; Dorotea's figure of great beauty.\nDeficient inking/printing (notice bachground figures).",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#117\">Claude? Lefebvre</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#43\">Jacques-Joseph Coiny</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Well-known scene in 18th century editions since Coypel (Paris: Surugue, c. 1734), Vanderbank (London: Tonson, 1738) or Hayman (London: Millar, 1755). <br/>Composition without many changes: in the foreground, Dorotea washing her feet into a stream and \"combing\" her hair. <br/>From the background, the priest, the barber and Cardenio observe her. <br/>Small illustration, but with excellent drawing and engraving; Dorotea's figure of great beauty. <br/>Deficient inking/printing (notice bachground figures)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1808-Paris-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Claude? Lefebvre",
+    "Engraver": "Louis-Michel Halbou",
+    "Lithographer": "",
+    "Title Caption": "Il donna l'ordre à Sancho de lui porter ses armes et de seller rossinante",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 197",
+    "Image Dimension": "94 x 52",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Well-known episode since Coypel (Paris: Surugue, 1724), but now it has been represented in a later instant (certain originality).\nDon Quixote holds Micomicona's hand (Dorotea), already standing up, and orders Sancho to bring his arms (hung on a tree); the barber appears disguised as Micomicona's squire.\nSmall format, but drawing and engraving are excellent (see Sancho and Micomicona's faces and don Quixote's gesture).\nNeither the priest nor Cardenio appear hidden.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#117\">Claude? Lefebvre</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#95\">Louis-Michel Halbou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Well-known episode since Coypel (Paris: Surugue, 1724), but now it has been represented in a later instant (certain originality). <br/>Don Quixote holds Micomicona's hand (Dorotea), already standing up, and orders Sancho to bring his arms (hung on a tree); the barber appears disguised as Micomicona's squire. <br/>Small format, but drawing and engraving are excellent (see Sancho and Micomicona's faces and don Quixote's gesture). <br/>Neither the priest nor Cardenio appear hidden."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1808-Paris-03-001-e.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-03-001-e.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-03-001-e.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-03-001-e.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-03-001-e.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 16,
+   "filename": "1808-Paris-03-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-03-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-03-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-03-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-03-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 17,
+   "filename": "1808-Paris-03-002a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-03-002a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-03-002a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-03-002a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-03-002a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 18,
+   "filename": "1808-Paris-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "Claude? Lefebvre",
+    "Engraver": "Louis-Joseph Masquelier l’aîné",
+    "Lithographer": "",
+    "Title Caption": "Comment as-tu pu vivre sans moi? ô le bien aimé de mon coeur!",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.2 Recovery of Sancho´s donkey",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 10",
+    "Image Dimension": "96 x 55",
+    "Page Dimension": "129 x 76",
+    "Commentary": "In the foreground, Sancho Panza embraces his donkey after recovering it, while Ginés de Pasamonte runs away (right background).\nDon Quixote, Micomicona (Dorotea), the disguised barber and the priest observe him.\nGood drawing; light engraving (sketched figures in the background).",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#117\">Claude? Lefebvre</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#130\">Louis-Joseph Masquelier l’aîné</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.2 Recovery of Sancho´s donkey<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, Sancho Panza embraces his donkey after recovering it, while Ginés de Pasamonte runs away (right background). <br/>Don Quixote, Micomicona (Dorotea), the disguised barber and the priest observe him. <br/>Good drawing; light engraving (sketched figures in the background)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1808-Paris-03-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-03-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-03-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-03-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-03-004.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-03-004",
+    "Illustration No.": "1",
+    "Illustrator": "Claude? Lefebvre",
+    "Engraver": "Louis-Joseph Masquelier l’aîné",
+    "Lithographer": "",
+    "Title Caption": "Frappant de toutes ses forces sur les malheureuses Outres, dont le vin rouge ruisseloit a flots autour de lui.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 63",
+    "Image Dimension": "96 x 55",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Well-known scene; don Quixote, asleep and with a blanket around his arm, draws his sword against the giant Pandafilando (wineskins); the innkeeper seizes don Quixote to hit him; the priest and the barber arrive to stop them; Sancho searchs Pandafilando's blood and head on the floor.\nTheatrical; in the background, a great curtain.\nGood drawing and fine engraving appropriate to the small format of the illustration.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#117\">Claude? Lefebvre</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#130\">Louis-Joseph Masquelier l’aîné</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Well-known scene; don Quixote, asleep and with a blanket around his arm, draws his sword against the giant Pandafilando (wineskins); the innkeeper seizes don Quixote to hit him; the priest and the barber arrive to stop them; Sancho searchs Pandafilando's blood and head on the floor. <br/>Theatrical; in the background, a great curtain. <br/>Good drawing and fine engraving appropriate to the small format of the illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1808-Paris-03-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-03-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-03-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-03-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-03-005.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-03-005",
+    "Illustration No.": "1",
+    "Illustrator": "Claude? Lefebvre",
+    "Engraver": "François Godefroy",
+    "Lithographer": "",
+    "Title Caption": "Les cavaliers frapperent plus fort et réveillerent l'aubergiste qui se leva pour ouvrir.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 171",
+    "Image Dimension": "93 x 53",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Action not too much accurate to Cervantes' text.\nAccording to the text, when four travelers arrive at the inn, Rocinante moves, don Quixote falls down and cries and the innkeeper appears.\nIn the illustration, the innkeeper has already appeared, but either Rocinante or don Quixote have not moved yet.\nDrawing and engraving are excellent; despite the small format, the illustration is well-detailed.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#117\">Claude? Lefebvre</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#82\">François Godefroy</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Action not too much accurate to Cervantes' text. <br/>According to the text, when four travelers arrive at the inn, Rocinante moves, don Quixote falls down and cries and the innkeeper appears. <br/>In the illustration, the innkeeper has already appeared, but either Rocinante or don Quixote have not moved yet. <br/>Drawing and engraving are excellent; despite the small format, the illustration is well-detailed."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1808-Paris-03-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-03-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-03-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-03-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-03-006.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-03-006",
+    "Illustration No.": "1",
+    "Illustrator": "Claude? Lefebvre",
+    "Engraver": "François Godefroy",
+    "Lithographer": "",
+    "Title Caption": "Le curé ramena Sancho qui demanda pardon á genoux et baisa la main de son maître.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 46",
+    "Subject": "46.2 SP argues with DQ and DQ forgives him",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 201",
+    "Image Dimension": "94 x 53",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Don Quixote reprimands Sancho Panza because the squire does not believe that Micomicona (Dorotea) is a real princess; Sancho asks his master pardon and, following the priest's advice, kneels before don Quixote.\nAlso Dorotea, don Fernando and others.\nDon Quixote's figure (with feathers on his basin) reminds Coypel's don Quixote.\nDespite the small format of the illustration, drawing and engraving are good; well-resolved faces (see priest, don Quixote and Sancho Panza).",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#117\">Claude? Lefebvre</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#82\">François Godefroy</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.2 SP argues with DQ and DQ forgives him<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote reprimands Sancho Panza because the squire does not believe that Micomicona (Dorotea) is a real princess; Sancho asks his master pardon and, following the priest's advice, kneels before don Quixote. <br/>Also Dorotea, don Fernando and others. <br/>Don Quixote's figure (with feathers on his basin) reminds Coypel's don Quixote. <br/>Despite the small format of the illustration, drawing and engraving are good; well-resolved faces (see priest, don Quixote and Sancho Panza)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1808-Paris-04-001-e.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-04-001-e.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-04-001-e.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-04-001-e.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-04-001-e.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 23,
+   "filename": "1808-Paris-04-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-04-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-04-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-04-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-04-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 24,
+   "filename": "1808-Paris-04-002a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-04-002a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-04-002a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-04-002a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-04-002a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 25,
+   "filename": "1808-Paris-04-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-04-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-04-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-04-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-04-003.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-04-003",
+    "Illustration No.": "1",
+    "Illustrator": "Jean-Jacques-François Le Barbier",
+    "Engraver": "Louis-Michel Halbou",
+    "Lithographer": "",
+    "Title Caption": "Ils allerent donc chez leur bon voisin, qu'ils trouverent assis dans son lit.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 12",
+    "Image Dimension": "94 x 55",
+    "Page Dimension": "129 x 76",
+    "Commentary": "The barber and the priest talk with don Quixote to check if he is sane or insane, while the housekeeper and the niece observe them.\nThe composition is simple, but theatrical (great canopy).\nDrawing and engraving are good; more austere than in Lefebvre's illustrations.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame.\n2 - Lebarbier changes the figure of don Quixote designed by Lefebvre. Lefebvre's don Quixote is elder and with beard; Lebarbier's don Quixote is younger and without beard."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#115\">Jean-Jacques-François Le Barbier</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#95\">Louis-Michel Halbou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The barber and the priest talk with don Quixote to check if he is sane or insane, while the housekeeper and the niece observe them. <br/>The composition is simple, but theatrical (great canopy). <br/>Drawing and engraving are good; more austere than in Lefebvre's illustrations.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame. <br/>2 - Lebarbier changes the figure of don Quixote designed by Lefebvre. Lefebvre's don Quixote is elder and with beard; Lebarbier's don Quixote is younger and without beard."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1808-Paris-04-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-04-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-04-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-04-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-04-004.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-04-004",
+    "Illustration No.": "1",
+    "Illustrator": "Jean-Jacques-François Le Barbier",
+    "Engraver": "Louis-Michel Halbou",
+    "Lithographer": "",
+    "Title Caption": "Le bachelier Carrasco, suivi de la gouvernante, arriva dans ce moment.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 7",
+    "Subject": "7.2 Sansón Carrasco proposes DQ to be his squire",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 53",
+    "Image Dimension": "94 x 55",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Don Quixote, sat on his bed, has decided to start his third sally without Sancho, causing Sancho's sadness (see his face).\nThe housekeeper, frightened by don Quixote's intentions, has made Sansón Carrasco come to convince don Quixote to stay at home, but, by the contrary, Sansón Carrasco will encourage him to go out.\nDrawing and engraving are good; the composition is theatrical and simple, but not too much realistic.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#115\">Jean-Jacques-François Le Barbier</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#95\">Louis-Michel Halbou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.2 Sansón Carrasco proposes DQ to be his squire<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote, sat on his bed, has decided to start his third sally without Sancho, causing Sancho's sadness (see his face). <br/>The housekeeper, frightened by don Quixote's intentions, has made Sansón Carrasco come to convince don Quixote to stay at home, but, by the contrary, Sansón Carrasco will encourage him to go out. <br/>Drawing and engraving are good; the composition is theatrical and simple, but not too much realistic."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1808-Paris-04-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-04-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-04-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-04-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-04-005.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-04-005",
+    "Illustration No.": "1",
+    "Illustrator": "Jean-Jacques-François Le Barbier",
+    "Engraver": "Charles-Etienne (Stephen) Gaucher",
+    "Lithographer": "",
+    "Title Caption": "Aussitôt à pied, l'épée á la main, il court auprés du vaincu.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 125",
+    "Image Dimension": "96 x 53",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Well-known scene.\nIn the foreground, don Quixote has defeated the Knight of the Mirrors (Sansón Carrasco, fallen on the ground); notice don Quixote's threatening face.\nIn the background, the squire (Tomé Cecial with a big fake nose) looks at Sancho, who remains climbed on the tree.\nSancho's figure is forced; the figure of the Knight of the Mirrors is remarkable.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#115\">Jean-Jacques-François Le Barbier</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#77\">Charles-Etienne (Stephen) Gaucher</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Well-known scene. <br/>In the foreground, don Quixote has defeated the Knight of the Mirrors (Sansón Carrasco, fallen on the ground); notice don Quixote's threatening face. <br/>In the background, the squire (Tomé Cecial with a big fake nose) looks at Sancho, who remains climbed on the tree. <br/>Sancho's figure is forced; the figure of the Knight of the Mirrors is remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1808-Paris-04-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-04-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-04-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-04-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-04-006.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-04-006",
+    "Illustration No.": "1",
+    "Illustrator": "Jean-Jacques-François Le Barbier",
+    "Engraver": "Charles-Etienne (Stephen) Gaucher",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte vient avec beaucoup de courtoisie baiser la main de Dona Christine.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 DQ arrives at Don Diego’s house",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 175",
+    "Image Dimension": "95 x 53",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Original choice; don Quixote and Sancho Panza arrive at don Diego de Miranda's house, where they meet don Diego's wife, doña Cristina, and their son, don Lorenzo.\nSimple composition (all the characters in the foreground), but detailed and good setting (see accurate details: \"tobosescas tinajas\" or large pitchers).",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#115\">Jean-Jacques-François Le Barbier</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#77\">Charles-Etienne (Stephen) Gaucher</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 DQ arrives at Don Diego’s house<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Original choice; don Quixote and Sancho Panza arrive at don Diego de Miranda's house, where they meet don Diego's wife, doña Cristina, and their son, don Lorenzo. <br/>Simple composition (all the characters in the foreground), but detailed and good setting (see accurate details: \"tobosescas tinajas\" or large pitchers)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1808-Paris-04-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-04-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-04-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-04-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-04-007.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-04-007",
+    "Illustration No.": "1",
+    "Illustrator": "Jean-Jacques-François Le Barbier",
+    "Engraver": "Louis-Michel Halbou",
+    "Lithographer": "",
+    "Title Caption": "Basile, dit-elle, Basile, recevez ma main & ma foi.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 21",
+    "Subject": "21.1 Basilio’s deception\n21.2 Marriage of Basilio and Quiteria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 216",
+    "Image Dimension": "94 x 53",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Basilio, apparently stabbed by himself, gets married with Quiteria (both in the center of the composition).\nGood composition, with a great number of figures well-distributed around Basilio and Quiteria; in the left foreground, the priest; in the right foreground, don Quixote with a consenting gesture.\nElegant illustration of great quality.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#115\">Jean-Jacques-François Le Barbier</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#95\">Louis-Michel Halbou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.1 Basilio’s deception<br/>21.2 Marriage of Basilio and Quiteria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Basilio, apparently stabbed by himself, gets married with Quiteria (both in the center of the composition). <br/>Good composition, with a great number of figures well-distributed around Basilio and Quiteria; in the left foreground, the priest; in the right foreground, don Quixote with a consenting gesture. <br/>Elegant illustration of great quality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1808-Paris-05-001-e.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-05-001-e.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-05-001-e.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-05-001-e.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-05-001-e.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 31,
+   "filename": "1808-Paris-05-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-05-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-05-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-05-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-05-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 32,
+   "filename": "1808-Paris-05-002a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-05-002a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-05-002a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-05-002a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-05-002a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 33,
+   "filename": "1808-Paris-05-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-05-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-05-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-05-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-05-003.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-05-003",
+    "Illustration No.": "1",
+    "Illustrator": "Jean-Jacques-François Le Barbier",
+    "Engraver": "Jean Dambrun",
+    "Lithographer": "",
+    "Title Caption": "Notre héros courut le chercher à l'écurie et l'y trouva criblant de l'avoine.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 Story of the braying mayors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "V",
+    "Page Number": "f.p. 27",
+    "Image Dimension": "95 x 54",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Original choice; at the inn stable, don Quixote and Sancho Panza find the man that they had met before carrying arms and lances (one of the members of the braying mayors squadron).\nThe man had promised to tell them his story.\nGood drawing and engraving.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#115\">Jean-Jacques-François Le Barbier</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#52\">Jean Dambrun</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 Story of the braying mayors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Original choice; at the inn stable, don Quixote and Sancho Panza find the man that they had met before carrying arms and lances (one of the members of the braying mayors squadron). <br/>The man had promised to tell them his story. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "1808-Paris-05-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-05-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-05-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-05-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-05-004.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-05-004",
+    "Illustration No.": "1",
+    "Illustrator": "Jean-Jacques-François Le Barbier",
+    "Engraver": "Louis-Michel Halbou",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte, qui savoit nager comme un poisson, eut bientôt gagné la rive.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "V",
+    "Page Number": "f.p. 81",
+    "Image Dimension": "94 x 52",
+    "Page Dimension": "129 x 76",
+    "Commentary": "After the adventure of the enchanted boat in the river Ebro, don Quixote helps Sancho to go out of the water.\nOn the right, some millers.\nDespite the small format of the illustration, drawing and engraving are well-detailed and with quality.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#115\">Jean-Jacques-François Le Barbier</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#95\">Louis-Michel Halbou</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "After the adventure of the enchanted boat in the river Ebro, don Quixote helps Sancho to go out of the water. <br/>On the right, some millers. <br/>Despite the small format of the illustration, drawing and engraving are well-detailed and with quality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1808-Paris-05-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-05-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-05-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-05-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-05-005.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-05-005",
+    "Illustration No.": "1",
+    "Illustrator": "Jean-Jacques-François Le Barbier",
+    "Engraver": "Jean Dambrun",
+    "Lithographer": "",
+    "Title Caption": "La Doloride, sans ôter son voile vient se jeter aux pieds du duc, qui se hâta de la faire asseoir.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 38",
+    "Subject": "38.2 Arrival of Countess Trifaldi",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "V",
+    "Page Number": "f.p. 166",
+    "Image Dimension": "94 x 54",
+    "Page Dimension": "129 x 76",
+    "Commentary": "In the foreground, with a very marked engraving, Countess Trifaldi kneels before the Duke and the Duchess; don Quixote and Sancho observe them; Trifaldín (on the right) follows the Countess.\nIn the background, sketched, the retinue of \"dueñas\".\nDespite the small format of the illustration, drawing and engraving are very good.\nDeficient inking/printing (notice the reinue of \"dueñas\").",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#115\">Jean-Jacques-François Le Barbier</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#52\">Jean Dambrun</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "38.2 Arrival of Countess Trifaldi<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, with a very marked engraving, Countess Trifaldi kneels before the Duke and the Duchess; don Quixote and Sancho observe them; Trifaldín (on the right) follows the Countess. <br/>In the background, sketched, the retinue of \"dueñas\". <br/>Despite the small format of the illustration, drawing and engraving are very good. <br/>Deficient inking/printing (notice the reinue of \"dueñas\")."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1808-Paris-06-001-e.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-06-001-e.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-06-001-e.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-06-001-e.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-06-001-e.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 37,
+   "filename": "1808-Paris-06-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-06-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-06-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-06-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-06-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 38,
+   "filename": "1808-Paris-06-002a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-06-002a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-06-002a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-06-002a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-06-002a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 39,
+   "filename": "1808-Paris-06-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-06-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-06-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-06-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-06-003.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-06-003",
+    "Illustration No.": "1",
+    "Illustrator": "Jean-Jacques-François Le Barbier",
+    "Engraver": "François Godefroy",
+    "Lithographer": "",
+    "Title Caption": "Aux portes de sa capitale, Sancho trouva les principaux du peuple, qui venoient au devant de lui.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 SP arrives to Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "VI",
+    "Page Number": "f.p. 2",
+    "Image Dimension": "94 x 53",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Sancho Panza arrives to Barataria Island (a walled city) and he is welcome by the authorities; his donkey follows him.\nComposition organized as a triumph procession of a Roman Arch of Triumph.\nDespite the small format of the illustration, the drawing and the engraving are well-detailed.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#115\">Jean-Jacques-François Le Barbier</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#82\">François Godefroy</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 SP arrives to Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Sancho Panza arrives to Barataria Island (a walled city) and he is welcome by the authorities; his donkey follows him. <br/>Composition organized as a triumph procession of a Roman Arch of Triumph. <br/>Despite the small format of the illustration, the drawing and the engraving are well-detailed."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "1808-Paris-06-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-06-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-06-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-06-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-06-004.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-06-004",
+    "Illustration No.": "1",
+    "Illustrator": "Jean-Jacques-François Le Barbier",
+    "Engraver": "François Godefroy",
+    "Lithographer": "",
+    "Title Caption": "Vous êtes la trés digne épouse d'un trés illustre gouverneur.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 50",
+    "Subject": "50.1 Duchess’s page takes letter and presents to SP’s wife",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "VI",
+    "Page Number": "f.p. 64",
+    "Image Dimension": "94 x 53",
+    "Page Dimension": "129 x 76",
+    "Commentary": "The Duchess' page, knelt, takes letters and presents to Teresa Panza: \"una sarta de corales con extremos de oro\" (50:2).\nAccurate details to Cervantes' text: Teresa holds a tow ball.\nTeresica should appear barefoot.\nBucolic setting; small illustration, with good drawing and engraving.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame.\n2 - Composition copied (inverted) after Madrid: Ibarra, 1780."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#115\">Jean-Jacques-François Le Barbier</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#82\">François Godefroy</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "50.1 Duchess’s page takes letter and presents to SP’s wife<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The Duchess' page, knelt, takes letters and presents to Teresa Panza: \"una sarta de corales con extremos de oro\" (50:2). <br/>Accurate details to Cervantes' text: Teresa holds a tow ball. <br/>Teresica should appear barefoot. <br/>Bucolic setting; small illustration, with good drawing and engraving.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame. <br/>2 - Composition copied (inverted) after Madrid: Ibarra, 1780."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "1808-Paris-06-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-06-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-06-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-06-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-06-005.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-06-005",
+    "Illustration No.": "1",
+    "Illustrator": "Jean-Jacques-François Le Barbier",
+    "Engraver": "Jacques-Joseph Coiny",
+    "Lithographer": "",
+    "Title Caption": "Il se disposoit à briser les filets, lors-qu'il vit paroître deux jeunes bergeres.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "VI",
+    "Page Number": "f.p. 118",
+    "Image Dimension": "94 x 56",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Don Quixote tries to cut some nets when two shepherdesses appear to stop him; don Quixote and Sancho will eat with them and other shepherds in a tent (see detail in the background).\nIllustration of small format, but with drawing and engraving of quality.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#115\">Jean-Jacques-François Le Barbier</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#43\">Jacques-Joseph Coiny</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote tries to cut some nets when two shepherdesses appear to stop him; don Quixote and Sancho will eat with them and other shepherds in a tent (see detail in the background). <br/>Illustration of small format, but with drawing and engraving of quality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "1808-Paris-06-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/276/1808-Paris-06-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/276/1808-Paris-06-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/276/1808-Paris-06-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=276&image=1808-Paris-06-006.jpg"
+   },
+   "fields": {
+    "Image": "1808-Paris-06-006",
+    "Illustration No.": "1",
+    "Illustrator": "Jean-Jacques-François Le Barbier",
+    "Engraver": "Jacques-Joseph Coiny",
+    "Lithographer": "",
+    "Title Caption": "Mes amis, reprit le mourant, je vous demandois... je ne suis plus don Quichotte de la Manche.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.1 DQ falls ill and recovers his sanity",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "VI",
+    "Page Number": "f.p. 195",
+    "Image Dimension": "95 x 55",
+    "Page Dimension": "129 x 76",
+    "Commentary": "Lebarbier has chosen the very instant when don Quixote recovers his reason and becomes Alonso Quijano again.\nCenter of the composition: don Quixote under a great canopy, emphasized by the light.\nIn the foreground: Sancho (left) and the priest (right).\nIn the background: the housekeeper, the niece, the barber, Sansón Carrasco and the notary.\nDon Quixote's face is remarkable; good drawing and fine engraving appropriate for the small format of the illustration.\nEmotional scene, with some drama (see housekeeper and niece's faces).\nDeficient inking/printing.",
+    "Notes": "1 – Same plate first engraved for Paris: Didot L’Aîné-Deterville, 1799; now without frame."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#115\">Jean-Jacques-François Le Barbier</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#43\">Jacques-Joseph Coiny</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.1 DQ falls ill and recovers his sanity<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Lebarbier has chosen the very instant when don Quixote recovers his reason and becomes Alonso Quijano again. <br/>Center of the composition: don Quixote under a great canopy, emphasized by the light. <br/>In the foreground: Sancho (left) and the priest (right). <br/>In the background: the housekeeper, the niece, the barber, Sansón Carrasco and the notary. <br/>Don Quixote's face is remarkable; good drawing and fine engraving appropriate for the small format of the illustration. <br/>Emotional scene, with some drama (see housekeeper and niece's faces). <br/>Deficient inking/printing."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

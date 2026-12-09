@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=42&orderBy=1",
+  "listing_page": 42,
+  "listing_position": 839,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=485&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "485",
+ "fields": {
+  "Year": "c1930",
+  "Place": "New York",
+  "Publisher": "Miniature Dictionary Publishers",
+  "Title": "The Life and Achievements of Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "32mo",
+  "Index": "b. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Miniature edition in leather pouch, 55mm. Sole agent M. Minkus."
+ },
+ "fields_html": {
+  "Year": "<b>c1930</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/485/c1930-NY-Miniature-01-001-t-2.jpg\" target=\"_blank\">\n<i>The Life and Achievements of Don Quixote de la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/485/c1930-NY-Miniature-01-001-t-2.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=485&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/485.gif"
+ },
+ "edition_key": "485",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "c1930-NY-Miniature-01-001-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/485/c1930-NY-Miniature-01-001-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/485/c1930-NY-Miniature-01-001-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/485/c1930-NY-Miniature-01-001-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=485&image=c1930-NY-Miniature-01-001-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "c1930-NY-Miniature-01-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/485/c1930-NY-Miniature-01-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/485/c1930-NY-Miniature-01-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/485/c1930-NY-Miniature-01-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=485&image=c1930-NY-Miniature-01-001.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

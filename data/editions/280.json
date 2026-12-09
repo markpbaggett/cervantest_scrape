@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=18&orderBy=1",
+  "listing_page": 18,
+  "listing_position": 351,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=280&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "280",
+ "fields": {
+  "Year": "c1833",
+  "Place": "London",
+  "Publisher": "Richardson & Clarke",
+  "Title": "Don Quixote, or the Knight of the Woeful Countenance: A musical extravaganza, in two acts",
+  "Author": "G. Almar",
+  "Translator": "",
+  "Editor": "W. T. Moncrieff",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Adaptations",
+  "References": "A346",
+  "Library": "TAMU",
+  "Illustrations": "With an engraving by Landells and a drawing by Seymour.",
+  "Description": "A musical extravaganza played at the Surrey theater April 8, 1833, \"printed from the acted copy, with copious remarks, critical and explanatory, by W.T. Moncrieff, to which are added a description of the costume -- entrances and exits -- and the whole of the stage business.\""
+ },
+ "fields_html": {
+  "Year": "<b>c1833</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/280/1833-London-Richardson-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quixote, or the Knight of the Woeful Countenance: A musical extravaganza, in two acts </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/280/1833-London-Richardson-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=280&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/280.gif"
+ },
+ "edition_key": "280",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1833-London-Richardson-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/280/1833-London-Richardson-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/280/1833-London-Richardson-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/280/1833-London-Richardson-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=280&image=1833-London-Richardson-01-001-f.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1833-London-Richardson-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/280/1833-London-Richardson-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/280/1833-London-Richardson-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/280/1833-London-Richardson-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=280&image=1833-London-Richardson-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

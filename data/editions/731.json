@@ -1,0 +1,618 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=28&orderBy=1",
+  "listing_page": 28,
+  "listing_position": 542,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=731&orderBy=1&page=1",
+  "gallery_image_count": 17
+ },
+ "edition_id": "731",
+ "fields": {
+  "Year": "1882",
+  "Place": "Barcelona",
+  "Publisher": "Salvador Manero",
+  "Title": "El ingenioso hidalgo don Quijote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "2",
+  "Size": "F",
+  "Index": "b. Editions",
+  "References": "A273; RR179; GG246; S217; P52177; BN204",
+  "Library": "TAMU",
+  "Illustrations": "Includes a portrait of Cervantes and nine chapter illustrations designed by Ramón Puiggarí and engraved by Traver (portrait + four), Artigas (3) and Celestino Sadurní y Deop (2) and a double page map. It has the same illustrations first published in Barcelona: L. Obradors & P. Sulé, 1876. It also contains two extra illustrations in color by Apeles Mestre from 1879 Barcelona edition: \"Don Quijote armado caballero\" & \"Aventura de los rebaños y Pentalopín\".",
+  "Description": "Two tomes in one volume, published in the \"Biblioteca Ilustrada de Salvador Ribas\"."
+ },
+ "fields_html": {
+  "Year": "<b>1882</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-01-002-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo don Quijote de la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=731&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/731.gif"
+ },
+ "edition_key": "731",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1882-Barcelona-Manero-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1882-Barcelona-Manero-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "Ramón Puiggarí",
+    "Engraver": "Traver",
+    "Lithographer": "",
+    "Title Caption": "CERVANTES",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "Tome I (bound with tome II in 1 volume)",
+    "Page Number": "f. title page",
+    "Image Dimension": "195 x 134",
+    "Page Dimension": "306 x 204",
+    "Commentary": "Portrait of Cervantes following Castillo's model (Madrid: Ibarra, 1780) with light changes.\nIn an ornamental frame with an oil lamp above and several symbols underneath in reference to Cervantes as a writer (book, quill, laurel branch...), a soldier (sword) and his imprisonment (chains, jar of water and bread...); same symbols used by Johannot (Paris: Dubochet, 1836-37).\nDrawing and engraving acceptable, but with little quality; cold and lacking expression.",
+    "Notes": "1 - Same illustration first published in Barcelona: L. Obradors & P. Sulé, 1876."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#427\">Ramón Puiggarí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#428\">Traver</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Portrait of Cervantes following Castillo's model (Madrid: Ibarra, 1780) with light changes. <br/>In an ornamental frame with an oil lamp above and several symbols underneath in reference to Cervantes as a writer (book, quill, laurel branch...), a soldier (sword) and his imprisonment (chains, jar of water and bread...); same symbols used by Johannot (Paris: Dubochet, 1836-37). <br/>Drawing and engraving acceptable, but with little quality; cold and lacking expression."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1882-Barcelona-Manero-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1882-Barcelona-Manero-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1882-Barcelona-Manero-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1882-Barcelona-Manero-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Ramón Puiggarí",
+    "Engraver": "Artigas",
+    "Lithographer": "",
+    "Title Caption": "... En mitad de la leyenda alzó la mano, y dióle sobre el cuello un gran golpe...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "Tome I (bound with tome II in 1 volume)",
+    "Page Number": "f.p. 28",
+    "Image Dimension": "195 x 136",
+    "Page Dimension": "306 x 204",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper, holding a sword and a book; witnessing the scene, a boy holding a candle and two party girls (doña Tolosa and doña Molinera, holding don Quixote's spurs).\nWell-known scene and composition, resolved with little novelty.\nDrawing and engraving are quite acceptable; good light and shadow contrasts.",
+    "Notes": "1 - Same illustration first published in Barcelona: L. Obradors & P. Sulé, 1876."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#427\">Ramón Puiggarí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#429\">Artigas</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper, holding a sword and a book; witnessing the scene, a boy holding a candle and two party girls (doña Tolosa and doña Molinera, holding don Quixote's spurs). <br/>Well-known scene and composition, resolved with little novelty. <br/>Drawing and engraving are quite acceptable; good light and shadow contrasts."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1882-Barcelona-Manero-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1882-Barcelona-Manero-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Ramón Puiggarí",
+    "Engraver": "Artigas",
+    "Lithographer": "",
+    "Title Caption": "... Esto diciendo se entró por medio del escuadron de ovejas, y comenzó de alanceallas...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "Tome I (bound with tome II in 1 volume)",
+    "Page Number": "Between 98 and 99",
+    "Image Dimension": "225 x 315 (double page)",
+    "Page Dimension": "306 x 400 (double page)",
+    "Commentary": "Despite Sancho's advice (left background), don Quixote attacks a flock of sheep and the shepherds begin to stone him (right background).\nGood drawing and engraving and remarkable illustration; well-resolved movement and good figures; notice Rocinante, extremely lean, very ridiculous.",
+    "Notes": "1 - Same illustration first published in Barcelona: L. Obradors & P. Sulé, 1876."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#427\">Ramón Puiggarí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#429\">Artigas</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Despite Sancho's advice (left background), don Quixote attacks a flock of sheep and the shepherds begin to stone him (right background). <br/>Good drawing and engraving and remarkable illustration; well-resolved movement and good figures; notice Rocinante, extremely lean, very ridiculous."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1882-Barcelona-Manero-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1882-Barcelona-Manero-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "Tome I (bound with tome II in 1 volume)",
+    "Page Number": "f.p. 152",
+    "Image Dimension": "",
+    "Page Dimension": "306 x 204",
+    "Commentary": "",
+    "Notes": "1 - Same illustration first published in Barcelona: L. Obradors & P. Sulé, 1876."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1882-Barcelona-Manero-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1882-Barcelona-Manero-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Apeles Mestres",
+    "Engraver": "",
+    "Lithographer": "Lito-tipografía de Juan Aleu y Fugarull",
+    "Title Caption": "Este otro que á mis espaldas marcha es Pentapolin del arremangado brazo.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "Tome I (bound with tome II in 1 volume)",
+    "Page Number": "f.p. 220",
+    "Image Dimension": "190 x 132",
+    "Page Dimension": "306 x 204",
+    "Commentary": "Pentapolín of the Bare Arm's army of errant knights (among them, Timonel of Carcajona with a cat on his shield) and people of divers nations as imagined by don Quixote (flock of sheep).\nRemarkable and detailed representation and remarkable coloring.",
+    "Notes": "1 - Same illustration first published in Barcelona: Juan Aleu y Fugarull, 1879.\n2 - Wrongly-placed in chapter 34:1."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#401\">Apeles Mestres</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Pentapolín of the Bare Arm's army of errant knights (among them, Timonel of Carcajona with a cat on his shield) and people of divers nations as imagined by don Quixote (flock of sheep). <br/>Remarkable and detailed representation and remarkable coloring.",
+    "Notes": "1 - Same illustration first published in Barcelona: Juan Aleu y Fugarull, 1879. <br/>2 - Wrongly-placed in chapter 34:1."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1882-Barcelona-Manero-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1882-Barcelona-Manero-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Ramón Puiggarí",
+    "Engraver": "Celestino Sadurní y Deop",
+    "Lithographer": "",
+    "Title Caption": "¿Paréceos, caballeros, que tengo yo talle de ventero?",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "Tome I (bound with tome II in 1 volume)",
+    "Page Number": "f.p. 289",
+    "Image Dimension": "198 x 136",
+    "Page Dimension": "306 x 204",
+    "Commentary": "Four travelers (servants of don Luis' father) arrive to the inn and encounter don Quixote standing on Rocinante and with his hand tied to a window; they ask him if he is the innkeeper.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in Barcelona: L. Obradors & P. Sulé, 1876."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#427\">Ramón Puiggarí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#180\">Celestino Sadurní y Deop</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Four travelers (servants of don Luis' father) arrive to the inn and encounter don Quixote standing on Rocinante and with his hand tied to a window; they ask him if he is the innkeeper. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1882-Barcelona-Manero-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1882-Barcelona-Manero-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Ramón Puiggarí",
+    "Engraver": "Celestino Sadurní y Deop",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote vencido por el caballero de la Blanca Luna.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "Tome I (bound with tome II in 1 volume)",
+    "Page Number": "f.p. 310",
+    "Image Dimension": "135 x 195",
+    "Page Dimension": "204 x 306",
+    "Commentary": "Don Quixote defeated by the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona.\nIn the background, don Antonio Moreno, the viceroy, Sancho (running to help don Quixote) and others.\nWell-known scene and composition, resolved with little novelty.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in Barcelona: L. Obradors & P. Sulé, 1876."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#427\">Ramón Puiggarí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#180\">Celestino Sadurní y Deop</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote defeated by the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona. <br/>In the background, don Antonio Moreno, the viceroy, Sancho (running to help don Quixote) and others. <br/>Well-known scene and composition, resolved with little novelty. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1882-Barcelona-Manero-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1882-Barcelona-Manero-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 12,
+   "filename": "1882-Barcelona-Manero-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1882-Barcelona-Manero-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Ramón Puiggarí",
+    "Engraver": "Traver",
+    "Lithographer": "",
+    "Title Caption": "La grandeza del corazon de vuesa merced ya está bien declarada.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "Tome II (bound with tome I in 1 volume)",
+    "Page Number": "f.p. 94",
+    "Image Dimension": "200 x 139",
+    "Page Dimension": "306 x 204",
+    "Commentary": "Don Quixote, standing, ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it.\nWell-known scene and composition, resolved with little novelty.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in Barcelona: L. Obradors & P. Sulé, 1876."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#427\">Ramón Puiggarí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#428\">Traver</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, standing, ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it. <br/>Well-known scene and composition, resolved with little novelty. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1882-Barcelona-Manero-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1882-Barcelona-Manero-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Apeles Mestres",
+    "Engraver": "",
+    "Lithographer": "Lito-tipografía de Juan Aleu y Fugarull",
+    "Title Caption": "Y leyendo en su manual como que decía alguna devota oración....",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "Tome II (bound with tome I in 1 volume)",
+    "Page Number": "f.p. 150",
+    "Image Dimension": "187 x 131",
+    "Page Dimension": "306 x 204",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper, holding a book and a sword; also in the scene, a boy holding a candle, two party girls (doña Molinera and doña Tolosa) and some guests of the inn.\nWell-known scene, resolved without great novelty.\nPicturesque and realistic setting and remarkable use of light and shadow contrasts.",
+    "Notes": "1 - Same illustration first published in Barcelona: Juan Aleu Fugarull, 1879.\n2 - Wrongly-placed in chapter 27:2."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#401\">Apeles Mestres</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper, holding a book and a sword; also in the scene, a boy holding a candle, two party girls (doña Molinera and doña Tolosa) and some guests of the inn. <br/>Well-known scene, resolved without great novelty. <br/>Picturesque and realistic setting and remarkable use of light and shadow contrasts.",
+    "Notes": "1 - Same illustration first published in Barcelona: Juan Aleu Fugarull, 1879. <br/>2 - Wrongly-placed in chapter 27:2."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1882-Barcelona-Manero-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1882-Barcelona-Manero-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Ramón Puiggarí",
+    "Engraver": "Traver",
+    "Lithographer": "",
+    "Title Caption": "Aventura del barco encantado.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "Tome II (bound with tome I in 1 volume)",
+    "Page Number": "f.p. 157",
+    "Image Dimension": "197 x 134",
+    "Page Dimension": "306 x 204",
+    "Commentary": "Don Quixote and Sancho in the enchanted boat in river Ebro; the squire, knelt, prays while the knight brandishes his sword against the devils and enchanters that protect a castle (millers and mill, as imagined by don Quixote).\nThe most original illustration in the whole edition, quite imaginative.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in Barcelona: L. Obradors & P. Sulé, 1876."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#427\">Ramón Puiggarí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#428\">Traver</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho in the enchanted boat in river Ebro; the squire, knelt, prays while the knight brandishes his sword against the devils and enchanters that protect a castle (millers and mill, as imagined by don Quixote). <br/>The most original illustration in the whole edition, quite imaginative. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1882-Barcelona-Manero-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1882-Barcelona-Manero-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Ramón Puiggarí",
+    "Engraver": "Traver",
+    "Lithographer": "",
+    "Title Caption": "Sabrosa plática que la duquesa y sus doncellas pasaron con Sancho Panza.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 33",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "Tome II (bound with tome I in 1 volume)",
+    "Page Number": "f.p. 181",
+    "Image Dimension": "194 x 134",
+    "Page Dimension": "306 x 204",
+    "Commentary": "Sancho and the Duchess talking about Dulcinea's enchantment; also in the scene, several maidens and doña Rodríguez.\nGood drawing and engraving; very detailed and rich setting and remarkable figures; notice Sancho's expression or doña Rodríguez' serious look.",
+    "Notes": "1 - Same illustration first published in Barcelona: L. Obradors & P. Sulé, 1876."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#427\">Ramón Puiggarí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#428\">Traver</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho and the Duchess talking about Dulcinea's enchantment; also in the scene, several maidens and doña Rodríguez. <br/>Good drawing and engraving; very detailed and rich setting and remarkable figures; notice Sancho's expression or doña Rodríguez' serious look."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1882-Barcelona-Manero-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1882-Barcelona-Manero-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Ramón Puiggarí",
+    "Engraver": "Celestino Sadurní y Deop",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote vencido por el caballero de la Blanca Luna.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "Tome II (bound with tome I in 1 volume)",
+    "Page Number": "f.p. 337",
+    "Image Dimension": "135 x 195",
+    "Page Dimension": "204 x 306",
+    "Commentary": "Don Quixote defeated by the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona.\nIn the background, don Antonio Moreno, the viceroy, Sancho (running to help don Quixote) and others.\nWell-known scene and composition, resolved with little novelty.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in Barcelona: L. Obradors & P. Sulé, 1876."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#427\">Ramón Puiggarí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#180\">Celestino Sadurní y Deop</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote defeated by the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona. <br/>In the background, don Antonio Moreno, the viceroy, Sancho (running to help don Quixote) and others. <br/>Well-known scene and composition, resolved with little novelty. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1882-Barcelona-Manero-02-008-m.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/731/1882-Barcelona-Manero-02-008-m.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/731/1882-Barcelona-Manero-02-008-m.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/731/1882-Barcelona-Manero-02-008-m.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=731&image=1882-Barcelona-Manero-02-008-m.jpg"
+   },
+   "fields": {
+    "Image": "1882-Barcelona-Manero-02-008-m",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "MAPA DE UNA PORCION DEL REYNO DE ESPAÑA que comprende los parages por donde anduvo DON QUIJOTE y los sitios de sus aventuras",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Map",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Tome II (bound with tome I in 1 volume)",
+    "Page Number": "Between 378 and 379",
+    "Image Dimension": "256 x 362 (double page)",
+    "Page Dimension": "306 x 400 (double page)",
+    "Commentary": "Map of Central and East Spain with don Quixote's route based on the map published in Madrid: Ibarra, 1780.\nIt includes the same references to 35 spots (first sally: 4; second sally: 12; third sally: 19) but a different ornamental vignette with don Quixote's arms.",
+    "Notes": "1 - Same map first published in Barcelona: L. Obradors & P. Sulé, 1876."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Map<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Map of Central and East Spain with don Quixote's route based on the map published in Madrid: Ibarra, 1780. <br/>It includes the same references to 35 spots (first sally: 4; second sally: 12; third sally: 19) but a different ornamental vignette with don Quixote's arms."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

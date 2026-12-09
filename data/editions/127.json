@@ -1,0 +1,628 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=22&orderBy=1",
+  "listing_page": 22,
+  "listing_position": 425,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=127&orderBy=1&page=1",
+  "gallery_image_count": 16
+ },
+ "edition_id": "127",
+ "fields": {
+  "Year": "1853",
+  "Place": "New York",
+  "Publisher": "D. Appleton",
+  "Title": "Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "Peter Motteux; Charles Jarvis; Tobias Smollett",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "S431; G834; P52554; RR508; A198; RR503; GG205-206",
+  "Library": "TAMU",
+  "Illustrations": "Includes a frontispiece and 14 chapter illustrations engraved by John William Orr (xylographies). They are copies after John Gilbert's illustrations (London: Charles Daly, 1842; also in London: Bohn, 1842). \"El inglés John Gilbert fue un hábil, jugoso y afortunado continuador de la obra vulgarizadora de Johannot\" (GG205-206). Also in New York: Appleton, 1857.",
+  "Description": "First edition thus. It is a revised translation. Cushing's copy lacks one illustration (DQ received by party girls at the inn)."
+ },
+ "fields_html": {
+  "Year": "<b>1853</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-000-t.jpg\" target=\"_blank\">\n<i>Don Quixote de la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-000-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=127&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/127.gif"
+ },
+ "edition_key": "127",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1853-NewYork-Appleton-01-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1853-NewYork-Appleton-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Frontispiece with don Quixote and Sancho, Cervantes' portrait and the scrutiny of don Quixote's library",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes\n02.2 Quixote illustration",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 1",
+    "Image Dimension": "188 x 93",
+    "Page Dimension": "229 x 145",
+    "Commentary": "In the center, don Quixote and Sancho according to their canonical image; they appear over a pedestal, where the scene of the scrutiny of don Quixote's library is represented, and surrounded by a frame elaborated with different elements (Dulcinea, almost as a divine vision, damsels, castles, knights, enchanters, dragons, armies...).\nIn the lower part, Cervantes' portrait, arms, the basin and a sand clock.\nThe frontispiece is in keeping with Romanticism liking for joining reality with don Quixote's fantasies.",
+    "Notes": "1 - Excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>02.2 Quixote illustration<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In the center, don Quixote and Sancho according to their canonical image; they appear over a pedestal, where the scene of the scrutiny of don Quixote's library is represented, and surrounded by a frame elaborated with different elements (Dulcinea, almost as a divine vision, damsels, castles, knights, enchanters, dragons, armies...). <br/>In the lower part, Cervantes' portrait, arms, the basin and a sand clock. <br/>The frontispiece is in keeping with Romanticism liking for joining reality with don Quixote's fantasies."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1853-NewYork-Appleton-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-002.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1853-NewYork-Appleton-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted at the inn by the innkeeper",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 47",
+    "Image Dimension": "111 x 93",
+    "Page Dimension": "229 x 145",
+    "Commentary": "Well-known scene; resolved with the basic composition. the innkeeper with the book and the sword, don Quixote knelt down, doña Tolosa, doña Molinera and the boy with a candle (accurate to Cervantes' text).\nThe light and shade effects produced by the candle are quite remarkable; we do not see the candle, hidden by the boy, but we see the light reflected on don Quixote and the innkeeper, who are highlighted.\nThe drawing for the two women is \"careless\".",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). Now, the inking is lighter than in 1842, so the white and black contrasts are not as good as in the original."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Well-known scene; resolved with the basic composition. the innkeeper with the book and the sword, don Quixote knelt down, doña Tolosa, doña Molinera and the boy with a candle (accurate to Cervantes' text). <br/>The light and shade effects produced by the candle are quite remarkable; we do not see the candle, hidden by the boy, but we see the light reflected on don Quixote and the innkeeper, who are highlighted. <br/>The drawing for the two women is \"careless\"."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1853-NewYork-Appleton-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the Basque Lady",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 9",
+    "Subject": "9.2 Conclusion of adventure with Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 65",
+    "Image Dimension": "111 x 93",
+    "Page Dimension": "229 x 145",
+    "Commentary": "Gilbert, with certain originallity, did not choose the well-known fight between don Quixote and the Basque, but this later moment; tha Basque Lady asks don Quixote not tu hurt the defeated Basque (lying almost dead behind don Quixote).\nDon Quixote appears with a gesture of victory and clemency too.\nThe engraving in women's dresses (see shading and pleats) is quite remarkable.",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "9.2 Conclusion of adventure with Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Gilbert, with certain originallity, did not choose the well-known fight between don Quixote and the Basque, but this later moment; tha Basque Lady asks don Quixote not tu hurt the defeated Basque (lying almost dead behind don Quixote). <br/>Don Quixote appears with a gesture of victory and clemency too. <br/>The engraving in women's dresses (see shading and pleats) is quite remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1853-NewYork-Appleton-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's blanketing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 92",
+    "Image Dimension": "113 x 93",
+    "Page Dimension": "229 x 145",
+    "Commentary": "Well-known scene and with the same basic composition since Savery (Dordrecht: Savery, 1657). In the foreground, Sancho's blanketing, while, in the background, don Quixote remains behind the inn wall.\nSome of the faces and expressions of the men blanketing Sancho are quite remarkable; they are absolute caricatures (see one of them looking directly to the viewer and laughing).",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Well-known scene and with the same basic composition since Savery (Dordrecht: Savery, 1657). In the foreground, Sancho's blanketing, while, in the background, don Quixote remains behind the inn wall. <br/>Some of the faces and expressions of the men blanketing Sancho are quite remarkable; they are absolute caricatures (see one of them looking directly to the viewer and laughing)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1853-NewYork-Appleton-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote meeting the Princess Micomicona",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 149",
+    "Image Dimension": "113 x 93",
+    "Page Dimension": "229 x 145",
+    "Commentary": "The scene is well-known; Dorotea keels down before don Quixote introducing herself as the Princess Micomicona; Sancho and the barber, disguised with a beard, oberve them.\nHowever, this print is quite remarkable because of its marked white and black contrasts; drawing is agile and free, without stopping in too many details.",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The scene is well-known; Dorotea keels down before don Quixote introducing herself as the Princess Micomicona; Sancho and the barber, disguised with a beard, oberve them. <br/>However, this print is quite remarkable because of its marked white and black contrasts; drawing is agile and free, without stopping in too many details."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1853-NewYork-Appleton-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote returning to his home in an oxcart",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 225",
+    "Image Dimension": "111 x 93",
+    "Page Dimension": "229 x 145",
+    "Commentary": "Don Quixote returns to his house into a cage on an oxcart and is received by the housekeeper and his niece.\nPrint of great quality where three faces have been highlighted: the ones of don Quixote, sticking out his head through the bars of the cage, the housekeeper and the niece; their expressions are excellent.\nCertain picturesquism in details (the carter, the church tower, the dog, the cart...).",
+    "Notes": "1 - Wrongly-placed in chapter 46:1; it corresponds to chapter 52:1. This mistake is due to a different reading of the scene: don Quixote leaving the inn while the innkeeper's wife and her daughter pretend to cry.\n2 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote returns to his house into a cage on an oxcart and is received by the housekeeper and his niece. <br/>Print of great quality where three faces have been highlighted: the ones of don Quixote, sticking out his head through the bars of the cage, the housekeeper and the niece; their expressions are excellent. <br/>Certain picturesquism in details (the carter, the church tower, the dog, the cart...).",
+    "Notes": "1 - Wrongly-placed in chapter 46:1; it corresponds to chapter 52:1. This mistake is due to a different reading of the scene: don Quixote leaving the inn while the innkeeper's wife and her daughter pretend to cry. <br/>2 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1853-NewYork-Appleton-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote fighting with one penitent",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 242",
+    "Image Dimension": "115 x 96",
+    "Page Dimension": "229 x 145",
+    "Commentary": "Don Quixote and the penitent's figures appears in opposing movements; the penintent with his back turned on the viewer (as a wide white spot that attracts the viewer's attention) and don Quixote looking towards the foreground (see his eyes and mad expression).\nPrint of quality.",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - In London: Charles Daly, 1842, previous to this illustration, it also appeared Don Quixote and the wineskins; now, it is not represented (it did not appear in London: Bohn, 1842 either)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and the penitent's figures appears in opposing movements; the penintent with his back turned on the viewer (as a wide white spot that attracts the viewer's attention) and don Quixote looking towards the foreground (see his eyes and mad expression). <br/>Print of quality.",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - In London: Charles Daly, 1842, previous to this illustration, it also appeared <i>Don Quixote and the wineskins</i>; now, it is not represented (it did not appear in London: Bohn, 1842 either)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1853-NewYork-Appleton-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the enchanted Dulcinea",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 284",
+    "Image Dimension": "112 x 93",
+    "Page Dimension": "229 x 145",
+    "Commentary": "Well-known scene; don Quixote kneels down before a peasant girl introduced by Sancho as Dulcinea.\nFrom the whole edition, this illustration has the most \"careless\" and \"free\" drawing/engraving; the effects are quite interesting (see the faces of the three peasant girls, almost deformed).\nDon Quixote's expression, almost in ecstasy, is remarkable too.",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Well-known scene; don Quixote kneels down before a peasant girl introduced by Sancho as Dulcinea. <br/>From the whole edition, this illustration has the most \"careless\" and \"free\" drawing/engraving; the effects are quite interesting (see the faces of the three peasant girls, almost deformed). <br/>Don Quixote's expression, almost in ecstasy, is remarkable too."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1853-NewYork-Appleton-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote with Montesinos and Durandarte",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ’s tale of his experience in the cave",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 327",
+    "Image Dimension": "113 x 93",
+    "Page Dimension": "229 x 145",
+    "Commentary": "Montesinos, knelt down, introduces Durandarte to don Quixote; Durandarte remains dead on his tomb.\nThe detailed architectural setting is quite remarkable; in keeping with Romanticism liking for Arabian architecture (picturesque).",
+    "Notes": "1 - Excellent copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842); now, the figures are lighlty less worked."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ’s tale of his experience in the cave<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Montesinos, knelt down, introduces Durandarte to don Quixote; Durandarte remains dead on his tomb. <br/>The detailed architectural setting is quite remarkable; in keeping with Romanticism liking for Arabian architecture (picturesque)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1853-NewYork-Appleton-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho talking to the Duchess",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 33",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 363",
+    "Image Dimension": "111 x 93",
+    "Page Dimension": "229 x 145",
+    "Commentary": "Group of quite remarkable figures; see the contrast among Sancho (very detailed and realistic), the Duchess and her maidens (more stylized and idealized) and doña Rodríguez (with a severe face).\nThe engraving in the black dress of one maiden is masterly.",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Group of quite remarkable figures; see the contrast among Sancho (very detailed and realistic), the Duchess and her maidens (more stylized and idealized) and doña Rodríguez (with a severe face). <br/>The engraving in the black dress of one maiden is masterly."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1853-NewYork-Appleton-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Countes Trifaldi",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 38",
+    "Subject": "38.2 Arrival of Countess Trifaldi",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 376",
+    "Image Dimension": "111 x 93",
+    "Page Dimension": "229 x 145",
+    "Commentary": "The scene is well-known; Countes Trifaldi kneels down before the Duke, the Duchess and don Quixote asking for the knight's help. Also Sancho, two pages (of three holding Trifaldi's skirt), Trifaldín and some dueñas.\nGilbert makes a big mistake: he has represented Trifaldi without beard.\nTrifaldín's figure, in the background holding a big sword, is quite remarkable.",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - \"Todo parece hecho aquí a la buena de Dios: el duque luce en su pecho el toisón de oro. ¡Adelante, no importa!\" (GG206)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "38.2 Arrival of Countess Trifaldi<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The scene is well-known; Countes Trifaldi kneels down before the Duke, the Duchess and don Quixote asking for the knight's help. Also Sancho, two pages (of three holding Trifaldi's skirt), Trifaldín and some dueñas. <br/>Gilbert makes a big mistake: he has represented Trifaldi without beard. <br/>Trifaldín's figure, in the background holding a big sword, is quite remarkable.",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - \"Todo parece hecho aquí a la buena de Dios: el duque luce en su pecho el toisón de oro. ¡Adelante, no importa!\" (GG206)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1853-NewYork-Appleton-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho judging the man accused by a woman",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 SP’s judgments at Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 399",
+    "Image Dimension": "110 x 93",
+    "Page Dimension": "229 x 145",
+    "Commentary": "In Barataria, Sancho judges a man accused of raping a woman.\nThere is a good contrast between the figures of the accused man and the accusing woman (restless) and Sancho (calm and serene).",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 SP’s judgments at Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In Barataria, Sancho judges a man accused of raping a woman. <br/>There is a good contrast between the figures of the accused man and the accusing woman (restless) and Sancho (calm and serene)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1853-NewYork-Appleton-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho leaving Barataria Island",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 428",
+    "Image Dimension": "111 x 93",
+    "Page Dimension": "229 x 145",
+    "Commentary": "Sancho, already on his donkey, says goodbye to the secretary and the majordomo before leaving Barataria Island. On the left, Pedro Recio; his well-detailed face is remarkable.",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1853-NewYork-Appleton-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/127/1853-NewYork-Appleton-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/127/1853-NewYork-Appleton-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/127/1853-NewYork-Appleton-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=127&image=1853-NewYork-Appleton-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1853-NewYork-Appleton-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "John Gilbert (copied after)",
+    "Engraver": "John William Orr",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote dancing in don Antonio's house",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 460",
+    "Image Dimension": "111 x 93",
+    "Page Dimension": "229 x 145",
+    "Commentary": "Print of great quality; don Quixote, with a severe face and a ridiculous figure, appears dancing in don Antonio Moreno's house with two young ladies. Their movements have been well-resolved with the lines of the clothes.\nIn the background, don Antonio, his wife and friends.\nDon Quixote's figure is quite remarkable and interesting.\nThe setting, with some details to suggest the inside of a rich house, is good.",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842).\n2 - Gilbert's original illustrations set included don Quixote's death/last will as last scene (see in London: Charles Daly, 1842 and London: Bohn, 1842); now, it is not included."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#150\">John William Orr</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Print of great quality; don Quixote, with a severe face and a ridiculous figure, appears dancing in don Antonio Moreno's house with two young ladies. Their movements have been well-resolved with the lines of the clothes. <br/>In the background, don Antonio, his wife and friends. <br/>Don Quixote's figure is quite remarkable and interesting. <br/>The setting, with some details to suggest the inside of a rich house, is good.",
+    "Notes": "1 - Excellent and highly-detailed copy after Gilbert's illustration (London: Charles Daly, 1842 and London: Bohn, 1842). <br/>2 - Gilbert's original illustrations set included don Quixote's death/last will as last scene (see in London: Charles Daly, 1842 and London: Bohn, 1842); now, it is not included."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

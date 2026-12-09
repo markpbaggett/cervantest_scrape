@@ -1,0 +1,316 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=51&orderBy=1",
+  "listing_page": 51,
+  "listing_position": 1010,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1223&orderBy=1&page=1",
+  "gallery_image_count": 7
+ },
+ "edition_id": "1223",
+ "fields": {
+  "Year": "1955",
+  "Place": "Milano",
+  "Publisher": "Fratelli Fabbri Editori",
+  "Title": "Don Chisciotte",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ITA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contais four color full page illustrations by Sandro Nardini. Pictorial cover.",
+  "Description": "Number 24 in the collection \"I capolavori\" for young readers."
+ },
+ "fields_html": {
+  "Year": "<b>1955</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1223/1955-Milano-Fratelli-01-002-t.jpg\" target=\"_blank\">\n<i>Don Chisciotte</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1223/1955-Milano-Fratelli-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1223&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1223.gif"
+ },
+ "edition_key": "1223",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1955-Milano-Fratelli-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1223/1955-Milano-Fratelli-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1223/1955-Milano-Fratelli-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1223/1955-Milano-Fratelli-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1223&image=1955-Milano-Fratelli-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1955-Milano-Fratelli-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Sandro Nardini",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho on Clavileño",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Front cover",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "165 x 150",
+    "Page Dimension": "223 x 160",
+    "Commentary": "Don Quixote and Sancho, both blindfolded and mounted on wooden horse Clavileño while the fireworks begin to explode.",
+    "Notes": "1 - Same illus. f.p. 108."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#619\">Sandro Nardini</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1955-Milano-Fratelli-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1223/1955-Milano-Fratelli-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1223/1955-Milano-Fratelli-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1223/1955-Milano-Fratelli-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1223&image=1955-Milano-Fratelli-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1955-Milano-Fratelli-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1955-Milano-Fratelli-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1223/1955-Milano-Fratelli-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1223/1955-Milano-Fratelli-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1223/1955-Milano-Fratelli-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1223&image=1955-Milano-Fratelli-01-003-t-2.jpg"
+   },
+   "fields": {
+    "Image": "1955-Milano-Fratelli-01-003-t-2",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1955-Milano-Fratelli-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1223/1955-Milano-Fratelli-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1223/1955-Milano-Fratelli-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1223/1955-Milano-Fratelli-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1223&image=1955-Milano-Fratelli-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1955-Milano-Fratelli-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Sandro Nardini",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... movendo la lancia, infilzava senza pietà pecore e montoni...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 12",
+    "Image Dimension": "210 x 153",
+    "Page Dimension": "223 x 160",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a flock of sheep.\nWell-known scene, influenced by 19th century German illustrations for children.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#619\">Sandro Nardini</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a flock of sheep. <br/>Well-known scene, influenced by 19th century German illustrations for children."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1955-Milano-Fratelli-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1223/1955-Milano-Fratelli-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1223/1955-Milano-Fratelli-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1223/1955-Milano-Fratelli-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1223&image=1955-Milano-Fratelli-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1955-Milano-Fratelli-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Sandro Nardini",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... ritto in arcioni, sfida gli invisibili nemici della notte...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 44",
+    "Image Dimension": "210 x 153",
+    "Page Dimension": "223 x 160",
+    "Commentary": "Don Quixote, mounted on Rocinante, hears some frightening sounds at night.\nQuite free reading of Cervantes' text.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#619\">Sandro Nardini</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, hears some frightening sounds at night. <br/>Quite free reading of Cervantes' text."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1955-Milano-Fratelli-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1223/1955-Milano-Fratelli-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1223/1955-Milano-Fratelli-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1223/1955-Milano-Fratelli-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1223&image=1955-Milano-Fratelli-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1955-Milano-Fratelli-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Sandro Nardini",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... poi si rigiró lentamente, accovacciandosi tranquillo...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 76",
+    "Image Dimension": "210 x 153",
+    "Page Dimension": "223 x 160",
+    "Commentary": "Don Quixote stands ready to fight with a lion, but the animal remains into the cage showing its back.\nWell-known scene, influenced by 19th century German illustrations for children.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#619\">Sandro Nardini</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote stands ready to fight with a lion, but the animal remains into the cage showing its back. <br/>Well-known scene, influenced by 19th century German illustrations for children."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1955-Milano-Fratelli-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1223/1955-Milano-Fratelli-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1223/1955-Milano-Fratelli-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1223/1955-Milano-Fratelli-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1223&image=1955-Milano-Fratelli-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1955-Milano-Fratelli-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Sandro Nardini",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... al primo contatto col fuoco, fu un'esplosione generale.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 108",
+    "Image Dimension": "210 x 153",
+    "Page Dimension": "223 x 160",
+    "Commentary": "Don Quixote and Sancho, both blindfolded and mounted on wooden horse Clavileño while the fireworks begin to explode.",
+    "Notes": "1 - Same illus. reproduced in front cover."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#619\">Sandro Nardini</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  }
+ ]
+}

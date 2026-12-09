@@ -1,0 +1,946 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=28&orderBy=1",
+  "listing_page": 28,
+  "listing_position": 554,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=174&orderBy=1&page=1",
+  "gallery_image_count": 31
+ },
+ "edition_id": "174",
+ "fields": {
+  "Year": "1884",
+  "Place": "Paris",
+  "Publisher": "Librairie des Bibliophiles",
+  "Title": "L´Histoire de Don Quichotte de la Manche, par Michel Cervantès",
+  "Author": "",
+  "Translator": "C. Oudin and F. de Rosset",
+  "Editor": "E. Gebhart",
+  "Lang.": "FRE",
+  "Vol.": "6",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "A298; S697; RR391; GG28-32",
+  "Library": "TAMU",
+  "Illustrations": "Contains a portrait of Cervantes designed by Jean-Paul Laurens after Alonso del Arco's painting (although in the illustration it is said after Juan de Jáuregui's) and engraved by Ricardo de los Ríos. There are 17 chapter illustrations designed by Jules Worms and engraved by Ricardo de los Ríos and a vignette designed by J. W. (Jules Worms) and engraved by F. S., which is used twice per volume as an emblem in the title pages.\nThese are not the same etchings by Ricardo de los Ríos appeared in London: Nimmo & Bain, 1880.\n\"Las láminas que adornan esta edición son hermosos aguafuertes del notable artista español R. de los Ríos\" (Río y Rico).",
+  "Description": "Édition Jouaust. Preface by Émile Gebhart.\n\"Una edición de gran lujo\" (Río y rico)."
+ },
+ "fields_html": {
+  "Year": "<b>1884</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-01-000-t.jpg\" target=\"_blank\">\n<i>L´Histoire de Don Quichotte de la Manche, par Michel Cervantès</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-01-000-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=174&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/174.gif"
+ },
+ "edition_key": "174",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1884-Paris-01-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-01-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-01-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-01-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-01-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1884-Paris-01-000a-a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-01-000a-a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-01-000a-a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-01-000a-a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-01-000a-a.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1884-Paris-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "Jean-Paul Laurens (after Juan de Jáuregui)",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "CERVANTES. D'après la tableau de Juan de Jauregui. Dessiné par J. P. Laurens.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Portrait",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "104 x 73",
+    "Page Dimension": "173 x 108",
+    "Commentary": "Cervantes' portrait in an oval frame and resting on a base with his name inscribed on it.\nAlthough the use of etching is quite acceptable for the face, the whole image seems disproportionate.",
+    "Notes": "1 - Despite the caption \"D'après le tableau de Juan de Jauregui\", this painting was attributed to Alonso del Arco.\n2 - Based on the first portrait donated to the Royal Academy by the Conde del Águila in 1773.\n3 - Same painting used by José del Castillo to design the portrait for Madrid: Ibarra, 1780."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Cervantes' portrait in an oval frame and resting on a base with his name inscribed on it. <br/>Although the use of etching is quite acceptable for the face, the whole image seems disproportionate.",
+    "Notes": "1 - Despite the caption \"D'après le tableau de Juan de Jauregui\", this painting was attributed to Alonso del Arco. <br/>2 - Based on the first portrait donated to the Royal Academy by the Conde del Águila in 1773. <br/>3 - Same painting used by José del Castillo to design the portrait for Madrid: Ibarra, 1780."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1884-Paris-01-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-01-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-01-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-01-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-01-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1884-Paris-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-01-002.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-01-002",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "LA VEILLÉE DES ARMES",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 DQ at inn\n3.2 Vigil of arms",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 30",
+    "Image Dimension": "100 x 71",
+    "Page Dimension": "173 x 108",
+    "Commentary": "Don Quixote at the inn courtyard during the vigil of his arms, holding his lance and shield.\nAccurate to Cervantes' text, the armour and arms are placed on a water trough next to a well.\nIn the background, the muleteer arriving.\nDrawing and engraving are excellent; very remarkable style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 DQ at inn<br/>3.2 Vigil of arms<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote at the inn courtyard during the vigil of his arms, holding his lance and shield. <br/>Accurate to Cervantes' text, the armour and arms are placed on a water trough next to a well. <br/>In the background, the muleteer arriving. <br/>Drawing and engraving are excellent; very remarkable style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1884-Paris-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "ARRIVÉE À LA TAVERNE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.4 DQ and SP arrive at the second inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 163",
+    "Image Dimension": "100 x 71",
+    "Page Dimension": "173 x 108",
+    "Commentary": "After having been beaten by a group of yangüeses, don Quixote is taken by Sancho to Juan Palomeque's inn.\nDon Quixote arrives at the inn mounted on Sancho's donkey and Rocinante carries his arms.\nDrawing, shading and engraving are excellent; very remarkable style; detailed figures with fine etching line.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.4 DQ and SP arrive at the second inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "After having been beaten by a group of yangüeses, don Quixote is taken by Sancho to Juan Palomeque's inn. <br/>Don Quixote arrives at the inn mounted on Sancho's donkey and Rocinante carries his arms. <br/>Drawing, shading and engraving are excellent; very remarkable style; detailed figures with fine etching line."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1884-Paris-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "LE BAUME DE FIER-À-BRAS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Balsam of Fierabrás taken by DQ and SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 189",
+    "Image Dimension": "100 x 71",
+    "Page Dimension": "173 x 108",
+    "Commentary": "At Juan Palomeque's inn, don Quixote preparing Fierabrás' balsam; Sancho, the innkeeper and an officer of the Holy Brotherhood (cuadrillero) observe him.\nScene represented in the very instant when don Quixote blesses the oil-bottle (flask) with some paternosters, ave-marias, credos and salves, accompanying each word with a cross by way of benediction.\nDrawing, shading and engraving are excellent; very remarkable use of light and shadow effects.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Balsam of Fierabrás taken by DQ and SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "At Juan Palomeque's inn, don Quixote preparing Fierabrás' balsam; Sancho, the innkeeper and an officer of the Holy Brotherhood (cuadrillero) observe him. <br/>Scene represented in the very instant when don Quixote blesses the oil-bottle (flask) with some paternosters, ave-marias, credos and salves, accompanying each word with a cross by way of benediction. <br/>Drawing, shading and engraving are excellent; very remarkable use of light and shadow effects."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1884-Paris-02-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-02-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-02-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-02-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-02-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1884-Paris-02-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-02-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-02-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-02-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-02-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-02-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "L'ARMET DE MAMBRIN",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 1",
+    "Image Dimension": "100 x 71",
+    "Page Dimension": "173 x 108",
+    "Commentary": "The barber throws himself from his mule on the ground to avoid don Quixote's attack.\nSancho observes the scene from the background.\nThe barber basin (Mambrino's helmet) remains fallen on the ground.\nDrawing, shading and engraving are excellent; although don Quixote's and Sancho's figures are undetailed, the effect of the whole illustration is very remarkable",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "The barber throws himself from his mule on the ground to avoid don Quixote's attack. <br/>Sancho observes the scene from the background. <br/>The barber basin (Mambrino's helmet) remains fallen on the ground. <br/>Drawing, shading and engraving are excellent; although don Quixote's and Sancho's figures are undetailed, the effect of the whole illustration is very remarkable"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1884-Paris-02-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-02-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-02-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-02-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-02-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1884-Paris-02-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-02-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-02-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-02-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-02-002.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-02-002",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "RENCONTRE DE DOROTHÉE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 143",
+    "Image Dimension": "100 x 71",
+    "Page Dimension": "173 x 108",
+    "Commentary": "Dorotea is surprised by the priest, barber and Cardenio while she is washing her feet into a small river and \"combing\" her hair.\nDrawing and engraving are excellent; remarkable quick sketching style with fine etching lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Dorotea is surprised by the priest, barber and Cardenio while she is washing her feet into a small river and \"combing\" her hair. <br/>Drawing and engraving are excellent; remarkable quick sketching style with fine etching lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1884-Paris-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "ANDRÉ RETROUVE DON QUICHOTTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.2 Reappearance of Andrés",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 204",
+    "Image Dimension": "100 x 71",
+    "Page Dimension": "173 x 108",
+    "Commentary": "Andrés knelt before don Quixote and embracing her leg; don Quixote explains to Sancho, princess Micomicona (Dorotea), barber and Cardenio (the priest should appear too) who is Andrés and the episode when he freed him from Juan Haldudo.\nDrawing and engraving are excellent; don Quixote's figure is specially remarkable; notice his face and gesture.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.2 Reappearance of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Andrés knelt before don Quixote and embracing her leg; don Quixote explains to Sancho, princess Micomicona (Dorotea), barber and Cardenio (the priest should appear too) who is Andrés and the episode when he freed him from Juan Haldudo. <br/>Drawing and engraving are excellent; don Quixote's figure is specially remarkable; notice his face and gesture."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1884-Paris-03-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-03-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-03-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-03-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-03-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 14,
+   "filename": "1884-Paris-03-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-03-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-03-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-03-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-03-001.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-03-001",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "ARRIVÉE DE LA MAURESQUE À LA TAVERNE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 37",
+    "Subject": "37.2 Arrival at inn of captive and Moorish woman (Zoraida)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 32",
+    "Image Dimension": "100 x 71",
+    "Page Dimension": "173 x 108",
+    "Commentary": "The captive, Ruy Pérez de Viedma, and Zoraida, mounted on a donkey, arrive to Juan Palomeque's inn, where they encounter Dorotea, don Fernando, Luscinda, don Quixote and others.\nDrawing and engraving are excellent, specially remarkable for figures in foreground and setting; notice the gestures of the captive and Dorotea.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "37.2 Arrival at inn of captive and Moorish woman (Zoraida)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "The captive, Ruy Pérez de Viedma, and Zoraida, mounted on a donkey, arrive to Juan Palomeque's inn, where they encounter Dorotea, don Fernando, Luscinda, don Quixote and others. <br/>Drawing and engraving are excellent, specially remarkable for figures in foreground and setting; notice the gestures of the captive and Dorotea."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1884-Paris-03-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-03-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-03-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-03-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-03-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 16,
+   "filename": "1884-Paris-03-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-03-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-03-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-03-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-03-002.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-03-002",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "DON QUICHOTTE PRIS PAR LE BRAS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 136",
+    "Image Dimension": "100 x 71",
+    "Page Dimension": "173 x 108",
+    "Commentary": "In the foreground, don Quixote standing on Rocinante with his hand tied to a window; meanwhile, in the background, four travelers (servants of don Luis' father) arrive to the inn.\nThere's no relation between both moments yet.\nDrawing and engraving are excellent; very remarkable style.\nAlthough the scene is well-known, the illustration is quite interesting; notice don Quixote's representation, almost asleep.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "In the foreground, don Quixote standing on Rocinante with his hand tied to a window; meanwhile, in the background, four travelers (servants of don Luis' father) arrive to the inn. <br/>There's no relation between both moments yet. <br/>Drawing and engraving are excellent; very remarkable style. <br/>Although the scene is well-known, the illustration is quite interesting; notice don Quixote's representation, almost asleep."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1884-Paris-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "RENTRÉE DE DON QUICHOTTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village\n52.5 Housekeeper and niece put DQ to bed",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 256",
+    "Image Dimension": "100 x 71",
+    "Page Dimension": "173 x 108",
+    "Commentary": "The priest and barber take don Quixote to his house, where his niece and the housekeeper will take care of him.\nDrawing and engraving are excellent; the four figures in the foreground are specially remarkable, well-detailed, with good gestures and expressions; but the housekeeper's figure, undetailed and dark, is quite interesting too.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village<br/>52.5 Housekeeper and niece put DQ to bed<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "The priest and barber take don Quixote to his house, where his niece and the housekeeper will take care of him. <br/>Drawing and engraving are excellent; the four figures in the foreground are specially remarkable, well-detailed, with good gestures and expressions; but the housekeeper's figure, undetailed and dark, is quite interesting too."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1884-Paris-04-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-04-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-04-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-04-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-04-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 19,
+   "filename": "1884-Paris-04-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-04-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-04-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-04-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-04-001.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-04-001",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "RENCONTRE DES TROIS PAYSANNES",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 104",
+    "Image Dimension": "100 x 71",
+    "Page Dimension": "173 x 108",
+    "Commentary": "Don Quixote and Sancho both knelt before three peasant girls on donkeys.\nSancho introduces one of them to don Quixote as the enchanted Dulcinea while he holds the reins of her donkey.\nDrawing and engraving are excellent; remarkable style with quick fine etching lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote and Sancho both knelt before three peasant girls on donkeys. <br/>Sancho introduces one of them to don Quixote as the enchanted Dulcinea while he holds the reins of her donkey. <br/>Drawing and engraving are excellent; remarkable style with quick fine etching lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1884-Paris-04-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-04-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-04-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-04-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-04-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 21,
+   "filename": "1884-Paris-05-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-05-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-05-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-05-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-05-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 22,
+   "filename": "1884-Paris-05-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-05-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-05-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-05-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-05-001.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-05-001",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "LA BARQUE ENCHANTÉE",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "V",
+    "Page Number": "f.p. 52",
+    "Image Dimension": "102 x 70",
+    "Page Dimension": "173 x 108",
+    "Commentary": "In river Ebro, don Quixote and Sancho both in a boat approaching a mill.\nSome millers have already appeared with long poles.\nDon Quixote's figure has been drawn with dignity.\nDrawing and engraving are excellent; remarkable quick etching style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "In river Ebro, don Quixote and Sancho both in a boat approaching a mill. <br/>Some millers have already appeared with long poles. <br/>Don Quixote's figure has been drawn with dignity. <br/>Drawing and engraving are excellent; remarkable quick etching style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1884-Paris-05-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-05-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-05-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-05-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-05-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 24,
+   "filename": "1884-Paris-05-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-05-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-05-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-05-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-05-002.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-05-002",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "DON QUICHOTTE DÉSARMÉ",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "V",
+    "Page Number": "f.p. 71",
+    "Image Dimension": "104 x 70",
+    "Page Dimension": "173 x 108",
+    "Commentary": "At Duke's palace, don Quixote is served and disarmed by some Duchess' maidens.\nDrawing and engraving are excellent; remarkable etching style.\nNotice that the figures of the maidens have been copied from Velázquez' paintings.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "At Duke's palace, don Quixote is served and disarmed by some Duchess' maidens. <br/>Drawing and engraving are excellent; remarkable etching style. <br/>Notice that the figures of the maidens have been copied from Velázquez' paintings."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1884-Paris-06-000-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-06-000-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-06-000-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-06-000-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-06-000-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 26,
+   "filename": "1884-Paris-06-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-06-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-06-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-06-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-06-001.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-06-001",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "SANCHO VIENT REPRENDRE SON ÂNE",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.2 End of SP’s government\n53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "VI",
+    "Page Number": "f.p. 42",
+    "Image Dimension": "104 x 71",
+    "Page Dimension": "173 x 108",
+    "Commentary": "After the episode of the invasion of Barataria Island, Sancho decides to leave the government; he goes to the stable, saddle his donkey, says goodbye to doctor Pedro Recio (also the secretary or majordomo and a soldier) and leaves the \"Island\".\nDrawing and engraving are excellent; very remarkable figures, with good gestures and expressions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.2 End of SP’s government<br/>53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "After the episode of the invasion of Barataria Island, Sancho decides to leave the government; he goes to the stable, saddle his donkey, says goodbye to doctor Pedro Recio (also the secretary or majordomo and a soldier) and leaves the \"Island\". <br/>Drawing and engraving are excellent; very remarkable figures, with good gestures and expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1884-Paris-06-001a-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-06-001a-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-06-001a-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-06-001a-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-06-001a-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 28,
+   "filename": "1884-Paris-06-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-06-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-06-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-06-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-06-002.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-06-002",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "DON QUICHOTTE ET ALTISIDORE",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 57",
+    "Subject": "57.1 DQ leaves duke’s palace\n57.2 Altisidora’s false love for DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "VI",
+    "Page Number": "f.p. 84",
+    "Image Dimension": "100 x 71",
+    "Page Dimension": "173 x 108",
+    "Commentary": "When don Quixote and Sancho are leaving the Duke's palace, Altisidora pretends to be sick-love and angry with don Quixote, accusing him of stealing three kerchiefs and a pair of garters.\nDrawing and engraving are excellent; very remarkable etching style; good setting too.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "57.1 DQ leaves duke’s palace<br/>57.2 Altisidora’s false love for DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "When don Quixote and Sancho are leaving the Duke's palace, Altisidora pretends to be sick-love and angry with don Quixote, accusing him of stealing three kerchiefs and a pair of garters. <br/>Drawing and engraving are excellent; very remarkable etching style; good setting too."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1884-Paris-06-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-06-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-06-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-06-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-06-003.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-06-003",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "RENCONTRE DES DEUX BERGÈRES",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "VI",
+    "Page Number": "f.p. 91",
+    "Image Dimension": "101 x 70",
+    "Page Dimension": "173 x 108",
+    "Commentary": "Don Quixote and Sancho encounter to shepherdesses that were catching birds with a net and other shepherds.\nDrawing and engraving are excellent; the shepherdess in the foreground is specially remarkable; good setting too.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote and Sancho encounter to shepherdesses that were catching birds with a net and other shepherds. <br/>Drawing and engraving are excellent; the shepherdess in the foreground is specially remarkable; good setting too."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1884-Paris-06-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-06-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-06-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-06-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-06-004.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-06-004",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "DON QUICHOTTE AU BAL D'ANTONIO",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "VI",
+    "Page Number": "f.p. 149",
+    "Image Dimension": "102 x 70",
+    "Page Dimension": "173 x 108",
+    "Commentary": "Don Quixote, tired after dancing with a pair of ladies during a ball at don Antonio Moreno's house, sits on the floor.\nDrawing and engraving are excellent; very remarkable figures, with good gestures and expressions (don Quixote, the lady on the right, don Antonio...); good setting too.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote, tired after dancing with a pair of ladies during a ball at don Antonio Moreno's house, sits on the floor. <br/>Drawing and engraving are excellent; very remarkable figures, with good gestures and expressions (don Quixote, the lady on the right, don Antonio...); good setting too."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1884-Paris-06-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/174/1884-Paris-06-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/174/1884-Paris-06-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/174/1884-Paris-06-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=174&image=1884-Paris-06-005.jpg"
+   },
+   "fields": {
+    "Image": "1884-Paris-06-005",
+    "Illustration No.": "1",
+    "Illustrator": "Jules Worms",
+    "Engraver": "Ricardo de los Ríos",
+    "Lithographer": "",
+    "Title Caption": "LE RETOUR",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 72",
+    "Subject": "72.2 SP and DQ arrive at their village",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "VI",
+    "Page Number": "f.p. 260",
+    "Image Dimension": "101 x 70",
+    "Page Dimension": "173 x 108",
+    "Commentary": "Don Quixote and Sancho descry their village from a rising ground.\nSancho, at the sight of it, falls on his knees exclaiming: \"Abre los ojos deseada patria, y mira, que vuelve a ti Sancho Panza tu hijo...\" (72:2).\nDrawing and engraving are excellent; although the figures appear with their backs turned on the viewer, their gestures are clear.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#306\">Jules Worms</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#308\">Ricardo de los Ríos</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "72.2 SP and DQ arrive at their village<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote and Sancho descry their village from a rising ground. <br/>Sancho, at the sight of it, falls on his knees exclaiming: \"Abre los ojos deseada patria, y mira, que vuelve a ti Sancho Panza tu hijo...\" (72:2). <br/>Drawing and engraving are excellent; although the figures appear with their backs turned on the viewer, their gestures are clear."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

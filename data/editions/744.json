@@ -1,0 +1,496 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=36&orderBy=1",
+  "listing_page": 36,
+  "listing_position": 720,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=744&orderBy=1&page=1",
+  "gallery_image_count": 12
+ },
+ "edition_id": "744",
+ "fields": {
+  "Year": "c1912",
+  "Place": "Madrid",
+  "Publisher": "Editorial Española Americana (La Novela Ilustrada)",
+  "Title": "El ingenioso hidalgo don Quijote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "P52280; BN326; RR270",
+  "Library": "TAMU",
+  "Illustrations": "This edition contains four title pages illustrated with Cervantes' portrait by Juan de Jáuregui.",
+  "Description": "Published in La Novela Ilustrada collection, directed by Vicente Blasco Ibáñez, in four tomes, # 303-306. Part one only."
+ },
+ "fields_html": {
+  "Year": "<b>c1912</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-01-002-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo don Quijote de la Mancha</i></a>",
+  "Description": "Published in <i>La Novela Ilustrada</i> collection, directed by Vicente Blasco Ibáñez, in four tomes, # 303-306. Part one only."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=744&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/744.gif"
+ },
+ "edition_key": "744",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "c1912-Madrid-Americana-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/744/c1912-Madrid-Americana-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/744/c1912-Madrid-Americana-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=744&image=c1912-Madrid-Americana-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "c1912-Madrid-Americana-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "Juan de Jáuregui (reproduced after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "D. Miguel de Cervantes Saavedra",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Portrait\nTitle page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I (Tome I)",
+    "Page Number": "Prev. to typographical title page",
+    "Image Dimension": "177 x 155",
+    "Page Dimension": "245 x 165",
+    "Commentary": "The so-called portrait of Cervantes by Juan de Jáuregui (1600 or 1606), given by José Albiol to the Spanish Royal Academy in 1911; it is considered a fake.",
+    "Notes": "1 - First edition this portrait was published in.\n2 - See Givanel, pp. 67-73."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Notes": "1 - First edition this portrait was published in. <br/>2 - See Givanel, pp. 67-73."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "c1912-Madrid-Americana-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/744/c1912-Madrid-Americana-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/744/c1912-Madrid-Americana-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=744&image=c1912-Madrid-Americana-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "c1912-Madrid-Americana-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Juan de Jáuregui (reproduced after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "",
+    "Image Dimension": "177 x 150",
+    "Page Dimension": "245 x 165",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "c1912-Madrid-Americana-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/744/c1912-Madrid-Americana-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/744/c1912-Madrid-Americana-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=744&image=c1912-Madrid-Americana-01-003-t-2.jpg"
+   },
+   "fields": {
+    "Image": "c1912-Madrid-Americana-01-003-t-2",
+    "Illustration No.": "1",
+    "Illustrator": "Juan de Jáuregui (reproduced after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "",
+    "Image Dimension": "177 x 150",
+    "Page Dimension": "245 x 165",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "c1912-Madrid-Americana-02-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-02-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/744/c1912-Madrid-Americana-02-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/744/c1912-Madrid-Americana-02-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=744&image=c1912-Madrid-Americana-02-001-p.jpg"
+   },
+   "fields": {
+    "Image": "c1912-Madrid-Americana-02-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "Juan de Jáuregui (reproduced after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "D. Miguel de Cervantes Saavedra",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Portrait\nTitle page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I (Tome II)",
+    "Page Number": "Prev. to typographical title page",
+    "Image Dimension": "177 x 155",
+    "Page Dimension": "245 x 165",
+    "Commentary": "The so-called portrait of Cervantes by Juan de Jáuregui (1600 or 1606), given by José Albiol to the Spanish Royal Academy in 1911; it is considered a fake.",
+    "Notes": "1 - First edition this portrait was published in.\n2 - See Givanel, pp. 67-73."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Notes": "1 - First edition this portrait was published in. <br/>2 - See Givanel, pp. 67-73."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "c1912-Madrid-Americana-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/744/c1912-Madrid-Americana-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/744/c1912-Madrid-Americana-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=744&image=c1912-Madrid-Americana-02-002-t.jpg"
+   },
+   "fields": {
+    "Image": "c1912-Madrid-Americana-02-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Juan de Jáuregui (reproduced after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "",
+    "Image Dimension": "177 x 150",
+    "Page Dimension": "245 x 165",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "c1912-Madrid-Americana-02-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-02-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/744/c1912-Madrid-Americana-02-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/744/c1912-Madrid-Americana-02-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=744&image=c1912-Madrid-Americana-02-003-t-2.jpg"
+   },
+   "fields": {
+    "Image": "c1912-Madrid-Americana-02-003-t-2",
+    "Illustration No.": "1",
+    "Illustrator": "Juan de Jáuregui (reproduced after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "",
+    "Image Dimension": "177 x 150",
+    "Page Dimension": "245 x 165",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "c1912-Madrid-Americana-03-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-03-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/744/c1912-Madrid-Americana-03-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/744/c1912-Madrid-Americana-03-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=744&image=c1912-Madrid-Americana-03-001-p.jpg"
+   },
+   "fields": {
+    "Image": "c1912-Madrid-Americana-03-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "Juan de Jáuregui (reproduced after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "D. Miguel de Cervantes Saavedra",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Portrait\nTitle page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I (Tome III)",
+    "Page Number": "Prev. to typographical title page",
+    "Image Dimension": "177 x 155",
+    "Page Dimension": "245 x 165",
+    "Commentary": "The so-called portrait of Cervantes by Juan de Jáuregui (1600 or 1606), given by José Albiol to the Spanish Royal Academy in 1911; it is considered a fake.",
+    "Notes": "1 - First edition this portrait was published in.\n2 - See Givanel, pp. 67-73."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Notes": "1 - First edition this portrait was published in. <br/>2 - See Givanel, pp. 67-73."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "c1912-Madrid-Americana-03-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-03-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/744/c1912-Madrid-Americana-03-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/744/c1912-Madrid-Americana-03-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=744&image=c1912-Madrid-Americana-03-002-t.jpg"
+   },
+   "fields": {
+    "Image": "c1912-Madrid-Americana-03-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Juan de Jáuregui (reproduced after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "",
+    "Image Dimension": "177 x 150",
+    "Page Dimension": "245 x 165",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "c1912-Madrid-Americana-03-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-03-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/744/c1912-Madrid-Americana-03-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/744/c1912-Madrid-Americana-03-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=744&image=c1912-Madrid-Americana-03-003-t-2.jpg"
+   },
+   "fields": {
+    "Image": "c1912-Madrid-Americana-03-003-t-2",
+    "Illustration No.": "1",
+    "Illustrator": "Juan de Jáuregui (reproduced after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "",
+    "Image Dimension": "177 x 150",
+    "Page Dimension": "245 x 165",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "c1912-Madrid-Americana-04-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-04-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/744/c1912-Madrid-Americana-04-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/744/c1912-Madrid-Americana-04-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=744&image=c1912-Madrid-Americana-04-001-p.jpg"
+   },
+   "fields": {
+    "Image": "c1912-Madrid-Americana-04-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "Juan de Jáuregui (reproduced after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "D. Miguel de Cervantes Saavedra",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Portrait\nTitle page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I (Tome IV)",
+    "Page Number": "Prev. to typographical title page",
+    "Image Dimension": "177 x 155",
+    "Page Dimension": "245 x 165",
+    "Commentary": "The so-called portrait of Cervantes by Juan de Jáuregui (1600 or 1606), given by José Albiol to the Spanish Royal Academy in 1911; it is considered a fake.",
+    "Notes": "1 - First edition this portrait was published in.\n2 - See Givanel, pp. 67-73."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Notes": "1 - First edition this portrait was published in. <br/>2 - See Givanel, pp. 67-73."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "c1912-Madrid-Americana-04-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-04-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/744/c1912-Madrid-Americana-04-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/744/c1912-Madrid-Americana-04-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=744&image=c1912-Madrid-Americana-04-002-t.jpg"
+   },
+   "fields": {
+    "Image": "c1912-Madrid-Americana-04-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Juan de Jáuregui (reproduced after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "",
+    "Image Dimension": "177 x 150",
+    "Page Dimension": "245 x 165",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "c1912-Madrid-Americana-04-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/744/c1912-Madrid-Americana-04-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/744/c1912-Madrid-Americana-04-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/744/c1912-Madrid-Americana-04-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=744&image=c1912-Madrid-Americana-04-003-t-2.jpg"
+   },
+   "fields": {
+    "Image": "c1912-Madrid-Americana-04-003-t-2",
+    "Illustration No.": "1",
+    "Illustrator": "Juan de Jáuregui (reproduced after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "",
+    "Image Dimension": "177 x 150",
+    "Page Dimension": "245 x 165",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  }
+ ]
+}

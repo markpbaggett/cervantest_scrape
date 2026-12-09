@@ -1,0 +1,120 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=56&orderBy=1",
+  "listing_page": 56,
+  "listing_position": 1103,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=391&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "391",
+ "fields": {
+  "Year": "1970",
+  "Place": "México",
+  "Publisher": "Fondo de Cultura Económica",
+  "Title": "La última salida de don Quijote",
+  "Author": "Armando Chávez Camacho",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "e. Continuations and Imitations",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Narrative essay in nine parts."
+ },
+ "fields_html": {
+  "Year": "<b>1970</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/391/1970-Mexico-Cultura-01-002-t.jpg\" target=\"_blank\">\n<i>La última salida de don Quijote</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/391/1970-Mexico-Cultura-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=391&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/391.gif"
+ },
+ "edition_key": "391",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1970-Mexico-Cultura-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/391/1970-Mexico-Cultura-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/391/1970-Mexico-Cultura-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/391/1970-Mexico-Cultura-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=391&image=1970-Mexico-Cultura-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1970-Mexico-Cultura-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Front cover\nPortrait",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustration Type": "Front cover<br/>Portrait<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1970-Mexico-Cultura-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/391/1970-Mexico-Cultura-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/391/1970-Mexico-Cultura-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/391/1970-Mexico-Cultura-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=391&image=1970-Mexico-Cultura-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1970-Mexico-Cultura-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {},
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1970-Mexico-Cultura-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/391/1970-Mexico-Cultura-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/391/1970-Mexico-Cultura-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/391/1970-Mexico-Cultura-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=391&image=1970-Mexico-Cultura-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

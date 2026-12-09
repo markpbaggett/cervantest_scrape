@@ -1,0 +1,66 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=18&orderBy=1",
+  "listing_page": 18,
+  "listing_position": 356,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=721&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "721",
+ "fields": {
+  "Year": "1834-1835",
+  "Place": "Barcelona",
+  "Publisher": "Viuda e hijos de Gorchs",
+  "Title": "Vida de Miguel de Cervantes",
+  "Author": "Martín Fernández de Navarrete",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Biography",
+  "References": "P52061",
+  "Library": "TAMU",
+  "Illustrations": "Contains a portrait of Cervantes by Amills, as frontis to the \"Elogio.\"",
+  "Description": "Edition in two volumes bound as one; with Vicente de los Ríos, Análisis de Quijote and the Elogio by José Mor de Fuentes, with its own title page (1835).\nVolumes V and VI of the edition were published by Gorchs in 1832."
+ },
+ "fields_html": {
+  "Year": "<b>1834-1835</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/721/1834-Barcelona-Gorchs-01-001-t.jpg\" target=\"_blank\">\n<i>Vida de Miguel de Cervantes</i></a>",
+  "Description": "Edition in two volumes bound as one; with Vicente de los Ríos, <i>Análisis de Quijote</i> and the <i>Elogio</i> by José Mor de Fuentes, with its own title page (1835).\nVolumes V and VI of the edition were published by Gorchs in 1832."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/721/1834-Barcelona-Gorchs-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=721&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/721.gif"
+ },
+ "edition_key": "721",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1834-Barcelona-Gorchs-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/721/1834-Barcelona-Gorchs-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/721/1834-Barcelona-Gorchs-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/721/1834-Barcelona-Gorchs-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=721&image=1834-Barcelona-Gorchs-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1834-Barcelona-Gorchs-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/721/1834-Barcelona-Gorchs-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/721/1834-Barcelona-Gorchs-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/721/1834-Barcelona-Gorchs-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=721&image=1834-Barcelona-Gorchs-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

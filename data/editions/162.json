@@ -1,0 +1,2178 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=43&orderBy=1",
+  "listing_page": 43,
+  "listing_position": 843,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=162&orderBy=1&page=1",
+  "gallery_image_count": 55
+ },
+ "edition_id": "162",
+ "fields": {
+  "Year": "c1930",
+  "Place": "Paris",
+  "Publisher": "Librairie Garnier Frères",
+  "Title": "L´ingénieux hidalgo Don Quichotte de la Manche",
+  "Author": "",
+  "Translator": "Florian",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo small",
+  "Index": "b. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains an illustrated front cover in color by Charles Hirlemann, one frontispiece, a portrait of Cervantes and 49 vignettes designed by Pierre Gustave Eugène Staal (after Tony Johannot) and engraved in wood by Pannemaker (Adolphe François Pannemaker &/or Stéphane Pannemaker, Eugène Mouard, Midderigh, and others.\nAlso contains an ornamental vignette after \"Notice sur Michel de Cervantes\".\nThe same illustrations first appeared in Paris: Garnier Frères, c1863 (1866) except for the illustrated front cover and the ornamental vignette.",
+  "Description": "\"Nouvelle édition\""
+ },
+ "fields_html": {
+  "Year": "<b>c1930</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-003-t.jpg\" target=\"_blank\">\n<i>L´ingénieux hidalgo Don Quichotte de la Manche </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=162&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/162.gif"
+ },
+ "edition_key": "162",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "c1877-Paris-Garnier-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Charles Hirlemann",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking the windmills",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Front cover",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "172 x 98",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against one of the windmills.\nIn the background, Sancho waving.\nWell-known scene, resolved with little novelty.\nGood color.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#547\">Charles Hirlemann</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against one of the windmills. <br/>In the background, Sancho waving. <br/>Well-known scene, resolved with little novelty. <br/>Good color."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "c1877-Paris-Garnier-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "Il s'appliquait à la lecture des livres de chevalerie.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration\nFrontispiece",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "110 x 87",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote reading chivalric books at his library and holding his sword; books and arms all around the room and the greyhound; the housekeeper and the niece observe him upset.\nDon Quixote's figure is excellent; notice also the housekeeper, only sketched, but remarkable.\nInfluenced by Doré and Johannot.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>Frontispiece<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote reading chivalric books at his library and holding his sword; books and arms all around the room and the greyhound; the housekeeper and the niece observe him upset. <br/>Don Quixote's figure is excellent; notice also the housekeeper, only sketched, but remarkable. <br/>Influenced by Doré and Johannot."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "c1877-Paris-Garnier-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "c1877-Paris-Garnier-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "c1877-Paris-Garnier-01-005-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-005-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-005-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-005-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-005-p.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-005-p",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "MIGUEL DE CERVANTES SAAVEDRA.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Head vignette\nPortrait",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "1",
+    "Image Dimension": "62 x 50",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Cervantes' portrait in a medallion.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size and without ornamental background.\n2 - In \"Notice sur Cervantes\"."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Head vignette<br/>Portrait<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Cervantes' portrait in a medallion. <br/>Good drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size and without ornamental background. <br/>2 - In \"Notice sur Cervantes\"."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "c1877-Paris-Garnier-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-006.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "c1877-Paris-Garnier-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-007.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Unsigned",
+    "Engraver": "Unsigned",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 11",
+    "Subject": "",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "12",
+    "Image Dimension": "50 x 46",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote and Sancho pursue their journey after the adventure with the cart of actors.\nAcceptable drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866 (for chapter 11:2); reproduced in reduced size.\n2 - Placed in prologue."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho pursue their journey after the adventure with the cart of actors. <br/>Acceptable drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866 (for chapter 11:2); reproduced in reduced size. <br/>2 - Placed in prologue."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "c1877-Paris-Garnier-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-008.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Il brisa du premier coup tout son ouvrage de la semaine.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "15",
+    "Image Dimension": "70 x 90",
+    "Page Dimension": "172 x 110",
+    "Commentary": "After making a new helmet visor of pasteboard, don Quixote tests it hitting it with his sword.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "After making a new helmet visor of pasteboard, don Quixote tests it hitting it with his sword. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "c1877-Paris-Garnier-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-009.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "... Et, sans s'interrompre, le frappa avec le plat de son épée.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "24",
+    "Image Dimension": "57 x 88",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote, knelt, is knighted by the innkeeper in the inn court; observing the scene, both party girls (doña Tolosa and doña Molinera) and a boy holding a candle.\nWell-known scene.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, knelt, is knighted by the innkeeper in the inn court; observing the scene, both party girls (doña Tolosa and doña Molinera) and a boy holding a candle. <br/>Well-known scene. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "c1877-Paris-Garnier-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-010.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "... Et, non sans peine, parvint à le remettre sur son âne.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 End of first sally\n5.2 DQ rescued by Pedro Alonso",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "32",
+    "Image Dimension": "66 x 80",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote is taken back home by Pedro Alonso on his mule; Rocinante follows them carrying don Quixote's arms.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 End of first sally<br/>5.2 DQ rescued by Pedro Alonso<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote is taken back home by Pedro Alonso on his mule; Rocinante follows them carrying don Quixote's arms. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "c1877-Paris-Garnier-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-011.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Le crédule laboureur, qui s'appelait Sancho Pança.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "7.3 Preparations for second sally\n7.4 Sancho Panza agrees to be his squire",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "39",
+    "Image Dimension": "88 x 74",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Sancho Panza with his donkey.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.3 Preparations for second sally<br/>7.4 Sancho Panza agrees to be his squire<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho Panza with his donkey. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "c1877-Paris-Garnier-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-012.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "Sancho se pressait d'accourir au plus grand trot de son âne.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "44",
+    "Image Dimension": "80 x 85",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Sancho, mounted on his donkey, runs to help don Quixote after being defeated by the windmill.\nAcceptable drawing and engraving, but poor in details.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho, mounted on his donkey, runs to help don Quixote after being defeated by the windmill. <br/>Acceptable drawing and engraving, but poor in details."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "c1877-Paris-Garnier-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-013.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte, n'ayant plus faim, prit une poignée de glands.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Encounter with shepherds, real and pretended\n11.2 Golden Age speech",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "56",
+    "Image Dimension": "75 x 82",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote, holding a handful of acorns, begins his speech about the Golden Age; Sancho and several shepherds listen to him.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Encounter with shepherds, real and pretended<br/>11.2 Golden Age speech<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, holding a handful of acorns, begins his speech about the Golden Age; Sancho and several shepherds listen to him. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "c1877-Paris-Garnier-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-014.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Alors vivainet la reine Genièvre... et cette bonne dame Quintagnone...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 13",
+    "Subject": "13.2 Encounter with Vivaldo and Ambrosio",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "63",
+    "Image Dimension": "86 x 70",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote talks to Vivaldo about Dulcinea del Toboso; here, as imagined by don Quixote (princess) and as a real shepherdess.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "13.2 Encounter with Vivaldo and Ambrosio<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote talks to Vivaldo about Dulcinea del Toboso; here, as imagined by don Quixote (princess) and as a real shepherdess. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "c1877-Paris-Garnier-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-015.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Pannemaker (Adolphe François Pannemaker &/or Stéphane Pannemaker)",
+    "Lithographer": "",
+    "Title Caption": "... Comme il la portait à sa bouche, une seconde pierre frappa la burette.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "90",
+    "Image Dimension": "70 x 84",
+    "Page Dimension": "172 x 110",
+    "Commentary": "While don Quixote is drinking Fierabrás' balsam (still mounted on Rocinante after attacking the flock of sheep), one of the stones thrown by the shepherds hits his flask and mouth.\nAcceptable drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "While don Quixote is drinking Fierabrás' balsam (still mounted on Rocinante after attacking the flock of sheep), one of the stones thrown by the shepherds hits his flask and mouth. <br/>Acceptable drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "c1877-Paris-Garnier-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-016.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Pannemaker (Adolphe François Pannemaker &/or Stéphane Pannemaker)",
+    "Lithographer": "",
+    "Title Caption": "Sancho, il me semble que tu as un grand'peur.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)\n20.4 SP’s mishap (cagada)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "102",
+    "Image Dimension": "82 x 65",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote, mounted on Rocinante, covers his nose while Sancho relieves himself.\nRocinante's legs should be tied.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>20.4 SP’s mishap (cagada)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, covers his nose while Sancho relieves himself. <br/>Rocinante's legs should be tied. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "c1877-Paris-Garnier-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-017.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Le barbier... commence à fuir dans la campagne...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "108",
+    "Image Dimension": "50 x 66",
+    "Page Dimension": "172 x 110",
+    "Commentary": "The barber, seeing don Quixote to charge against him, runs away leaving his mule and barber basin behind him.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The barber, seeing don Quixote to charge against him, runs away leaving his mule and barber basin behind him. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "c1877-Paris-Garnier-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-018.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "Cardenio, que son accès de folie venait de reprendre...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.1 Story of Cardenio\n24.3 Cardenio attacks DQ and SP",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "130",
+    "Image Dimension": "56 x 90",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Mad Cardenio throws a stone against don Quixote and charges against him; Sancho runs to help his master while the goatherd observes the scene.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.1 Story of Cardenio<br/>24.3 Cardenio attacks DQ and SP<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Mad Cardenio throws a stone against don Quixote and charges against him; Sancho runs to help his master while the goatherd observes the scene. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "c1877-Paris-Garnier-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-019.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Pannemaker (Adolphe François Pannemaker &/or Stéphane Pannemaker)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote alone in Sierra Morena",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 DQ love madness",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "139",
+    "Image Dimension": "87 x 60",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote remains alone in Sierra Morena, seated on a rock.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 DQ love madness<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote remains alone in Sierra Morena, seated on a rock. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "c1877-Paris-Garnier-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-020.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "... Je passe ma vie dans le creux d'un arbre...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 27",
+    "Subject": "27.2 Cardenio’s tells story (Don Fernando and Luscinda)\n27.3 Cardenio’s madness",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "151",
+    "Image Dimension": "78 x 80",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Cardenio tells his story: the shepherds find him in the hollow of a tree trunk and take food to him.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "27.2 Cardenio’s tells story (Don Fernando and Luscinda)<br/>27.3 Cardenio’s madness<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Cardenio tells his story: the shepherds find him in the hollow of a tree trunk and take food to him. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "c1877-Paris-Garnier-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-021.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "Non, valeureux chevalier, dit-elle, je ne quitterai point cette situation.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "161",
+    "Image Dimension": "72 x 72",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Princess Micomicona (Dorotea) kneels before don Quixote asking for his help; also in the scene, Sancho and Micomicona's squire (the barber disguised with a fake beard).\nWell-known scene.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Princess Micomicona (Dorotea) kneels before don Quixote asking for his help; also in the scene, Sancho and Micomicona's squire (the barber disguised with a fake beard). <br/>Well-known scene. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "c1877-Paris-Garnier-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-022.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "... Il l'embrassait, il le baisait avec des larmes de tendresse.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.2 Recovery of Sancho´s donkey",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "169",
+    "Image Dimension": "46 x 70",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Sancho embraces his donkey after recovering it while Ginés de Pasamonte runs away.\nAcceptable drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.2 Recovery of Sancho´s donkey<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho embraces his donkey after recovering it while Ginés de Pasamonte runs away. <br/>Acceptable drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "c1877-Paris-Garnier-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-023.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "... Quand ces belles demoiselles se promènent avec leurs beaux messieurs...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 32",
+    "Subject": "32.4 The innkeeper’s books",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "175",
+    "Image Dimension": "72 x 88",
+    "Page Dimension": "172 x 110",
+    "Commentary": "A knight with his lady under an orange tree while the dueña guards; reference to Maritornes' dialogue.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.4 The innkeeper’s books<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "A knight with his lady under an orange tree while the dueña guards; reference to Maritornes' dialogue. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "c1877-Paris-Garnier-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-024.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "... Elle se frappe... et tombe sanglante sur le parquet.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Reading of El curioso impertinente continues",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "187",
+    "Image Dimension": "86 x 73",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Camila pretends to have stabbed herself before Lotario and Leonela.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Reading of El curioso impertinente continues<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Camila pretends to have stabbed herself before Lotario and Leonela. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "c1877-Paris-Garnier-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-025.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "- Ah! monseigneur, lui dit-elle...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 36",
+    "Subject": "36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "196",
+    "Image Dimension": "67 x 83",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Dorotea kneels before don Fernando begging him to let Luscinda go with Cardenio; also in the scene, the priest, the barber and Sancho.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Dorotea kneels before don Fernando begging him to let Luscinda go with Cardenio; also in the scene, the priest, the barber and Sancho. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "c1877-Paris-Garnier-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-026.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "Cependant il prit dans ses bras la dame maure.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 37",
+    "Subject": "37.2 Arrival at inn of captive and Moorish woman (Zoraida)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "201",
+    "Image Dimension": "73 x 63",
+    "Page Dimension": "172 x 110",
+    "Commentary": "The captive, Ruy Pérez de Viedma, and Zoraida.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "37.2 Arrival at inn of captive and Moorish woman (Zoraida)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The captive, Ruy Pérez de Viedma, and Zoraida. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "c1877-Paris-Garnier-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-027.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The captive trying to catch the cloth",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 40",
+    "Subject": "40.1 Captive’s tale continues",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "209",
+    "Image Dimension": "88 x 58",
+    "Page Dimension": "172 x 110",
+    "Commentary": "In a baño of Algiers, the captive tries to catch the cloth fixed to a cane; also the other captives.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "40.1 Captive’s tale continues<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In a <i>baño</i> of Algiers, the captive tries to catch the cloth fixed to a cane; also the other captives. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "c1877-Paris-Garnier-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-028.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "Sancho crie encore plus fort, et veut lui faire lâcher prise...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 44",
+    "Subject": "44.3 Beginning of the dispute about the packsaddle",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "237",
+    "Image Dimension": "72 x 93",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Sancho and the barber fight for the packsaddle.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.3 Beginning of the dispute about the packsaddle<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho and the barber fight for the packsaddle. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "c1877-Paris-Garnier-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-029.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Là, ces demoiselles... me couvrent ensuite d'un voile de lin parfumé...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 50",
+    "Subject": "50.1 DQ’s tale of the knight of the lake in defense of chivalric fiction",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "253",
+    "Image Dimension": "88 x 90",
+    "Page Dimension": "172 x 110",
+    "Commentary": "The Knight of the Lake (here as don Quixote himself) served by damsels.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "50.1 DQ’s tale of the knight of the lake in defense of chivalric fiction<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The Knight of the Lake (here as don Quixote himself) served by damsels. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "c1877-Paris-Garnier-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-030.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "O fleur de la chevalerie! s'écria l'écuyer en pleur...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "259",
+    "Image Dimension": "57 x 78",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Sancho cries over don Quixote, defeated by one of the penitents.\nGood drawing and engraving; detailed foreground figures, not background.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho cries over don Quixote, defeated by one of the penitents. <br/>Good drawing and engraving; detailed foreground figures, not background."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "c1877-Paris-Garnier-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-031.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-031",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "O femme de Barabbas! s'écria-t-il, imbécile, bête brute.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Head vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "261",
+    "Image Dimension": "60 x 90",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Sancho Panza arguing with his wife, Teresa, about his new sally.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size.\n2 - Placed in the prologue of second part."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho Panza arguing with his wife, Teresa, about his new sally. <br/>Good drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size. <br/>2 - Placed in the prologue of second part."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "c1877-Paris-Garnier-01-032.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-032.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-032.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-032.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-032.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-032",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "Ils allèrent donc chez le bon voisin, qu'ils trouvèrent assis dans son lit.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "264",
+    "Image Dimension": "70 x 90",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote, in bed, talking with the priest and the barber.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, in bed, talking with the priest and the barber. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "c1877-Paris-Garnier-01-033.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-033.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-033.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-033.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-033.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-033",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "... Le bachelier Samson Carrasco prétend que c'est un Maure...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 2",
+    "Subject": "2.2 News about publication of DQ Part I",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "269",
+    "Image Dimension": "73 x 75",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Cide Hamete Benengeli.\nGood drawing and engraving; based on Johannot's illustration (Paris: Dubochet, 1836-37).",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.2 News about publication of DQ Part I<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Cide Hamete Benengeli. <br/>Good drawing and engraving; based on Johannot's illustration (Paris: Dubochet, 1836-37)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "c1877-Paris-Garnier-01-034.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-034.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-034.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-034.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-034.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-034",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "Ce bachelier était un petit homme de vingt-quatre ans à peu près.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 Sansón Carrasco visits DQ to tell him about the publication of his story, DQ Part I",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "270",
+    "Image Dimension": "72 x 60",
+    "Page Dimension": "172 x 110",
+    "Commentary": "The bachelor Sansón Carrasco.\nBased on Johannot's illustration (Paris: Dubochet, 1836-37).\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 Sansón Carrasco visits DQ to tell him about the publication of his story, DQ Part I<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The bachelor Sansón Carrasco. <br/>Based on Johannot's illustration (Paris: Dubochet, 1836-37). <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "c1877-Paris-Garnier-01-035.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-035.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-035.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-035.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-035.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-035",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Pannemaker (Adolphe François Pannemaker &/or Stéphane Pannemaker)",
+    "Lithographer": "",
+    "Title Caption": "La gouvernante et la nièce eurent beau dire des injures à ce maudit bachelier...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 7",
+    "Subject": "7.2 Sansón Carrasco proposes DQ to be his squire",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "280",
+    "Image Dimension": "73 x 84",
+    "Page Dimension": "172 x 110",
+    "Commentary": "The housekeeper and the niece get angry with the bachelor Sansón Carrasco when he proposes himself to be don Quixote's new squire.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.2 Sansón Carrasco proposes DQ to be his squire<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The housekeeper and the niece get angry with the bachelor Sansón Carrasco when he proposes himself to be don Quixote's new squire. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "c1877-Paris-Garnier-01-036.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-036.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-036.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-036.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-036.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-036",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Sancho la porte à sa bouche, et, se renversant sur le dos...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 13",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "300",
+    "Image Dimension": "60 x 90",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Sancho and the Knight of the Mirrors' squire (Tomé Cecial, disguised with a fake big nose) spend the night eating and drinking from the bota.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho and the Knight of the Mirrors' squire (Tomé Cecial, disguised with a fake big nose) spend the night eating and drinking from the <i>bota</i>. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "c1877-Paris-Garnier-01-037.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-037.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-037.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-037.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-037.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-037",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Pannemaker (Adolphe François Pannemaker &/or Stéphane Pannemaker)",
+    "Lithographer": "",
+    "Title Caption": "Thomas se munit d'un grand nez postiche pour que Sancho ne le reconnût pas...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 15",
+    "Subject": "15.1 Identity and motives of knight of Mirrors are revealed (Sansón Carrasco)",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "309",
+    "Image Dimension": "72 x 90",
+    "Page Dimension": "172 x 110",
+    "Commentary": "The bachelor Sansón Carrasco and Tomé Cecial dressing up as the Knight of the Mirrors and his squire.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.1 Identity and motives of knight of Mirrors are revealed (Sansón Carrasco)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The bachelor Sansón Carrasco and Tomé Cecial dressing up as the Knight of the Mirrors and his squire. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "c1877-Paris-Garnier-01-038.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-038.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-038.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-038.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-038.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-038",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Pannemaker (Adolphe François Pannemaker &/or Stéphane Pannemaker)",
+    "Lithographer": "",
+    "Title Caption": "La poésie... est une jeune et belle vierge, que ses attraits, son éclat, sa délicate pudeur...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 16",
+    "Subject": "16.2 DQ dialogue about chivalry with Don Diego",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "316",
+    "Image Dimension": "96 x 76",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Allegory of Poetry (a young and beautiful virgin) according to don Quixote's definition during his dialogue with don Diego de Miranda.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.2 DQ dialogue about chivalry with Don Diego<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Allegory of Poetry (a young and beautiful virgin) according to don Quixote's definition during his dialogue with don Diego de Miranda. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "c1877-Paris-Garnier-01-039.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-039.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-039.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-039.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-039.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-039",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal (?)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "... Il marche lentement, les yeux baissés vers la terre, la tête penchée sur son sein...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 19",
+    "Subject": "19.3 Episode of Basilio and Quiteria begins",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "333",
+    "Image Dimension": "83 x 83",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Basilio, as described by one of the students to don Quixote.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.3 Episode of Basilio and Quiteria begins<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Basilio, as described by one of the students to don Quixote. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "c1877-Paris-Garnier-01-040.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-040.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-040.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-040.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-040.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-040",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Eh! emportez le poèlon; n'avez-vous pas peur de ruiner Gamache?...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Wedding of Camacho",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "338",
+    "Image Dimension": "105 x 90",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote and Sancho at Camacho's wedding; don Quixote observes one of the dances while Sancho is offered a pan with hens and geese by one of the cooks.\nAcceptable drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Wedding of Camacho<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho at Camacho's wedding; don Quixote observes one of the dances while Sancho is offered a pan with hens and geese by one of the cooks. <br/>Acceptable drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "c1877-Paris-Garnier-01-041.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-041.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-041.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-041.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-041.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-041",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Les époux-amants, avant de partir, placèrent don Quichotte entre eux deux...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 21",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "345",
+    "Image Dimension": "75 x 75",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Basilio and Quiteria thank don Quixote for his help; in the background, Sancho with his donkey and Rocinante.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Basilio and Quiteria thank don Quixote for his help; in the background, Sancho with his donkey and Rocinante. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "c1877-Paris-Garnier-01-042.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-042.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-042.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-042.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-042.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-042",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Le singe saute à l'instant, approche sa bouche de l'oreille de son maître...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 25",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "359",
+    "Image Dimension": "70 x 57",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Maese Pedro (Ginés de Pasamonte disguised with a patch) and his monkey.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Maese Pedro (Ginés de Pasamonte disguised with a patch) and his monkey. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "c1877-Paris-Garnier-01-043.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-043.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-043.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-043.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-043.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-043",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Midderigh",
+    "Lithographer": "",
+    "Title Caption": "Sancho serre allors son nez d'une main, et se met à braire d'une telle force...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 27",
+    "Subject": "27.2 Episode of braying mayors",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "370",
+    "Image Dimension": "88 x 90",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Sancho begins to bray before the members of the braying mayors squadron, getting them angry; don Quixote observes the scene.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#414\">Midderigh</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "27.2 Episode of braying mayors<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho begins to bray before the members of the braying mayors squadron, getting them angry; don Quixote observes the scene. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 44,
+   "filename": "c1877-Paris-Garnier-01-044.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-044.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-044.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-044.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-044.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-044",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "Qu'as-tu, lui dit-il, homme sans courage, plus timide que le faon des bois...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "375",
+    "Image Dimension": "60 x 88",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote and Sancho begin to sail away in the enchanted boat leaving Rocinante and the donkey on the river bank.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho begin to sail away in the enchanted boat leaving Rocinante and the donkey on the river bank. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 45,
+   "filename": "c1877-Paris-Garnier-01-045.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-045.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-045.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-045.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-045.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-045",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "Enfin le gentilhomme, ennuyé, fit asseoir le laboureur de force et lui dit...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "386",
+    "Image Dimension": "82 x 72",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote, angry, makes Sancho sit down.\nGood drawing and engraving",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, angry, makes Sancho sit down. <br/>Good drawing and engraving"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 46,
+   "filename": "c1877-Paris-Garnier-01-046.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-046.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-046.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-046.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-046.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-046",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Dans ce moment l'on entendit de grand cris... et l'on vit arriver Sancho tout effrayé...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.3 Washing of beards episode",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "392",
+    "Image Dimension": "57 x 75",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Sancho chased by Duke's servants that want to wash his beard with dirty water.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.3 Washing of beards episode<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho chased by Duke's servants that want to wash his beard with dirty water. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 47,
+   "filename": "c1877-Paris-Garnier-01-047.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-047.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-047.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-047.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-047.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-047",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Eugène Mouard",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte, l'épée à la main, s'élance droit aut sanglier...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "398",
+    "Image Dimension": "90 x 80",
+    "Page Dimension": "172 x 110",
+    "Commentary": "During the wild boar hunt with the Dukes (in the foreground: don Quixote, the Duke and Duchess), Sancho remains hanging from a tree branch upside down.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#360\">Eugène Mouard</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "During the wild boar hunt with the Dukes (in the foreground: don Quixote, the Duke and Duchess), Sancho remains hanging from a tree branch upside down. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 48,
+   "filename": "c1877-Paris-Garnier-01-048.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-048.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-048.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-048.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-048.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-048",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Une barbe énorme et d'une blancheur éblouissante lui descendait jusqu'aux genoux...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 36",
+    "Subject": "36.1 Arrival of Trifaldín\n36.2 Episode of bearded ladies and the Dueña Dolorida, countess Trifaldi",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "409",
+    "Image Dimension": "55 x 87",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Arrival of Trifaldín, white-bearded giant in mourning and holding a scimitar; followed by several musicians (five player and drummer); Trifaldín kneels before the Duke, the Duchess and don Quixote.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "36.1 Arrival of Trifaldín<br/>36.2 Episode of bearded ladies and the Dueña Dolorida, countess Trifaldi<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Arrival of Trifaldín, white-bearded giant in mourning and holding a scimitar; followed by several musicians (five player and drummer); Trifaldín kneels before the Duke, the Duchess and don Quixote. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 49,
+   "filename": "c1877-Paris-Garnier-01-049.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-049.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-049.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-049.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-049.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-049",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Ne crains point d'avouer toi-même l'obscurité de ton origine.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 42",
+    "Subject": "42.1 Advice of DQ to SP, as governor of Barataria",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "425",
+    "Image Dimension": "64 x 80",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote giving advice to Sancho before the squire leaves for Barataria Island.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "42.1 Advice of DQ to SP, as governor of Barataria<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote giving advice to Sancho before the squire leaves for Barataria Island. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 50,
+   "filename": "c1877-Paris-Garnier-01-050.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-050.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-050.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-050.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-050.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-050",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Pannemaker (Adolphe François Pannemaker &/or Stéphane Pannemaker)",
+    "Lithographer": "",
+    "Title Caption": "En ce cas, mademoiselle, répondit le page...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 50",
+    "Subject": "50.1 Duchess’s page takes letter and presents to SP’s wife",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "455",
+    "Image Dimension": "92 x 75",
+    "Page Dimension": "172 x 110",
+    "Commentary": "The Duchess' page encounters Sanchica washing clothes with other women beside a river.\nGood drawing and engraving, but not remarkable.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "50.1 Duchess’s page takes letter and presents to SP’s wife<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The Duchess' page encounters Sanchica washing clothes with other women beside a river. <br/>Good drawing and engraving, but not remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 51,
+   "filename": "c1877-Paris-Garnier-01-051.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-051.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-051.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-051.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-051.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-051",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Le lendemain don Quichotte, couvert de ses armets et monté sur Rossinante.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 57",
+    "Subject": "57.1 DQ leaves duke’s palace\n57.2 Altisidora’s false love for DQ",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "472",
+    "Image Dimension": "60 x 95",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote, followed by Sancho, leaves the Duke's castle; meanwhile, Altisidora, pretending to be dispaired, sings a song for don Quixote from one of the balconies.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "57.1 DQ leaves duke’s palace<br/>57.2 Altisidora’s false love for DQ<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, followed by Sancho, leaves the Duke's castle; meanwhile, Altisidora, pretending to be dispaired, sings a song for don Quixote from one of the balconies. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 52,
+   "filename": "c1877-Paris-Garnier-01-052.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-052.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-052.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-052.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-052.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-052",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Midderigh",
+    "Lithographer": "",
+    "Title Caption": "Mais don Quichotte était dessous...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 60",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "482",
+    "Image Dimension": "63 x 75",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Sancho defeats don Quixote after fighting with him because the knight wanted to whip him.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#414\">Midderigh</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho defeats don Quixote after fighting with him because the knight wanted to whip him. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 53,
+   "filename": "c1877-Paris-Garnier-01-053.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-053.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-053.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-053.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-053.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-053",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Alors s'adressant au buste: «Tête, dit-il...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.4 Episode of the enchanted head",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "490",
+    "Image Dimension": "60 x 85",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote asks to the enchanted head (as a Roman bust) about what he saw in Montesinos' cave; also in the scene, Sancho, don Antonio Moreno, his wife and friends.\nGood drawing and engraving,",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.4 Episode of the enchanted head<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote asks to the enchanted head (as a Roman bust) about what he saw in Montesinos' cave; also in the scene, Sancho, don Antonio Moreno, his wife and friends. <br/>Good drawing and engraving,"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 54,
+   "filename": "c1877-Paris-Garnier-01-054.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-054.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-054.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-054.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-054.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-054",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Midderigh",
+    "Lithographer": "",
+    "Title Caption": "... Monté sur Rossinante encore boiteux, précédé de l'âne...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 66",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "497",
+    "Image Dimension": "56 x 80",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Don Quixote and Sancho leave Barcelona and return to their village.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#414\">Midderigh</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho leave Barcelona and return to their village. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 55,
+   "filename": "c1877-Paris-Garnier-01-055.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/162/c1877-Paris-Garnier-01-055.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/162/c1877-Paris-Garnier-01-055.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/162/c1877-Paris-Garnier-01-055.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=162&image=c1877-Paris-Garnier-01-055.jpg"
+   },
+   "fields": {
+    "Image": "c1877-Paris-Garnier-01-055",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre Gustave Eugène Staal",
+    "Engraver": "Midderigh",
+    "Lithographer": "",
+    "Title Caption": "Il ne s'arrête plus un moment, frappe, reffrape à tour de bras...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 71",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "501",
+    "Image Dimension": "86 x 64",
+    "Page Dimension": "172 x 110",
+    "Commentary": "Sancho whipping himself to disenchant Dulcinea.\nGood drawing and engraving.",
+    "Notes": "1 - Same illustration first published in 1866; reproduced in reduced size."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#359\">Pierre Gustave Eugène Staal</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#414\">Midderigh</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho whipping himself to disenchant Dulcinea. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

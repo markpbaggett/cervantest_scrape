@@ -1,0 +1,78 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=13&orderBy=1",
+  "listing_page": 13,
+  "listing_position": 256,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1549&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "1549",
+ "fields": {
+  "Year": "1805",
+  "Place": "Madrid",
+  "Publisher": "Imprenta de Doña Manuela Ibarra",
+  "Title": "Viage del Parnaso",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "16vo",
+  "Index": "a. Editions",
+  "References": "P53879",
+  "Library": "TAMU",
+  "Illustrations": "Allegorical illustration before title page, \"Parnaso Español\"",
+  "Description": "\"Dirigida a don Rodrigo de Tapia\""
+ },
+ "fields_html": {
+  "Year": "<b>1805</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1549/1805-Madrid-Ibarra-01-002-t.jpg\" target=\"_blank\">\n<i>Viage del Parnaso</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1549/1805-Madrid-Ibarra-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1549&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1549.gif"
+ },
+ "edition_key": "1549",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1805-Madrid-Ibarra-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1549/1805-Madrid-Ibarra-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1549/1805-Madrid-Ibarra-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1549/1805-Madrid-Ibarra-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1549&image=1805-Madrid-Ibarra-01-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1805-Madrid-Ibarra-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1549/1805-Madrid-Ibarra-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1549/1805-Madrid-Ibarra-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1549/1805-Madrid-Ibarra-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1549&image=1805-Madrid-Ibarra-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1805-Madrid-Ibarra-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1549/1805-Madrid-Ibarra-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1549/1805-Madrid-Ibarra-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1549/1805-Madrid-Ibarra-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1549&image=1805-Madrid-Ibarra-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

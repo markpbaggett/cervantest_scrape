@@ -1,0 +1,761 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=42&orderBy=1",
+  "listing_page": 42,
+  "listing_position": 825,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=336&orderBy=1&page=1",
+  "gallery_image_count": 20
+ },
+ "edition_id": "336",
+ "fields": {
+  "Year": "1929",
+  "Place": "Barcelona",
+  "Publisher": "Lux",
+  "Title": "Fraseología de Cervantes",
+  "Author": "Juan Suñé Benages",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Criticism",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Includes 18 vignettes reproducing Tony Johannot's illustrations (Paris: Dubochet, 1836-37) and back cover with frontis II after Madrid: Padilla, 1750-51.",
+  "Description": ""
+ },
+ "fields_html": {
+  "Year": "<b>1929</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-003-t.jpg\" target=\"_blank\">\n<i>Fraseología de Cervantes</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=336&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/336.gif"
+ },
+ "edition_key": "336",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1929-Barcelona-Lux-01-001-a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-001-a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-001-a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-001-a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-001-a.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-001-a",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Andrew, Best & Leloir (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho begging for don Quixote's pardon",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 46",
+    "Subject": "46.2 SP argues with DQ and DQ forgives him",
+    "Illustration Type": "Title page\nVignette",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Prev. to title page",
+    "Image Dimension": "70 x 52",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Sancho begging for don Quixote's pardon after having doubted again of the Princess Micomicona; \"hincándose de rodillas, pidió la mano a su amo; y él se la dio, y, después de habérsela dejado besar, le echó la bendición\" (46:1).",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.2 SP argues with DQ and DQ forgives him<br/>",
+    "Illustration Type": "Title page<br/>Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1929-Barcelona-Lux-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Andrew, Best & Leloir (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho Panza and his donkey",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "7.4 Sancho Panza agrees to be his squire",
+    "Illustration Type": "Chapter illustration\nFrontispiece",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "85 x 70",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Sancho and his donkey.",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.4 Sancho Panza agrees to be his squire<br/>",
+    "Illustration Type": "Chapter illustration<br/>Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1929-Barcelona-Lux-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1929-Barcelona-Lux-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1929-Barcelona-Lux-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Henri Pottin (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho laughing after discovering the fulling mills",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "VI",
+    "Image Dimension": "50 x 30",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Sancho laughing after discovering the fulling mills; figure of great naturalism; \"que tuvo necesidad de apretarse las hijadas con los puños, por no reventar\" (20:1).",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1929-Barcelona-Lux-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Andrew, Best & Leloir (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Cervantes' portrait",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "V",
+    "Image Dimension": "35 x 75",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Cervantes' portrait in an oval medalion accompanied by symbols alluding to him as a soldier (sword, helmet...) as a writer (book, ink and quill...) and as a prisoner in Algiers and Argamasilla de Alba (bars, water jug and bread...).",
+    "Notes": "1 - Poorly-reproduced and turned after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1929-Barcelona-Lux-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Unknown (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho weeping over don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "VI",
+    "Image Dimension": "30 x 55",
+    "Page Dimension": "195 x 136",
+    "Commentary": "After being beaten by one of the penitents, don Quixote lies almost dead; Sancho, knelt by his side, weeps; \"¡Oh flor de la caballería, que con sólo un garrotazo acabaste la carrera de tus tan bien gastados años!\" (52:1).",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1929-Barcelona-Lux-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Unknown (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Pierres carrying off the fair Magalona on a wooden horse",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 40",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "IX",
+    "Image Dimension": "45 x 70",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Countess Trifaldi talks about Malambruno´s wooden horse (Clavileño), the same in which the valiant Pierres carried off the fair Magalona; the horse is guided by a peg in its forehead and flies through the air.",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1929-Barcelona-Lux-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Antoine Alphée Piaud (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote, Sancho, the barber, the priest, Cardenio, and Micomicona eating",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "3",
+    "Image Dimension": "38 x 62",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Don Quixote, Sancho, the barber, the priest, Cardenio, and Micomicona (Dorotea) eating by the side of a small spring; bucolic scene.",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1929-Barcelona-Lux-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Pierre Verdeil (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The priest and the barber visiting don Quixote",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "46",
+    "Image Dimension": "60 x 55",
+    "Page Dimension": "195 x 136",
+    "Commentary": "The priest and the barber visit don Quixote to check if he is already sane or still mad.",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1929-Barcelona-Lux-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Louis-Henri Breviere (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking the wineskins",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "47",
+    "Image Dimension": "60 x 55",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Don Quixote attacking the wineskins.",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1929-Barcelona-Lux-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Aglaé Laisné (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho leave their village",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "49",
+    "Image Dimension": "50 x 60",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Don Quixote's second sally; the first with Sancho.",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1929-Barcelona-Lux-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Unknown (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's signature",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 36",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "55",
+    "Image Dimension": "40 x 65",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Sancho's signature in his letter to his wife.",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1929-Barcelona-Lux-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Beneworth (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted by the innkeeper",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "290",
+    "Image Dimension": "55 x 55",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Don Quixote knelt before the innkeeper, who holds a book and a sword, and observed by both \"ladies\" (party girls; they do not hold either the spurs or the sword) and a boy (with a candle?).",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1929-Barcelona-Lux-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "M. V. Sears (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Remains of the adventure of Clavileño",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "295",
+    "Image Dimension": "45 x 65",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Several elements from the adventure of Clavileño: the wooden horse head, a bellows, torches, a cane and a crown (reference to the Kingdom of Candaya).",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1929-Barcelona-Lux-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Louis-Henri Breviere (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Pedro Recio does not allow Sancho to eat",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "297",
+    "Image Dimension": "50 x 65",
+    "Page Dimension": "195 x 136",
+    "Commentary": "In Barataria island, doctor Pedro Recio pointing with his wand to the dishes that must be taken away; governor Sancho looks at him angry; aside a servant holding one of the dishes.",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1929-Barcelona-Lux-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Unknown (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's tomb",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.7 Final verses and epitaphs",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "515",
+    "Image Dimension": "46 x 52",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Sancho's tomb; reference to the epitaph in don Quixote's tomb by Cachidiablo, academician of Argamasilla: \"Sancho Panza el majadero / yace también junto a él, / escudero el más fiel / que vio el trato de escudero\" (52:1).",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.7 Final verses and epitaphs<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1929-Barcelona-Lux-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Prosper-Adolphe-Léon Cherrier (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Pedro Alonso helping don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 5",
+    "Subject": "5.2 DQ rescued by Pedro Alonso",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "322",
+    "Image Dimension": "70 x 50",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Don Quixote, defeated and half-dead, is found by Pedro Alonso.",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.2 DQ rescued by Pedro Alonso<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1929-Barcelona-Lux-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Jacques-Adrien Lavieille & Henri Désiré Porret (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho counts don Quixote's teeth",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.2 SP counting DQ’s teeth",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "321",
+    "Image Dimension": "75 x 54",
+    "Page Dimension": "195 x 136",
+    "Commentary": "After being stoned by the shepherds, don Quixote asks Sancho to count his teeth.",
+    "Notes": "1 - Poorly-reproduced after Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.2 SP counting DQ’s teeth<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1929-Barcelona-Lux-01-020-c-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/336/1929-Barcelona-Lux-01-020-c-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/336/1929-Barcelona-Lux-01-020-c-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/336/1929-Barcelona-Lux-01-020-c-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=336&image=1929-Barcelona-Lux-01-020-c-2.jpg"
+   },
+   "fields": {
+    "Image": "1929-Barcelona-Lux-01-020-c-2",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote as Knight of the Lions with Governor Sancho and Dulcinea enchanted",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Back cover",
+    "Technique": "Process / Photomechanical technique\nWood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Back cover",
+    "Image Dimension": "57 x 75",
+    "Page Dimension": "195 x 136",
+    "Commentary": "Don Quixote as Knight of the Lions (a lion behind him); in the background, on a semicircle wall, Sancho as governor and Dulcinea as a peasant girl (enchanted); between them, a medallion with Merlin's portrait.",
+    "Notes": "1 - Reproduced after Madrid: Padilla, 1751.\n2 - Based on Savery's II frontispiece for Dordrecht: Savery, 1657 (and later editions)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Back cover<br/>",
+    "Technique": "Process / Photomechanical technique<br/>Wood engraving or Xylography<br/>",
+    "Notes": "1 - Reproduced after Madrid: Padilla, 1751. <br/>2 - Based on Savery's II frontispiece for Dordrecht: Savery, 1657 (and later editions)."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

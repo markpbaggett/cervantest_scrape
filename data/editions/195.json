@@ -1,0 +1,1266 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=32&orderBy=1",
+  "listing_page": 32,
+  "listing_position": 624,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=195&orderBy=1&page=1",
+  "gallery_image_count": 30
+ },
+ "edition_id": "195",
+ "fields": {
+  "Year": "1900",
+  "Place": "London and Manchester",
+  "Publisher": "Blackie and Son / Sherrat & Hughes",
+  "Title": "Don Quixote of the Mancha",
+  "Author": "Judge Parry",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "S479; RR543; P52624; GG280-283",
+  "Library": "TAMU",
+  "Illustrations": "Includes an illustrated cover, an illustrated title page, 19 headpieces and 11 chapter illustrations in color designed by Walter Crane.\nIn Cushing's copy the first illustration in color (\"DON QUIXOTE TESTING HIS HELMET\") is wanting; present in 1901 edition, also at the Cushing.",
+  "Description": "First edition. Retold by Judge Parry (Edward Abbot Parry). Printed in Edinburgh by Constable. Abbreviated edition with a Preface for young readers."
+ },
+ "fields_html": {
+  "Year": "<b>1900</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-001-t.jpg\" target=\"_blank\">\n<i>Don Quixote of the Mancha </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=195&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/195.gif"
+ },
+ "edition_key": "195",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1900-London-Blackie-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QVIXOTE OF THE MANCHA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "185 x 123",
+    "Page Dimension": "224 x 157",
+    "Commentary": "Don Quixote at his library reading chivalry books (Amadis de Gaul) and holding his sword.\nAround him, books and his armour.\nRemarkable drawing; notice don Quixote's expression (becoming mad).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote at his library reading chivalry books (Amadis de Gaul) and holding his sword. <br/>Around him, books and his armour. <br/>Remarkable drawing; notice don Quixote's expression (becoming mad)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1900-London-Blackie-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-002.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-002",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "DON QUIXOTE WATCHING HIS ARMOUR",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 DQ at inn\n3.2 Vigil of arms",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "7",
+    "Image Dimension": "100 x 107",
+    "Page Dimension": "224 x 157",
+    "Commentary": "Don Quixote during the vigil of his armour at the inn; accurate to Cervantes' text, the armour has been placed by a well.\nIn the background, the arrival of one muleteer.\nRemarkable drawing; good figure of don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "3.1 DQ at inn<br/>3.2 Vigil of arms<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote during the vigil of his armour at the inn; accurate to Cervantes' text, the armour has been placed by a well. <br/>In the background, the arrival of one muleteer. <br/>Remarkable drawing; good figure of don Quixote."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1900-London-Blackie-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE KNIGHTING OF DON QUIXOTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 14",
+    "Image Dimension": "186 x 128",
+    "Page Dimension": "224 x 157",
+    "Commentary": "At the inn, don Quixote is knighted by the innkeeper, who holds a sword and a book.\nAlso in the scene, two party girls (doña Molinera and doña Tolosa; holding don Quixote's shield and lance) and a boy holding a candle.\nGood drawing and good figures; notice the gestures of the party girls, the innkeeper's expression, don Quixote's dignified figure...",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At the inn, don Quixote is knighted by the innkeeper, who holds a sword and a book. <br/>Also in the scene, two party girls (doña Molinera and doña Tolosa; holding don Quixote's shield and lance) and a boy holding a candle. <br/>Good drawing and good figures; notice the gestures of the party girls, the innkeeper's expression, don Quixote's dignified figure..."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1900-London-Blackie-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE TO THE RESCUE OF ANDREW",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés\n4.3 DQ frees Andrés from Juan Haldudo",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "21",
+    "Image Dimension": "108 x 108",
+    "Page Dimension": "224 x 157",
+    "Commentary": "Don Quixote, mounted on Rocinante, aims his lance against Juan Haldudo, who was whipping Andrés.\nRemarkable drawing; good decorative effect; setting and ornamental details in keeping with the Pre-Raphaelite Brotherhood style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>4.3 DQ frees Andrés from Juan Haldudo<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, aims his lance against Juan Haldudo, who was whipping Andrés. <br/>Remarkable drawing; good decorative effect; setting and ornamental details in keeping with the Pre-Raphaelite Brotherhood style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1900-London-Blackie-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE DESTRUCTION OF DON QUIXOTE'S LIBRARY",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 6",
+    "Subject": "6.2 Scrutiny of DQ’s library",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "30",
+    "Image Dimension": "97 X 105",
+    "Page Dimension": "224 x 157",
+    "Commentary": "The housekeeper throwing to the courtyard the books that must be burnt from don Quixote's library.\nBehind the housekeeper, it also appears the priest during the scrutiny.\nGood drawing and good illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "6.2 Scrutiny of DQ’s library<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The housekeeper throwing to the courtyard the books that must be burnt from don Quixote's library. <br/>Behind the housekeeper, it also appears the priest during the scrutiny. <br/>Good drawing and good illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1900-London-Blackie-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE AND THE WINDMILLS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 38",
+    "Image Dimension": "186 x 127",
+    "Page Dimension": "224 x 157",
+    "Commentary": "Don Quixote, mounted on Rocinante and completely armed, decides to attack some windmills believing they are giants although Sancho tries to prevent him from doing it.\nGood drawing (despite some light faults) and good illustration.",
+    "Notes": "1 - \"Este trote de Rocinante -en un escenario trazado con líneas esencialmente decorativas, como los cardos que aparecen en el borde inferior de la estampa, junto a la firma de su autor-, lo que está recorriendo, más que la distancia que media entre el Caballero andante y los molinos de viento, es el límite que separa el siglo XIX del XX\" (Givanel 283)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante and completely armed, decides to attack some windmills believing they are giants although Sancho tries to prevent him from doing it. <br/>Good drawing (despite some light faults) and good illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1900-London-Blackie-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE AND THE GOATHERDS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Encounter with shepherds, real and pretended\n11.2 Golden Age speech",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 48",
+    "Image Dimension": "186 x 128",
+    "Page Dimension": "224 x 157",
+    "Commentary": "Don Quixote making his speech about the Golden Age before some goatherds and Sancho; all they listening to him with great attention.\nGood drawing and good illustration; notice the figure of the goatherd in the foreground and don Quixote's gesture and expression.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Encounter with shepherds, real and pretended<br/>11.2 Golden Age speech<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote making his speech about the Golden Age before some goatherds and Sancho; all they listening to him with great attention. <br/>Good drawing and good illustration; notice the figure of the goatherd in the foreground and don Quixote's gesture and expression."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1900-London-Blackie-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE MANNER OF DON QUIXOTE'S TRAVEL TO THE INN",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.4 DQ and SP arrive at the second inn",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "58",
+    "Image Dimension": "97 x 107",
+    "Page Dimension": "224 x 157",
+    "Commentary": "After the episode of the yangüeses, Sancho places don Quixote on his donkey (slung like a sack of manure) and takes him to an inn while Rocinante carries his arms.\nGood drawing and good illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.4 DQ and SP arrive at the second inn<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "After the episode of the yangüeses, Sancho places don Quixote on his donkey (slung like a sack of manure) and takes him to an inn while Rocinante carries his arms. <br/>Good drawing and good illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1900-London-Blackie-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "HOW SANCHO PAID THE RECKONING",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 68",
+    "Image Dimension": "185 x 127",
+    "Page Dimension": "224 x 157",
+    "Commentary": "In the foreground, at Juan Palomeque's inn, Sancho is blanketed by the innkeeper and others.\nIn the background, don Quixote observing the scene form behind the inn wall.\nWell-known scene and composition.\nGood drawing; good illustration for a young readers edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In the foreground, at Juan Palomeque's inn, Sancho is blanketed by the innkeeper and others. <br/>In the background, don Quixote observing the scene form behind the inn wall. <br/>Well-known scene and composition. <br/>Good drawing; good illustration for a young readers edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1900-London-Blackie-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "OF THE ADVENTURE OF THE TWO ARMIES",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "75",
+    "Image Dimension": "88 X 108",
+    "Page Dimension": "224 x 157",
+    "Commentary": "Don Quixote, mounted on Rocinante, decides to attack a flock of sheep believing they are two armies although Sancho tries to prevent him from doing it (notice his gesture).\nGood drawing and good illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, decides to attack a flock of sheep believing they are two armies although Sancho tries to prevent him from doing it (notice his gesture). <br/>Good drawing and good illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1900-London-Blackie-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "OF A WONDERFUL ADVENTURE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "83",
+    "Image Dimension": "97 x 108",
+    "Page Dimension": "224 x 157",
+    "Commentary": "At night, don Quixote and Sancho hear a great noise of water, rattling irons and chains (fulling mills).\nWell-drawn figures, with good gestures denoting curiosity.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At night, don Quixote and Sancho hear a great noise of water, rattling irons and chains (fulling mills). <br/>Well-drawn figures, with good gestures denoting curiosity."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1900-London-Blackie-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE RICH WINNING OF THE HELMET OF MAMBRINO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 92",
+    "Image Dimension": "185 x 128",
+    "Page Dimension": "224 x 157",
+    "Commentary": "In the foreground, the barber, mounted on his mule and wearing his basin (Mambrino's helmet) on his head, observes astonished that don Quixote is galloping towards him and aiming his lance against him.\nIn the background, Sancho observing the scene.\nGood drawing and coloring; good illustration for a young readers edition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In the foreground, the barber, mounted on his mule and wearing his basin (Mambrino's helmet) on his head, observes astonished that don Quixote is galloping towards him and aiming his lance against him. <br/>In the background, Sancho observing the scene. <br/>Good drawing and coloring; good illustration for a young readers edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1900-London-Blackie-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE FREES THE GALLEY SLAVES",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.4 Liberation of galeotes",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "98",
+    "Image Dimension": "100 x 108",
+    "Page Dimension": "224 x 157",
+    "Commentary": "After releasing a group of galley slaves (and Ginés de Pasamonte), don Quixote orders them to go to El Toboso to prostrate before Dulcinea; Sancho observes the scene.\nIn the background, the soldiers running away.\nGood drawing; remarkable variety of gestures and figures for the galley slaves; notice that one of them is already picking up a pebble to stone don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.4 Liberation of galeotes<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "After releasing a group of galley slaves (and Ginés de Pasamonte), don Quixote orders them to go to El Toboso to prostrate before Dulcinea; Sancho observes the scene. <br/>In the background, the soldiers running away. <br/>Good drawing; remarkable variety of gestures and figures for the galley slaves; notice that one of them is already picking up a pebble to stone don Quixote."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1900-London-Blackie-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE MEETING CARDENIO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ and SP enter Sierra Morena\n23.5 Encounter with Cardenio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 108",
+    "Image Dimension": "183 x 128",
+    "Page Dimension": "224 x 157",
+    "Commentary": "In Sierra Morena, don Quixote and Sancho discover a man (mad Cardenio) jumping from one rock to another.\nNotice that don Quixote is still holding the book (Cardenio's) that they have found in a suitcase.\nGood drawing and remarkable illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ and SP enter Sierra Morena<br/>23.5 Encounter with Cardenio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, don Quixote and Sancho discover a man (mad Cardenio) jumping from one rock to another. <br/>Notice that don Quixote is still holding the book (Cardenio's) that they have found in a suitcase. <br/>Good drawing and remarkable illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1900-London-Blackie-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE STORY OF CARDENIO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.1 Story of Cardenio\n24.3 Cardenio attacks DQ and SP",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "118",
+    "Image Dimension": "85 x 110",
+    "Page Dimension": "224 x 157",
+    "Commentary": "In Sierra Morena, while Cardenio is telling his story to don Quixote, Sancho and a goatherd, he suddenly attacks don Quixote.\nGood drawing and good illustration; remarkable gestures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.1 Story of Cardenio<br/>24.3 Cardenio attacks DQ and SP<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, while Cardenio is telling his story to don Quixote, Sancho and a goatherd, he suddenly attacks don Quixote. <br/>Good drawing and good illustration; remarkable gestures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1900-London-Blackie-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE DOING PENANCE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea\n25.4 SP’s embassy to Dulcinea;\n25.5 DQ performs mad acts",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 126",
+    "Image Dimension": "186 x 128",
+    "Page Dimension": "224 x 157",
+    "Commentary": "In Sierra Morena, before Sancho leaves for El Toboso mounted on Rocinante, don Quixote performs some mad acts (jumps and somersaults) as part of his love penance; he appears wearing only his shirt; his armour, arms and Mambrino's helmet (basin barber) all around on the ground.\nGood drawing; don Quixote's figure is very remarkable, very expressive.\nWorth-noting illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>25.4 SP’s embassy to Dulcinea;<br/>25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, before Sancho leaves for El Toboso mounted on Rocinante, don Quixote performs some mad acts (jumps and somersaults) as part of his love penance; he appears wearing only his shirt; his armour, arms and Mambrino's helmet (basin barber) all around on the ground. <br/>Good drawing; don Quixote's figure is very remarkable, very expressive. <br/>Worth-noting illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1900-London-Blackie-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "THE CURATE & THE BARBER IN DISGUISE",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 27",
+    "Subject": "27.4 Priest and barber disguise",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "136",
+    "Image Dimension": "85 x 111",
+    "Page Dimension": "224 x 157",
+    "Commentary": "The priest and the barber, both disguised, leave Juan Palomeque's inn to find don Quixote in Sierra Morena; the priest in woman clothes and the barber with a fake beard (ox-tail).\nGood drawing and good illustration; remarkable figures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "27.4 Priest and barber disguise<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The priest and the barber, both disguised, leave Juan Palomeque's inn to find don Quixote in Sierra Morena; the priest in woman clothes and the barber with a fake beard (ox-tail). <br/>Good drawing and good illustration; remarkable figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1900-London-Blackie-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE STORY OF CARDENIO CONTINUED",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 27",
+    "Subject": "27.1 Priest and barber encounter wild man Cardenio\n27.2 Cardenio’s tells story (Don Fernando and Luscinda)",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "143",
+    "Image Dimension": "84 x 110",
+    "Page Dimension": "224 x 157",
+    "Commentary": "In Sierra Morena, mad Cardenio tells his story to the priest and the barber.\nWell-drawn and detailed figures; Cardenio's image is quite remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "27.1 Priest and barber encounter wild man Cardenio<br/>27.2 Cardenio’s tells story (Don Fernando and Luscinda)<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, mad Cardenio tells his story to the priest and the barber. <br/>Well-drawn and detailed figures; Cardenio's image is quite remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1900-London-Blackie-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE DISCOVERY OF DOROTHEA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "152",
+    "Image Dimension": "85 X 110",
+    "Page Dimension": "224 x 157",
+    "Commentary": "In Sierra Morena, Dorotea is surprised by the priest, the barber and Cardenio (as silhouettes in the background) while she is washing her feet into a stream.\nWell-known scene.\nGood illustration, but Dorotea's figure is not too remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, Dorotea is surprised by the priest, the barber and Cardenio (as silhouettes in the background) while she is washing her feet into a stream. <br/>Well-known scene. <br/>Good illustration, but Dorotea's figure is not too remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1900-London-Blackie-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE MEETING OF DOROTHEA & DON QUIXOTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 160",
+    "Image Dimension": "184 x 126",
+    "Page Dimension": "224 x 157",
+    "Commentary": "In Sierra Morena, princess Micomicona (Dorotea) kneels before don Quixote begging for his help, while don Quixote asks her to stand up (notice his gesture).\nAlso in the scene, Sancho and the barber (disguised as Micomicona's page with a fake beard).\nWell-known scene, but remarkable illustration; excellent drawing and good coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, princess Micomicona (Dorotea) kneels before don Quixote begging for his help, while don Quixote asks her to stand up (notice his gesture). <br/>Also in the scene, Sancho and the barber (disguised as Micomicona's page with a fake beard). <br/>Well-known scene, but remarkable illustration; excellent drawing and good coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1900-London-Blackie-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "SANCHO PANZA RECOVERS HIS DAPPLE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.2 Recovery of Sancho´s donkey",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "168",
+    "Image Dimension": "85 x 110",
+    "Page Dimension": "224 x 157",
+    "Commentary": "In Sierra Morena, Sancho embracing his donkey after recovering it.\nOn the left, the group of don Quixote, Dorotea, the priest, the barber and Cardenio (not represented in detail).\nIn the background, Ginés de Pasamonte running away.\nWell-known tender scene; good illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.2 Recovery of Sancho´s donkey<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, Sancho embracing his donkey after recovering it. <br/>On the left, the group of don Quixote, Dorotea, the priest, the barber and Cardenio (not represented in detail). <br/>In the background, Ginés de Pasamonte running away. <br/>Well-known tender scene; good illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1900-London-Blackie-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "SANCHO'S STORY OF HIS VISIT TO THE LADY DULCINEA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "177",
+    "Image Dimension": "85 x 110",
+    "Page Dimension": "224 x 157",
+    "Commentary": "Sancho tells to don Quixote his (pretended) visit to the Lady Dulcinea in El Toboso.\nWell-drawn figures; remarkable illustration without action, only dialogue, with well-represented gestures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho tells to don Quixote his (pretended) visit to the Lady Dulcinea in El Toboso. <br/>Well-drawn figures; remarkable illustration without action, only dialogue, with well-represented gestures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1900-London-Blackie-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "ANDREW SALUTES DON QUIXOTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.2 Reappearance of Andrés",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "184",
+    "Image Dimension": "85 x 110",
+    "Page Dimension": "224 x 157",
+    "Commentary": "When Andrés encounters don Quixote again, he kneels and embraces his legs; don Quixote explains to princess Micomicona (Dorotea), Sancho, the barber, the priest and Cardenio who is Andrés.\nWell-drawn figures; good illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.2 Reappearance of Andrés<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "When Andrés encounters don Quixote again, he kneels and embraces his legs; don Quixote explains to princess Micomicona (Dorotea), Sancho, the barber, the priest and Cardenio who is Andrés. <br/>Well-drawn figures; good illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1900-London-Blackie-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE'S EXTRAORDINARY BATTLE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 191",
+    "Image Dimension": "185 x 128",
+    "Page Dimension": "224 x 157",
+    "Commentary": "At Juan Palomeque´s inn, the innkeeper, Sancho, the priest and Dorotea (?) encounter don Quixote attacking some wineskins.\nAccurate to Cervantes' text, don Quixote appears asleep, in shirt, brandishing his sword and with his left arm wrapped in a blanket.\nWell-known scene, but very remarkable illustration; don Quixote's figure is worth noting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At Juan Palomeque´s inn, the innkeeper, Sancho, the priest and Dorotea (?) encounter don Quixote attacking some wineskins. <br/>Accurate to Cervantes' text, don Quixote appears asleep, in shirt, brandishing his sword and with his left arm wrapped in a blanket. <br/>Well-known scene, but very remarkable illustration; don Quixote's figure is worth noting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1900-London-Blackie-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "OF THE RARE ADVENTURES AT THE INN",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 36",
+    "Subject": "36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "198",
+    "Image Dimension": "85 x 110",
+    "Page Dimension": "224 x 157",
+    "Commentary": "When don Fernando, seizing Luscinda, takes off his mask, Dorotea recognizes him and she sighs and faints; the priest and the barber hold her.\nAfter hearing Dorotea's sigh, Cardenio enters into the room and recognizes don Fernando and Luscinda too.\nWell-known and theatrical scene; well-drawn figures; those of Luscinda and Dorotea are specially remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "When don Fernando, seizing Luscinda, takes off his mask, Dorotea recognizes him and she sighs and faints; the priest and the barber hold her. <br/>After hearing Dorotea's sigh, Cardenio enters into the room and recognizes don Fernando and Luscinda too. <br/>Well-known and theatrical scene; well-drawn figures; those of Luscinda and Dorotea are specially remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1900-London-Blackie-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE ADRESSING DOROTHEA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 37",
+    "Subject": "37.1 Princess Micomicona",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "205",
+    "Image Dimension": "85 x 110",
+    "Page Dimension": "224 x 157",
+    "Commentary": "Princess Micomicona (Dorotea) explains to don Quixote that she is still a real princess, but the enchanters of the castle have made Sancho believe that she is only a maiden.\nAlso in the scene, Sancho, don Fernando, Cardenio and Luscinda.\nWell-drawn figures, very remarkable (notice the gestures of Dorotea and don Quixote); good illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "37.1 Princess Micomicona<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Princess Micomicona (Dorotea) explains to don Quixote that she is still a real princess, but the enchanters of the castle have made Sancho believe that she is only a maiden. <br/>Also in the scene, Sancho, don Fernando, Cardenio and Luscinda. <br/>Well-drawn figures, very remarkable (notice the gestures of Dorotea and don Quixote); good illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1900-London-Blackie-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-027.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE ENCHANTMENT OF DON QUIXOTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 212",
+    "Image Dimension": "184 x 127",
+    "Page Dimension": "224 x 157",
+    "Commentary": "Don Quixote standing on Rocinante with his hand tied to a window of the inn.\nWell-known scene, but remarkable illustration; don Quixote's figure is worth noting; see his expression; remarkable use of light and shadow contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote standing on Rocinante with his hand tied to a window of the inn. <br/>Well-known scene, but remarkable illustration; don Quixote's figure is worth noting; see his expression; remarkable use of light and shadow contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1900-London-Blackie-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-028.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE DISPUTED POMMEL",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 44",
+    "Subject": "44.3 Beginning of the dispute about the packsaddle",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "220",
+    "Image Dimension": "85 x 110",
+    "Page Dimension": "224 x 157",
+    "Commentary": "Sancho arguing with a barber for his packsaddle at the inn stable.\nGood drawing and good illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.3 Beginning of the dispute about the packsaddle<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho arguing with a barber for his packsaddle at the inn stable. <br/>Good drawing and good illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1900-London-Blackie-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-029.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "DON QUIXOTE ARRESTED",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 DQ being arrested",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "227",
+    "Image Dimension": "85 x 110",
+    "Page Dimension": "224 x 157",
+    "Commentary": "At Juan Palomeque's inn, one officer of the Holy Brotherhood tries to arrest don Quixote after reading his description.\nAlso in the scene, don Fernando and Sancho; the squire is still seizing his packsaddle.\nAccurate to Cervantes' text, don Quixote's lance is broken.\nWell-drawn figures; good illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "45.2 DQ being arrested<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At Juan Palomeque's inn, one officer of the Holy Brotherhood tries to arrest don Quixote after reading his description. <br/>Also in the scene, don Fernando and Sancho; the squire is still seizing his packsaddle. <br/>Accurate to Cervantes' text, don Quixote's lance is broken. <br/>Well-drawn figures; good illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1900-London-Blackie-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/195/1900-London-Blackie-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/195/1900-London-Blackie-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/195/1900-London-Blackie-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=195&image=1900-London-Blackie-01-030.jpg"
+   },
+   "fields": {
+    "Image": "1900-London-Blackie-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Crane",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE MANNER OF DON QUIXOTE'S RETURN HOME",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "236",
+    "Image Dimension": "85 x 110",
+    "Page Dimension": "224 x 157",
+    "Commentary": "Don Quixote, \"enchanted\" into a cage on an ox-cart, is taken back home.\nThe cart is followed by two officers of the Holy Brotherhood on horsebak, Sancho on his donkey and the priest and the barber, both on horseback too.\nWell-drawn figures; good illustration, but with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#312\">Walter Crane</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, \"enchanted\" into a cage on an ox-cart, is taken back home. <br/>The cart is followed by two officers of the Holy Brotherhood on horsebak, Sancho on his donkey and the priest and the barber, both on horseback too. <br/>Well-drawn figures; good illustration, but with little novelty."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

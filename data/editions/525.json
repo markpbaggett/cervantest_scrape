@@ -1,0 +1,507 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=16&orderBy=1",
+  "listing_page": 16,
+  "listing_position": 318,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=525&orderBy=1&page=1",
+  "gallery_image_count": 21
+ },
+ "edition_id": "525",
+ "fields": {
+  "Year": "1824",
+  "Place": "Paris",
+  "Publisher": "Delongchamps",
+  "Title": "Histoire de l´admirable Don Quichotte de la Manche",
+  "Author": "",
+  "Translator": "Filleau de Saint-Martin",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "10",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "A141; S599; RR349; G34-36",
+  "Library": "TAMU",
+  "Illustrations": "Contains a portrait of Cervantes designed by Louis Choquet and engraved by Suxinot and nine chapter illustrations placed as frontispieces designed by Choquet and engraved by Johann Baptist Pfitzer (4), Lejeune (2), Jean François Pourvoyeur (1) and Monceau (1) (one illustration is unsigned).\nHas six illustrations (volumes II-VII) about Cervantes' Don Quixote.\nContains three illus. (volumes VIII-X) about Filleau de Saint-Martin's Continuation and Challe's Conclusion.",
+  "Description": "Cushing's copy is lacking volumes I, VII and VIII."
+ },
+ "fields_html": {
+  "Year": "<b>1824</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-02-002-t.jpg\" target=\"_blank\">\n<i>Histoire de l´admirable Don Quichotte de la Manche</i></a>",
+  "Illustrations": "Contains a portrait of Cervantes designed by Louis Choquet and engraved by Suxinot and nine chapter illustrations placed as frontispieces designed by Choquet and engraved by Johann Baptist Pfitzer (4), Lejeune (2), Jean François Pourvoyeur (1) and Monceau (1) (one illustration is unsigned).\nHas six illustrations (volumes II-VII) about Cervantes' <i>Don Quixote</i>.\nContains three illus. (volumes VIII-X) about Filleau de Saint-Martin's <i>Continuation</i> and Challe's <i>Conclusion</i>."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-02-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=525&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/525.gif"
+ },
+ "edition_key": "525",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1824-Paris-Delongchamps-02-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-02-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-02-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-02-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-02-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1824-Paris-Delongchamps-02-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Jean François Pourvoyeur",
+    "Lithographer": "",
+    "Title Caption": "Je ne me leverai point d'ici, vaillant et invincible Chevalier, jusqu'à ce que votre courtoisie m'ait octroyé un don...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f. title page",
+    "Image Dimension": "89 x 61",
+    "Page Dimension": "128 x 83",
+    "Commentary": "Princess Micomicona (Dorotea) keels before don Quixote and the knight tries to prevent her from doing it.\nOn the left, Sancho; on the right, the barber disguised as Micomicona's page with a fake beard (ox-tail).\nDon Quixote's arms remain hanged on a tree.\nCardenio and the priest have not been represented.\nDrawing and engraving are quite good; notice don Quixote's gesture and expression, remarkable face.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#243\">Jean François Pourvoyeur</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Princess Micomicona (Dorotea) keels before don Quixote and the knight tries to prevent her from doing it. <br/>On the left, Sancho; on the right, the barber disguised as Micomicona's page with a fake beard (ox-tail). <br/>Don Quixote's arms remain hanged on a tree. <br/>Cardenio and the priest have not been represented. <br/>Drawing and engraving are quite good; notice don Quixote's gesture and expression, remarkable face."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1824-Paris-Delongchamps-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-02-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1824-Paris-Delongchamps-02-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-02-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-02-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-02-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-02-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1824-Paris-Delongchamps-03-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-03-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-03-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-03-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-03-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1824-Paris-Delongchamps-03-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Lejeune",
+    "Lithographer": "",
+    "Title Caption": "Main forte Messieurs á la sainte Hermandad.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 DQ being arrested",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f. title page",
+    "Image Dimension": "87 x 62",
+    "Page Dimension": "128 x 83",
+    "Commentary": "At the inn, an officer of the Holly Brotherhood (cuadrillero de la Santa Hermandad) tries to arrest don Quixote after reading his description (holding a paper with his hand), but don Quixote attacks him, seizing tight his neck.\nThe priest and others arrive to help him.\nDrawing and engraving are quite good; notice don Quixote's expression and face.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#244\">Lejeune</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 DQ being arrested<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At the inn, an officer of the Holly Brotherhood (<i>cuadrillero de la Santa Hermandad</i>) tries to arrest don Quixote after reading his description (holding a paper with his hand), but don Quixote attacks him, seizing tight his neck. <br/>The priest and others arrive to help him. <br/>Drawing and engraving are quite good; notice don Quixote's expression and face."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1824-Paris-Delongchamps-03-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-03-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-03-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-03-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-03-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1824-Paris-Delongchamps-03-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-03-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-03-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-03-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-03-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1824-Paris-Delongchamps-04-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-04-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-04-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-04-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-04-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1824-Paris-Delongchamps-04-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Lejeune",
+    "Lithographer": "",
+    "Title Caption": "Il courut aussitot pour la relever pendant que Sancho remettoit le bàt...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f. title page",
+    "Image Dimension": "88 x 63",
+    "Page Dimension": "128 x 83",
+    "Commentary": "One peasant girl (the enchanted Dulcinea) tries to flee away after meeting don Quixote, but she falls from his donkey on the ground; don Quixote and Sancho arrive to help her.\nIn the background, two other peasant girls on donkeys running away.\nDrawing and engraving are quite good; fine burin lines; \"Dulcinea\", don Quixote and Sancho's expressions and gestures are remarkable.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#244\">Lejeune</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "One peasant girl (the enchanted Dulcinea) tries to flee away after meeting don Quixote, but she falls from his donkey on the ground; don Quixote and Sancho arrive to help her. <br/>In the background, two other peasant girls on donkeys running away. <br/>Drawing and engraving are quite good; fine burin lines; \"Dulcinea\", don Quixote and Sancho's expressions and gestures are remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1824-Paris-Delongchamps-04-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-04-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-04-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-04-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-04-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1824-Paris-Delongchamps-04-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-04-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-04-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-04-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-04-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 10,
+   "filename": "1824-Paris-Delongchamps-05-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-05-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-05-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-05-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-05-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1824-Paris-Delongchamps-05-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Johann Baptist Pfitzer",
+    "Lithographer": "",
+    "Title Caption": "Le pauvre Sancho était à genoux priant dévotement le ciel qu'il les délivrat de ce péril.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "V",
+    "Page Number": "f. title page",
+    "Image Dimension": "88 x 59",
+    "Page Dimension": "128 x 83",
+    "Commentary": "Don Quixote and Sancho, both in a boat in river Ebro, arrive to a mill, where some millers try to prevent the boat from crashing into the wheel mill.\nDon Quixote, believing the millers to be ghosts, draws his sword against them; meanwhile, Sancho prays.\nDrawing and engraving of unequal quality; don Quixote's figure is quite remarkable, with good gesture, movement and expression.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#242\">Johann Baptist Pfitzer</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho, both in a boat in river Ebro, arrive to a mill, where some millers try to prevent the boat from crashing into the wheel mill. <br/>Don Quixote, believing the millers to be ghosts, draws his sword against them; meanwhile, Sancho prays. <br/>Drawing and engraving of unequal quality; don Quixote's figure is quite remarkable, with good gesture, movement and expression."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1824-Paris-Delongchamps-05-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-05-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-05-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-05-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-05-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 12,
+   "filename": "1824-Paris-Delongchamps-05-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-05-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-05-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-05-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-05-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 13,
+   "filename": "1824-Paris-Delongchamps-06-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-06-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-06-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-06-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-06-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1824-Paris-Delongchamps-06-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Johann Baptist Pfitzer",
+    "Lithographer": "",
+    "Title Caption": "Sainte Vierge qu'est ce que je vois criat-elle",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "VI",
+    "Page Number": "f. title page",
+    "Image Dimension": "88 x 59",
+    "Page Dimension": "128 x 83",
+    "Commentary": "Doña Rodrígez, wearing her glasses (anteojos) and holding a candle visits don Quixote, standing up on his bed and wrapped in a blanket (he should be bandaged too), in his room at night.\nThey both, believing each other to be a ghost, get scared, frightening each other.\nGood engraving, but both figures are forced; don Quixote's expression is bad.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#242\">Johann Baptist Pfitzer</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Doña Rodrígez, wearing her glasses (<i>anteojos</i>) and holding a candle visits don Quixote, standing up on his bed and wrapped in a blanket (he should be bandaged too), in his room at night. <br/>They both, believing each other to be a ghost, get scared, frightening each other. <br/>Good engraving, but both figures are forced; don Quixote's expression is bad."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1824-Paris-Delongchamps-06-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-06-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-06-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-06-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-06-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 15,
+   "filename": "1824-Paris-Delongchamps-06-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-06-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-06-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-06-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-06-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 16,
+   "filename": "1824-Paris-Delongchamps-09-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-09-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-09-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-09-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-09-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1824-Paris-Delongchamps-09-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Johann Baptist Pfitzer",
+    "Lithographer": "",
+    "Title Caption": "Ils alloient monter a cheval lorsque Sancho prenant son ecu vit dessous tout l'apret du dejeuner",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IX",
+    "Page Number": "f. title page",
+    "Image Dimension": "89 x 60",
+    "Page Dimension": "128 x 83",
+    "Commentary": "Illustration relative to Saint-Martin's Continuation.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#242\">Johann Baptist Pfitzer</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Illustration relative to Saint-Martin's <i>Continuation</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1824-Paris-Delongchamps-09-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-09-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-09-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-09-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-09-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 18,
+   "filename": "1824-Paris-Delongchamps-09-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-09-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-09-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-09-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-09-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 19,
+   "filename": "1824-Paris-Delongchamps-10-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-10-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-10-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-10-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-10-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1824-Paris-Delongchamps-10-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Johann Baptist Pfitzer",
+    "Lithographer": "",
+    "Title Caption": "Il marcha á nos aventuriers qui a sa vue interrompirent leur ridicule combat.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "X",
+    "Page Number": "f. title page",
+    "Image Dimension": "89 x 60",
+    "Page Dimension": "128 x 83",
+    "Commentary": "Illustration relative to Saint-Martin's Continuation.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#242\">Johann Baptist Pfitzer</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Illustration relative to Saint-Martin's <i>Continuation</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1824-Paris-Delongchamps-10-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-10-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-10-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-10-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-10-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 21,
+   "filename": "1824-Paris-Delongchamps-10-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/525/1824-Paris-Delongchamps-10-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/525/1824-Paris-Delongchamps-10-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/525/1824-Paris-Delongchamps-10-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=525&image=1824-Paris-Delongchamps-10-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

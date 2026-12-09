@@ -1,0 +1,425 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=31&orderBy=1",
+  "listing_page": 31,
+  "listing_position": 604,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=773&orderBy=1&page=1",
+  "gallery_image_count": 11
+ },
+ "edition_id": "773",
+ "fields": {
+  "Year": "1896",
+  "Place": "Paris",
+  "Publisher": "Librairie Ch. Delagrave",
+  "Title": "Le Don Quichotte",
+  "Author": "Émile Carles",
+  "Translator": "Filleau de Saint-Martin",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo small",
+  "Index": "d. Children's Editions",
+  "References": "P52926",
+  "Library": "TAMU",
+  "Illustrations": "Contains nine chapter illustrations reproducing by process designs by Charles-Antoine Coypel (8) and Pierre-Charles Trémolières (1) after La Haye: Hondt, 1746.",
+  "Description": "Stamped decorative cover, \"Lycee de Doual.\" Abridged children's adaptation, fifth edition."
+ },
+ "fields_html": {
+  "Year": "<b>1896</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/773/1896-Paris-Delagrave-01-001-t.jpg\" target=\"_blank\">\n<i>Le Don Quichotte</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/773/1896-Paris-Delagrave-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=773&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/773.gif"
+ },
+ "edition_key": "773",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1896-Paris-Delagrave-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/773/1896-Paris-Delagrave-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/773/1896-Paris-Delagrave-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/773/1896-Paris-Delagrave-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=773&image=1896-Paris-Delagrave-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1896-Paris-Delagrave-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/773/1896-Paris-Delagrave-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/773/1896-Paris-Delagrave-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/773/1896-Paris-Delagrave-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=773&image=1896-Paris-Delagrave-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1896-Paris-Delagrave-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/773/1896-Paris-Delagrave-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/773/1896-Paris-Delagrave-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/773/1896-Paris-Delagrave-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=773&image=1896-Paris-Delagrave-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1896-Paris-Delagrave-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre-Charles Trémolières",
+    "Engraver": "Jacob van der Schley (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "Sancho, ayant refusé de payer la dépense, est berné dans la cour de l'hôtellerie.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "45",
+    "Image Dimension": "105 x 84",
+    "Page Dimension": "228 x 150",
+    "Commentary": "Conventional composition.\nIn the foreground, Sancho's blanketing while, from the background, don Quixote observes him.\nIllustration with great quality; notice some rich details (see saint Jacob´s image, pilgrims' patron) and the diversity of gestures.",
+    "Notes": "1 - Reproduced after La Haye: Hondt, 1746."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#266\">Pierre-Charles Trémolières</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Conventional composition. <br/>In the foreground, Sancho's blanketing while, from the background, don Quixote observes him. <br/>Illustration with great quality; notice some rich details (see saint Jacob´s image, pilgrims' patron) and the diversity of gestures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1896-Paris-Delagrave-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/773/1896-Paris-Delagrave-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/773/1896-Paris-Delagrave-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/773/1896-Paris-Delagrave-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=773&image=1896-Paris-Delagrave-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1896-Paris-Delagrave-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Bernard Picart (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte prend le bassin d'un barbier pour l'armet de Mambrin.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "57",
+    "Image Dimension": "107 x 84",
+    "Page Dimension": "228 x 150",
+    "Commentary": "In the foreground, don Quixote, with great dignity, puts the barber basin on his head, while Sancho Panza laughs.\nIn the background, the barber running away and leaving his mule fallen.\nSee rainbow in the background; it has rained at the beginning of this episode.",
+    "Notes": "1 - Reproduced after La Haye: Hondt, 1746."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In the foreground, don Quixote, with great dignity, puts the barber basin on his head, while Sancho Panza laughs. <br/>In the background, the barber running away and leaving his mule fallen. <br/>See rainbow in the background; it has rained at the beginning of this episode."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1896-Paris-Delagrave-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/773/1896-Paris-Delagrave-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/773/1896-Paris-Delagrave-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/773/1896-Paris-Delagrave-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=773&image=1896-Paris-Delagrave-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1896-Paris-Delagrave-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Jacob van der Schley (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte attaché a une fenêtre par la malice de Maritornes.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "71",
+    "Image Dimension": "105 x 84",
+    "Page Dimension": "228 x 150",
+    "Commentary": "Four travelers (four in the text, only two in the illustration) arrive to the inn and Rocinante begins to move to smell one of the mares, leaving don Quixote almost hung by his hand tied to a window, but he has not fallen yet.\nThe innkeeper, his daughter and Maritornes should not appear yet, but Coypel prefers theatrical compositions with many figures.",
+    "Notes": "1 - Reproduced after La Haye: Hondt, 1746."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Four travelers (four in the text, only two in the illustration) arrive to the inn and Rocinante begins to move to smell one of the mares, leaving don Quixote almost hung by his hand tied to a window, but he has not fallen yet. <br/>The innkeeper, his daughter and Maritornes should not appear yet, but Coypel prefers theatrical compositions with many figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1896-Paris-Delagrave-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/773/1896-Paris-Delagrave-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/773/1896-Paris-Delagrave-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/773/1896-Paris-Delagrave-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=773&image=1896-Paris-Delagrave-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1896-Paris-Delagrave-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Bernard Picart (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "Le bachelier Samson Carrasco, sous le nom du chevalier des Miroirs, est vaincu par Don Quichotte, qui lui ordonne d'aller se jeter aux pieds de Dulcinée.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "87",
+    "Image Dimension": "105 x 84",
+    "Page Dimension": "228 x 150",
+    "Commentary": "Perfectly-balanced composition.\nDon Quixote, with a clemency gesture, orders the Knight of the Mirrors (Sansón Carrasco) to go and prostrate himself at the feet of Dulcinea.\nHis squire, Tomé Cecial (left), takes off his fake big nose to show don Quixote who they really are, amazing Sancho.",
+    "Notes": "1 - Reproduced after La Haye: Hondt, 1746."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Perfectly-balanced composition. <br/>Don Quixote, with a clemency gesture, orders the Knight of the Mirrors (Sansón Carrasco) to go and prostrate himself at the feet of Dulcinea. <br/>His squire, Tomé Cecial (left), takes off his fake big nose to show don Quixote who they really are, amazing Sancho."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1896-Paris-Delagrave-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/773/1896-Paris-Delagrave-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/773/1896-Paris-Delagrave-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/773/1896-Paris-Delagrave-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=773&image=1896-Paris-Delagrave-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1896-Paris-Delagrave-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Bernard Picart (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte, prenant des marionnettes pour des Mores, les pourfend.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "109",
+    "Image Dimension": "105 x 84",
+    "Page Dimension": "228 x 150",
+    "Commentary": "Centrifugal composition (more movement) where don Quixote is the center and the other figures form a \"V\".\nOn the left, the innkeeper and others.\nOn the right, Sancho, the broken theater and others.\nMaese Pedro appears from inside the theater and his servant running away.\nTheatrical and baroque composition; all the characters are placed looking at the viewer and before a big curtain (backdrop).",
+    "Notes": "1 - Reproduced after La Haye: Hondt, 1746."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Centrifugal composition (more movement) where don Quixote is the center and the other figures form a \"V\". <br/>On the left, the innkeeper and others. <br/>On the right, Sancho, the broken theater and others. <br/>Maese Pedro appears from inside the theater and his servant running away. <br/>Theatrical and baroque composition; all the characters are placed looking at the viewer and before a big curtain (backdrop)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1896-Paris-Delagrave-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/773/1896-Paris-Delagrave-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/773/1896-Paris-Delagrave-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/773/1896-Paris-Delagrave-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=773&image=1896-Paris-Delagrave-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1896-Paris-Delagrave-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Bernard Picart (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte et Sancho sont envoyés dans les airs au secours de la Doloride.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "131",
+    "Image Dimension": "105 x 84",
+    "Page Dimension": "228 x 150",
+    "Commentary": "Don Quixote and Sancho mounted on Clavileño while several servants simulate its flight with a pair of bellows and torches; one of them has lighted its fuse.\nThe Duke and Duchess observe the scene.\nSet in a Versailles like garden (baroque architectures, hedges, one terminus...).\nWell-known composition since Savery (Dordrecht: Savery, 1657), but now it has been enriched.",
+    "Notes": "1 - Reproduced after La Haye: Hondt, 1746."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho mounted on Clavileño while several servants simulate its flight with a pair of bellows and torches; one of them has lighted its fuse. <br/>The Duke and Duchess observe the scene. <br/>Set in a Versailles like garden (baroque architectures, hedges, one terminus...). <br/>Well-known composition since Savery (Dordrecht: Savery, 1657), but now it has been enriched."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1896-Paris-Delagrave-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/773/1896-Paris-Delagrave-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/773/1896-Paris-Delagrave-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/773/1896-Paris-Delagrave-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=773&image=1896-Paris-Delagrave-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1896-Paris-Delagrave-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Jacob van der Schley (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "Mémorable jugement de Sancho.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 SP’s judgments at Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "143",
+    "Image Dimension": "105 x 84",
+    "Page Dimension": "228 x 150",
+    "Commentary": "In the center, Sancho, framed by two columns and one large curtain, with the secretary and the majordomo.\nAt each side, one group of characters (one with the accused man and other with the accusing one).\nGreat and theatrical setting; perfectly-balanced composition.\nThe stolen coins have just been discovered into a walking stick; Sancho looks at the accused man (right) out of the corner of his eye.",
+    "Notes": "1 - Reproduced after La Haye: Hondt, 1746."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 SP’s judgments at Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In the center, Sancho, framed by two columns and one large curtain, with the secretary and the majordomo. <br/>At each side, one group of characters (one with the accused man and other with the accusing one). <br/>Great and theatrical setting; perfectly-balanced composition. <br/>The stolen coins have just been discovered into a walking stick; Sancho looks at the accused man (right) out of the corner of his eye."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1896-Paris-Delagrave-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/773/1896-Paris-Delagrave-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/773/1896-Paris-Delagrave-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/773/1896-Paris-Delagrave-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=773&image=1896-Paris-Delagrave-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1896-Paris-Delagrave-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Jacob van der Schley (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "La table de Sancho, gouverneur, est servie magnifiquement, mais sitôt qu'il veut manger, le médecin fait enlever les plats.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "148",
+    "Image Dimension": "105 x 84",
+    "Page Dimension": "228 x 150",
+    "Commentary": "Sancho Panza, in the center of the composition, gesticulates while three servants, by Pedro Recio's order, take away the most delicious dishes.\nPedro Recio is dressed in a ridiculous manner.\nSuitable scene for Coypel's style: many servants (forming a semicircle), rich architecture, chandelier, curtains, clothes...",
+    "Notes": "1 - Reproduced after La Haye: Hondt, 1746."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho Panza, in the center of the composition, gesticulates while three servants, by Pedro Recio's order, take away the most delicious dishes. <br/>Pedro Recio is dressed in a ridiculous manner. <br/>Suitable scene for Coypel's style: many servants (forming a semicircle), rich architecture, chandelier, curtains, clothes..."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1896-Paris-Delagrave-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/773/1896-Paris-Delagrave-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/773/1896-Paris-Delagrave-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/773/1896-Paris-Delagrave-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=773&image=1896-Paris-Delagrave-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1896-Paris-Delagrave-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Jacob van der Schley (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte consulte la tête enchantée.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.4 Episode of the enchanted head",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "167",
+    "Image Dimension": "105 x 84",
+    "Page Dimension": "228 x 150",
+    "Commentary": "Characters are divided in three groups:\nOn the right, the main one; surrounding the enchanted head (as a Roman bust), don Quixote thoughtful, Sancho astonished, don Antonio and two friends.\nOn the left, in the foreground and in the background, two more groups that balance the composition (don Antonio's wife and friends).\nWell-detailed representation of a 18th century bourgeois French house (paintings, furniture, sculptures, carpets...).",
+    "Notes": "1 - Reproduced after La Haye: Hondt, 1746."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.4 Episode of the enchanted head<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Characters are divided in three groups: <br/>On the right, the main one; surrounding the enchanted head (as a Roman bust), don Quixote thoughtful, Sancho astonished, don Antonio and two friends. <br/>On the left, in the foreground and in the background, two more groups that balance the composition (don Antonio's wife and friends). <br/>Well-detailed representation of a 18th century bourgeois French house (paintings, furniture, sculptures, carpets...)."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

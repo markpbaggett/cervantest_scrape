@@ -1,0 +1,78 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=41&orderBy=1",
+  "listing_page": 41,
+  "listing_position": 808,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1621&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "1621",
+ "fields": {
+  "Year": "1926-C",
+  "Place": "New York",
+  "Publisher": "Alfred A. Knopf",
+  "Title": "The Ingenious Gentleman Don Quioxte de la Mancha",
+  "Author": "",
+  "Translator": "John Ormsby",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "2",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Edition limited to 3000 copies, Cushing's n. 78. Introduction by George Edward Woodberry.\nPart of Thomas F. Collison and Elizabeth E. Manson Cervantes Collection donated by Malinda Collison Wolter."
+ },
+ "fields_html": {
+  "Year": "<b>1926-C</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1621/1926-NY-Knopf-01-002-t.jpg\" target=\"_blank\">\n<i>The Ingenious Gentleman Don Quioxte de la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1621/1926-NY-Knopf-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1621&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1621.gif"
+ },
+ "edition_key": "1621",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1926-NY-Knopf-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1621/1926-NY-Knopf-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1621/1926-NY-Knopf-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1621/1926-NY-Knopf-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1621&image=1926-NY-Knopf-01-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1926-NY-Knopf-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1621/1926-NY-Knopf-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1621/1926-NY-Knopf-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1621/1926-NY-Knopf-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1621&image=1926-NY-Knopf-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1926-NY-Knopf-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1621/1926-NY-Knopf-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1621/1926-NY-Knopf-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1621/1926-NY-Knopf-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1621&image=1926-NY-Knopf-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

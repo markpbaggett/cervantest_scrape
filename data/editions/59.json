@@ -1,0 +1,1044 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=14&orderBy=1",
+  "listing_page": 14,
+  "listing_position": 261,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=59&orderBy=1&page=1",
+  "gallery_image_count": 31
+ },
+ "edition_id": "59",
+ "fields": {
+  "Year": "c1807",
+  "Place": "London",
+  "Publisher": "C. Cooke",
+  "Title": "The History and Adventures of the Renowned Don Quixote",
+  "Author": "",
+  "Translator": "Tobias Smollett",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "4",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "S385; G460; RR475 and 480; P52506; A90",
+  "Library": "TAMU",
+  "Illustrations": "Has four illustrated title pages and 17 illustrations (four of them placed as frontispieces) designed by Richard Corbould (title pages + 10), Thomas Kirk (5), W. H. Brown (1), Francis Hayman (1; copied after London: Millar, 1755) and R. W. Satchwell (ornamental frames) and engraved by Charles Turner Warren (12), W. Hawkins (title pages + 4) and J. Saunders (1).\nIt has the same title pages and illustrations first engraved for London: Cooke, c1799 (five volumes). To adjust the page numbers to four volumes, some captions and frames have been re-engraved, so the plates are dated in different years, from 1796 to 1807.",
+  "Description": "It is a reprint of the London 1799 edition, now in four volumes. Printed by Brimmer. Río y Rico quotes the year as 1810."
+ },
+ "fields_html": {
+  "Year": "<b>c1807</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-01-003-t.jpg\" target=\"_blank\">\n<i>The History and Adventures of the Renowned Don Quixote </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=59&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/59.gif"
+ },
+ "edition_key": "59",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1800-London-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould / R. W. Satchwell (emblems and ornaments)",
+    "Engraver": "Charles Turner Warren",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. Sancho Panza's concern at the disastrous result of Don Quixote's infatuated attack upon the windmills",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "117 x 80",
+    "Page Dimension": "138 x 87",
+    "Commentary": "In the foreground, don Quixote and Rocinante fallen on the ground after attacking a windmill.\nFrom the background, Sancho mounted on his donkey arriving to help his master.\nDutch windmills.\nGood drawing and engraving.\nIn an ornamental and architectural frame with a giant's head (?), arms and laurel branches; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. I. Book I. Chap. 8. Pa. 90\".\n2 - Dated in Nov. 2, 1800.\n3 - In other copies, with the same or different caption and frame, for p. 52 (1796) and for p. 90 (1810) (Ashbee).\n4 - Placed as frontispiece.\n5 - Newly engraved by Samuel Anderson for Stockholm: Henrik A. Nordström, 1818."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#217\">Charles Turner Warren</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote and Rocinante fallen on the ground after attacking a windmill. <br/>From the background, Sancho mounted on his donkey arriving to help his master. <br/>Dutch windmills. <br/>Good drawing and engraving. <br/>In an ornamental and architectural frame with a giant's head (?), arms and laurel branches; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. I. Book I. Chap. 8. Pa. 90\". <br/>2 - Dated in Nov. 2, 1800. <br/>3 - In other copies, with the same or different caption and frame, for p. 52 (1796) and for p. 90 (1810) (Ashbee). <br/>4 - Placed as frontispiece. <br/>5 - Newly engraved by Samuel Anderson for Stockholm: Henrik A. Nordström, 1818."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1800-London-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-01-002.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-01-002",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould",
+    "Engraver": "W. Hawkins",
+    "Lithographer": "",
+    "Title Caption": "Quixote and Sancho, in the Mountains of Sierra Morena.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ and SP enter Sierra Morena",
+    "Illustration Type": "Title page",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "88 x 80",
+    "Page Dimension": "138 x 87",
+    "Commentary": "Don Quixote and Sancho sleeping in Sierra Morena.\nNeither Rocinante nor Sancho's donkey appear.\nPicturesque scene with a detailed landscape setting.\nGood drawing and engraving.",
+    "Notes": "1 - It includes indication \"Vide Vol. I. p. 235\".\n2 - Dated in Augt. 20, 1807.\n3 - In other copies also as title page for vol. I dated 1821. In copies with 5 vols., this illustrated title page appears in vol. II (dated 1796) and the title page for vol. I is \"Don Quixote and the Shepherd\" (Ashbee)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#235\">Richard Corbould</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#237\">W. Hawkins</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ and SP enter Sierra Morena<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho sleeping in Sierra Morena. <br/>Neither Rocinante nor Sancho's donkey appear. <br/>Picturesque scene with a detailed landscape setting. <br/>Good drawing and engraving.",
+    "Notes": "1 - It includes indication \"Vide Vol. I. p. 235\". <br/>2 - Dated in Augt. 20, 1807. <br/>3 - In other copies also as title page for vol. I dated 1821. In copies with 5 vols., this illustrated title page appears in vol. II (dated 1796) and the title page for vol. I is \"Don Quixote and the Shepherd\" (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1800-London-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1800-London-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-01-004.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1800-London-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-01-005.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1800-London-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould",
+    "Engraver": "Charles Turner Warren",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE, meditating his exploits in Chivalry.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 42",
+    "Image Dimension": "128 x 84",
+    "Page Dimension": "138 x 87",
+    "Commentary": "Canonical image of don Quixote at his library meditating about chivalry novels.\nHe is holding his lance; other arms on the floor and on the table.\nGood drawing and engraving.\nIn an ornamental and architectural frame with don Quixote's arms (lance, barber basin, sword, torch...), his own head with straws growing from it (symbol of his madness) and Folly's head; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Book I. Chap. 1. Page 42\".\n2 - Dated in July 2, 1796.\n3 - In other copies, with the same or different caption and frame, for p. 3 (1796) and for p. 42 (1810 and 1819) (Ashbee)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#235\">Richard Corbould</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#217\">Charles Turner Warren</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "Canonical image of don Quixote at his library meditating about chivalry novels. <br/>He is holding his lance; other arms on the floor and on the table. <br/>Good drawing and engraving. <br/>In an ornamental and architectural frame with don Quixote's arms (lance, barber basin, sword, torch...), his own head with straws growing from it (symbol of his madness) and Folly's head; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Book I. Chap. 1. Page 42\". <br/>2 - Dated in July 2, 1796. <br/>3 - In other copies, with the same or different caption and frame, for p. 3 (1796) and for p. 42 (1810 and 1819) (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1800-London-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould",
+    "Engraver": "W. Hawkins",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. The peasant deterred from punishing his man Andrew, by the interposition of Don Quixote.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 62",
+    "Image Dimension": "118 x 71",
+    "Page Dimension": "138 x 87",
+    "Commentary": "In the foreground, Juan Haldudo whipping Andres, who is tied to a tree.\nIn the background, the appearance of don Quixote mounted on Rocinante.\nWell-known scene and composition since Savery (Dordrecht: Savery, 1657).\nGood drawing and engraving.\nIn an ornamental and architectural frame with errant knight's arms and laurel and oak branches; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. I. Chap. 4. Page 62\".\n2 - Dated in Mar. 1, 1799.\n3 - In other copies, with the same or different caption and frame, for p. 25 (1798), and for p. 62 (1810 and 1819) (Ashbee)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#235\">Richard Corbould</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#237\">W. Hawkins</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "In the foreground, Juan Haldudo whipping Andres, who is tied to a tree. <br/>In the background, the appearance of don Quixote mounted on Rocinante. <br/>Well-known scene and composition since Savery (Dordrecht: Savery, 1657). <br/>Good drawing and engraving. <br/>In an ornamental and architectural frame with errant knight's arms and laurel and oak branches; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. I. Chap. 4. Page 62\". <br/>2 - Dated in Mar. 1, 1799. <br/>3 - In other copies, with the same or different caption and frame, for p. 25 (1798), and for p. 62 (1810 and 1819) (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1800-London-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Charles Turner Warren",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. Don Quixote's return to his house after being severely beat by the Mule driver.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 5",
+    "Subject": "5.3 DQ returns home",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 70",
+    "Image Dimension": "121 x 70",
+    "Page Dimension": "138 x 87",
+    "Commentary": "Don Quixote returns to his house taken by Pedro Alonso on his mule; the niece appears to help him.\nAlso Rocinante carrying don Quixote's arms.\nGood drawing and engraving.\nIn an ornamental and architectural frame with a jester's head, lance, whip, trumpet...; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. I. Chap. 5. Page 70\".\n2 - Dated in March 14, 1797.\n3 – In other copies, with the same or different caption and frame, for p. 36 (1797) and for p. 70 (1810) (Ashbee).\n4 - Ashbee reads the illustrator's signature as \"J. Hayman\", but it is \"F. Hayman\"; this illustration is an inverted copy after Francis Hayman's for London: Millar, 1755; some figures of the original (housekeeper and barber or priest) have not been copied."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#217\">Charles Turner Warren</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.3 DQ returns home<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "Don Quixote returns to his house taken by Pedro Alonso on his mule; the niece appears to help him. <br/>Also Rocinante carrying don Quixote's arms. <br/>Good drawing and engraving. <br/>In an ornamental and architectural frame with a jester's head, lance, whip, trumpet...; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. I. Chap. 5. Page 70\". <br/>2 - Dated in March 14, 1797. <br/>3 – In other copies, with the same or different caption and frame, for p. 36 (1797) and for p. 70 (1810) (Ashbee). <br/>4 - Ashbee reads the illustrator's signature as \"J. Hayman\", but it is \"F. Hayman\"; this illustration is an inverted copy after Francis Hayman's for London: Millar, 1755; some figures of the original (housekeeper and barber or priest) have not been copied."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1800-London-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould / R. W. Satchwell (emblems and ornaments)",
+    "Engraver": "Charles Turner Warren",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. Sancho by order of his master Don Quixote ransaking the portmanteau of Cardenio of the clothes & money which it contained.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.3 Finding of suitcase",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 238",
+    "Image Dimension": "118 x 71",
+    "Page Dimension": "138 x 87",
+    "Commentary": "In Sierra Morena, don Quixote and Sancho find a portmanteau (Cardenio's) with rich clothes, money and a pocket-book.\nGood drawing and engraving.\nIn an ornamental and architectural frame with errant knight's arms and oak and laurel branches; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. I. Part 1. Book 3. Chap. 9. Page 238\".\n2 - Dated in Mar. 1, 1800.\n3 – In other copies, with the same or different caption and frame, for vol. II, p. 7 (1796) and for vol. I, p. 238 (1810 and 1819) (Ashbee)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#217\">Charles Turner Warren</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.3 Finding of suitcase<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "In Sierra Morena, don Quixote and Sancho find a portmanteau (Cardenio's) with rich clothes, money and a pocket-book. <br/>Good drawing and engraving. <br/>In an ornamental and architectural frame with errant knight's arms and oak and laurel branches; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. I. Part 1. Book 3. Chap. 9. Page 238\". <br/>2 - Dated in Mar. 1, 1800. <br/>3 – In other copies, with the same or different caption and frame, for vol. II, p. 7 (1796) and for vol. I, p. 238 (1810 and 1819) (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1800-London-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Kirk",
+    "Engraver": "Charles Turner Warren",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. Cardenio in a state of frenzy for the loss of Lucinda discovered by the goatherds on the brown mountain.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.4 Encounter with cabrero",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 244",
+    "Image Dimension": "123 x 73",
+    "Page Dimension": "138 x 87",
+    "Commentary": "The illustration refers to Cardenio's story as told by the goatherd to don Quixote and Sancho.\nIn Sierra Morena, the goatherds encounter Cardenio moaning and complaining about Luscinda.\nGood drawing and engraving; Cardenio's figure is quite remarkable.\nIn an ornamental and architectural frame with Love's arms (arrows and bow) and doves and flowers; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. I. Part 1. Book 3. Chap. 9. Page 244\".\n2 - Without printing date.\n3 – In other copies, with different caption and frame, for vol. II, p. 13 (1796) (Ashbee)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#238\">Thomas Kirk</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#217\">Charles Turner Warren</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.4 Encounter with cabrero<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "The illustration refers to Cardenio's story as told by the goatherd to don Quixote and Sancho. <br/>In Sierra Morena, the goatherds encounter Cardenio moaning and complaining about Luscinda. <br/>Good drawing and engraving; Cardenio's figure is quite remarkable. <br/>In an ornamental and architectural frame with Love's arms (arrows and bow) and doves and flowers; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. I. Part 1. Book 3. Chap. 9. Page 244\". <br/>2 - Without printing date. <br/>3 – In other copies, with different caption and frame, for vol. II, p. 13 (1796) (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1800-London-02-001-e.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-02-001-e.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-02-001-e.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-02-001-e.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-02-001-e.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 12,
+   "filename": "1800-London-02-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-02-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-02-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-02-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-02-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-02-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould / R. W. Satchwell (emblems and ornaments)",
+    "Engraver": "Charles Turner Warren",
+    "Lithographer": "",
+    "Title Caption": "The Barber accusing Sancho of stealing his bason, pannel and trappings & demanding restitution.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 44",
+    "Subject": "44.3 Beginning of the dispute about the packsaddle",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f. title page",
+    "Image Dimension": "118 x 72",
+    "Page Dimension": "138 x 87",
+    "Commentary": "In the inn stable, the barber (basin's owner) encounters Sancho and demands him his packsaddle and basin; they are not fighting yet.\nGood drawing and engraving; detailed setting.\nIn an ornamental and architectural frame with errant knight's arms and barber's tools; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Volume II. Chap. 17. Page 215\".\n2 - Dated in Apr. 1, 1801.\n3 – In other copies, with the same or different caption and frame, for vol. III p. 51 (1796) and for vol. II, p. 215 (1810 and 1819) (Ashbee).\n4 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#217\">Charles Turner Warren</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.3 Beginning of the dispute about the packsaddle<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "In the inn stable, the barber (basin's owner) encounters Sancho and demands him his packsaddle and basin; they are not fighting yet. <br/>Good drawing and engraving; detailed setting. <br/>In an ornamental and architectural frame with errant knight's arms and barber's tools; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Volume II. Chap. 17. Page 215\". <br/>2 - Dated in Apr. 1, 1801. <br/>3 – In other copies, with the same or different caption and frame, for vol. III p. 51 (1796) and for vol. II, p. 215 (1810 and 1819) (Ashbee). <br/>4 - Placed as frontispiece."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1800-London-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote and the Inn-keeper's Daughter.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Title page",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "Title page",
+    "Image Dimension": "83 x 77",
+    "Page Dimension": "138 x 87",
+    "Commentary": "Don Quixote, requested by Maritornes and the innkeeper's daughter from an inn window, offers his hand to them.\nRemarkable and picturesque English setting.\nGood drawing and detailed engraving.\nOriginal image; it has not been represented don Quixote hanged by his hand, but this previous moment.",
+    "Notes": "1 - It includes indication \"Vide Vol. II. p. 203\".\n2 - Dated in July 16, 1807.\n3 – In other copies also as title page for vol. II dated 1820. In copies with 5 vols., this illustrated title page appears in vol. III (dated 1796) (Ashbee)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "Don Quixote, requested by Maritornes and the innkeeper's daughter from an inn window, offers his hand to them. <br/>Remarkable and picturesque English setting. <br/>Good drawing and detailed engraving. <br/>Original image; it has not been represented don Quixote hanged by his hand, but this previous moment.",
+    "Notes": "1 - It includes indication \"Vide Vol. II. p. 203\". <br/>2 - Dated in July 16, 1807. <br/>3 – In other copies also as title page for vol. II dated 1820. In copies with 5 vols., this illustrated title page appears in vol. III (dated 1796) (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1800-London-02-004-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-02-004-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-02-004-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-02-004-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-02-004-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 15,
+   "filename": "1800-London-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould",
+    "Engraver": "Charles Turner Warren",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. Dorothea in the disguise of a Peasant discover'd washing her feet by Cardenio and the Curate.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 4",
+    "Image Dimension": "116 x 67",
+    "Page Dimension": "138 x 87",
+    "Commentary": "In Sierra Morena, the priest and Cardenio (the barber shoud appear too), both hidden, observe Dorotea washing her feet in a stream of water.\nAccurate to Cervantes' text, Dorotea wears man clothes; figure of great beauty and certain eroticism.\nDetailed and picturesque setting.\nGood drawing and engraving.\nIn an ornamental and architectural frame with Love's arms (arrows and bow) and laurel branches; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. II. Part 1. Book 4. Chap. 1. Page 4\".\n2 - Dated in Septr. 1, 1799.\n3 – In other copies, with the same or different caption and frame, for p. 75 (1797) and for p. 4 (1810 and 1819) (Ashbee).\n4 - Newly engraved by Samuel Anderson for Stockholm: Henrik A. Nordström, 1818."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#235\">Richard Corbould</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#217\">Charles Turner Warren</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "In Sierra Morena, the priest and Cardenio (the barber shoud appear too), both hidden, observe Dorotea washing her feet in a stream of water. <br/>Accurate to Cervantes' text, Dorotea wears man clothes; figure of great beauty and certain eroticism. <br/>Detailed and picturesque setting. <br/>Good drawing and engraving. <br/>In an ornamental and architectural frame with Love's arms (arrows and bow) and laurel branches; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. II. Part 1. Book 4. Chap. 1. Page 4\". <br/>2 - Dated in Septr. 1, 1799. <br/>3 – In other copies, with the same or different caption and frame, for p. 75 (1797) and for p. 4 (1810 and 1819) (Ashbee). <br/>4 - Newly engraved by Samuel Anderson for Stockholm: Henrik A. Nordström, 1818."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1800-London-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "W. H. Brown",
+    "Engraver": "W. Hawkins",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. The Captive conveying his Letter to Zorayda.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 40",
+    "Subject": "40.1 Captive’s tale continues\n40.2 Captive´s love for Zoraida",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 162",
+    "Image Dimension": "115 x 65",
+    "Page Dimension": "138 x 87",
+    "Commentary": "The captive, Ruy Pérez de Viedma, ties his letter to the string hold by Zoraida, whose hand appears through the window.\nThe scene (it should be a baño in Algiers) has not been set accurately; it is more English than Arabic.\nGood drawing and engraving.\nIn an ornamental and architectural frame with Bacchus' symbols (thyrsus, grapevine leaves...) and a book (references to Comedy); the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. II. Page 162\".\n2 - Dated in May 6, 1797.\n3 – In other copies, with the same caption and frame, for p. 235 (1797) (Ashbee)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#239\">W. H. Brown</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#237\">W. Hawkins</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "40.1 Captive’s tale continues<br/>40.2 Captive´s love for Zoraida<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "The captive, Ruy Pérez de Viedma, ties his letter to the string hold by Zoraida, whose hand appears through the window. <br/>The scene (it should be a <i>baño</i> in Algiers) has not been set accurately; it is more English than Arabic. <br/>Good drawing and engraving. <br/>In an ornamental and architectural frame with Bacchus' symbols (thyrsus, grapevine leaves...) and a book (references to Comedy); the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. II. Page 162\". <br/>2 - Dated in May 6, 1797. <br/>3 – In other copies, with the same caption and frame, for p. 235 (1797) (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1800-London-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Kirk",
+    "Engraver": "J. Saunders",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. The surprise of Agimorato at discovering his daughter Zorayda in the arms of a Christian Captive.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 172",
+    "Image Dimension": "121 x 67",
+    "Page Dimension": "138 x 87",
+    "Commentary": "Zoraida pretends to faint when her father, Agi Morato, discovers her with the captive, Ruy Pérez de Viedma.\nZoraida and captive's figures are quite remarkable.\nSimilar representation in previous English editions.\nGood drawing and detailed engraving.\nIn an ornamental and architectural frame with Cupid and his arms (quiver, arrows, bow, wings, torch...); the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. II. Chap. 14. Page 172\".\n2 - Dated in Novr. (?), 1800.\n3 – In other copies, with different caption, for vol. III, p. 8 (1796) (Ashbee)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#238\">Thomas Kirk</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#240\">J. Saunders</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "Zoraida pretends to faint when her father, Agi Morato, discovers her with the captive, Ruy Pérez de Viedma. <br/>Zoraida and captive's figures are quite remarkable. <br/>Similar representation in previous English editions. <br/>Good drawing and detailed engraving. <br/>In an ornamental and architectural frame with Cupid and his arms (quiver, arrows, bow, wings, torch...); the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. II. Chap. 14. Page 172\". <br/>2 - Dated in Novr. (?), 1800. <br/>3 – In other copies, with different caption, for vol. III, p. 8 (1796) (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1800-London-03-001-e.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-03-001-e.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-03-001-e.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-03-001-e.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-03-001-e.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 19,
+   "filename": "1800-London-03-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-03-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-03-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-03-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-03-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-03-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould",
+    "Engraver": "W. Hawkins",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. Sancho Panza terrified at the grotesque appearance of the Squire's paste board nose shrinks from his resolution of combating him.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f. title page",
+    "Image Dimension": "116 x 66",
+    "Page Dimension": "138 x 87",
+    "Commentary": "At dawn, Sancho discovers the ugly (and fake) nose of the Knight of the Mirrors' squire (Tomé Cecial), getting frightened.\nIn the background, a windmill.\nGood drawing and engraving.\nIn an ornamental and architectural frame with a mask; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. 3. Part 2. Chap. 14. Page 114\".\n2 - Dated in May 9, 1800.\n3 – In other copies, with the same or different caption and frame, for p. 239 (1796) and for p. 114 (1810) (Ashbee).\n4 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#235\">Richard Corbould</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#237\">W. Hawkins</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "At dawn, Sancho discovers the ugly (and fake) nose of the Knight of the Mirrors' squire (Tomé Cecial), getting frightened. <br/>In the background, a windmill. <br/>Good drawing and engraving. <br/>In an ornamental and architectural frame with a mask; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. 3. Part 2. Chap. 14. Page 114\". <br/>2 - Dated in May 9, 1800. <br/>3 – In other copies, with the same or different caption and frame, for p. 239 (1796) and for p. 114 (1810) (Ashbee). <br/>4 - Placed as frontispiece."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1800-London-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould",
+    "Engraver": "W. Hawkins",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote surprised by a flock pf birds in Montesinos' cave",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Title page",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "Title page",
+    "Image Dimension": "81 x 82",
+    "Page Dimension": "138 x 87",
+    "Commentary": "When don Quixote tries to enter into Montesinos' cave, a flock of birds surprises him, falling on the ground; also Sancho and the bachelor's cousin.\nWell-known scene since Savery (Dordrecht: Savery, 1657).\nDon Quixote's figure is quite remarkable.\nGood drawing and detailed engraving.",
+    "Notes": "1 - It includes indication \"Vide Volume III. page 188\".\n2 - Dated in Octr. 15, 1807.\n3 – In other copies also with 4 volumes, dated in 1820. In some copies with 5 volumes, this title page appears in vol. IV (1796) (Ashbee)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#235\">Richard Corbould</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#237\">W. Hawkins</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "When don Quixote tries to enter into Montesinos' cave, a flock of birds surprises him, falling on the ground; also Sancho and the bachelor's cousin. <br/>Well-known scene since Savery (Dordrecht: Savery, 1657). <br/>Don Quixote's figure is quite remarkable. <br/>Good drawing and detailed engraving.",
+    "Notes": "1 - It includes indication \"Vide Volume III. page 188\". <br/>2 - Dated in Octr. 15, 1807. <br/>3 – In other copies also with 4 volumes, dated in 1820. In some copies with 5 volumes, this title page appears in vol. IV (1796) (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1800-London-03-004-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-03-004-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-03-004-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-03-004-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-03-004-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 22,
+   "filename": "1800-London-03-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-03-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-03-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-03-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-03-005.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-03-005",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Kirk",
+    "Engraver": "Charles Turner Warren",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. Visit of the Curate and Barber to Don Quixote during his confinement on suspicion of Lunacy.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 16",
+    "Image Dimension": "120 x 73",
+    "Page Dimension": "138 x 87",
+    "Commentary": "Don Quixote, in bed, is visited by the priest and the barber to check if he is sane or insane.\nNotice the barber and priest's gestures and expressions; they are quite remarkable.\nGood drawing and engraving.\nIn an ornamental and architectural frame with don Quixote's arms (barber basin, sword, lance, shield...); the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. III. Part 2. Chap. 1. Page 16\".\n2 - Dated in July 1, 1801.\n3 – In other copies, with the same or different caption and frame, for p. 144 (1796) and for p. 16 (1802 -maybe 1801 wrongly read- and 1810) (Ashbee)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#238\">Thomas Kirk</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#217\">Charles Turner Warren</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "Don Quixote, in bed, is visited by the priest and the barber to check if he is sane or insane. <br/>Notice the barber and priest's gestures and expressions; they are quite remarkable. <br/>Good drawing and engraving. <br/>In an ornamental and architectural frame with don Quixote's arms (barber basin, sword, lance, shield...); the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. III. Part 2. Chap. 1. Page 16\". <br/>2 - Dated in July 1, 1801. <br/>3 – In other copies, with the same or different caption and frame, for p. 144 (1796) and for p. 16 (1802 -maybe 1801 wrongly read- and 1810) (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1800-London-03-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-03-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-03-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-03-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-03-006.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 24,
+   "filename": "1800-London-03-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-03-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-03-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-03-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-03-007.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-03-007",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Kirk / R. W. Satchwell (emblems and ornaments)",
+    "Engraver": "Charles Turner Warren",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. The Student and Sancho drawing Don Quixote out of the cave of Montesinos.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 138",
+    "Image Dimension": "117 x 67",
+    "Page Dimension": "138 x 87",
+    "Commentary": "Sancho and the bachelor's cousin pull don Quixote up out of Montesinos' cave.\nDon Quixote should appear with his eyes shut and asleep.\nIn an ornamental and architectural frame with don Quixote's arms (barber basin, lance, sword, shield...); it is the same as the one in the previous illustration (f.p. 16), but inverted.\nThe whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. III. Chap. 5. Page 138\".\n2 - Dated in Nov. 1, 1800.\n3 – In other copies, with the same or different caption and frame, for vol. IIII, p. 69 (1796) and for vol. III, p. 138 (1810 or 1820) (Ashbee)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#217\">Charles Turner Warren</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Sancho and the bachelor's cousin pull don Quixote up out of Montesinos' cave. <br/>Don Quixote should appear with his eyes shut and asleep. <br/>In an ornamental and architectural frame with don Quixote's arms (barber basin, lance, sword, shield...); it is the same as the one in the previous illustration (f.p. 16), but inverted. <br/>The whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. III. Chap. 5. Page 138\". <br/>2 - Dated in Nov. 1, 1800. <br/>3 – In other copies, with the same or different caption and frame, for vol. IIII, p. 69 (1796) and for vol. III, p. 138 (1810 or 1820) (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1800-London-03-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-03-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-03-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-03-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-03-008.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-03-008",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould",
+    "Engraver": "Charles Turner Warren",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. The amazement of Don Quixote & Sancho at the divinations of Master Peter's Ape.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 25",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 215",
+    "Image Dimension": "118 x 67",
+    "Page Dimension": "138 x 87",
+    "Commentary": "Despite the caption, the scene represented is a previous instant.\nWhen Maese Pedro meets don Quixote, he kneels down and embraces his legs; Sancho and others observe them; also Maese Pedro's ape.\nGood drawing and engraving.\nNotice that don Quixote (with feather on his basin) and Sancho's models are Coypel's.\nIn an ornamental and architectural frame with Maese Pedro's head and a snake; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. III. Chapter 6. Page 215\".\n2 - Dated in Septr. 1, 1799.\n3 – In other copies, with the same or different caption and frame, for vol. IIII, p. 96 (1796) and for vol. III, p. 215 (1810) (Ashbee)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#235\">Richard Corbould</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#217\">Charles Turner Warren</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "Despite the caption, the scene represented is a previous instant. <br/>When Maese Pedro meets don Quixote, he kneels down and embraces his legs; Sancho and others observe them; also Maese Pedro's ape. <br/>Good drawing and engraving. <br/>Notice that don Quixote (with feather on his basin) and Sancho's models are Coypel's. <br/>In an ornamental and architectural frame with Maese Pedro's head and a snake; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. III. Chapter 6. Page 215\". <br/>2 - Dated in Septr. 1, 1799. <br/>3 – In other copies, with the same or different caption and frame, for vol. IIII, p. 96 (1796) and for vol. III, p. 215 (1810) (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1800-London-04-001-e.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-04-001-e.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-04-001-e.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-04-001-e.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-04-001-e.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 27,
+   "filename": "1800-London-04-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-04-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-04-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-04-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-04-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-04-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould",
+    "Engraver": "W. Hawkins",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. The Courier disguised as a Devil pronouncing the Commands of Montesino to Don Quixote.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f. title page",
+    "Image Dimension": "115 x 70",
+    "Page Dimension": "138 x 87",
+    "Commentary": "At night, don Quixote, Sancho, the Duke and Duchess witness the appearance of a man disguised as Devil on horseback and blowing a huge horn.\nGood drawing and engraving.\nIn an ornamental and architectural frame with an enchanter's head (Merlin?), book of enchantments, wand and owl; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. IV. Part 2. Book 3. Chap. 2. Page 16\".\n2 - Dated in Feby. 18, 1800.\n3 – In other copies, with the same caption and frame, for p. 176 (1797) and for p. 16 (1810 or 1820) (Ashbee).\n4 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#235\">Richard Corbould</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#237\">W. Hawkins</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "At night, don Quixote, Sancho, the Duke and Duchess witness the appearance of a man disguised as Devil on horseback and blowing a huge horn. <br/>Good drawing and engraving. <br/>In an ornamental and architectural frame with an enchanter's head (Merlin?), book of enchantments, wand and owl; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. IV. Part 2. Book 3. Chap. 2. Page 16\". <br/>2 - Dated in Feby. 18, 1800. <br/>3 – In other copies, with the same caption and frame, for p. 176 (1797) and for p. 16 (1810 or 1820) (Ashbee). <br/>4 - Placed as frontispiece."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1800-London-04-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-04-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-04-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-04-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-04-003.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-04-003",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould",
+    "Engraver": "W. Hawkins",
+    "Lithographer": "",
+    "Title Caption": "Ricote relating his Adventures",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 54",
+    "Subject": "54.1 SP encounters Ricote on the road",
+    "Illustration Type": "Title page",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "Title page",
+    "Image Dimension": "81 x 82",
+    "Page Dimension": "138 x 87",
+    "Commentary": "After leaving Barataria Island, Sancho encounters Ricote on the road with some pilgrims; notice Ricote's clothes and cross.\nAfter eating, while the pilgrims sleep (in the background), Sancho and Ricote talk.\nGood drawing and detailed engraving.",
+    "Notes": "1 - It includes indication \"Vide Vol. 4. page 166\".\n2 - Dated in Feby. 25, 1807.\n3 – In other copies also with 4 volumes, dated in 1821. In some copies with 5 volumes, this title page appears in vol. V (1797) (Ashbee)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#235\">Richard Corbould</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#237\">W. Hawkins</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "54.1 SP encounters Ricote on the road<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "After leaving Barataria Island, Sancho encounters Ricote on the road with some pilgrims; notice Ricote's clothes and cross. <br/>After eating, while the pilgrims sleep (in the background), Sancho and Ricote talk. <br/>Good drawing and detailed engraving.",
+    "Notes": "1 - It includes indication \"Vide Vol. 4. page 166\". <br/>2 - Dated in Feby. 25, 1807. <br/>3 – In other copies also with 4 volumes, dated in 1821. In some copies with 5 volumes, this title page appears in vol. V (1797) (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1800-London-04-004-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-04-004-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-04-004-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-04-004-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-04-004-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 30,
+   "filename": "1800-London-04-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-04-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-04-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-04-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-04-005.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-04-005",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould",
+    "Engraver": "Charles Turner Warren",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE. The disastrous situation of Sancho & his Ass.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 55",
+    "Subject": "55.1 SP falls into a pit",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 172",
+    "Image Dimension": "120 x 75",
+    "Page Dimension": "138 x 87",
+    "Commentary": "Sancho fallen with his donkey into a pit (some kind of ancient ruins) and shouting for help.\nGood drawing and detailed engraving.\nIn an ornamental and architectural frame with ancient ruins and one owl into a bird cage; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. 4. Book 4. Chap. 3. page 172\".\n2 - Dated in May 13, 1797.\n3 – In other copies, with the same caption and frame, for vol. V, p. 93 (1797) and for vol. IV, p. 172 (1810) (Ashbee)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#235\">Richard Corbould</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#217\">Charles Turner Warren</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "55.1 SP falls into a pit<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "Sancho fallen with his donkey into a pit (some kind of ancient ruins) and shouting for help. <br/>Good drawing and detailed engraving. <br/>In an ornamental and architectural frame with ancient ruins and one owl into a bird cage; the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. 4. Book 4. Chap. 3. page 172\". <br/>2 - Dated in May 13, 1797. <br/>3 – In other copies, with the same caption and frame, for vol. V, p. 93 (1797) and for vol. IV, p. 172 (1810) (Ashbee)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1800-London-04-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/59/1800-London-04-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/59/1800-London-04-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/59/1800-London-04-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=59&image=1800-London-04-006.jpg"
+   },
+   "fields": {
+    "Image": "1800-London-04-006",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould",
+    "Engraver": "Charles Turner Warren",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote overcome by Sancho in his atempt to inflict on him the penance of flagelation. DON QUIXOTE.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 60",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 214",
+    "Image Dimension": "122 x 66",
+    "Page Dimension": "138 x 87",
+    "Commentary": "Sancho fights and defeats don Quixote because the knight had tried to whip him while he was asleep.\nIn the background, the legs of a hanged man.\nGood drawing and engraving; notice the expressions and gestures of both characters.\nIn an ornamental and architectural frame with knight-errant's arms (sword, helmet, lance...), whip and enchanter's objects (broken wand, book...); the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. 4. Part 2. Ch. 8. Page 214\".\n2 - Dated in April 14, 1797.\n3 – In other copies, with the same caption and frame, for vol. V, p. 136 (1979) and for vol. IV, p. 214 (1810) (Ashbee)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#235\">Richard Corbould</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#217\">Charles Turner Warren</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "Sancho fights and defeats don Quixote because the knight had tried to whip him while he was asleep. <br/>In the background, the legs of a hanged man. <br/>Good drawing and engraving; notice the expressions and gestures of both characters. <br/>In an ornamental and architectural frame with knight-errant's arms (sword, helmet, lance...), whip and enchanter's objects (broken wand, book...); the whole illustration has got a remarkable decorative effect.",
+    "Notes": "1 - It includes indication \"Vide Vol. 4. Part 2. Ch. 8. Page 214\". <br/>2 - Dated in April 14, 1797. <br/>3 – In other copies, with the same caption and frame, for vol. V, p. 136 (1979) and for vol. IV, p. 214 (1810) (Ashbee)."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=9&orderBy=1",
+  "listing_page": 9,
+  "listing_position": 177,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1600&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "1600",
+ "fields": {
+  "Year": "1776-C",
+  "Place": "Oxford",
+  "Publisher": "Jackson and Lister",
+  "Title": "The Lusiad, or, the Discovery of India",
+  "Author": "Luis Camoens",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Sources",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "First edition, Lisboa 1572. Part of The Thomas F. Collison and Elizabeth E. Mason Cervantes Collection donated by Malinda Collison Wolter."
+ },
+ "fields_html": {
+  "Year": "<b>1776-C</b>",
+  "Title": "<i>The Lusiad, or, the Discovery of India</i>"
+ },
+ "links": {
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1600&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1600.gif"
+ },
+ "edition_key": "1600",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1776-Oxford-Jackson-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1600/1776-Oxford-Jackson-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1600/1776-Oxford-Jackson-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1600/1776-Oxford-Jackson-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1600&image=1776-Oxford-Jackson-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1776-Oxford-Jackson-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1600/1776-Oxford-Jackson-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1600/1776-Oxford-Jackson-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1600/1776-Oxford-Jackson-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1600&image=1776-Oxford-Jackson-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

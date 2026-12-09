@@ -1,0 +1,326 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=13&orderBy=1",
+  "listing_page": 13,
+  "listing_position": 258,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=567&orderBy=1&page=1",
+  "gallery_image_count": 10
+ },
+ "edition_id": "567",
+ "fields": {
+  "Year": "1806",
+  "Place": "London",
+  "Publisher": "Printed for J. Harris (successor to E. Newbery) et al",
+  "Title": "The Life and Exploits of Don Quixote de la Mancha. With the Humorous Conceits of his Facetious Squire, Sancho Panca [sic]",
+  "Author": "",
+  "Translator": "Charles Jarvis",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "12mo",
+  "Index": "d. Children's Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains a frontispiece and seven chapter illustrations; all are unsigned, but after T. Stothard.",
+  "Description": "Abridged edition, printed \"at the juvenile library\". Text after London 1778 Newbery's edition but with revised punctuation and spelling, without the chapter headings and with new plates."
+ },
+ "fields_html": {
+  "Year": "<b>1806</b>",
+  "Publisher": "Printed for J. Harris (successor to E. Newbery) <i>et al</i>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/567/1806-London-Harris-01-002-t.jpg\" target=\"_blank\">\n<i>The Life and Exploits of Don Quixote de la Mancha. With the Humorous Conceits of his Facetious Squire, Sancho Panca [sic]</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/567/1806-London-Harris-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=567&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/567.gif"
+ },
+ "edition_key": "567",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1806-London-Harris-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/567/1806-London-Harris-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/567/1806-London-Harris-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/567/1806-London-Harris-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=567&image=1806-London-Harris-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1806-London-Harris-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote sets out in search of adventures.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "93 x 65",
+    "Page Dimension": "137 x 82",
+    "Commentary": "Don Quixote, armoured, holding a lance and a shield and mounted on Rocinante, leaves his home.\nDon Quixote appears young and unbearded.\nDrawing and engraving are quite acceptable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote, armoured, holding a lance and a shield and mounted on Rocinante, leaves his home. <br/>Don Quixote appears young and unbearded. <br/>Drawing and engraving are quite acceptable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1806-London-Harris-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/567/1806-London-Harris-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/567/1806-London-Harris-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/567/1806-London-Harris-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=567&image=1806-London-Harris-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1806-London-Harris-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/567/1806-London-Harris-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/567/1806-London-Harris-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/567/1806-London-Harris-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=567&image=1806-London-Harris-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1806-London-Harris-01-003a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/567/1806-London-Harris-01-003a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/567/1806-London-Harris-01-003a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/567/1806-London-Harris-01-003a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=567&image=1806-London-Harris-01-003a.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1806-London-Harris-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/567/1806-London-Harris-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/567/1806-London-Harris-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/567/1806-London-Harris-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=567&image=1806-London-Harris-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1806-London-Harris-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Sancho toss'd in the Blanket.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 33",
+    "Image Dimension": "94 x 65",
+    "Page Dimension": "137 x 82",
+    "Commentary": "In the foreground, Sancho being blanketed by the innkeeper and several men at Juan Palomeque's inn.\nIn the background, don Quixote mounted on Rocinante and observing the scene from behind the inn wall.\nComposition without any novelty.\nDrawing and engraving are quite poor and with deficiencies in gestures and faces.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, Sancho being blanketed by the innkeeper and several men at Juan Palomeque's inn. <br/>In the background, don Quixote mounted on Rocinante and observing the scene from behind the inn wall. <br/>Composition without any novelty. <br/>Drawing and engraving are quite poor and with deficiencies in gestures and faces."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1806-London-Harris-01-004a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/567/1806-London-Harris-01-004a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/567/1806-London-Harris-01-004a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/567/1806-London-Harris-01-004a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=567&image=1806-London-Harris-01-004a.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1806-London-Harris-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/567/1806-London-Harris-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/567/1806-London-Harris-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/567/1806-London-Harris-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=567&image=1806-London-Harris-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1806-London-Harris-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote securing Mambrino's Helmet.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 45",
+    "Image Dimension": "93 x 64",
+    "Page Dimension": "137 x 82",
+    "Commentary": "In the foreground, don Quixote mounted on Rocinante trying to fit the barber basin on his head; Sancho observes him.\nIn the background, the barber running away; also his mule.\nComposition without any novelty.\nDrawing and engraving are poor, but the foreground figures are acceptable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote mounted on Rocinante trying to fit the barber basin on his head; Sancho observes him. <br/>In the background, the barber running away; also his mule. <br/>Composition without any novelty. <br/>Drawing and engraving are poor, but the foreground figures are acceptable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1806-London-Harris-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/567/1806-London-Harris-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/567/1806-London-Harris-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/567/1806-London-Harris-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=567&image=1806-London-Harris-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1806-London-Harris-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote and the Country Girls.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 133",
+    "Image Dimension": "92 x 64",
+    "Page Dimension": "137 x 82",
+    "Commentary": "Don Quixote knelt before a peasant girl mounted on a donkey, two more peasant girls follow her.\nSancho, also knelt, introduces her to don Quixote as the enchanted Dulcinea.\nComposition without any novelty.\nDrawing and engraving are quite poor and with deficiencies in faces.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote knelt before a peasant girl mounted on a donkey, two more peasant girls follow her. <br/>Sancho, also knelt, introduces her to don Quixote as the enchanted Dulcinea. <br/>Composition without any novelty. <br/>Drawing and engraving are quite poor and with deficiencies in faces."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1806-London-Harris-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/567/1806-London-Harris-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/567/1806-London-Harris-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/567/1806-London-Harris-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=567&image=1806-London-Harris-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1806-London-Harris-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote offers Battle to the Lion.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 151",
+    "Image Dimension": "93 x 65",
+    "Page Dimension": "137 x 82",
+    "Commentary": "In the foreground, don Quixote ready to fight against a lion, which remains inside its cage although the lionkeeper has opened it.\nIn the background, don Luis de Miranda, Sancho and the carter running away.\nComposition without any novelty.\nDon Quixote has been represented young and unbearded.\nDrawing and engraving are acceptable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote ready to fight against a lion, which remains inside its cage although the lionkeeper has opened it. <br/>In the background, don Luis de Miranda, Sancho and the carter running away. <br/>Composition without any novelty. <br/>Don Quixote has been represented young and unbearded. <br/>Drawing and engraving are acceptable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1806-London-Harris-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/567/1806-London-Harris-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/567/1806-London-Harris-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/567/1806-London-Harris-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=567&image=1806-London-Harris-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1806-London-Harris-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Sancho's fears when called to defend his Island.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.1 Invasion of Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 195",
+    "Image Dimension": "91 x 63",
+    "Page Dimension": "137 x 82",
+    "Commentary": "During the invasion of Barataria Island, governor Sancho, tied between two shields and fallen on the ground, is trampled by several soldiers.\nOriginal setting.\nDrawing and engraving are acceptable, although with some faults.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.1 Invasion of Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "During the invasion of Barataria Island, governor Sancho, tied between two shields and fallen on the ground, is trampled by several soldiers. <br/>Original setting. <br/>Drawing and engraving are acceptable, although with some faults."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

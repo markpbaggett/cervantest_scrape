@@ -1,0 +1,66 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=10&orderBy=1",
+  "listing_page": 10,
+  "listing_position": 194,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=515&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "515",
+ "fields": {
+  "Year": "1781",
+  "Place": "Paris",
+  "Publisher": "Chez la Veuve Duchesne",
+  "Title": "Oeuvres Completes; Le Don Quichotte moderne, Tome onzieme.",
+  "Author": "M. de Marivaux (Pierre Carlet de Chamblain)",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "e. Continuations and Imitations",
+  "References": "R482",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Volume 11 of Marivaux, Oeuvres Complettes. First published as Pharsamon, ou les Folies romanesques (Paris, 1737) or Le Don Quichotte François (Le Haye, 1739)."
+ },
+ "fields_html": {
+  "Year": "<b>1781</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/515/1781-Paris-Duchense-01-001-t.jpg\" target=\"_blank\">\n<i>Oeuvres Completes; Le Don Quichotte moderne, Tome onzieme.</i></a>",
+  "Description": "Volume 11 of Marivaux, <i>Oeuvres Complettes</i>. First published as <i>Pharsamon, ou les Folies romanesques</i> (Paris, 1737) or <i>Le Don Quichotte François</i> (Le Haye, 1739)."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/515/1781-Paris-Duchense-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=515&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/515.gif"
+ },
+ "edition_key": "515",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1781-Paris-Duchense-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/515/1781-Paris-Duchense-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/515/1781-Paris-Duchense-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/515/1781-Paris-Duchense-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=515&image=1781-Paris-Duchense-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1781-Paris-Duchense-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/515/1781-Paris-Duchense-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/515/1781-Paris-Duchense-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/515/1781-Paris-Duchense-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=515&image=1781-Paris-Duchense-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

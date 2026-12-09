@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=16&orderBy=1",
+  "listing_page": 16,
+  "listing_position": 320,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=93&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "93",
+ "fields": {
+  "Year": "1825",
+  "Place": "Paris",
+  "Publisher": "Baudry y T. Barrois",
+  "Title": "El ingenioso hidalgo Don Quijote de la Mancha, por Miguel de Cervantes Saavedra",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "6",
+  "Size": "16mo",
+  "Index": "b. Editions",
+  "References": "RR101; S82; G592; P52046; BN79",
+  "Library": "TAMU",
+  "Illustrations": "Includes a portrait of Cervantes by Devéria engraved by Sixdeniers, wanting in our copy. The text follows that of the 1782 RAE edition.",
+  "Description": "Cushing has volumes 5 and 6 only."
+ },
+ "fields_html": {
+  "Year": "<b>1825</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/93/1825-Paris-05-001-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo Don Quijote de la Mancha, por Miguel de Cervantes Saavedra</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/93/1825-Paris-05-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=93&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/93.gif"
+ },
+ "edition_key": "93",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1825-Paris-05-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/93/1825-Paris-05-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/93/1825-Paris-05-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/93/1825-Paris-05-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=93&image=1825-Paris-05-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1825-Paris-06-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/93/1825-Paris-06-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/93/1825-Paris-06-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/93/1825-Paris-06-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=93&image=1825-Paris-06-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

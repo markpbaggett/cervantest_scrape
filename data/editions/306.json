@@ -1,0 +1,284 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=37&orderBy=1",
+  "listing_page": 37,
+  "listing_position": 737,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=306&orderBy=1&page=1",
+  "gallery_image_count": 9
+ },
+ "edition_id": "306",
+ "fields": {
+  "Year": "1915",
+  "Place": "New York",
+  "Publisher": "Hearst's International Library Co.",
+  "Title": "The History of the Ingenious Gentleman Don Quixote of La Mancha",
+  "Author": "",
+  "Translator": "Peter Motteux",
+  "Editor": "J. G. Lockhart",
+  "Lang.": "ENG",
+  "Vol.": "3",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains a portrait of Cervantes and two chapter illustrations by Adolphe Lalauze, all placed as frontispieces; same illus. first published in Edinburgh: William Paterson, 1879-84.",
+  "Description": "With the notes by Lockhart."
+ },
+ "fields_html": {
+  "Year": "<b>1915</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/306/1915-NY-Hearst-01-002-t.jpg\" target=\"_blank\">\n<i>The History of the Ingenious Gentleman Don Quixote of La Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/306/1915-NY-Hearst-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=306&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/306.gif"
+ },
+ "edition_key": "306",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1915-NY-Hearst-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/306/1915-NY-Hearst-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/306/1915-NY-Hearst-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/306/1915-NY-Hearst-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=306&image=1915-NY-Hearst-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1915-NY-Hearst-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "136 x 85",
+    "Page Dimension": "203 x 130",
+    "Commentary": "Cervantes' portrait based on the model designed by Castillo for Madrid: Ibarra, 1780 with light changes.\nIn an oval frame with garlands and, underneath, symbols of chivalry (lance, sword, crown...) and symbols of pastoral literature (flutes, harp...).",
+    "Notes": "1 - Process reproduction of illus. first published in Edinburgh: William Paterson, 1879-84."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait based on the model designed by Castillo for Madrid: Ibarra, 1780 with light changes. <br/>In an oval frame with garlands and, underneath, symbols of chivalry (lance, sword, crown...) and symbols of pastoral literature (flutes, harp...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1915-NY-Hearst-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/306/1915-NY-Hearst-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/306/1915-NY-Hearst-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/306/1915-NY-Hearst-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=306&image=1915-NY-Hearst-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1915-NY-Hearst-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1915-NY-Hearst-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/306/1915-NY-Hearst-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/306/1915-NY-Hearst-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/306/1915-NY-Hearst-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=306&image=1915-NY-Hearst-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1915-NY-Hearst-02-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/306/1915-NY-Hearst-02-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/306/1915-NY-Hearst-02-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/306/1915-NY-Hearst-02-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=306&image=1915-NY-Hearst-02-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1915-NY-Hearst-02-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote, the judge, and her daughter",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 42",
+    "Subject": "42.1 Arrival of judge (oidor) and lady (Clara) at inn",
+    "Illustration Type": "Chapter illustration\nFrontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f. title page",
+    "Image Dimension": "130 x 92",
+    "Page Dimension": "203 x 130",
+    "Commentary": "Don Quixote welcomes the judge don Juan Pérez de Viedma and his daughter doña Clara to Juan Palomeque's inn.",
+    "Notes": "1 - Process reproduction of illus. first published in Edinburgh: William Paterson, 1879-84."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "42.1 Arrival of judge (oidor) and lady (Clara) at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1915-NY-Hearst-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/306/1915-NY-Hearst-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/306/1915-NY-Hearst-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/306/1915-NY-Hearst-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=306&image=1915-NY-Hearst-02-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1915-NY-Hearst-02-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1915-NY-Hearst-02-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/306/1915-NY-Hearst-02-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/306/1915-NY-Hearst-02-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/306/1915-NY-Hearst-02-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=306&image=1915-NY-Hearst-02-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1915-NY-Hearst-03-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/306/1915-NY-Hearst-03-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/306/1915-NY-Hearst-03-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/306/1915-NY-Hearst-03-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=306&image=1915-NY-Hearst-03-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1915-NY-Hearst-03-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the Knight of the Mirrors",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration\nFrontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f. title page",
+    "Image Dimension": "134 x 95",
+    "Page Dimension": "203 x 130",
+    "Commentary": "Well-known scene, but Lalauze's illustration is specially remarkable.\nScene resolved with great force and violence; perfectly-resolved action only with the main characters (don Quixote and the Knight of the Mirrors/Sansón Carrasco), without anecdotal or secondary characters (Sancho and the Knight of the Mirrors' squire/Tomé Cecial).",
+    "Notes": "1 - Process reproduction of illus. first published in Edinburgh: William Paterson, 1879-84."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Well-known scene, but Lalauze's illustration is specially remarkable. <br/>Scene resolved with great force and violence; perfectly-resolved action only with the main characters (don Quixote and the Knight of the Mirrors/Sansón Carrasco), without anecdotal or secondary characters (Sancho and the Knight of the Mirrors' squire/Tomé Cecial)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1915-NY-Hearst-03-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/306/1915-NY-Hearst-03-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/306/1915-NY-Hearst-03-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/306/1915-NY-Hearst-03-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=306&image=1915-NY-Hearst-03-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1915-NY-Hearst-03-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/306/1915-NY-Hearst-03-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/306/1915-NY-Hearst-03-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/306/1915-NY-Hearst-03-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=306&image=1915-NY-Hearst-03-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

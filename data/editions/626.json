@@ -1,0 +1,91 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=8&orderBy=1",
+  "listing_page": 8,
+  "listing_position": 155,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=626&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "626",
+ "fields": {
+  "Year": "1767",
+  "Place": "Sevilla",
+  "Publisher": "Imprenta del Dr. Don Gerónimo de Castilla",
+  "Title": "Vida y empressas literarias del ingeniosissimo caballero Don Quixote de la Manchuela",
+  "Author": "Christoval Anzarena",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "e. Continuations and Imitations",
+  "References": "R2:436; RR983",
+  "Library": "TAMU",
+  "Illustrations": "none",
+  "Description": "Only Part I is published. Early imitation of the Quixote in which the new knight Don Quixote de la Manchuela, named Cirilo Panarra, visits Madrid and La Mancha in search of the descendents of the \"ingenioso hidalgo.\""
+ },
+ "fields_html": {
+  "Year": "<b>1767</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/626/1767-Sevilla-Castilla-01-001-t.jpg\" target=\"_blank\">\n<i>Vida y empressas literarias del ingeniosissimo caballero Don Quixote de la Manchuela</i></a>",
+  "Description": "Only Part I is published. Early imitation of the <i>Quixote</i> in which the new knight Don Quixote de la Manchuela, named Cirilo Panarra, visits Madrid and La Mancha in search of the descendents of the \"ingenioso hidalgo.\""
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/626/1767-Sevilla-Castilla-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=626&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/626.gif"
+ },
+ "edition_key": "626",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1767-Sevilla-Castilla-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/626/1767-Sevilla-Castilla-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/626/1767-Sevilla-Castilla-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/626/1767-Sevilla-Castilla-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=626&image=1767-Sevilla-Castilla-01-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1767-Sevilla-Castilla-01-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "",
+    "Color": "",
+    "Volume": "",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1767-Sevilla-Castilla-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/626/1767-Sevilla-Castilla-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/626/1767-Sevilla-Castilla-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/626/1767-Sevilla-Castilla-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=626&image=1767-Sevilla-Castilla-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

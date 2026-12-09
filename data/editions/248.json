@@ -1,0 +1,1830 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=47&orderBy=1",
+  "listing_page": 47,
+  "listing_position": 922,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=248&orderBy=1&page=1",
+  "gallery_image_count": 44
+ },
+ "edition_id": "248",
+ "fields": {
+  "Year": "1946",
+  "Place": "New York",
+  "Publisher": "Random House",
+  "Title": "The First Part of the Life and Achievements of the Renowned Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "P52691; LC504",
+  "Library": "TAMU",
+  "Illustrations": "31 black and white vignettes and ten double page illustrations in color (watercolors) by Salvador Dalí. Two of the black and white illustrations have been also used as a frontispiece and as title page vignettes. One of the color illustrations has also been used for the front cover.",
+  "Description": "This is the first edition of the Quixote with Dalí´s designs, published in the Illustrated Modern Library. Text includes Part I only (1605)."
+ },
+ "fields_html": {
+  "Year": "<b>1946</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-003-t.jpg\" target=\"_blank\">\n<i>The First Part of the Life and Achievements of the Renowned Don Quixote de la Mancha </i></a>",
+  "Description": "This is the first edition of the <i>Quixote</i> with Dalí´s designs, published in the Illustrated Modern Library. Text includes Part I only (1605)."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=248&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/248.gif"
+ },
+ "edition_key": "248",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1946NewYork-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the penitents",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Front cover",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "front cover",
+    "Image Dimension": "87 x 107",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Don Quixote, followed by Sancho, orders a group of penitents to stop.\nNotice the ghostly figures of the penitents (holding lighted tapers and a crucifix), the use of watercolor for their habits....; notice also the absence of faces.",
+    "Notes": "1 - Same illustration used for chapter 53:1 (although placed in chapter 49:1 between pp. 558 and 559)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, followed by Sancho, orders a group of penitents to stop. <br/>Notice the ghostly figures of the penitents (holding lighted tapers and a crucifix), the use of watercolor for their habits....; notice also the absence of faces."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1946NewYork-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote reading chivalry books",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.2 Quixote illustration",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "80 x 110",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Alonso Quijano, reading chivalry books, becomes don Quixote; notice the double image of Alonso Quijano/don Quixote.\nIt could also be understood as Cervantes imagining don Quixote.\nKnown elongated image of don Quixote.",
+    "Notes": "1 - Same illustration used for chapter 1:1 (p. 7)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.2 Quixote illustration<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Alonso Quijano, reading chivalry books, becomes don Quixote; notice the double image of Alonso Quijano/don Quixote. <br/>It could also be understood as Cervantes imagining don Quixote. <br/>Known elongated image of don Quixote."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1946NewYork-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-003-t.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-003-t",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "title page",
+    "Image Dimension": "65 x 70",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Figures resolved with Dalí's cubist/surrealist style.",
+    "Notes": "1 - Same vignette used for chapter 29:1 (p. 322)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1946NewYork-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote reading chivalry books",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels\n1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "7",
+    "Image Dimension": "80 x 110",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Alonso Quijano, reading chivalry books, becomes don Quixote; notice the double image of Alonso Quijano/don Quixote.\nIt could also be understood as Cervantes imagining don Quixote.\nKnown elongated image of don Quixote.",
+    "Notes": "1 - Same illustration used in the frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Alonso Quijano, reading chivalry books, becomes don Quixote; notice the double image of Alonso Quijano/don Quixote. <br/>It could also be understood as Cervantes imagining don Quixote. <br/>Known elongated image of don Quixote."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1946NewYork-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote leaving his house",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "11",
+    "Image Dimension": "130 x 108",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Don Quixote, armed and mounted on Rocinante, leaves his house in search of adventures.\nImage resolved with quick drawing lines; elongated figures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, armed and mounted on Rocinante, leaves his house in search of adventures. <br/>Image resolved with quick drawing lines; elongated figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1946NewYork-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's first sally with Phoebus and Aurora",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "between 14 and 15",
+    "Image Dimension": "170 x 220",
+    "Page Dimension": "182 x 236",
+    "Commentary": "Don Quixote's first sally at dawn under the figures of Phoebus, spreading the golden tresses of his lovely hair over the vast surface of the earthly globe... and the beautiful Aurora leaving her jealous husband's bed...; notice other details from Cervante's description: the prety painted birds and the gates and balconies of the Manchegan Horizon (balustrade).\nRemarkable illustration with Dalí's allegorical/surrealistic style.\nNotice the figure of a labourer from the Ampurdán.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote's first sally at dawn under the figures of Phoebus, spreading the golden tresses of his lovely hair over the vast surface of the earthly globe... and the beautiful Aurora leaving her jealous husband's bed...; notice other details from Cervante's description: the prety painted birds and the gates and balconies of the Manchegan Horizon (balustrade). <br/>Remarkable illustration with Dalí's allegorical/surrealistic style. <br/>Notice the figure of a labourer from the Ampurdán."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1946NewYork-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "27",
+    "Image Dimension": "152 x 108",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Two party girls (doña Tolosa and doña Molinera) and the innkeeper knelt before don Quixote; two other figures leant against a well observe the scene.\nDon Quixote receives a shield from one of the party girls; not represented according to the text and pictorial tradition (doña Tolosa with the sword and doña Molinera with the spurs).\nNotice don Quixote extremely elongated figure, almost skeletal.\nFigures resolved with quick drawing lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Two party girls (doña Tolosa and doña Molinera) and the innkeeper knelt before don Quixote; two other figures leant against a well observe the scene. <br/>Don Quixote receives a shield from one of the party girls; not represented according to the text and pictorial tradition (doña Tolosa with the sword and doña Molinera with the spurs). <br/>Notice don Quixote extremely elongated figure, almost skeletal. <br/>Figures resolved with quick drawing lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1946NewYork-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's second sally",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "57",
+    "Image Dimension": "120 x 108",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Despite the different styles, the images of don Quixote, mounted on Rocinante, and Sancho, on his donkey, are already canonical and recognizable.\nFigures resolved with a tachist/surrealistic style, but without losing the reference of reality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Despite the different styles, the images of don Quixote, mounted on Rocinante, and Sancho, on his donkey, are already canonical and recognizable. <br/>Figures resolved with a tachist/surrealistic style, but without losing the reference of reality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1946NewYork-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote charging against the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "60",
+    "Image Dimension": "120 x 85",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Drawing resolved with force and good movement; \"couching his lance, he rushed with Rozinante's utmost speed...\" (8:1).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1946NewYork-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the windmills",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "between 78 and 79",
+    "Image Dimension": "170 x 210",
+    "Page Dimension": "182 x 236",
+    "Commentary": "The well-known adventure of the windmill now under Dali´s original surrealistic vision.\nIn the foreground, a figure of don Quixote whose hollow head includes his own figure before a (kind of) windmill with bones as sails.\nAbove, an errant knight on horseback attacking an oniric figure (don Quixote imagined by himself attacking the giant; notice the arms/bones/sails like the ones of the windmills underneath).\nIn the background, don Quixote and Rocinante hit by the windmill sail while Sancho gesticulates.\nNotice the details in don Quixote's neck: hybrid figures, monsters...\nHighly suggestive illustration.",
+    "Notes": "1 - The illustration is placed in chapter 10:1."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "The well-known adventure of the windmill now under Dali´s original surrealistic vision. <br/>In the foreground, a figure of don Quixote whose hollow head includes his own figure before a (kind of) windmill with bones as sails. <br/>Above, an errant knight on horseback attacking an oniric figure (don Quixote imagined by himself attacking the giant; notice the arms/bones/sails like the ones of the windmills underneath). <br/>In the background, don Quixote and Rocinante hit by the windmill sail while Sancho gesticulates. <br/>Notice the details in don Quixote's neck: hybrid figures, monsters... <br/>Highly suggestive illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1946NewYork-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's speech about the Golden Age",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 11",
+    "Subject": "11.2 Golden Age speech",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "87",
+    "Image Dimension": "90 x 86",
+    "Page Dimension": "182 x 118",
+    "Commentary": "During a country meal with some shepherds, don Quixote pronounces his speech about the Golden Age; notice his gesture; Sancho listens to him.\nDon Quixote has been resolved according to futuristic/surrealistic esthetics; his body has been transformed in prisms.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.2 Golden Age speech<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "During a country meal with some shepherds, don Quixote pronounces his speech about the Golden Age; notice his gesture; Sancho listens to him. <br/>Don Quixote has been resolved according to futuristic/surrealistic esthetics; his body has been transformed in prisms."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1946NewYork-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Rocinante beaten by the yangüeses",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "122",
+    "Image Dimension": "116 x 105",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Don Quixote and Rocinante after having been beaten by the yangüeses.\nWell-resolved figures to suggest the pain of the characters, specially don Quixote and Rocinante; elongated figures in keeping with Dalí's surrealistic style.",
+    "Notes": "1 - This illustration and the next one (p. 123) can be considered a whole scene."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Rocinante after having been beaten by the yangüeses. <br/>Well-resolved figures to suggest the pain of the characters, specially don Quixote and Rocinante; elongated figures in keeping with Dalí's surrealistic style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1946NewYork-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho beaten by the yangüeses",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "123",
+    "Image Dimension": "42 x 60",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Sancho, after having been beaten by the yangüeses, tries to stand up.\nThe figure reminds a sketch from the Italian Quattrocento.",
+    "Notes": "1 - This illustration and the previous one (p. 122) can be considered a whole scene."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho, after having been beaten by the yangüeses, tries to stand up. <br/>The figure reminds a sketch from the Italian <i>Quattrocento</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1946NewYork-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.3 DQ and SP dialogue about adventures",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "126",
+    "Image Dimension": "75 x 57",
+    "Page Dimension": "182 x 118",
+    "Commentary": "According to the place of the image in the text, the illustration may refer to the miraculous healing properties of the Fierabrás' balsam, but, in any case, the meaning of this vignette is quite unclear.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.3 DQ and SP dialogue about adventures<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1946NewYork-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho arrive to an inn/castle",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.1 DQ and SP arrival at second inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "130",
+    "Image Dimension": "132 x 105",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Don Quixote and Sancho arrive at a castle (Juan Palomeque's inn as imagined by don Quixote); Dalí's tachist/surrealistic style suggests an oniric atmosphere.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.1 DQ and SP arrival at second inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1946NewYork-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Night adventure with Maritornes",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.2 Episode of Maritornes",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "134",
+    "Image Dimension": "60 x 108",
+    "Page Dimension": "182 x 118",
+    "Commentary": "At Juan Palomeque's inn, don Quixote lying on his broken bed while the innkeeper, the muleteer, Maritornes and Sancho fight among themselves.\nSketched figures in keeping with Dalí's surrealistic style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.2 Episode of Maritornes<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At Juan Palomeque's inn, don Quixote lying on his broken bed while the innkeeper, the muleteer, Maritornes and Sancho fight among themselves. <br/>Sketched figures in keeping with Dalí's surrealistic style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1946NewYork-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the adventure od the flock of sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "between 142 and 143",
+    "Image Dimension": "168 x 210",
+    "Page Dimension": "182 x 236",
+    "Commentary": "Illustration with elements of two different chapters:\nFrom chapter 16:1, don Quixote, on Sancho's donkey and followed by Rocinante, arrives to Juan Palomeque's inn; the figure of the innkeeper is a labourer from the Ampurdán; the smoke from the inn chimney turns into a rich palace (as imagined by don Quixote).\nFrom chapter 18:1, don Quixote (his hollow wooden head with a sheep instead of brain and some beans) observes a flock of sheep; the dust clouds turn into two armies (Pentapolín's and Alifanfarón's)",
+    "Notes": "1 - Placed in chapter 17:1."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Illustration with elements of two different chapters: <br/>From chapter 16:1, don Quixote, on Sancho's donkey and followed by Rocinante, arrives to Juan Palomeque's inn; the figure of the innkeeper is a labourer from the Ampurdán; the smoke from the inn chimney turns into a rich palace (as imagined by don Quixote). <br/>From chapter 18:1, don Quixote (his hollow wooden head with a sheep instead of brain and some beans) observes a flock of sheep; the dust clouds turn into two armies (Pentapolín's and Alifanfarón's)"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1946NewYork-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho drinking",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "149",
+    "Image Dimension": "65 x 47",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Sancho drinking the water given by Maritornes (after the blanketing).\nSurrealistic/futuristic figure resolved with prisms.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho drinking the water given by Maritornes (after the blanketing). <br/>Surrealistic/futuristic figure resolved with prisms."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1946NewYork-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho encounter a flock of sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "158 and 159",
+    "Image Dimension": "105 x 160",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Don Quixote and Sancho spy the dust clouds of two flocks of sheep.\nIllustration resolved with tachist style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho spy the dust clouds of two flocks of sheep. <br/>Illustration resolved with tachist style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1946NewYork-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote stoned by the shepherds",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "160 and 161",
+    "Image Dimension": "110 x 155",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Don Quixote stoned by the shepherds of the flocks of sheep.\nOniric and highly expressionist figures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote stoned by the shepherds of the flocks of sheep. <br/>Oniric and highly expressionist figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1946NewYork-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho vomiting",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.2 SP counting DQ’s teeth",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "163",
+    "Image Dimension": "105 x 115",
+    "Page Dimension": "182 x 118",
+    "Commentary": "When Sancho tries to count don Quixote's teeth, the knight begins to vomit on Sancho and then the squire of don Quixote.\nFigures resolved with tachist/quick sketching style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.2 SP counting DQ’s teeth<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "When Sancho tries to count don Quixote's teeth, the knight begins to vomit on Sancho and then the squire of don Quixote. <br/>Figures resolved with tachist/quick sketching style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1946NewYork-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "167",
+    "Image Dimension": "82 x 57",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Figures resolved with tachist/quick sketching style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1946NewYork-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "189",
+    "Image Dimension": "105 x 97",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Figures resolved with tachist/quick sketching style, in keeping with surrealistic/futuristic esthetics.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1946NewYork-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the helmet of Mambrino",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "195",
+    "Image Dimension": "60 x 114",
+    "Page Dimension": "182 x 118",
+    "Commentary": "The scene, not accurate to Cervante's text, has been resolved with the barber, knelt, offering the basin (Mambrino's helmet) to don Quixote, while Sancho observes the scene beside his donkey.\nTachist/quick sketching style for the figures in the foreground, and more realistic drawing for the ones in the background.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The scene, not accurate to Cervante's text, has been resolved with the barber, knelt, offering the basin (Mambrino's helmet) to don Quixote, while Sancho observes the scene beside his donkey. <br/>Tachist/quick sketching style for the figures in the foreground, and more realistic drawing for the ones in the background."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1946NewYork-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's blanketing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "between 206 and 207",
+    "Image Dimension": "172 x 220",
+    "Page Dimension": "182 x 236",
+    "Commentary": "Sancho's blanketing at Juan Palomeque's inn.\nWell-known scene; resolved with good coloring and original style, but without more novelties.",
+    "Notes": "1 - Placed in chapter 21:1."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho's blanketing at Juan Palomeque's inn. <br/>Well-known scene; resolved with good coloring and original style, but without more novelties."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1946NewYork-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacked by a galley slave",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "219",
+    "Image Dimension": "165 x 107",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Although the illustration is not accurate to Cervantes' text, the image is very remarkable, full of force and violence.\nTachist/quick sketching style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Although the illustration is not accurate to Cervantes' text, the image is very remarkable, full of force and violence. <br/>Tachist/quick sketching style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1946NewYork-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-027.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Ginés de Pasamonte with Sancho's donkey",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.2 SP’s donkey is stolen",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "224",
+    "Image Dimension": "58 x 102",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Ginés de Pasamonte steals Sancho's donkey in Sierra Morena.\nFigures resolved with tachist/quick sketching style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.2 SP’s donkey is stolen<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Ginés de Pasamonte steals Sancho's donkey in Sierra Morena. <br/>Figures resolved with tachist/quick sketching style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1946NewYork-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-028.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Fernando and the daughter of a very rich farmer",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.1 Story of Cardenio",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "241",
+    "Image Dimension": "78 x 114",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Don Fernando in love with the daughter of a very rich farmer.\nThe female figure is especially remarkable; notice the use of arabesque lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.1 Story of Cardenio<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Fernando in love with the daughter of a very rich farmer. <br/>The female figure is especially remarkable; notice the use of arabesque lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1946NewYork-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-029.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote with the helmet of Mambrino",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "between 246 and 247",
+    "Image Dimension": "174 x 220",
+    "Page Dimension": "182 x 236",
+    "Commentary": "The illustration is more suggestive than clear as regards its meaning as its relation with Cervantes' text.\nDon Quixote on Rocinante and Sancho on his donkey in a very oniric setting, a desert landscape (notice the use of light); in the background, the goatherd (?) (as a labourer from the Ampurdán), some bones (the dead mule?) and some crags (Sierra Morena?).\nNotice the constrast between the figures of don Quixote and Sancho; the squire, pragmatic, maintains a realistic style; however, don Quixote, mad, has been resolved in keeping with a very remarkable oniric esthetics; notice that he has no face.",
+    "Notes": "1 - The landscape and the use of light in this illustration can be compared with others of Dalí's well-known paintings, as Persistence of the memory (1931)"
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "The illustration is more suggestive than clear as regards its meaning as its relation with Cervantes' text. <br/>Don Quixote on Rocinante and Sancho on his donkey in a very oniric setting, a desert landscape (notice the use of light); in the background, the goatherd (?) (as a labourer from the Ampurdán), some bones (the dead mule?) and some crags (Sierra Morena?). <br/>Notice the constrast between the figures of don Quixote and Sancho; the squire, pragmatic, maintains a realistic style; however, don Quixote, mad, has been resolved in keeping with a very remarkable oniric esthetics; notice that he has no face.",
+    "Notes": "1 - The landscape and the use of light in this illustration can be compared with others of Dalí's well-known paintings, as <i>Persistence of the memory</i> (1931)"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1946NewYork-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-030.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote finds the place for his love penance in Sierra Morena",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "257",
+    "Image Dimension": "125 x 110",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Figures resolved with tachist/quick sketching style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1946NewYork-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-031.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-031",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho in Sierra Morena",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.3 DQ’s letter to Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "267",
+    "Image Dimension": "92 x 115",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Figures resolved with tachist/quick sketching style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.3 DQ’s letter to Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1946NewYork-01-032.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-032.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-032.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-032.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-032.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-032",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the helmet of Mambrino",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "between 302 and 303",
+    "Image Dimension": "175 x 210",
+    "Page Dimension": "182 x 236",
+    "Commentary": "The barber (?) seizes by the throat a figure arisen from don Quixote's head; the barber appears as to shave that figure, with the basin under his head, but the barber's gesture, armed with a dagger, not a razor, is threatening.\nAside, over Sancho's figure, a pair of fried eggs (reality).\nSuggestive scene in keeping with Dalí's surrealism.",
+    "Notes": "1 - Placed in chapter 28:1."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "The barber (?) seizes by the throat a figure arisen from don Quixote's head; the barber appears as to shave that figure, with the basin under his head, but the barber's gesture, armed with a dagger, not a razor, is threatening. <br/>Aside, over Sancho's figure, a pair of fried eggs (reality). <br/>Suggestive scene in keeping with Dalí's surrealism."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "1946NewYork-01-033.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-033.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-033.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-033.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-033.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-033",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the princess Micomicona",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.2 Dorotea becomes princess Micomicona\n29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "311",
+    "Image Dimension": "144 x 110",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Don Quixote's encounter with the princess Micomicona (Dorotea); different female figures referring the different roles of Dorotea (as real, as a pretended princess, as imagined by don Quixote...).\nQuick sketching/tachist style; in keeping with surrealist esthetics.",
+    "Notes": "1 - Placed in chapter 28:1."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.2 Dorotea becomes princess Micomicona<br/>29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote's encounter with the princess Micomicona (Dorotea); different female figures referring the different roles of Dorotea (as real, as a pretended princess, as imagined by don Quixote...). <br/>Quick sketching/tachist style; in keeping with surrealist esthetics."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "1946NewYork-01-034.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-034.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-034.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-034.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-034.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-034",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "322",
+    "Image Dimension": "66 x 66",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Figures resolved with cubist/surrealist/futuristic style; the bodys have been transformed into prisms.",
+    "Notes": "1 - Same vignette used for the title page."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1946NewYork-01-035.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-035.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-035.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-035.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-035.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-035",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The princess Micomicona knelt before don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "between 366 and 267",
+    "Image Dimension": "172 x 212",
+    "Page Dimension": "182 x 236",
+    "Commentary": "Princess Micomicona (Dorotea) knelt before don Quixote begging for his help in Sierra Morena; at one side, his arms hanged on a tree and an extremely lean Rocinante and, at the other side, Sancho (?).\nThe upper part of the illustration has been resolved as a vision of triumph/glory (don Quixote with Micomicona in MICOMICÓN, a knight on horseback, cupids on dragonflies, hybrid figures....).\nNotice that the image of the Gorgon Medusa has been represented on don Quixote's shield.",
+    "Notes": "1 - Placed in chapter 33:1."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Princess Micomicona (Dorotea) knelt before don Quixote begging for his help in Sierra Morena; at one side, his arms hanged on a tree and an extremely lean Rocinante and, at the other side, Sancho (?). <br/>The upper part of the illustration has been resolved as a vision of triumph/glory (don Quixote with Micomicona in MICOMICÓN, a knight on horseback, cupids on dragonflies, hybrid figures....). <br/>Notice that the image of the Gorgon Medusa has been represented on don Quixote's shield."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1946NewYork-01-036.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-036.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-036.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-036.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-036.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-036",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the wineskins",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "409",
+    "Image Dimension": "125 x 105",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Don Quixote attacking the wineskins at Juan Palomeque's inn.\nIllustration resolved with tachist/quick sketching style; good use of white and black contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote attacking the wineskins at Juan Palomeque's inn. <br/>Illustration resolved with tachist/quick sketching style; good use of white and black contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "1946NewYork-01-037.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-037.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-037.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-037.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-037.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-037",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote taking the priest for the princess Micomicona",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "between 430 and 431",
+    "Image Dimension": "175 x 220",
+    "Page Dimension": "182 x 236",
+    "Commentary": "Illustration more suggestive than clear in its realtion with Cervantes' text.\nDon Quixote; it may refer to the moment when don Quixote informs Micomicona (as he imagines; the priest in fact) that he has already killed the giant Pandafilando (a wineskine; in the background, observed by an sceptic figure; the innkeeper?).\nAlso in the illustration sancho, sticking out his head from behind the wall.\nDon Quixote's figure, oniric, without face and skeletal, is absolutely remarkable and highly suggestive; also the female figure, resolved with a red cloak.\nMany of the elements of the illustration are characteristic of Dalí (the ants on the wall, the phallic red figure, the desert landscape...).",
+    "Notes": "1 - Placed in chapter 37:1."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Illustration more suggestive than clear in its realtion with Cervantes' text. <br/>Don Quixote; it may refer to the moment when don Quixote informs Micomicona (as he imagines; the priest in fact) that he has already killed the giant Pandafilando (a wineskine; in the background, observed by an sceptic figure; the innkeeper?). <br/>Also in the illustration sancho, sticking out his head from behind the wall. <br/>Don Quixote's figure, oniric, without face and skeletal, is absolutely remarkable and highly suggestive; also the female figure, resolved with a red cloak. <br/>Many of the elements of the illustration are characteristic of Dalí (the ants on the wall, the phallic red figure, the desert landscape...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "1946NewYork-01-038.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-038.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-038.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-038.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-038.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-038",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The captives' flight",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "475",
+    "Image Dimension": "90 x 110",
+    "Page Dimension": "182 x 118",
+    "Commentary": "According to the place of the illustration in the text, the scene should refer to the moment when Agi Morato discovers the captives in his garden; \"These cries of his put all into a terrible disorder and fear...\" (41:1); on the left, Zoraida, looking at his father, and the captive.\nIllustration more suggestive than accurate to Cervantes' text.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "According to the place of the illustration in the text, the scene should refer to the moment when Agi Morato discovers the captives in his garden; \"These cries of his put all into a terrible disorder and fear...\" (41:1); on the left, Zoraida, looking at his father, and the captive. <br/>Illustration more suggestive than accurate to Cervantes' text."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "1946NewYork-01-039.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-039.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-039.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-039.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-039.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-039",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and a penitent",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "489",
+    "Image Dimension": "112 x 110",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Figures resolved with Dalí's characteristic style of circular lines (in keeping with Futurism).",
+    "Notes": "1 - Placed in chapter 42:1."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "1946NewYork-01-040.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-040.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-040.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-040.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-040.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-040",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Zoraida and the captive in a boat",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 41",
+    "Subject": "41.2 The captive and Zoraida’s escape in boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "between 494 and 495",
+    "Image Dimension": "175 x 214",
+    "Page Dimension": "182 x 236",
+    "Commentary": "Zoraida and the captive in a boat; also Agi Morato(?).\nScene resolved with exoticism in keeping with Dalí's own luxurious taste.\nIllustration more suggestive than accurate to Cervantes' text.",
+    "Notes": "1 - Placed in chapter 43:1."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.2 The captive and Zoraida’s escape in boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Zoraida and the captive in a boat; also Agi Morato(?). <br/>Scene resolved with exoticism in keeping with Dalí's own luxurious taste. <br/>Illustration more suggestive than accurate to Cervantes' text."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "1946NewYork-01-041.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-041.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-041.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-041.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-041.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-041",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote hanged from a window",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "506",
+    "Image Dimension": "175 x 95",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Well-known and recognizable scene; now resolved with Dalí's surrealist style; notice the use of white and black contrast, don Quixote's elongated shadow, the impossible height from which he is hanging...",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "1946NewYork-01-042.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-042.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-042.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-042.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-042.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-042",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the penitents",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "between 558 and 559",
+    "Image Dimension": "172 x 216",
+    "Page Dimension": "182 x 236",
+    "Commentary": "Don Quixote, followed by Sancho, orders a group of penitents to stop.\nNotice the ghostly figures of the penitents (holding lighted tapers and a crucifix), the use of watercolor for their habits....; notice also the absence of faces.",
+    "Notes": "1 - Placed in chapter 49:1.\n2 - Also used in the front cover."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, followed by Sancho, orders a group of penitents to stop. <br/>Notice the ghostly figures of the penitents (holding lighted tapers and a crucifix), the use of watercolor for their habits....; notice also the absence of faces.",
+    "Notes": "1 - Placed in chapter 49:1. <br/>2 - Also used in the front cover."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "1946NewYork-01-043.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-043.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-043.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-043.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-043.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-043",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote taken to his village on an ox cart",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "581",
+    "Image Dimension": "92 x 110",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Don Quixote is taken back to his village \"enchanted\" into a cage on an ox cart; Sancho follows him.\nIllustration resolved with quick sketching style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote is taken back to his village \"enchanted\" into a cage on an ox cart; Sancho follows him. <br/>Illustration resolved with quick sketching style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 44,
+   "filename": "1946NewYork-01-044.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/248/1946NewYork-01-044.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/248/1946NewYork-01-044.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/248/1946NewYork-01-044.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=248&image=1946NewYork-01-044.jpg"
+   },
+   "fields": {
+    "Image": "1946NewYork-01-044",
+    "Illustration No.": "1",
+    "Illustrator": "Salvador Dalí",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote in bed",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.5 Housekeeper and niece put DQ to bed",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "584",
+    "Image Dimension": "160 x 107",
+    "Page Dimension": "182 x 118",
+    "Commentary": "Don Quixote in bed (dreaming with a windmill? remembering his adventures?).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#353\">Salvador Dalí</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.5 Housekeeper and niece put DQ to bed<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  }
+ ]
+}

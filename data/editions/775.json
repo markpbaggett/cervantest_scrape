@@ -1,0 +1,66 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=8&orderBy=1",
+  "listing_page": 8,
+  "listing_position": 159,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=775&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "775",
+ "fields": {
+  "Year": "1768",
+  "Place": "London",
+  "Publisher": "Printed for W. Griffin, at Garrick's Head",
+  "Title": "The Padlock: A Comic Opera: As it is perform'd by his Majesty's Servants, at the Theatre-Royal in Drury-Lane",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "12mo",
+  "Index": "b. Adaptations",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "This is the third edition. Adaptation of Cervantes' El celoso extremeño. \"The origin of this petty drama\" may be found \"among the twelve exemplary novels written by the celebrated author of Don Quixote, under the title of the jealous husband\" (Preface). The British Museum Catalog attributes authorship to Isaac Bickerstaff."
+ },
+ "fields_html": {
+  "Year": "<b>1768</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/775/1768 London Griffin-01-001-t.jpg\" target=\"_blank\">\n<i>The Padlock: A Comic Opera: As it is perform'd by his Majesty's Servants, at the Theatre-Royal in Drury-Lane</i></a>",
+  "Description": "This is the third edition. Adaptation of Cervantes' <i>El celoso extremeño</i>. \"The origin of this petty drama\" may be found \"among the twelve exemplary novels written by the celebrated author of <i>Don Quixote</i>, under the title of the jealous husband\" (Preface). The British Museum Catalog attributes authorship to Isaac Bickerstaff."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/775/1768 London Griffin-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=775&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/775.gif"
+ },
+ "edition_key": "775",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1768 London Griffin-01-001-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/775/1768%20London%20Griffin-01-001-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/775/1768%20London%20Griffin-01-001-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/775/1768%20London%20Griffin-01-001-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=775&image=1768%20London%20Griffin-01-001-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1768 London Griffin-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/775/1768%20London%20Griffin-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/775/1768%20London%20Griffin-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/775/1768%20London%20Griffin-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=775&image=1768%20London%20Griffin-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

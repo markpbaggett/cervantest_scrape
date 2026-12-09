@@ -1,0 +1,346 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=43&orderBy=1",
+  "listing_page": 43,
+  "listing_position": 849,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=665&orderBy=1&page=1",
+  "gallery_image_count": 9
+ },
+ "edition_id": "665",
+ "fields": {
+  "Year": "1931",
+  "Place": "Paris",
+  "Publisher": "Librairie Delagrave",
+  "Title": "Don Quichotte de la Manche: Comédie en deux actes",
+  "Author": "Meryem Cécyl",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Adaptations",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains six vignettes by Guillaume le Barrois d'Orgeval, \"Guydo\". Same first published in Paris: Delagrave, 1903(?).",
+  "Description": "A play adaptation based on the Quixote.\n8th edition. Ornamental cover. Includes tale \"Chez Les Canaques\" with 1 illus."
+ },
+ "fields_html": {
+  "Year": "<b>1931</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/665/1931-Paris-Delagrave-01-001-t.jpg\" target=\"_blank\">\n<i>Don Quichotte de la Manche: Comédie en deux actes</i></a>",
+  "Description": "A play adaptation based on the <i>Quixote</i>.\n8th edition. Ornamental cover. Includes tale \"Chez Les Canaques\" with 1 illus."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/665/1931-Paris-Delagrave-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=665&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/665.gif"
+ },
+ "edition_key": "665",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1931-Paris-Delagrave-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/665/1931-Paris-Delagrave-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/665/1931-Paris-Delagrave-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/665/1931-Paris-Delagrave-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=665&image=1931-Paris-Delagrave-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1931-Paris-Delagrave-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/665/1931-Paris-Delagrave-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/665/1931-Paris-Delagrave-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/665/1931-Paris-Delagrave-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=665&image=1931-Paris-Delagrave-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1931-Paris-Delagrave-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/665/1931-Paris-Delagrave-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/665/1931-Paris-Delagrave-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/665/1931-Paris-Delagrave-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=665&image=1931-Paris-Delagrave-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1931-Paris-Delagrave-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Guillaume le Barrois d'Orgeval, Guydo",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Si j'ai rien vu de tout ce que vous dites!...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.1 DQ and SP arrival at second inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "9",
+    "Image Dimension": "70 x 65",
+    "Page Dimension": "218 x 135",
+    "Commentary": "Sancho tries to convince don Quixote that the inn is not a castle.",
+    "Notes": "1 - Play adaptation for children; the illustration does not refer to Cervantes' text."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#615\">Guillaume le Barrois d'Orgeval, Guydo</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.1 DQ and SP arrival at second inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1931-Paris-Delagrave-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/665/1931-Paris-Delagrave-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/665/1931-Paris-Delagrave-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/665/1931-Paris-Delagrave-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=665&image=1931-Paris-Delagrave-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1931-Paris-Delagrave-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Guillaume le Barrois d'Orgeval, Guydo",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Là! Ça va't'il?",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.1 DQ and SP arrival at second inn\n16.2 Episode of Maritornes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "27",
+    "Image Dimension": "70 x 123",
+    "Page Dimension": "135 x 218",
+    "Commentary": "Don Quixote and Sancho having dinner at the inn with Maritornes (and Jacinta).",
+    "Notes": "1 - Play adaptation for children; the illustration does not refer to Cervantes' text."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#615\">Guillaume le Barrois d'Orgeval, Guydo</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.1 DQ and SP arrival at second inn<br/>16.2 Episode of Maritornes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1931-Paris-Delagrave-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/665/1931-Paris-Delagrave-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/665/1931-Paris-Delagrave-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/665/1931-Paris-Delagrave-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=665&image=1931-Paris-Delagrave-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1931-Paris-Delagrave-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Guillaume le Barrois d'Orgeval, Guydo",
+    "Engraver": "Michel",
+    "Lithographer": "",
+    "Title Caption": "Soyez donc fait chevalier",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "41",
+    "Image Dimension": "80 x 125",
+    "Page Dimension": "135 x 218",
+    "Commentary": "Don Quixote knighted by the innkeeper; also in the scene, both party girls and Sancho.",
+    "Notes": "1 - Play adaptation for children; the illustration does not refer to Cervantes' text."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#615\">Guillaume le Barrois d'Orgeval, Guydo</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#95\">Michel</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1931-Paris-Delagrave-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/665/1931-Paris-Delagrave-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/665/1931-Paris-Delagrave-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/665/1931-Paris-Delagrave-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=665&image=1931-Paris-Delagrave-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1931-Paris-Delagrave-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Guillaume le Barrois d'Orgeval, Guydo",
+    "Engraver": "Michel",
+    "Lithographer": "",
+    "Title Caption": "Madame la duchesse!",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "55",
+    "Image Dimension": "80 x 122",
+    "Page Dimension": "135 x 218",
+    "Commentary": "Don Quixote with the Duke and the Duchess.",
+    "Notes": "1 - Play adaptation for children; the illustration does not refer to Cervantes' text."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#615\">Guillaume le Barrois d'Orgeval, Guydo</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#95\">Michel</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1931-Paris-Delagrave-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/665/1931-Paris-Delagrave-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/665/1931-Paris-Delagrave-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/665/1931-Paris-Delagrave-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=665&image=1931-Paris-Delagrave-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1931-Paris-Delagrave-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Guillaume le Barrois d'Orgeval, Guydo",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Comment vous appelle-t-on, seigneur médecin?",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "67",
+    "Image Dimension": "85 x 60",
+    "Page Dimension": "218 x 135",
+    "Commentary": "Doctor Pedro Recio does not allow Sancho to eat anything from the table.\nWell-known scene.",
+    "Notes": "1 - Play adaptation for children; the illustration does not refer to Cervantes' text."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#615\">Guillaume le Barrois d'Orgeval, Guydo</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Doctor Pedro Recio does not allow Sancho to eat anything from the table. <br/>Well-known scene."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1931-Paris-Delagrave-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/665/1931-Paris-Delagrave-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/665/1931-Paris-Delagrave-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/665/1931-Paris-Delagrave-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=665&image=1931-Paris-Delagrave-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1931-Paris-Delagrave-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Guillaume le Barrois d'Orgeval, Guydo",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Au diable l'îlle, et son gouvernement!",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.1 Invasion of Barataria\n53.2 End of SP’s government",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "81",
+    "Image Dimension": "70 x 65",
+    "Page Dimension": "218 x 135",
+    "Commentary": "Sancho tied between two shields to defend Barataria Island.",
+    "Notes": "1 - Play adaptation for children; the illustration does not refer to Cervantes' text."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#615\">Guillaume le Barrois d'Orgeval, Guydo</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.1 Invasion of Barataria<br/>53.2 End of SP’s government<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1931-Paris-Delagrave-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/665/1931-Paris-Delagrave-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/665/1931-Paris-Delagrave-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/665/1931-Paris-Delagrave-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=665&image=1931-Paris-Delagrave-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1931-Paris-Delagrave-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "218 x 135",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  }
+ ]
+}

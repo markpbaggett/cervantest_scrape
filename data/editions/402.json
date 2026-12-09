@@ -1,0 +1,38 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=48&orderBy=1",
+  "listing_page": 48,
+  "listing_position": 958,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=402&orderBy=1&page=1",
+  "gallery_image_count": 0
+ },
+ "edition_id": "402",
+ "fields": {
+  "Year": "1949",
+  "Place": "Barcelona",
+  "Publisher": "Ediciones Comtalia",
+  "Title": "La música en las obras de Cervantes",
+  "Author": "Miguel Querol Gavaldá",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Criticism",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "With several facsimiles of musical scores.",
+  "Description": "First edition."
+ },
+ "fields_html": {
+  "Year": "<b>1949</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/402/1949-Barcelona-Comtalia-01-002-t.jpg\" target=\"_blank\">\n<i>La música en las obras de Cervantes</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/402/1949-Barcelona-Comtalia-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=402&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/402.gif"
+ },
+ "edition_key": "402",
+ "images": []
+}

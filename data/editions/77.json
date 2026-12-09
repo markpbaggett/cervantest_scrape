@@ -1,0 +1,93 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=15&orderBy=1",
+  "listing_page": 15,
+  "listing_position": 289,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=77&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "77",
+ "fields": {
+  "Year": "1818",
+  "Place": "Wien",
+  "Publisher": "L. Grund",
+  "Title": "Leben und Thaten des scharfsinnigen edlen Don Quixote von la Mancha",
+  "Author": "",
+  "Translator": "Ludwig Tieck",
+  "Editor": "",
+  "Lang.": "GER",
+  "Vol.": "5",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "S759; RR586; A410",
+  "Library": "TAMU",
+  "Illustrations": "Contains five chapter illustrations (placed as frontispieces) newly engraved by Johann Georg Mansfeld after Daniel-Nicolas Chodowiecki's designs for Leipzig: Caspar Fritsch, 1780-81.\n\"Adornada con cuatro de las conocidas y graciosamente dibujadas láminas de Chodowiecki, grabadas por J. G. Mansfeld\" (Río y Rico).",
+  "Description": "This is a reprint of the 1799 edition. Cushing has two copies: copy 1 is complete; copy 2 lacks volumes I and V."
+ },
+ "fields_html": {
+  "Year": "<b>1818</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/77/1818-Wien-05-002-t.jpg\" target=\"_blank\">\n<i>Leben und Thaten des scharfsinnigen edlen Don Quixote von la Mancha </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/77/1818-Wien-05-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=77&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/77.gif"
+ },
+ "edition_key": "77",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1818-Wien-05-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/77/1818-Wien-05-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/77/1818-Wien-05-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/77/1818-Wien-05-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=77&image=1818-Wien-05-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1818-Wien-05-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel-Nicolas Chodowiecki",
+    "Engraver": "Johann Georg Mansfeld",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho descry their village",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 72",
+    "Subject": "72.2 SP and DQ arrive at their village",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "V",
+    "Page Number": "f. title page",
+    "Image Dimension": "127 x 70",
+    "Page Dimension": "165 x 103",
+    "Commentary": "Don Quixote and Sancho descry their village from a rising ground.\nIn the foreground, with his back turned on the viewer, Sancho Panza kneels before his village (background).\nDon Quixote observes him (he returns defeated, without armor).\nSancho's donkey carries don Quixote's arms and the clothes from Altisidora's episode.\nDrawing and engraving are excellent (see don Quixote's face).",
+    "Notes": "1 - Placed as frontispiece.\n2 - Copy after Chodowiecki's illustration for Leipzig: Caspar Fritsch, 1780-81."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#51\">Daniel-Nicolas Chodowiecki</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "72.2 SP and DQ arrive at their village<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote and Sancho descry their village from a rising ground. <br/>In the foreground, with his back turned on the viewer, Sancho Panza kneels before his village (background). <br/>Don Quixote observes him (he returns defeated, without armor). <br/>Sancho's donkey carries don Quixote's arms and the clothes from Altisidora's episode. <br/>Drawing and engraving are excellent (see don Quixote's face).",
+    "Notes": "1 - Placed as frontispiece. <br/>2 - Copy after Chodowiecki's illustration for Leipzig: Caspar Fritsch, 1780-81."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1818-Wien-05-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/77/1818-Wien-05-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/77/1818-Wien-05-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/77/1818-Wien-05-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=77&image=1818-Wien-05-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

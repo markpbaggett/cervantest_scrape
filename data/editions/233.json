@@ -1,0 +1,582 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=41&orderBy=1",
+  "listing_page": 41,
+  "listing_position": 815,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=233&orderBy=1&page=1",
+  "gallery_image_count": 16
+ },
+ "edition_id": "233",
+ "fields": {
+  "Year": "1927",
+  "Place": "New York",
+  "Publisher": "The Macmillan Company",
+  "Title": "Don Quixote",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Susan S. Sheridan",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo small",
+  "Index": "b. Editions",
+  "References": "LC554",
+  "Library": "TAMU",
+  "Illustrations": "With 12 chapter illustrations designed by George Mather Richards.",
+  "Description": "Abridged text, published in The Modern Readers Series."
+ },
+ "fields_html": {
+  "Year": "<b>1927</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-003-t.jpg\" target=\"_blank\">\n<i>Don Quixote</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=233&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/233.gif"
+ },
+ "edition_key": "233",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1927-New-York-Macmillan-01-001-e.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-001-e.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-001-e.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-001-e.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-001-e.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1927-New-York-Macmillan-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-002-f.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1927-New-York-Macmillan-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1927-New-York-Macmillan-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1927-New-York-Macmillan-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1927-New-York-Macmillan-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "George Mather Richards",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'...they sallied forth...from the viallage..'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 DQ’s second sally with Sancho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "2",
+    "Image Dimension": "133 x 90",
+    "Page Dimension": "182 x 120",
+    "Commentary": "Canonical images of don Quixote mounted on Rocinante and Sancho on his donkey; second sally.\nSkillful drawing, but the result is an illustration with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#494\">George Mather Richards</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 DQ’s second sally with Sancho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Canonical images of don Quixote mounted on Rocinante and Sancho on his donkey; second sally. <br/>Skillful drawing, but the result is an illustration with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1927-New-York-Macmillan-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1927-New-York-Macmillan-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "George Mather Richards",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'... the landlord bored a reed... and poured the wine into him.'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.4. DQ’s dinner at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "30",
+    "Image Dimension": "132 x 90",
+    "Page Dimension": "182 x 120",
+    "Commentary": "The innkeeper helps don Quixote to drink using a cane; also in the scene, both party girls (doña Tolosa and doña Molinera).\nDetailed setting and figures.\nSkillful drawing, but the result is an illustration with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#494\">George Mather Richards</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.4. DQ’s dinner at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The innkeeper helps don Quixote to drink using a cane; also in the scene, both party girls (doña Tolosa and doña Molinera). <br/>Detailed setting and figures. <br/>Skillful drawing, but the result is an illustration with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1927-New-York-Macmillan-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1927-New-York-Macmillan-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "George Mather Richards",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "'... he charged at Rocinante's fullest gallop and fell upon the first mill that stood in front of him.'",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "58",
+    "Image Dimension": "132 x 90",
+    "Page Dimension": "182 x 120",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against one of the windmills, but the windmill sail hits him and throws him into the air.\nDetailed setting and well-resolved movement.\nSkillful drawing, but the result is an illustration with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#494\">George Mather Richards</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against one of the windmills, but the windmill sail hits him and throws him into the air. <br/>Detailed setting and well-resolved movement. <br/>Skillful drawing, but the result is an illustration with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1927-New-York-Macmillan-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1927-New-York-Macmillan-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "George Mather Richards",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'The ass and Rocinante, Sancho and Don Quixote, were all that were left upon the spot.'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "108",
+    "Image Dimension": "132 x 90",
+    "Page Dimension": "182 x 120",
+    "Commentary": "Don Quixote, Sancho and Rocinante remain lying on the ground after being stoned by the galley slaves; also in the scene, Sancho's donkey.\nSkillful drawing, notice the expressions and faces of don Quixote and Sancho.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#494\">George Mather Richards</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, Sancho and Rocinante remain lying on the ground after being stoned by the galley slaves; also in the scene, Sancho's donkey. <br/>Skillful drawing, notice the expressions and faces of don Quixote and Sancho."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1927-New-York-Macmillan-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1927-New-York-Macmillan-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "George Mather Richards",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'The instant she perceived them she started to her feet.'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "138",
+    "Image Dimension": "132 x 90",
+    "Page Dimension": "182 x 120",
+    "Commentary": "In Sierra Morena, the priest, the barber and Cardenio encounter Dorotea (in man clothes and washing her feet beside a stream).\nSkillful drawing, but the result is an illustration with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#494\">George Mather Richards</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, the priest, the barber and Cardenio encounter Dorotea (in man clothes and washing her feet beside a stream). <br/>Skillful drawing, but the result is an illustration with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1927-New-York-Macmillan-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1927-New-York-Macmillan-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "George Mather Richards",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'... slashing about... as if he were actually fighting some giant.'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "178",
+    "Image Dimension": "132 x 90",
+    "Page Dimension": "182 x 120",
+    "Commentary": "The innkeeper, followed by Sancho and others, enters don Quixote's room and discovers the knight attacking asleep some wineskins; accurate to Cervantes' text, he is using a blanket as shield.\nDetailed setting and remarkable figures.\nSkillful drawing, but the result is an illustration with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#494\">George Mather Richards</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The innkeeper, followed by Sancho and others, enters don Quixote's room and discovers the knight attacking asleep some wineskins; accurate to Cervantes' text, he is using a blanket as shield. <br/>Detailed setting and remarkable figures. <br/>Skillful drawing, but the result is an illustration with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1927-New-York-Macmillan-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1927-New-York-Macmillan-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "George Mather Richards",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'Look here, Sancho,... there is no understanding you.'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "220",
+    "Image Dimension": "132 x 90",
+    "Page Dimension": "182 x 120",
+    "Commentary": "Sancho talks with his wife Teresa Panza about his new sally.\nDetailed and picturesque setting and remarkable figures.\nSkillful drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#494\">George Mather Richards</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho talks with his wife Teresa Panza about his new sally. <br/>Detailed and picturesque setting and remarkable figures. <br/>Skillful drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1927-New-York-Macmillan-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1927-New-York-Macmillan-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "George Mather Richards",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'The country girls... were astonished to see these two men... on their knees.'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "260",
+    "Image Dimension": "134 x 90",
+    "Page Dimension": "182 x 120",
+    "Commentary": "Don Quixote and Sancho kneel before three peasant girls while Sancho introduces one of them to don Quixote as the enchanted Dulcinea.\nNotice the expression of don Quixote staring incredulous at the peasant girl.\nDetailed figures and skillful drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#494\">George Mather Richards</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho kneel before three peasant girls while Sancho introduces one of them to don Quixote as the enchanted Dulcinea. <br/>Notice the expression of don Quixote staring incredulous at the peasant girl. <br/>Detailed figures and skillful drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1927-New-York-Macmillan-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1927-New-York-Macmillan-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "George Mather Richards",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'Don Quixote took it, and... thrust it down in hot haste upon his head.'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.1 The cheese in DQ’s helmet",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "278",
+    "Image Dimension": "132 x 90",
+    "Page Dimension": "182 x 120",
+    "Commentary": "Don Quixote puts the barber basin (Mambrino's helmet) on his head without knowing that Sancho has placed some curds on it, squeezing them.\nAlso in the scene, don Diego de Miranda (Knight of the Green Coat).\nDetailed and perfectly-drawn figures; skillful drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#494\">George Mather Richards</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.1 The cheese in DQ’s helmet<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote puts the barber basin (Mambrino's helmet) on his head without knowing that Sancho has placed some curds on it, squeezing them. <br/>Also in the scene, don Diego de Miranda (Knight of the Green Coat). <br/>Detailed and perfectly-drawn figures; skillful drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1927-New-York-Macmillan-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1927-New-York-Macmillan-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "George Mather Richards",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'And them standing up in the boat, he began in a loud voice to hurl threats at the millers.'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "314",
+    "Image Dimension": "134 x 90",
+    "Page Dimension": "182 x 120",
+    "Commentary": "Don Quixote and Sancho in the enchanted boat in the Ebro river; the knight stands up brandishing his sword against the millers while Sancho remains seated and scared.\nDetailed figures, good expressions and skillful drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#494\">George Mather Richards</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho in the enchanted boat in the Ebro river; the knight stands up brandishing his sword against the millers while Sancho remains seated and scared. <br/>Detailed figures, good expressions and skillful drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1927-New-York-Macmillan-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1927-New-York-Macmillan-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "George Mather Richards",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'Sancho made him an obeisance...'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 42",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "341",
+    "Image Dimension": "132 x 90",
+    "Page Dimension": "182 x 120",
+    "Commentary": "The Duke tells Sancho that it's time he gets ready to go to Barataria Island and be governor; after that, Sancho makes a bow before him.\nDetailed figures and good setting; skillful drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#494\">George Mather Richards</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The Duke tells Sancho that it's time he gets ready to go to Barataria Island and be governor; after that, Sancho makes a bow before him. <br/>Detailed figures and good setting; skillful drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1927-New-York-Macmillan-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/233/1927-New-York-Macmillan-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/233/1927-New-York-Macmillan-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/233/1927-New-York-Macmillan-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=233&image=1927-New-York-Macmillan-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1927-New-York-Macmillan-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "George Mather Richards",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'He sprang upon him, and... said to him, 'You are vanquished, sir knight.'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "426",
+    "Image Dimension": "135 x 90",
+    "Page Dimension": "182 x 120",
+    "Commentary": "Don Quixote is defeated by the Knight of the White Moon (Sansón Carrasco) on Barcelona beach.\nDetailed figures and skillful drawing; the figure of the Knight of the White Moon is especially remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#494\">George Mather Richards</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote is defeated by the Knight of the White Moon (Sansón Carrasco) on Barcelona beach. <br/>Detailed figures and skillful drawing; the figure of the Knight of the White Moon is especially remarkable."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

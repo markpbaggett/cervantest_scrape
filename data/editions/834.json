@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=53&orderBy=1",
+  "listing_page": 53,
+  "listing_position": 1060,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=834&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "834",
+ "fields": {
+  "Year": "1963",
+  "Place": "Minneapolis, MN",
+  "Publisher": "Burgess-Beckwith, Inc.",
+  "Title": "Cervantes: a Bibliography. Books, essays, articles and other studies on the life of Cervantes, his works and his imitators",
+  "Author": "Raymond L. Grismer",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "V. Bibliographies and Catalogues",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "none",
+  "Description": "It includes 225 pages with unnumbered entries in two columns in alphabetical order.\nCushing also has a 1969 revised mimeographed list (with 515 entries) together with a letter from Prof. Drake dated October 15, 1969 soliciting contributions from colleagues, with a handwritten note to H. Ziomek."
+ },
+ "fields_html": {
+  "Year": "<b>1963</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/834/1963-Minneapolis-Burgess-01-001-t.jpg\" target=\"_blank\">\n<i>Cervantes: a Bibliography. Books, essays, articles and other studies on the life of Cervantes, his works and his imitators</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/834/1963-Minneapolis-Burgess-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=834&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/834.gif"
+ },
+ "edition_key": "834",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1963-Minneapolis-Burgess-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/834/1963-Minneapolis-Burgess-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/834/1963-Minneapolis-Burgess-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/834/1963-Minneapolis-Burgess-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=834&image=1963-Minneapolis-Burgess-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1963-Minneapolis-Burgess-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/834/1963-Minneapolis-Burgess-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/834/1963-Minneapolis-Burgess-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/834/1963-Minneapolis-Burgess-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=834&image=1963-Minneapolis-Burgess-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

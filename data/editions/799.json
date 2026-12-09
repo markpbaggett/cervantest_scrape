@@ -1,0 +1,678 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=44&orderBy=1",
+  "listing_page": 44,
+  "listing_position": 863,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=799&orderBy=1&page=1",
+  "gallery_image_count": 17
+ },
+ "edition_id": "799",
+ "fields": {
+  "Year": "1934",
+  "Place": "Paris",
+  "Publisher": "Societé Universitaire d´Editions et de Libraire",
+  "Title": "Don Quichotte",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Henry Champeau",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "F",
+  "Index": "b. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "14 chapter illustrations designed by Daniel Girard and a map of Spain.",
+  "Description": "Notes and Introduction by Henry Champeau. Abridged edition."
+ },
+ "fields_html": {
+  "Year": "<b>1934</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-001-t.jpg\" target=\"_blank\">\n<i>Don Quichotte</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=799&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/799.gif"
+ },
+ "edition_key": "799",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1934-Paris-Societe-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1934-Paris-Societe-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1934-Paris-Societe-01-003-m.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-003-m.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-003-m.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-003-m.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-003-m.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-003-m",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Map of Spain",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Frontispiece\nMap",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "After title page",
+    "Image Dimension": "180 x 250",
+    "Page Dimension": "235 x 312",
+    "Commentary": "Map of Spain with some Don Quixote episodes pointed out: his house, windmills (Plaine de Montiel), Toboso, the lion cage, and the Knight of the White Moon.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Frontispiece<br/>Map<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Map of Spain with some <i>Don Quixote</i> episodes pointed out: his house, windmills (Plaine de Montiel), Toboso, the lion cage, and the Knight of the White Moon."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1934-Paris-Societe-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Ses nuits se passaient en lisant du soir au matin.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels\n1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "12",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "Alonso Quijano reading chivalric books at his library.\nDetailed setting and good drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Alonso Quijano reading chivalric books at his library. <br/>Detailed setting and good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1934-Paris-Societe-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Campé au milieu du chemin, il attendit l'approche de ces chevaliers errants.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.4 Adventure of the merchants from Toledo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "27",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "Don Quixote, mounted on Rocinante, stays in the middle of the road waiting for a group of silk merchants (on mules and holding parasols).\nDetailed setting and good drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.4 Adventure of the merchants from Toledo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, stays in the middle of the road waiting for a group of silk merchants (on mules and holding parasols). <br/>Detailed setting and good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1934-Paris-Societe-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Il se précipita au plus grand galop de Rossinante, contre le premier moulin.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "41",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a windmill, while Sancho remains in the foreground.\nDetailed setting and good drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a windmill, while Sancho remains in the foreground. <br/>Detailed setting and good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1934-Paris-Societe-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Ils commencèrent à l'envoyer voltiger dans les airs.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "65",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "Sancho's blanketing in Juan Palomeque's court inn; don Quixote observes the scene from behind the inn wall.\nDetailed setting and good drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho's blanketing in Juan Palomeque's court inn; don Quixote observes the scene from behind the inn wall. <br/>Detailed setting and good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1934-Paris-Societe-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte commença à écrire sa lettre.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.3 DQ’s letter to Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "97",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "In Sierra Morena, don Quixote begins to write his love letter for Dulcinea; aside, Sancho drinking from the bota.\nDetailed setting and good drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.3 DQ’s letter to Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, don Quixote begins to write his love letter for Dulcinea; aside, Sancho drinking from the <i>bota</i>. <br/>Detailed setting and good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1934-Paris-Societe-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Elle fit un noeud coulant; et lui passa au poignet.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "125",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "Don Quixote, standing on Rocinante, while Maritornes ties his hand to the inn window.\nDetailed setting and good drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, standing on Rocinante, while Maritornes ties his hand to the inn window. <br/>Detailed setting and good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1934-Paris-Societe-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte était assis dans sa cage, les mains liées.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "133",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "Don Quixote leaves the inn enchanted into a cage on an ox-cart; escorted by Holy Brotherhood officers and followed by Sancho, the priest and the barber (disguised).\nDetailed setting and good drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote leaves the inn enchanted into a cage on an ox-cart; escorted by Holy Brotherhood officers and followed by Sancho, the priest and the barber (disguised). <br/>Detailed setting and good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1934-Paris-Societe-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "La bête jeta bientôt par terre Madame Dulcinée.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "165",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "The enchanted Dulcinea (a peasant girl from El Toboso) falls from her donkey; don Quixote and Sancho observe the scene.\nDetailed setting and good drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The enchanted Dulcinea (a peasant girl from El Toboso) falls from her donkey; don Quixote and Sancho observe the scene. <br/>Detailed setting and good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1934-Paris-Societe-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Il commença à tailler et abattre les broussailles...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "197",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "Don Quixote descends into Montesinos' cave brandishing his sword against several birds; Sancho and the cousin observes him from the mouth of the cave.\nDetailed setting and good drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote descends into Montesinos' cave brandishing his sword against several birds; Sancho and the cousin observes him from the mouth of the cave. <br/>Detailed setting and good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1934-Paris-Societe-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Six demoiselles le désarmèrent, et lui servirent de page.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "231",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "Don Quixote served by Duchess' maidens at the Duke's palace.\nDetailed setting and good drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote served by Duchess' maidens at the Duke's palace. <br/>Detailed setting and good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1934-Paris-Societe-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "A peine y eut-il porté la main, que l'homme à la baguette...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "259",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "Doctor Pedro Recio does not allow governor Sancho to eat, and pointing them with his wand he orders the pages to take the dishes away.\nDetailed setting and good drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Doctor Pedro Recio does not allow governor Sancho to eat, and pointing them with his wand he orders the pages to take the dishes away. <br/>Detailed setting and good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1934-Paris-Societe-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Il partit, les laissant tous étonnés de sa sagesse.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.2 End of SP’s government\n53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "273",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "Sancho, mounted on his donkey, leaves Barataria Island and says goodbye to his secretary, majordomo, doctor Pedro Recio, and others.\nDetailed setting and good drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.2 End of SP’s government<br/>53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho, mounted on his donkey, leaves Barataria Island and says goodbye to his secretary, majordomo, doctor Pedro Recio, and others. <br/>Detailed setting and good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1934-Paris-Societe-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte arrivant à Barcelone.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.1 DQ meets Antonio Moreno",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "287",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "Don Quixote and Sancho, accompanied by don Antonio Moreno, enter Barcelona.\nDetailed setting and good drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.1 DQ meets Antonio Moreno<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho, accompanied by don Antonio Moreno, enter Barcelona. <br/>Detailed setting and good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1934-Paris-Societe-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/799/1934-Paris-Societe-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/799/1934-Paris-Societe-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/799/1934-Paris-Societe-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=799&image=1934-Paris-Societe-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1934-Paris-Societe-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Girard",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Combat de don Quichotte et du chevalier.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "293",
+    "Image Dimension": "260 x 180",
+    "Page Dimension": "312 x 235",
+    "Commentary": "Don Quixote is defeated by the Knight of the White Moon (Sansón Carrasco) on Barcelona beach; in the background, don Antonio Moreno and the viceroy.\nDetailed setting and good drawing, but scene with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#626\">Daniel Girard</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote is defeated by the Knight of the White Moon (Sansón Carrasco) on Barcelona beach; in the background, don Antonio Moreno and the viceroy. <br/>Detailed setting and good drawing, but scene with little novelty."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=23&orderBy=1",
+  "listing_page": 23,
+  "listing_position": 457,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=600&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "600",
+ "fields": {
+  "Year": "1862",
+  "Place": "Paris",
+  "Publisher": "Michel Lévy Frères",
+  "Title": "Théatre de Michel Cervantès",
+  "Author": "",
+  "Translator": "Alphonse Royer",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "none",
+  "Description": "\"Traduit pour la première fois de l'espagnol en français.\" Includes 19 plays."
+ },
+ "fields_html": {
+  "Year": "<b>1862</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/600/1862-Paris-Levy-01-001-t.jpg\" target=\"_blank\">\n<i>Théatre de Michel Cervantès</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/600/1862-Paris-Levy-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=600&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/600.gif"
+ },
+ "edition_key": "600",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1862-Paris-Levy-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/600/1862-Paris-Levy-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/600/1862-Paris-Levy-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/600/1862-Paris-Levy-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=600&image=1862-Paris-Levy-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1862-Paris-Levy-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/600/1862-Paris-Levy-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/600/1862-Paris-Levy-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/600/1862-Paris-Levy-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=600&image=1862-Paris-Levy-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

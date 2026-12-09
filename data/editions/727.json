@@ -1,0 +1,241 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=34&orderBy=1",
+  "listing_page": 34,
+  "listing_position": 679,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=727&orderBy=1&page=1",
+  "gallery_image_count": 7
+ },
+ "edition_id": "727",
+ "fields": {
+  "Year": "1905",
+  "Place": "Madrid",
+  "Publisher": "Imprenta de los Hijos de M. G. Hernández",
+  "Title": "El ingenioso hidalgo don Quijote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "S282; P52246; BN304",
+  "Library": "TAMU",
+  "Illustrations": "Has four chapter illustrations reproducing paintings by Francisco Pacheco, Pedro González Bolívar, Miguel Jadraque y Sánchez de Ocaña and Antonio Gisbert.",
+  "Description": "The text is after the 1608 Madrid edition.\nPublished by the Centro del Ejército y de la Armada for the IIIth centenary of Cervantes´ death.\nIncludes study and Life of Cervantes by Pellicer.\nIt is a limited edition, there being only 673 copies."
+ },
+ "fields_html": {
+  "Year": "<b>1905</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/727/1905-Madrid-Hernandez-01-001-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo don Quijote de la Mancha</i></a>",
+  "Description": "The text is after the 1608 Madrid edition.\nPublished by the Centro del Ejército y de la Armada for the IIIth centenary of Cervantes´ death.\nIncludes study and <i>Life of Cervantes</i> by Pellicer.\nIt is a limited edition, there being only 673 copies."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/727/1905-Madrid-Hernandez-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=727&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/727.gif"
+ },
+ "edition_key": "727",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1905-Madrid-Hernandez-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/727/1905-Madrid-Hernandez-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/727/1905-Madrid-Hernandez-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/727/1905-Madrid-Hernandez-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=727&image=1905-Madrid-Hernandez-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1905-Madrid-Hernandez-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/727/1905-Madrid-Hernandez-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/727/1905-Madrid-Hernandez-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/727/1905-Madrid-Hernandez-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=727&image=1905-Madrid-Hernandez-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1905-Madrid-Hernandez-01-003-s.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/727/1905-Madrid-Hernandez-01-003-s.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/727/1905-Madrid-Hernandez-01-003-s.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/727/1905-Madrid-Hernandez-01-003-s.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=727&image=1905-Madrid-Hernandez-01-003-s.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1905-Madrid-Hernandez-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/727/1905-Madrid-Hernandez-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/727/1905-Madrid-Hernandez-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/727/1905-Madrid-Hernandez-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=727&image=1905-Madrid-Hernandez-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1905-Madrid-Hernandez-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Francisco Pacheco (after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Cervantes as boatman",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. CXIII",
+    "Image Dimension": "153 x 120",
+    "Page Dimension": "272 x 190",
+    "Commentary": "Cervantes' as supposedly it appears in Francisco Pacheco's painting San Pedro Nolasco en uno de los pasos de su vida (detail of figures in the background).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' as supposedly it appears in Francisco Pacheco's painting <i>San Pedro Nolasco en uno de los pasos de su vida</i> (detail of figures in the background)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1905-Madrid-Hernandez-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/727/1905-Madrid-Hernandez-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/727/1905-Madrid-Hernandez-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/727/1905-Madrid-Hernandez-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=727&image=1905-Madrid-Hernandez-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1905-Madrid-Hernandez-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Pedro González Bolívar",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Princess Micomicona kneels before don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 222",
+    "Image Dimension": "137 x 122",
+    "Page Dimension": "272 x 190",
+    "Commentary": "In Sierra Morena, Princess Micomicona (Dorotea) kneels before don Quixote begging for his help; also in the scene, Sancho and Micomicona's squire (the barber disguised with a fake beard).",
+    "Notes": "1 - Photogravure after Pedro González Bolívar's painting for the National Exhibition of 1881."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#577\">Pedro González Bolívar</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1905-Madrid-Hernandez-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/727/1905-Madrid-Hernandez-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/727/1905-Madrid-Hernandez-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/727/1905-Madrid-Hernandez-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=727&image=1905-Madrid-Hernandez-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1905-Madrid-Hernandez-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Miguel Jadraque y Sánchez de Ocaña",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote talking to the priest and the barber",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 420",
+    "Image Dimension": "116 x 150",
+    "Page Dimension": "190 x 272",
+    "Commentary": "Don Quixote, in bed after his second sally, talking to the priest and the barber; also in the scene, the housekeeper and the niece.\nDetailed period setting; remarkable gestures and expressions, although a it theatrical.",
+    "Notes": "1 - Photogravure after Jadraque's (Museo del Prado, Madrid, 1880)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#578\">Miguel Jadraque y Sánchez de Ocaña</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, in bed after his second sally, talking to the priest and the barber; also in the scene, the housekeeper and the niece. <br/>Detailed period setting; remarkable gestures and expressions, although a it theatrical."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1905-Madrid-Hernandez-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/727/1905-Madrid-Hernandez-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/727/1905-Madrid-Hernandez-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/727/1905-Madrid-Hernandez-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=727&image=1905-Madrid-Hernandez-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1905-Madrid-Hernandez-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Gisbert",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote served by the Duchess' maidens",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 632",
+    "Image Dimension": "117 x 147",
+    "Page Dimension": "190 x 272",
+    "Commentary": "In the Duke's palace, don Quixote is served by some Duchess' maidens, who disarm him; also Sancho with another maiden.\nRemarkable painting; see the figures of the maidens and don Quixote, their gestures, expressions, details in clothes, setting...",
+    "Notes": "1 - Photogravure after Antonio Gisbert's painting; exhibited at the National Exposition of Fine Arts in Madrid in 1871.\n2 - R. Milliet also engraved this painting for La Ilustración Española y Americana, nº 34, dec. 5, 1871; and Manchón for the Madrid: Biblioteca Ilustrada, 1877 edition."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#305\">Antonio Gisbert</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In the Duke's palace, don Quixote is served by some Duchess' maidens, who disarm him; also Sancho with another maiden. <br/>Remarkable painting; see the figures of the maidens and don Quixote, their gestures, expressions, details in clothes, setting...",
+    "Notes": "1 - Photogravure after Antonio Gisbert's painting; exhibited at the National Exposition of Fine Arts in Madrid in 1871. <br/>2 - R. Milliet also engraved this painting for <i>La Ilustración Española y Americana</i>, nº 34, dec. 5, 1871; and Manchón for the Madrid: Biblioteca Ilustrada, 1877 edition."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

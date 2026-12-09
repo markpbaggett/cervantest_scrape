@@ -1,0 +1,117 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=41&orderBy=1",
+  "listing_page": 41,
+  "listing_position": 817,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1558&orderBy=1&page=1",
+  "gallery_image_count": 6
+ },
+ "edition_id": "1558",
+ "fields": {
+  "Year": "1927-C",
+  "Place": "New York/London",
+  "Publisher": "Alfred A. Knopf",
+  "Title": "The Life of Don Quixote and Sancho",
+  "Author": "Miguel de Unamuno",
+  "Translator": "Homer P. Early",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Criticism",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Ex libris with illustration after Daniel Vierge, \"Don Quixote tilts with the windmills.\" Ex libris Thomas F. Collison.",
+  "Description": "Part of the Thomas F. Collison and Elizabeth Mason Collison Cervantes Collection donated by Bob and Malinda Wolter."
+ },
+ "fields_html": {
+  "Year": "<b>1927-C</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1558/1927-C-New York-Knopf-01-004-t.jpg\" target=\"_blank\">\n<i>The Life of Don Quixote and Sancho</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1558/1927-C-New York-Knopf-01-004-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1558&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1558.gif"
+ },
+ "edition_key": "1558",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1927-C-New York-Knopf-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1558/1927-C-New%20York-Knopf-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1558/1927-C-New%20York-Knopf-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1558/1927-C-New%20York-Knopf-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1558&image=1927-C-New%20York-Knopf-01-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1927-C-New York-Knopf-01-002-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1558/1927-C-New%20York-Knopf-01-002-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1558/1927-C-New%20York-Knopf-01-002-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1558/1927-C-New%20York-Knopf-01-002-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1558&image=1927-C-New%20York-Knopf-01-002-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1927-C-New York-Knopf-01-003-a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1558/1927-C-New%20York-Knopf-01-003-a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1558/1927-C-New%20York-Knopf-01-003-a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1558/1927-C-New%20York-Knopf-01-003-a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1558&image=1927-C-New%20York-Knopf-01-003-a.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1927-C-New York-Knopf-01-004-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1558/1927-C-New%20York-Knopf-01-004-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1558/1927-C-New%20York-Knopf-01-004-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1558/1927-C-New%20York-Knopf-01-004-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1558&image=1927-C-New%20York-Knopf-01-004-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1927-C-New York-Knopf-01-005-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1558/1927-C-New%20York-Knopf-01-005-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1558/1927-C-New%20York-Knopf-01-005-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1558/1927-C-New%20York-Knopf-01-005-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1558&image=1927-C-New%20York-Knopf-01-005-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1927-C-New York-Knopf-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1558/1927-C-New%20York-Knopf-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1558/1927-C-New%20York-Knopf-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1558/1927-C-New%20York-Knopf-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1558&image=1927-C-New%20York-Knopf-01-006.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=6&orderBy=1",
+  "listing_page": 6,
+  "listing_position": 115,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1560&orderBy=1&page=1",
+  "gallery_image_count": 4
+ },
+ "edition_id": "1560",
+ "fields": {
+  "Year": "1738",
+  "Place": "Venezia",
+  "Publisher": "Per Girolamo Savioni Stampatore",
+  "Title": "Dell'ingegnoso Cittadino Don Chisciotte della Mancia",
+  "Author": "",
+  "Translator": "Lorenzo Franciosini Fiorentino",
+  "Editor": "",
+  "Lang.": "ITA",
+  "Vol.": "2",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "P53136; S823",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Fourth edition in Italian, corrected, after second edition Venice, 1625."
+ },
+ "fields_html": {
+  "Year": "<b>1738</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1560/1738-Venezia-Stampatore-01-t-001.jpg\" target=\"_blank\">\n<i>Dell'ingegnoso Cittadino Don Chisciotte della Mancia</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1560/1738-Venezia-Stampatore-01-t-001.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1560&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1560.gif"
+ },
+ "edition_key": "1560",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1738-Venezia-Stampatore-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1560/1738-Venezia-Stampatore-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1560/1738-Venezia-Stampatore-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1560/1738-Venezia-Stampatore-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1560&image=1738-Venezia-Stampatore-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1738-Venezia-Stampatore-01-t-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1560/1738-Venezia-Stampatore-01-t-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1560/1738-Venezia-Stampatore-01-t-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1560/1738-Venezia-Stampatore-01-t-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1560&image=1738-Venezia-Stampatore-01-t-001.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1738-Venezia-Stampatore-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1560/1738-Venezia-Stampatore-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1560/1738-Venezia-Stampatore-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1560/1738-Venezia-Stampatore-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1560&image=1738-Venezia-Stampatore-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1738-Venezia-Stampatore-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1560/1738-Venezia-Stampatore-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1560/1738-Venezia-Stampatore-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1560/1738-Venezia-Stampatore-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1560&image=1738-Venezia-Stampatore-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

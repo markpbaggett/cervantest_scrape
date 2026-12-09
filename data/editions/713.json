@@ -1,0 +1,108 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=40&orderBy=1",
+  "listing_page": 40,
+  "listing_position": 782,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=713&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "713",
+ "fields": {
+  "Year": "1923",
+  "Place": "New York-London",
+  "Publisher": "Harper & Brothers",
+  "Title": "Don Quixote",
+  "Author": "",
+  "Translator": "",
+  "Editor": "William Dean Howells",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "LC493",
+  "Library": "TAMU",
+  "Illustrations": "Contains a frontispiece designed by William Nicholson (from Nicholson's work Characters of Romance, London: Heinemann, 1900).",
+  "Description": "With an Introduction by Mildred Howells."
+ },
+ "fields_html": {
+  "Year": "<b>1923</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/713/1923-New-York-Harper-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quixote</i></a>",
+  "Illustrations": "Contains a frontispiece designed by William Nicholson (from Nicholson's work <i>Characters of Romance</i>, London: Heinemann, 1900)."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/713/1923-New-York-Harper-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=713&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/713.gif"
+ },
+ "edition_key": "713",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1923-New-York-Harper-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/713/1923-New-York-Harper-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/713/1923-New-York-Harper-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/713/1923-New-York-Harper-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=713&image=1923-New-York-Harper-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1923-New-York-Harper-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "William Nicholson",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote de la Mancha",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.2 Quixote illustration",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "112 x 90",
+    "Page Dimension": "207 x 135",
+    "Commentary": "Don Quixote mounted on Rocinante and holding Mambrino's helmet (barber basin); behind him, Sancho.\nRemarkable drawing style; good image of don Quixote, with personality.",
+    "Notes": "1 - Reproduction of original lithography first published in Nicholson's work Characters of Romance (London: Heinemann, 1900)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#563\">William Nicholson</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.2 Quixote illustration<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote mounted on Rocinante and holding Mambrino's helmet (barber basin); behind him, Sancho. <br/>Remarkable drawing style; good image of don Quixote, with personality.",
+    "Notes": "1 - Reproduction of original lithography first published in Nicholson's work <i>Characters of Romance</i> (London: Heinemann, 1900)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1923-New-York-Harper-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/713/1923-New-York-Harper-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/713/1923-New-York-Harper-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/713/1923-New-York-Harper-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=713&image=1923-New-York-Harper-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1923-New-York-Harper-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/713/1923-New-York-Harper-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/713/1923-New-York-Harper-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/713/1923-New-York-Harper-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=713&image=1923-New-York-Harper-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

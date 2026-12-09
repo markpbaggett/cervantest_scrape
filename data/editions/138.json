@@ -1,0 +1,885 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=23&orderBy=1",
+  "listing_page": 23,
+  "listing_position": 459,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=138&orderBy=1&page=1",
+  "gallery_image_count": 22
+ },
+ "edition_id": "138",
+ "fields": {
+  "Year": "1863",
+  "Place": "Barcelona and Madrid",
+  "Publisher": "La Maravilla; Librería Española",
+  "Title": "El ingenioso hidalgo Don Quijote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "S159; P52114; A259; RR157; BN147",
+  "Library": "TAMU",
+  "Illustrations": "Includes 20 chapter illustrations designed by Eusebio Zarza and engraved in wood by Tomás Carlos Capuz.\nAshbee refers to 19 engravings and, possibly, a portrait, but this edition doesn't have a portrait.",
+  "Description": "Contemporary binding in 1/4 leather."
+ },
+ "fields_html": {
+  "Year": "<b>1863</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-001-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo Don Quijote de la Mancha </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=138&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/138.gif"
+ },
+ "edition_key": "138",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1863-Barcelona-Maravilla-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1863-Barcelona-Maravilla-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1863-Barcelona-Maravilla-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "'... y asiéndole del cuello con entrambas manos...'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.1 Fight with the goatherd",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 2",
+    "Image Dimension": "153 x 101",
+    "Page Dimension": "254 x 166",
+    "Commentary": "Very accurate representation; the goatherd seizes don Quixote by his throat and Sancho tries to stop him; witnessing the scene, the priest, the barber, the canon of Toledo and officers of the Holy Brotherhood.\nWell-drawn and engraved and detailed figures, but lacking life, without good expressions or movement (see the priest, the barber, the canon...).",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.1 Fight with the goatherd<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Very accurate representation; the goatherd seizes don Quixote by his throat and Sancho tries to stop him; witnessing the scene, the priest, the barber, the canon of Toledo and officers of the Holy Brotherhood. <br/>Well-drawn and engraved and detailed figures, but lacking life, without good expressions or movement (see the priest, the barber, the canon...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1863-Barcelona-Maravilla-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "¿Miente delante de mí, ruin villano?",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 31",
+    "Image Dimension": "153 x 101",
+    "Page Dimension": "254 x 166",
+    "Commentary": "Don Quixote orders Juan Haldudo to release Andrés, tied to a tree.\nGood drawing and engraving, but illustration without great novelty; resolved with a simple composition in diagonal.\nAndrés' figure is specially remarkable; notice don Quixote's severe face too.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote orders Juan Haldudo to release Andrés, tied to a tree. <br/>Good drawing and engraving, but illustration without great novelty; resolved with a simple composition in diagonal. <br/>Andrés' figure is specially remarkable; notice don Quixote's severe face too."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1863-Barcelona-Maravilla-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "... al segundo toque dieron con Sancho en el suelo...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 80",
+    "Image Dimension": "153 x 101",
+    "Page Dimension": "254 x 166",
+    "Commentary": "Don Quixote, Sancho and Rocinante beaten by a group of yangüeses.\nNotice the faces of the yangüeses, quite grotesque.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote, Sancho and Rocinante beaten by a group of yangüeses. <br/>Notice the faces of the yangüeses, quite grotesque. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1863-Barcelona-Maravilla-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "..., á donde estás, soberbo Alifanfaron...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 98",
+    "Image Dimension": "153 x 101",
+    "Page Dimension": "254 x 166",
+    "Commentary": "In the foreground, don Quixote on Rocinante attacking the flock of sheep (notice the disproportion between Rocinante and the sheep).\nIn the middle ground, the shepherds beginning to stone don Quixote.\nIn the background, Sancho waving.\nSimple and well-known composition, resolved without novelty.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In the foreground, don Quixote on Rocinante attacking the flock of sheep (notice the disproportion between Rocinante and the sheep). <br/>In the middle ground, the shepherds beginning to stone don Quixote. <br/>In the background, Sancho waving. <br/>Simple and well-known composition, resolved without novelty. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1863-Barcelona-Maravilla-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "... y el Roto le recibió de tal suerte, que con una puñada dió con él á sus piés.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.3 Cardenio attacks DQ and SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 142",
+    "Image Dimension": "153 x 101",
+    "Page Dimension": "254 x 166",
+    "Commentary": "In Sierra Morena, after defeating don Quixote and Sancho, Cardenio attacks the goatherd.\nDetailed drawing and engraving, but the whole scene seems artificial.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.3 Cardenio attacks DQ and SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In Sierra Morena, after defeating don Quixote and Sancho, Cardenio attacks the goatherd. <br/>Detailed drawing and engraving, but the whole scene seems artificial."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1863-Barcelona-Maravilla-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "... y al movimiento que hicieron de ponerse en pié, la hermosa moza alzó la cabeza...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 172",
+    "Image Dimension": "153 x 101",
+    "Page Dimension": "254 x 166",
+    "Commentary": "In Sierra Morena, Dorotea, in man clothes, is surprised by the priest, Cardenio and the barber washing her feet and \"combing\" her hair beside a stream.\nBucolic setting.\nWell-known scene and composition, resolved without novelty.\nAcceptable drawing and engraving.",
+    "Notes": "1 - Compare with Castillo's illustration (Madrid: Ibarra, 1780) or Stothard's (London: Miller, 1801)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In Sierra Morena, Dorotea, in man clothes, is surprised by the priest, Cardenio and the barber washing her feet and \"combing\" her hair beside a stream. <br/>Bucolic setting. <br/>Well-known scene and composition, resolved without novelty. <br/>Acceptable drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1863-Barcelona-Maravilla-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "... de aquí no me levantaré, oh valeroso y esforzado caballero, fasta que la vuestra bondad y cortesía me otorgue un don...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 184",
+    "Image Dimension": "153 x 98",
+    "Page Dimension": "254 x 166",
+    "Commentary": "In Sierra Morena, Princess Micomicona (Dorotea) kneels before don Quixote begging for his help; also in the scene, Sancho and the barber (disguised with a fake beard).\nIn the background, don Quixote's arms still hanged on a tree.\nWell-known scene and composition, resolved with little novelty.\nGood drawing and engraving; notice Micomicona's figure, of great beauty, and Sancho's face and expression, resolved with good naturalism.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In Sierra Morena, Princess Micomicona (Dorotea) kneels before don Quixote begging for his help; also in the scene, Sancho and the barber (disguised with a fake beard). <br/>In the background, don Quixote's arms still hanged on a tree. <br/>Well-known scene and composition, resolved with little novelty. <br/>Good drawing and engraving; notice Micomicona's figure, of great beauty, and Sancho's face and expression, resolved with good naturalism."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1863-Barcelona-Maravilla-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "... y á puño cerrado le comenzó á dar tantos golpes...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 232",
+    "Image Dimension": "153 x 99",
+    "Page Dimension": "254 x 166",
+    "Commentary": "The innkeeper, Juan Palomeque, begins to hit don Quixote when he discovers the knight attacking some wineskins; accurate to Cervantes' text, don Quixote appears asleep, in shirt, with a blanket wrapped around his arm and brandishing his sword.\nAlso in the scene, the priest and Cardenio, who will stop the innkeeper, and the barber, ready to wake up don Quixote with a bucket of cold water.\nIn the background, Dorotea, leaving the room after seeing don Quixote half-naked.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The innkeeper, Juan Palomeque, begins to hit don Quixote when he discovers the knight attacking some wineskins; accurate to Cervantes' text, don Quixote appears asleep, in shirt, with a blanket wrapped around his arm and brandishing his sword. <br/>Also in the scene, the priest and Cardenio, who will stop the innkeeper, and the barber, ready to wake up don Quixote with a bucket of cold water. <br/>In the background, Dorotea, leaving the room after seeing don Quixote half-naked. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1863-Barcelona-Maravilla-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "... y puso su cabeza sobre mi pecho...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 269",
+    "Image Dimension": "156 x 102",
+    "Page Dimension": "254 x 166",
+    "Commentary": "Zoraida, discovered with the captive by his father, Agi Morato, pretends to faint.\nNotice some accurate details, such as the captive's basket with some herbs.\nGood drawing and engraving; Zoraida's figure is specially remarkable; notice her face, dress, gesture...; also Agi Morato's figure is worth noting, but the captive's is less natural.",
+    "Notes": "1 - Compare with Stothard's illustration (London: Miller, 1801)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Zoraida, discovered with the captive by his father, Agi Morato, pretends to faint. <br/>Notice some accurate details, such as the captive's basket with some herbs. <br/>Good drawing and engraving; Zoraida's figure is specially remarkable; notice her face, dress, gesture...; also Agi Morato's figure is worth noting, but the captive's is less natural."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1863-Barcelona-Maravilla-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "...; pero no por esto dejó el barbero la presa...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 44",
+    "Subject": "44.3 Beginning of the dispute about the packsaddle",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 295",
+    "Image Dimension": "153 x 102",
+    "Page Dimension": "254 x 166",
+    "Commentary": "Sancho seizes the packsaddle and gets ready to hit the barber at the same time that this barber seizes him.\nIn the background, observing them, don Quixote, the other barber (maese Nicolás), don Fernando, the priest and Cardenio.\nNotice the lack of relation between the characters in the foreground (active) and those in the background (passive witnesses).\nDrawing and engraving of unequal quality; the figures of Sancho, don Quixote and don Fernando are detailed and quite remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.3 Beginning of the dispute about the packsaddle<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho seizes the packsaddle and gets ready to hit the barber at the same time that this barber seizes him. <br/>In the background, observing them, don Quixote, the other barber (maese Nicolás), don Fernando, the priest and Cardenio. <br/>Notice the lack of relation between the characters in the foreground (active) and those in the background (passive witnesses). <br/>Drawing and engraving of unequal quality; the figures of Sancho, don Quixote and don Fernando are detailed and quite remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1863-Barcelona-Maravilla-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "¿No te dije yo, Sancho, que me habian de sobrar escuderos?",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 7",
+    "Subject": "7.2 Sansón Carrasco proposes DQ to be his squire",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 375",
+    "Image Dimension": "153 x 103",
+    "Page Dimension": "254 x 166",
+    "Commentary": "Illustration with carefully-done drawing and engraving; notice the faces and expressions of each character: Sancho sad, don Quixote proud, the bachelor Sansón Carrasco dignified, the niece praying and the housekeeper angry (worth noting).\nDetailed and quite accurate setting (furniture, don Quixote's arms...).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.2 Sansón Carrasco proposes DQ to be his squire<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Illustration with carefully-done drawing and engraving; notice the faces and expressions of each character: Sancho sad, don Quixote proud, the bachelor Sansón Carrasco dignified, the niece praying and the housekeeper angry (worth noting). <br/>Detailed and quite accurate setting (furniture, don Quixote's arms...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1863-Barcelona-Maravilla-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "Mire vuesa merced lo que hace.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 410",
+    "Image Dimension": "154 x 102",
+    "Page Dimension": "254 x 166",
+    "Commentary": "The Knight of the Mirrors (Sansón Carasco) lies on the ground defeated and surrounded by don Quixote, proud of his victory, the Knight of the Mirrors' squire (Tomé Cecial), who tries to stop him, and Sancho, who looks at Sansón Carrasco.\nGood drawing, engraving and composition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The Knight of the Mirrors (Sansón Carasco) lies on the ground defeated and surrounded by don Quixote, proud of his victory, the Knight of the Mirrors' squire (Tomé Cecial), who tries to stop him, and Sancho, who looks at Sansón Carrasco. <br/>Good drawing, engraving and composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1863-Barcelona-Maravilla-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "... Don Quijote lo miraba atentamente,...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 423",
+    "Image Dimension": "153 x 103",
+    "Page Dimension": "254 x 166",
+    "Commentary": "In the foreground, don Quixote standing ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it.\nIn the right background, the carter, don Diego de Miranda and Sancho running away.\nGood and detailed drawing and engraving, but illustration with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In the foreground, don Quixote standing ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it. <br/>In the right background, the carter, don Diego de Miranda and Sancho running away. <br/>Good and detailed drawing and engraving, but illustration with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1863-Barcelona-Maravilla-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "... me mostró tres labradoras...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ’s tale of his experience in the cave\n23.2 DQ encounter with the enchanted Dulcinea in the cave",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 457",
+    "Image Dimension": "153 x 103",
+    "Page Dimension": "254 x 166",
+    "Commentary": "During his adventure in Montesinos' cave, don Quixote encounters the enchanted Dulcinea accompanied by two maidens.\nAccurate representation of Montesinos (clothes, bearded, holding a rosary...).\nOriginal choice, not the usual image of don Quixote before Durandarte.\nRemarkable drawing and engraving; Dulcinea and her maidens are figures of great beauty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ’s tale of his experience in the cave<br/>23.2 DQ encounter with the enchanted Dulcinea in the cave<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "During his adventure in Montesinos' cave, don Quixote encounters the enchanted Dulcinea accompanied by two maidens. <br/>Accurate representation of Montesinos (clothes, bearded, holding a rosary...). <br/>Original choice, not the usual image of don Quixote before Durandarte. <br/>Remarkable drawing and engraving; Dulcinea and her maidens are figures of great beauty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1863-Barcelona-Maravilla-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "... comenzó á llover cuchilladas sobre la titerera morisma,...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 472",
+    "Image Dimension": "153 x 104",
+    "Page Dimension": "254 x 166",
+    "Commentary": "Don Quixote stands up ready to attack Maese Pedro's theater and puppets; witnessing the scene, Sancho and other guests of the inn.\nMaese Pedro appears from inside the theater to stop don Quixote and his ape runs away.\nWell-known scene and composition, resolved without novelty.\nGood drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote stands up ready to attack Maese Pedro's theater and puppets; witnessing the scene, Sancho and other guests of the inn. <br/>Maese Pedro appears from inside the theater to stop don Quixote and his ape runs away. <br/>Well-known scene and composition, resolved without novelty. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1863-Barcelona-Maravilla-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "... puesto ante ella de hinojos le dijo:...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 488",
+    "Image Dimension": "154 x 103",
+    "Page Dimension": "254 x 166",
+    "Commentary": "Sancho kneels before the Duchess and her retinue and introduces himself by order of don Quixote, who waits in the background for her permission to meet her.\nRemarkable drawing and engraving; one of the best illustrations of this edition; notice the figure of the Duchess on horseback, of great beauty; well-detailed figures.\nKnown composition, resolved with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho kneels before the Duchess and her retinue and introduces himself by order of don Quixote, who waits in the background for her permission to meet her. <br/>Remarkable drawing and engraving; one of the best illustrations of this edition; notice the figure of the Duchess on horseback, of great beauty; well-detailed figures. <br/>Known composition, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1863-Barcelona-Maravilla-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "... y tomó la bendición de su señor...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 44",
+    "Subject": "44.1 SP departs for Barataria;",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 550",
+    "Image Dimension": "156 x 104",
+    "Page Dimension": "254 x 166",
+    "Commentary": "Sancho, knelt, receives don Quixote's blessings before leaving for Barataria Island; the Duke and the Duchess witness the scene.\nAlthough the whole scene seems theatrical and artificial, the figures have been resolved with great detail, almost as real portraits; notice the figures of the Duke and Duchess, with great dignity, or don Quixote's, worth noting.\nExcellent drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.1 SP departs for Barataria;<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho, knelt, receives don Quixote's blessings before leaving for Barataria Island; the Duke and the Duchess witness the scene. <br/>Although the whole scene seems theatrical and artificial, the figures have been resolved with great detail, almost as real portraits; notice the figures of the Duke and Duchess, with great dignity, or don Quixote's, worth noting. <br/>Excellent drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1863-Barcelona-Maravilla-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "Salga, madre Teresa, salga, salga...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 50",
+    "Subject": "50.1 Duchess’s page takes letter and presents to SP’s wife",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 583",
+    "Image Dimension": "157 x 104",
+    "Page Dimension": "254 x 166",
+    "Commentary": "The Duchess' page, led by Sanchica, arrives to Teresa Panza's house.\nAccurate to Cervantes' text, Teresa was spinning a tow ball and Sanchica appears barefoot.\nOriginal choice, not the usual image of the page already knelt before Teresa Panza.\nGood drawing and engraving despite some faults (notice the disproportion of the horse); well-detailed figures and austere setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "50.1 Duchess’s page takes letter and presents to SP’s wife<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "The Duchess' page, led by Sanchica, arrives to Teresa Panza's house. <br/>Accurate to Cervantes' text, Teresa was spinning a tow ball and Sanchica appears barefoot. <br/>Original choice, not the usual image of the page already knelt before Teresa Panza. <br/>Good drawing and engraving despite some faults (notice the disproportion of the horse); well-detailed figures and austere setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1863-Barcelona-Maravilla-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "Era cosa de ver la figura de don Quijote, largo, tendido, flaco, amarillo...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 643",
+    "Image Dimension": "156 x 104",
+    "Page Dimension": "254 x 166",
+    "Commentary": "Don Quixote dancing with two ladies in don Antonio Moreno's house.\nIn the background, don Antonio, his wife and friends.\nGood drawing and engraving; the figures of don Quixote and the ladies are specially detailed; don Quixote's face has been resolved as a real portrait.",
+    "Notes": "1 - Compare with Gilbert's illustration (London: Daly, 1842)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.5 DQ dancing in Antonio Moreno´s house<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote dancing with two ladies in don Antonio Moreno's house. <br/>In the background, don Antonio, his wife and friends. <br/>Good drawing and engraving; the figures of don Quixote and the ladies are specially detailed; don Quixote's face has been resolved as a real portrait."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1863-Barcelona-Maravilla-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/138/1863-Barcelona-Maravilla-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/138/1863-Barcelona-Maravilla-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/138/1863-Barcelona-Maravilla-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=138&image=1863-Barcelona-Maravilla-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1863-Barcelona-Maravilla-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "Tomás Carlos Capuz",
+    "Lithographer": "",
+    "Title Caption": "... ¡pero el socarrón dejó de dárselos en las espaldas, y daba en los árboles...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 71",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 681",
+    "Image Dimension": "156 x 104",
+    "Page Dimension": "254 x 166",
+    "Commentary": "In the foreground, Sancho whipping the trunks of the trees while, in the background, don Quixote counts the lashes with his rosary.\nSancho should appear hidden among the trees; now, don Quixote can see him clearly whipping the trees.\nGood drawing and engraving; Sancho's figure is specially remarkable.",
+    "Notes": "1 - Compare with Smirke's illustration (London: Cadell & Davies, 1818)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#302\">Tomás Carlos Capuz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In the foreground, Sancho whipping the trunks of the trees while, in the background, don Quixote counts the lashes with his rosary. <br/>Sancho should appear hidden among the trees; now, don Quixote can see him clearly whipping the trees. <br/>Good drawing and engraving; Sancho's figure is specially remarkable."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

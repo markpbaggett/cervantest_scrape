@@ -1,0 +1,2970 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=42&orderBy=1",
+  "listing_page": 42,
+  "listing_position": 840,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=573&orderBy=1&page=1",
+  "gallery_image_count": 74
+ },
+ "edition_id": "573",
+ "fields": {
+  "Year": "c1930",
+  "Place": "Paris",
+  "Publisher": "Fernand Nathan",
+  "Title": "Don Quichotte de la Manche",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Gisèle Vallerey",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "P53003",
+  "Library": "TAMU",
+  "Illustrations": "Contains an illustrated front cover in color, an illustrated title page, 18 initials, 35 black and white vignettes, four chapter illustrations in color, 13 tailpieces and an illustrated back cover; some dated in 1930; all signed, but the signature is unreadable.",
+  "Description": "Abridged edition published in the collection Oeuvres celebres pour la jeunesse."
+ },
+ "fields_html": {
+  "Year": "<b>c1930</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quichotte de la Manche</i></a>",
+  "Description": "Abridged edition published in the collection <i>Oeuvres celebres pour la jeunesse</i>."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=573&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/573.gif"
+ },
+ "edition_key": "573",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "c1930-Paris-Nathan-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUICHOTTE DE LA MANCHE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 DQ’s second sally with Sancho",
+    "Illustration Type": "Front cover",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Fron cover",
+    "Image Dimension": "77 x 100",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Canonical images of don Quixote mounted on Rocinante and Sancho on his donkey during the second sally; don Quixote is already wearing Mambrino's helmet.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 DQ’s second sally with Sancho<br/>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Canonical images of don Quixote mounted on Rocinante and Sancho on his donkey during the second sally; don Quixote is already wearing Mambrino's helmet. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "c1930-Paris-Nathan-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "50 x 55",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote, knelt, is knighted by the innkeeper; also in the scene, one of the party girls (holding a candle) and a boy (holding a book).\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown.\n2 - Same illus. in p. 19."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, knelt, is knighted by the innkeeper; also in the scene, one of the party girls (holding a candle) and a boy (holding a book). <br/>Good drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown. <br/>2 - Same illus. in p. 19."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "c1930-Paris-Nathan-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "c1930-Paris-Nathan-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-004.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial I with don Quixote's arms",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "7",
+    "Image Dimension": "45 x 34",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial I with don Quixote's old and rusty arms, covered with cobwebs (shield, lance, sword, spurs...).\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial I with don Quixote's old and rusty arms, covered with cobwebs (shield, lance, sword, spurs...). <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "c1930-Paris-Nathan-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-005.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote reading chivalric books",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "8",
+    "Image Dimension": "75 x 86",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote reading chivalric books at night in his library and holding his sword; books and cobwebs around him.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote reading chivalric books at night in his library and holding his sword; books and cobwebs around him. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "c1930-Paris-Nathan-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-006.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's first sally",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "13",
+    "Image Dimension": "80 x 90",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote armed and mounted on Rocinante in search of adventures.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote armed and mounted on Rocinante in search of adventures. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "c1930-Paris-Nathan-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-007.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "19",
+    "Image Dimension": "37 x 40",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote, knelt, is knighted by the innkeeper; also in the scene, one of the party girls (holding a candle) and a boy (holding a book).\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, knelt, is knighted by the innkeeper; also in the scene, one of the party girls (holding a candle) and a boy (holding a book). <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "c1930-Paris-Nathan-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-008.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial L with don Quixote talking to Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "7.3 Preparations for second sally\n7.4 Sancho Panza agrees to be his squire\n7.5 Promise of an island (insula)",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "20",
+    "Image Dimension": "45 x 35",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial L with don Quixote trying to convince Sancho to be his squire.\nGood drawing and gestures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.3 Preparations for second sally<br/>7.4 Sancho Panza agrees to be his squire<br/>7.5 Promise of an island (insula)<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial L with don Quixote trying to convince Sancho to be his squire. <br/>Good drawing and gestures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "c1930-Paris-Nathan-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-009.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho helping don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "24",
+    "Image Dimension": "65 x 65",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote, lying on the ground after being defeated by the windmill sail, is helped by Sancho.\nWell-known scene.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, lying on the ground after being defeated by the windmill sail, is helped by Sancho. <br/>Well-known scene. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "c1930-Paris-Nathan-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-010.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Benedictine monks",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.3 Episode with friars of St. Benedict",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "25",
+    "Image Dimension": "65 x 50",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Two Benedictine monks on mules and holding parasols.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.3 Episode with friars of St. Benedict<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Two Benedictine monks on mules and holding parasols. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "c1930-Paris-Nathan-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-011.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The windmills",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "27",
+    "Image Dimension": "27 x 54",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Several windmills.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Several windmills. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "c1930-Paris-Nathan-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-012.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial M with a penitent",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "28",
+    "Image Dimension": "45 x 35",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial M with one of the ecclesiastics accompanying a dead body dressed as a penitent and holding a lighted torch.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial M with one of the ecclesiastics accompanying a dead body dressed as a penitent and holding a lighted torch. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "c1930-Paris-Nathan-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-013.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote charging against a flock of sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "32",
+    "Image Dimension": "55 x 92",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a flock of sheep; Sancho observes him.\nGood drawing, with little novelty.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a flock of sheep; Sancho observes him. <br/>Good drawing, with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "c1930-Paris-Nathan-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-014.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The ecclesiastics dressed as penitents",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "37",
+    "Image Dimension": "83 x 57",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Several ecclesiastics (accompanying a dead body) in white robes (as penitents) and holding lighted torches.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Several ecclesiastics (accompanying a dead body) in white robes (as penitents) and holding lighted torches. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "c1930-Paris-Nathan-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-015.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeats Alonso López",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "41",
+    "Image Dimension": "32 x 50",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote draws his lance against Alonso López, defeated and fallen on the ground.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote draws his lance against Alonso López, defeated and fallen on the ground. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "c1930-Paris-Nathan-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-016.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial A with a barber basin",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "42",
+    "Image Dimension": "45 x 35",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial A with a barber basin.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial A with a barber basin. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "c1930-Paris-Nathan-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-017.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... et courut, la lance en arrêt, vers ceux qu'il appelait «ses assaillants».",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 46",
+    "Image Dimension": "140 x 110",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against several windmills despite Sancho's advice.\nWell-known scene, with little novelty.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown; dated 1930.\n2 - It should be placed between pp. 23-24."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against several windmills despite Sancho's advice. <br/>Well-known scene, with little novelty. <br/>Good drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown; dated 1930. <br/>2 - It should be placed between pp. 23-24."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "c1930-Paris-Nathan-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-018.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho encounter a barber",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.2 Encounter with barber\n21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "48",
+    "Image Dimension": "90 x 70",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote and Sancho (background) observe a barber mounted on a mule and wearing his basin on his head.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.2 Encounter with barber<br/>21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho (background) observe a barber mounted on a mule and wearing his basin on his head. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "c1930-Paris-Nathan-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-019.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote puts the barber basin on his head",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "52",
+    "Image Dimension": "105 x 50",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote, with great solemnity, puts the barber basin (Mambrino's helmet) on his head; Sancho observes him.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, with great solemnity, puts the barber basin (Mambrino's helmet) on his head; Sancho observes him. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "c1930-Paris-Nathan-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-020.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho exchanging the packsaddle",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "53",
+    "Image Dimension": "17 x 47",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Sancho exchanges his packsaddle with the barber's.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho exchanges his packsaddle with the barber's. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "c1930-Paris-Nathan-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-021.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial Q with don Quixote fallen on Rocinante",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "34",
+    "Image Dimension": "46 x 33",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial Q with don Quixote fallen beside Rocinante after being stoned by the galley slaves; Sancho observes him.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "c1930-Paris-Nathan-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-022.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The chain of galley-slaves",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "55",
+    "Image Dimension": "38 x 80",
+    "Page Dimension": "172 x 122",
+    "Commentary": "The chain of galley-slaves, with Ginés de Pasamonte among them.\nNotice the old white-bearded man, accurate to Cervantes' text.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The chain of galley-slaves, with Ginés de Pasamonte among them. <br/>Notice the old white-bearded man, accurate to Cervantes' text. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "c1930-Paris-Nathan-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-023.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the officer",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)\n22.4 Liberation of galeotes",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "60",
+    "Image Dimension": "90 x 95",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders one of the officers to release the galley-slaves.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>22.4 Liberation of galeotes<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders one of the officers to release the galley-slaves. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "c1930-Paris-Nathan-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-024.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "... et tous deux prirent le chemin du Toboso...",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 8",
+    "Subject": "8.3 DQ and SP on the road to El Toboso to visit Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Pastel colored",
+    "Volume": "I",
+    "Page Number": "f.p. 62",
+    "Image Dimension": "142 x 100",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote and Sancho on the road to El Toboso; canonical images.\nGood drawing; colorful.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown; dated 1930.\n2 - It should be placed f.p. 100."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.3 DQ and SP on the road to El Toboso to visit Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho on the road to El Toboso; canonical images. <br/>Good drawing; colorful.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown; dated 1930. <br/>2 - It should be placed f.p. 100."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "c1930-Paris-Nathan-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-025.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho stoned",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "63",
+    "Image Dimension": "30 x 47",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote and Sancho stoned (by the galley-slaves).\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho stoned (by the galley-slaves). <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "c1930-Paris-Nathan-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-026.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial Q with don Quixote making his penance",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.5 DQ performs mad acts",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "64",
+    "Image Dimension": "45 x 33",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial Q with don Quixote in shirt making some summersaults (love penance).\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial Q with don Quixote in shirt making some summersaults (love penance). <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "c1930-Paris-Nathan-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-027.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and the housekeeper",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.4 SP’s embassy to Dulcinea;",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "67",
+    "Image Dimension": "90 x 63",
+    "Page Dimension": "172 x 122",
+    "Commentary": "In this abridged edition, after leaving don Quixote in Sierra Morena, Sancho goes to don Quixote's house to claim the three promised donkeys to the housekeeper.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.4 SP’s embassy to Dulcinea;<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In this abridged edition, after leaving don Quixote in Sierra Morena, Sancho goes to don Quixote's house to claim the three promised donkeys to the housekeeper. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "c1930-Paris-Nathan-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-028.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial V with an inn",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 32",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "72",
+    "Image Dimension": "45 x 34",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial V with Juan Palomeque's inn.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial V with Juan Palomeque's inn. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "c1930-Paris-Nathan-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-029.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote, Sancho and Maritornes",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 32",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "74",
+    "Image Dimension": "83 x 70",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote and Sancho talking with Maritornes (it does not follow Cervantes' description).\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho talking with Maritornes (it does not follow Cervantes' description). <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "c1930-Paris-Nathan-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-030.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote hanging from the window",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "78",
+    "Image Dimension": "90 x 90",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote standing on Rocinante and with his hand tied to the inn window.\nWell-known scene; good drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote standing on Rocinante and with his hand tied to the inn window. <br/>Well-known scene; good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "c1930-Paris-Nathan-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-031.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-031",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A wineskin",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "83",
+    "Image Dimension": "27 x 40",
+    "Page Dimension": "172 x 122",
+    "Commentary": "A pierced wineskin.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "A pierced wineskin. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "c1930-Paris-Nathan-01-032.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-032.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-032.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-032.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-032.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-032",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial L with don Quixote at the inn",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 46",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "84",
+    "Image Dimension": "43 x 34",
+    "Page Dimension": "172 x 122",
+    "Commentary": "In this abridged edition, before being \"enchanted\" into a cage, don Quixote remains standing and leant on his lance, \"... et se retirant dans un coin de la cour près de Rossinante, il s'appuya sur sa lance d'un air méditatif\" (p. 86).\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In this abridged edition, before being \"enchanted\" into a cage, don Quixote remains standing and leant on his lance, \"... et se retirant dans un coin de la cour près de Rossinante, il s'appuya sur sa lance d'un air méditatif\" (p. 86). <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "c1930-Paris-Nathan-01-033.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-033.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-033.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-033.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-033.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-033",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho with the priest and the barber",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 26",
+    "Subject": "26.2 SP encounters priest and barber",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "87",
+    "Image Dimension": "80 x 70",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Sancho Panza talks to the priest and the barber about don Quixote's adventures; in this adbridged edition, this scene has been joined to don Quixote's \"enchantment\".\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.2 SP encounters priest and barber<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho Panza talks to the priest and the barber about don Quixote's adventures; in this adbridged edition, this scene has been joined to don Quixote's \"enchantment\". <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "c1930-Paris-Nathan-01-034.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-034.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-034.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-034.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-034.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-034",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote taken back home",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "91",
+    "Image Dimension": "76 x 95",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote is taken back home enchanted into a cage on an ox-cart, scorted by officers of the Holy Brotherhood and followed by Sancho and Rocinante.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote is taken back home enchanted into a cage on an ox-cart, scorted by officers of the Holy Brotherhood and followed by Sancho and Rocinante. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "c1930-Paris-Nathan-01-035.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-035.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-035.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-035.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-035.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-035",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial L with chivalric books burning",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "7.1 Burning of DQ’s books",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "94",
+    "Image Dimension": "45 x 35",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial L with don Quixote's chivalric books burning.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.1 Burning of DQ’s books<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial L with don Quixote's chivalric books burning. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "c1930-Paris-Nathan-01-036.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-036.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-036.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-036.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-036.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-036",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The priest and the barber disguised as enchanters",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 46",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "95",
+    "Image Dimension": "67 x 70",
+    "Page Dimension": "172 x 122",
+    "Commentary": "The barber and the priest disguised as enchanters (following this abridged edition).\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The barber and the priest disguised as enchanters (following this abridged edition). <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "c1930-Paris-Nathan-01-037.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-037.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-037.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-037.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-037.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-037",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho talks about a new sally",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 7",
+    "Subject": "7.1 Preparations for third sally",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "99",
+    "Image Dimension": "98 x 62",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote and Sancho planning the third sally.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.1 Preparations for third sally<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho planning the third sally. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "c1930-Paris-Nathan-01-038.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-038.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-038.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-038.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-038.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-038",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A new helmet",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 7",
+    "Subject": "7.1 Preparations for third sally",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "100",
+    "Image Dimension": "24 x 20",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote's new helmet; in this abridged edition, it is Sancho who gives don Quixote a new helmet.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.1 Preparations for third sally<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote's new helmet; in this abridged edition, it is Sancho who gives don Quixote a new helmet. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "c1930-Paris-Nathan-01-039.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-039.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-039.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-039.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-039.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-039",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial L with don Quixote and Sancho on the road to El Toboso",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 Third sally\n8.3 DQ and SP on the road to El Toboso to visit Dulcinea",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "101",
+    "Image Dimension": "43 x 33",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial L with don Quixote and Sancho on the road to El Toboso.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 Third sally<br/>8.3 DQ and SP on the road to El Toboso to visit Dulcinea<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial L with don Quixote and Sancho on the road to El Toboso. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "c1930-Paris-Nathan-01-040.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-040.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-040.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-040.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-040.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-040",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho arrive in El Toboso",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 9",
+    "Subject": "9.1 DQ and SP arrive to El Toboso",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "102",
+    "Image Dimension": "77 x 87",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote and Sancho before the church in El Toboso at night.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "9.1 DQ and SP arrive to El Toboso<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho before the church in El Toboso at night. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "c1930-Paris-Nathan-01-041.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-041.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-041.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-041.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-041.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-041",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and the three peasant girls",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "108",
+    "Image Dimension": "85 x 75",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Sancho kneels before three peasant girls on donkeys from El Toboso.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho kneels before three peasant girls on donkeys from El Toboso. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "c1930-Paris-Nathan-01-042.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-042.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-042.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-042.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-042.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-042",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "El Toboso",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "111",
+    "Image Dimension": "27 x 43",
+    "Page Dimension": "172 x 122",
+    "Commentary": "View of El Toboso (not real).\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "View of El Toboso (not real). <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "c1930-Paris-Nathan-01-043.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-043.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-043.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-043.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-043.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-043",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial L with a lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "112",
+    "Image Dimension": "44 x 34",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial L with a lion.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial L with a lion. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 44,
+   "filename": "c1930-Paris-Nathan-01-044.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-044.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-044.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-044.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-044.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-044",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "116",
+    "Image Dimension": "100 x 80",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote standing before the open cage of a lion (showing its back); beside him, the lion-keeper; in the barckground, Sancho running away.\nWell-known scene, with little novelty.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote standing before the open cage of a lion (showing its back); beside him, the lion-keeper; in the barckground, Sancho running away. <br/>Well-known scene, with little novelty. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 45,
+   "filename": "c1930-Paris-Nathan-01-045.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-045.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-045.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-045.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-045.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-045",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Shield with a lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "118",
+    "Image Dimension": "25 x 25",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Shield with a lion; don Quixote becomes the knight of the lions.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 46,
+   "filename": "c1930-Paris-Nathan-01-046.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-046.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-046.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-046.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-046.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-046",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial D with the river Ebro",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "119",
+    "Image Dimension": "45 x 34",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial D with the Ebro river.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial D with the Ebro river. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 47,
+   "filename": "c1930-Paris-Nathan-01-047.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-047.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-047.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-047.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-047.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-047",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho get into the boat",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "121",
+    "Image Dimension": "68 x 65",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote and Sancho get into a boat in the Ebro river.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho get into a boat in the Ebro river. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 48,
+   "filename": "c1930-Paris-Nathan-01-048.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-048.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-048.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-048.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-048.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-048",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho fallen in the Ebro river",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "125",
+    "Image Dimension": "68 x 50",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote and Sancho fallen into the Ebro river; in the background, several millers.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho fallen into the Ebro river; in the background, several millers. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 49,
+   "filename": "c1930-Paris-Nathan-01-049.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-049.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-049.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-049.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-049.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-049",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial S with Duke's symbols",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "128",
+    "Image Dimension": "45 x 35",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial S with Duke's symbols (crown, scepter and sword).\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial S with Duke's symbols (crown, scepter and sword). <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 50,
+   "filename": "c1930-Paris-Nathan-01-050.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-050.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-050.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-050.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-050.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-050",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Duchess",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "129",
+    "Image Dimension": "86 x 84",
+    "Page Dimension": "172 x 122",
+    "Commentary": "The Duchess on horseback and holding a hawk.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The Duchess on horseback and holding a hawk. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 51,
+   "filename": "c1930-Paris-Nathan-01-051.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-051.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-051.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-051.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-051.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-051",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote with his new clothes",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "133",
+    "Image Dimension": "108 x 50",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote dressed to have lunch with the Dukes.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote dressed to have lunch with the Dukes. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 52,
+   "filename": "c1930-Paris-Nathan-01-052.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-052.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-052.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-052.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-052.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-052",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and the Duchess",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 33",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "136",
+    "Image Dimension": "85 x 90",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Sancho talking to the Duchess about Dulcinea's real enchantment.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho talking to the Duchess about Dulcinea's real enchantment. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 53,
+   "filename": "c1930-Paris-Nathan-01-053.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-053.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-053.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-053.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-053.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-053",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The devil blowing a horn",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "139",
+    "Image Dimension": "67 x 67",
+    "Page Dimension": "172 x 122",
+    "Commentary": "The devil blowing a horn to announce the arrival of Merlin.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The devil blowing a horn to announce the arrival of Merlin. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 54,
+   "filename": "c1930-Paris-Nathan-01-054.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-054.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-054.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-054.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-054.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-054",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho making a bow",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 35",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "140",
+    "Image Dimension": "27 x 24",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Sancho accepts to lash himself to disenchant Dulcinea.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho accepts to lash himself to disenchant Dulcinea. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 55,
+   "filename": "c1930-Paris-Nathan-01-055.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-055.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-055.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-055.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-055.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-055",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial L with governor Sancho",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 44",
+    "Subject": "44.1 SP departs for Barataria;",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "141",
+    "Image Dimension": "44 x 34",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial L with Sancho dressed as a lawyer ready to leave for Barataria Island.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.1 SP departs for Barataria;<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial L with Sancho dressed as a lawyer ready to leave for Barataria Island. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 56,
+   "filename": "c1930-Paris-Nathan-01-056.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-056.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-056.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-056.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-056.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-056",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote giving advice to Sancho",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 42",
+    "Subject": "42.1 Advice of DQ to SP, as governor of Barataria",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "142",
+    "Image Dimension": "67 x 55",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote (dressed almost as a duke) giving advice to Sancho febore leaving for Barataria Island.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "42.1 Advice of DQ to SP, as governor of Barataria<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote (dressed almost as a duke) giving advice to Sancho febore leaving for Barataria Island. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 57,
+   "filename": "c1930-Paris-Nathan-01-057.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-057.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-057.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-057.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-057.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-057",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Eh bien, Monsieur le docteur Récio, décampez...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 142",
+    "Image Dimension": "143 x 100",
+    "Page Dimension": "172 x 122",
+    "Commentary": "In Barataria Island, doctor Pedro Recio does not allow governor Sancho to eat, and, pointing with his wand, orders the servants to take away the dishes from Sancho's table.\nWell-known scene, resolved with certain novelty; notice Pedro Recio's figure.\nGood drawing; colorful.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown.\n2 - It should be placed f.p. 148."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Barataria Island, doctor Pedro Recio does not allow governor Sancho to eat, and, pointing with his wand, orders the servants to take away the dishes from Sancho's table. <br/>Well-known scene, resolved with certain novelty; notice Pedro Recio's figure. <br/>Good drawing; colorful.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown. <br/>2 - It should be placed f.p. 148."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 58,
+   "filename": "c1930-Paris-Nathan-01-058.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-058.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-058.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-058.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-058.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-058",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho and the labourer from Miguelturra",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.2 A farmer asks SP money for his son",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "153",
+    "Image Dimension": "75 x 57",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Governor Sancho threatening a labourer from Miguelturra.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.2 A farmer asks SP money for his son<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Governor Sancho threatening a labourer from Miguelturra. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 59,
+   "filename": "c1930-Paris-Nathan-01-059.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-059.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-059.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-059.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-059.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-059",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial C with Sancho and his donkey",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "156",
+    "Image Dimension": "45 x 35",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial C with Sancho with his donkey before leaving Barataria Island.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial C with Sancho with his donkey before leaving Barataria Island. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 60,
+   "filename": "c1930-Paris-Nathan-01-060.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-060.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-060.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-060.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-060.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-060",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho armed to defend Barataria",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.1 Invasion of Barataria",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "157",
+    "Image Dimension": "85 x 70",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Sancho is armed by two soldiers, tied between two wooden planks (they should be shields) and given a lance.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.1 Invasion of Barataria<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho is armed by two soldiers, tied between two wooden planks (they should be shields) and given a lance. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 61,
+   "filename": "c1930-Paris-Nathan-01-061.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-061.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-061.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-061.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-061.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-061",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Et dans ce murmure, s'éteignit le Chevalier errant.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 158",
+    "Image Dimension": "143 x 100",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Alonso Quijano (don Quixote) dies sane in his bed, surrounded by the priest, the niece, housekeeper, Sancho and the barber.\nGood drawing; colorful.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown; dated Paris, 1930.\n2 - It should be placed f.p. 187."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Alonso Quijano (don Quixote) dies sane in his bed, surrounded by the priest, the niece, housekeeper, Sancho and the barber. <br/>Good drawing; colorful.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown; dated Paris, 1930. <br/>2 - It should be placed f.p. 187."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 62,
+   "filename": "c1930-Paris-Nathan-01-062.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-062.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-062.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-062.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-062.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-062",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho leaves Barataria Island",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.2 End of SP’s government\n53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "163",
+    "Image Dimension": "85 x 55",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Sancho, mounted on his donkey, leaves Barataria Island; also in the scene, several soldiers.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.2 End of SP’s government<br/>53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho, mounted on his donkey, leaves Barataria Island; also in the scene, several soldiers. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 63,
+   "filename": "c1930-Paris-Nathan-01-063.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-063.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-063.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-063.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-063.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-063",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho pursue their journey",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 57",
+    "Subject": "57.1 DQ leaves duke’s palace",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "166",
+    "Image Dimension": "37 x 24",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote and Sancho again on the road after leaving the Duke's palace; canonical images.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "57.1 DQ leaves duke’s palace<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho again on the road after leaving the Duke's palace; canonical images. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 64,
+   "filename": "c1930-Paris-Nathan-01-064.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-064.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-064.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-064.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-064.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-064",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial T with don Quixote lying on the grass",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 71",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "167",
+    "Image Dimension": "45 x 35",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial T with don Quixote lying on the grass; according to this abridged edition, before Sancho begins to lash himself, don Quixote \"... se laissa choir sur l'herbe\".\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial T with don Quixote lying on the grass; according to this abridged edition, before Sancho begins to lash himself, don Quixote \"... se laissa choir sur l'herbe\". <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 65,
+   "filename": "c1930-Paris-Nathan-01-065.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-065.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-065.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-065.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-065.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-065",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho lashing himself",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 71",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "169",
+    "Image Dimension": "83 x 47",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Sancho, half-naked, lashing himself.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho, half-naked, lashing himself. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 66,
+   "filename": "c1930-Paris-Nathan-01-066.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-066.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-066.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-066.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-066.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-066",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial L with a pig",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 68",
+    "Subject": "68.1 DQ and SP trampled by pigs",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "174",
+    "Image Dimension": "45 x 35",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial L with a pig.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "68.1 DQ and SP trampled by pigs<br/>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial L with a pig. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 67,
+   "filename": "c1930-Paris-Nathan-01-067.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-067.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-067.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-067.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-067.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-067",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote gets ready to fight against a herd of pigs",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 68",
+    "Subject": "68.1 DQ and SP trampled by pigs",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "175",
+    "Image Dimension": "65 x 87",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote, hearing a strong noise (herd of pigs), gets ready to fight, while Sancho protects himself beside his donkey.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "68.1 DQ and SP trampled by pigs<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, hearing a strong noise (herd of pigs), gets ready to fight, while Sancho protects himself beside his donkey. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 68,
+   "filename": "c1930-Paris-Nathan-01-068.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-068.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-068.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-068.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-068.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-068",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote reunites with the niece and the housekeeper",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 73",
+    "Subject": "73.3 DQ and SP returns to their houses",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "180",
+    "Image Dimension": "97 x 70",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote reunites with his niece and the housekeeper; also in the scene, Sancho (according to this abridged edition).\nGood drawing",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "73.3 DQ and SP returns to their houses<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote reunites with his niece and the housekeeper; also in the scene, Sancho (according to this abridged edition). <br/>Good drawing"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 69,
+   "filename": "c1930-Paris-Nathan-01-069.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-069.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-069.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-069.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-069.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-069",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rocinante",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 73",
+    "Subject": "73.3 DQ and SP returns to their houses",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "181",
+    "Image Dimension": "30 x 30",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Rocinante back to the stable.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "73.3 DQ and SP returns to their houses<br/>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Rocinante back to the stable. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 70,
+   "filename": "c1930-Paris-Nathan-01-070.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-070.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-070.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-070.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-070.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-070",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Initial P witn a windmill",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "",
+    "Illustration Type": "Initial",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "182",
+    "Image Dimension": "45 x 35",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Initial P with a ghostly windmill.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Initial<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Initial P with a ghostly windmill. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 71,
+   "filename": "c1930-Paris-Nathan-01-071.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-071.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-071.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-071.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-071.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-071",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "An errant knight fighting against a giant",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.1 DQ falls ill and recovers his sanity",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "183",
+    "Image Dimension": "102 x 87",
+    "Page Dimension": "172 x 122",
+    "Commentary": "An errant knight fighting against a giant and a winged serpent that has abducted a princess; reference to don Quixote's words during his last days in bed.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown; dated 1930."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.1 DQ falls ill and recovers his sanity<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "An errant knight fighting against a giant and a winged serpent that has abducted a princess; reference to don Quixote's words during his last days in bed. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 72,
+   "filename": "c1930-Paris-Nathan-01-072.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-072.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-072.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-072.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-072.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-072",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's dead",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "186",
+    "Image Dimension": "55 x 73",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Alonso Quijano (don Quixote) dies in his bed; Sancho holds his hand.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Alonso Quijano (don Quixote) dies in his bed; Sancho holds his hand. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 73,
+   "filename": "c1930-Paris-Nathan-01-073.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-073.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-073.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-073.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-073.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-073",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote on a chivalric book",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "187",
+    "Image Dimension": "33 x 53",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote on a chivalric book; end of second part.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote on a chivalric book; end of second part. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 74,
+   "filename": "c1930-Paris-Nathan-01-074-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/573/c1930-Paris-Nathan-01-074-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/573/c1930-Paris-Nathan-01-074-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/573/c1930-Paris-Nathan-01-074-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=573&image=c1930-Paris-Nathan-01-074-c.jpg"
+   },
+   "fields": {
+    "Image": "c1930-Paris-Nathan-01-074-c",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho return to their village",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 72",
+    "Subject": "72.2 SP and DQ arrive at their village",
+    "Illustration Type": "Back cover",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Back cover",
+    "Image Dimension": "60 x 47",
+    "Page Dimension": "172 x 122",
+    "Commentary": "Don Quixote (already without his armour) and Sancho observe their village from the top of a hill.\nGood drawing.",
+    "Notes": "1 - The illustration is signed, but the signature is unknown; dated 1930."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "72.2 SP and DQ arrive at their village<br/>",
+    "Illustration Type": "Back cover<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote (already without his armour) and Sancho observe their village from the top of a hill. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

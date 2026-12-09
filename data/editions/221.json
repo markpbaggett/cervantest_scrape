@@ -1,0 +1,2633 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=37&orderBy=1",
+  "listing_page": 37,
+  "listing_position": 738,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=221&orderBy=1&page=1",
+  "gallery_image_count": 69
+ },
+ "edition_id": "221",
+ "fields": {
+  "Year": "1916",
+  "Place": "Barcelona",
+  "Publisher": "Ambos Mundos",
+  "Title": "El ingenioso hidalgo Don Quijote en imágenes",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "d. Children's Editions",
+  "References": "S314",
+  "Library": "TAMU",
+  "Illustrations": "Includes a portrait of Cervantes and 59 color illustrations by Jaume Pahissa y Laporta.\nMost of them after Pahissa's own designs for Barcelona: Centro Editorial Artístico de Miguel Seguí, 1898, now reproduced in color by Murtra.",
+  "Description": "Text selections in Spanish from the Quixote with explanatory and contextual notes. Digital images from copy at University of Castilla-La Mancha."
+ },
+ "fields_html": {
+  "Year": "<b>1916</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-004.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo Don Quijote en imágenes</i></a>",
+  "Description": "Text selections in Spanish from the <i>Quixote</i> with explanatory and contextual notes. Digital images from copy at University of Castilla-La Mancha."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-004.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=221&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/221.gif"
+ },
+ "edition_key": "221",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1916-Barcelona-01-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-001.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1916-Barcelona-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-002.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1916-Barcelona-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-003.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1916-Barcelona-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-004.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1916-Barcelona-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-005.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1916-Barcelona-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "MIGUEL DE CERVANTES SAAVEDRA",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Illustration\nPortrait",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "n/p",
+    "Image Dimension": "122 x 170",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Cervantes' portrait in an oval frame with laurel branches and palms.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Illustration<br/>Portrait<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1916-Barcelona-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-007.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 8,
+   "filename": "1916-Barcelona-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIJOTE DE LA MANCHA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "1",
+    "Image Dimension": "100 x 130",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Alonso Quijano reading chivalric books at his library at night; aside, the greyhound.\nWell-known scene; good setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Alonso Quijano reading chivalric books at his library at night; aside, the greyhound. <br/>Well-known scene; good setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1916-Barcelona-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "PRUEBA DE LAS ARMAS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "2",
+    "Image Dimension": "100 x 147",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote testing his own-made helmet with his sword.\nGood setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote testing his own-made helmet with his sword. <br/>Good setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1916-Barcelona-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "PRIMERA SALIDA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "3",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "At dawn, don Quixote, mounted on Rocinante and completely armed, leaves his house in search of adventures.\nRealistic and picturesque setting.\nGood drawing and setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "At dawn, don Quixote, mounted on Rocinante and completely armed, leaves his house in search of adventures. <br/>Realistic and picturesque setting. <br/>Good drawing and setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1916-Barcelona-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "EN LA VENTA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.4. DQ’s dinner at inn",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "4",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote is helped to drink by the innkeer using a cane through his helmet visor; also in the scene, both party girls and the swineherd.\nGood setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.4. DQ’s dinner at inn<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote is helped to drink by the innkeer using a cane through his helmet visor; also in the scene, both party girls and the swineherd. <br/>Good setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1916-Barcelona-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "VELANDO LAS ARMAS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 DQ at inn\n3.2 Vigil of arms",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "5",
+    "Image Dimension": "104 x 133",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote at the inn court during the night vigil of his arms; accurate to Cervantes' text, placed on a water trough beside a well.\nRealistic and picturesque setting; this scene always allows quite a romantic atmosphere (at night, the full moon...).\nGood drawing.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 DQ at inn<br/>3.2 Vigil of arms<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote at the inn court during the night vigil of his arms; accurate to Cervantes' text, placed on a water trough beside a well. <br/>Realistic and picturesque setting; this scene always allows quite a romantic atmosphere (at night, the full moon...). <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1916-Barcelona-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "CÓMO FUÉ ARMADO CABALLERO DON QUIJOTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 DQ at inn\n3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "6",
+    "Image Dimension": "100 x 152",
+    "Page Dimension": "165 x 245",
+    "Commentary": "At night in the inn courtyard, don Quixote knighted by the innkeeper; also in the scene, both party girls (doña Tolosa and doña Molinera) and the boy holding a candle.\nGood setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 DQ at inn<br/>3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "At night in the inn courtyard, don Quixote knighted by the innkeeper; also in the scene, both party girls (doña Tolosa and doña Molinera) and the boy holding a candle. <br/>Good setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1916-Barcelona-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "AVENTURA DE LOS MERCADERES",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.4 Adventure of the merchants from Toledo\n4.5 DQ attacks the merchants from Toledo",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "7",
+    "Image Dimension": "102 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, fallen onto the ground with Rocinante, beaten by one of the grooms of the silk merchants from Toledo.\nGood setting and color.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.4 Adventure of the merchants from Toledo<br/>4.5 DQ attacks the merchants from Toledo<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, fallen onto the ground with Rocinante, beaten by one of the grooms of the silk merchants from Toledo. <br/>Good setting and color."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1916-Barcelona-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "RETORNO AL PUEBLO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 End of first sally\n5.2 DQ rescued by Pedro Alonso\n5.3 DQ returns home",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "8",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote returns to his house taken by Pedro Alonso on his mule; the priest, barber, housekeeper and niece receive them.\nGood and detailed setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 End of first sally<br/>5.2 DQ rescued by Pedro Alonso<br/>5.3 DQ returns home<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote returns to his house taken by Pedro Alonso on his mule; the priest, barber, housekeeper and niece receive them. <br/>Good and detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1916-Barcelona-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "EL ESCRUTINIO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 6",
+    "Subject": "6.2 Scrutiny of DQ’s library",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "9",
+    "Image Dimension": "100 x 140",
+    "Page Dimension": "165 x 245",
+    "Commentary": "The priest and barber judging don Quixote's chivalric books while the niece and the housekeeper throw them to the courtyard through the window.\nGood and detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "6.2 Scrutiny of DQ’s library<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "The priest and barber judging don Quixote's chivalric books while the niece and the housekeeper throw them to the courtyard through the window. <br/>Good and detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1916-Barcelona-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DESVARÍOS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "10",
+    "Image Dimension": "100 x 135",
+    "Page Dimension": "165 x 245",
+    "Commentary": "After his first sally, don Quixote wakes up at home; the barber and the priest tries to calm him down.\nGood and detailed setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "After his first sally, don Quixote wakes up at home; the barber and the priest tries to calm him down. <br/>Good and detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1916-Barcelona-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "SANCHO PANZA ESCUDERO DE DON QUIJOTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "7.3 Preparations for second sally\n7.4 Sancho Panza agrees to be his squire\n7.5 Promise of an island (insula)",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "11",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote convinces Sancho Panza to be his squire promising him an island.\nGood and detailed setting.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.3 Preparations for second sally<br/>7.4 Sancho Panza agrees to be his squire<br/>7.5 Promise of an island (insula)<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote convinces Sancho Panza to be his squire promising him an island. <br/>Good and detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1916-Barcelona-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "SEGUNDA SALIDA Y AVENTURA DE LOS MOLINOS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "12",
+    "Image Dimension": "100 x 140",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote and Rocinante lifted by the windmill sail; in the background, Sancho.\nGood setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Rocinante lifted by the windmill sail; in the background, Sancho. <br/>Good setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1916-Barcelona-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "BATALLA CON EL VIZCAÍNO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.4 Adventure with the Basque",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "13",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote ready to discharge his sword against the Basque, who protects himself with a cushion.\nIn the background, observing the scene, Sancho, the Basque ladies of the coach and their squires.\nWell-drawn figures and good composition.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote ready to discharge his sword against the Basque, who protects himself with a cushion. <br/>In the background, observing the scene, Sancho, the Basque ladies of the coach and their squires. <br/>Well-drawn figures and good composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1916-Barcelona-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "ENTIERRO DE GRISÓSTOMO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation\n14.3 Marcela’s appearance and speech\n14.4 Burial of Grisóstomo",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "14",
+    "Image Dimension": "100 x 143",
+    "Page Dimension": "165 x 245",
+    "Commentary": "During Grisóstomo's burial, the shepherdess Marcela appears to defend herself from Ambrosio's accusations; Ambrosio (beside Vivaldo, who still holds Grisóstomo's song) points to her accusing her of having caused Grisóstomo's death; don Quixote, Sancho, shepherds and goatherds witness the scene.\nWell-known scene.\nRemarkable variety of figures and gestures; good composition too, but lightly theatrical.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation<br/>14.3 Marcela’s appearance and speech<br/>14.4 Burial of Grisóstomo<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "During Grisóstomo's burial, the shepherdess Marcela appears to defend herself from Ambrosio's accusations; Ambrosio (beside Vivaldo, who still holds Grisóstomo's song) points to her accusing her of having caused Grisóstomo's death; don Quixote, Sancho, shepherds and goatherds witness the scene. <br/>Well-known scene. <br/>Remarkable variety of figures and gestures; good composition too, but lightly theatrical."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1916-Barcelona-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DESGRACIADA AVENTURA DE LOS YANGÜESES",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "15",
+    "Image Dimension": "98 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote and Sancho run to help Rocinante, beaten by the Yangüeses.\nWell-resolved scene.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho run to help Rocinante, beaten by the Yangüeses. <br/>Well-resolved scene."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1916-Barcelona-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DESPUÉS DEL APALEAMIENTO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.1 DQ and SP arrival at second inn",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "16",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote taken into Juan Palomeque's inn by Sancho and the innkeeper (or a groom); also in the scene the innkeeper's wife and her daughter.\nRemarkable composition and setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.1 DQ and SP arrival at second inn<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote taken into Juan Palomeque's inn by Sancho and the innkeeper (or a groom); also in the scene the innkeeper's wife and her daughter. <br/>Remarkable composition and setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1916-Barcelona-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "EL BÁLSAMO DE FIERABRÁS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Balsam of Fierabrás taken by DQ and SP",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "17",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "At Juan Palomeque's inn, don Quixote begins to vomit after drinking Fierabrás' balsam; also in the scene Sancho, the innkeeper and a muleteer.\nGood figures and remarkable detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Balsam of Fierabrás taken by DQ and SP<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "At Juan Palomeque's inn, don Quixote begins to vomit after drinking Fierabrás' balsam; also in the scene Sancho, the innkeeper and a muleteer. <br/>Good figures and remarkable detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1916-Barcelona-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "MANTEAMIENTO DE SANCHO PANZA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "18",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, from behind the inn wall, observes Sancho's blanketing at Juan Palomeque's inn court.\nWell-known scene.\nGood drawing and setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, from behind the inn wall, observes Sancho's blanketing at Juan Palomeque's inn court. <br/>Well-known scene. <br/>Good drawing and setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1916-Barcelona-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "UN EJÉRCITO DE OVEJAS Y CARNEROS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "19",
+    "Image Dimension": "100 x 147",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, on Rocinante, attacking a flock of sheep while the shepherds stone him; in the background, Sancho.\nWell-known scene.\nGood drawing.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, on Rocinante, attacking a flock of sheep while the shepherds stone him; in the background, Sancho. <br/>Well-known scene. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1916-Barcelona-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-027.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "EL YELMO DE MAMBRINO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.2 Encounter with barber\n21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "20",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, on Rocinante, charges against a barber, who, to avoid his lance, throws himself from his mule to the ground.\nSancho observes the scene.\nAccurate to Cervantes' text, it was beginning to rain.\nRemarkable composition and well-drawn figures.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.2 Encounter with barber<br/>21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, on Rocinante, charges against a barber, who, to avoid his lance, throws himself from his mule to the ground. <br/>Sancho observes the scene. <br/>Accurate to Cervantes' text, it was beginning to rain. <br/>Remarkable composition and well-drawn figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1916-Barcelona-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-028.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "AVENTURA DE LOS GALEOTES",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "21",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote and Sancho encounter a chain of galley slaves led by officers.\nGood composition and good drawing.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho encounter a chain of galley slaves led by officers. <br/>Good composition and good drawing.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1916-Barcelona-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-029.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "HACER BIEN A VILLANOS...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "22",
+    "Image Dimension": "97 x 152",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, mounted on Rocinante and protecting himself with his helmet, and Sancho, behind his donkey, stoned by the galley-slaves.\nGood drawing and composition.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante and protecting himself with his helmet, and Sancho, behind his donkey, stoned by the galley-slaves. <br/>Good drawing and composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1916-Barcelona-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-030.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "EN SIERRA MORENA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea\n25.4 SP’s embassy to Dulcinea;\n25.5 DQ performs mad acts",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "23",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "In Sierra Morena, don Quixote remains alone performing his love penance while Sancho, on Rocinante, leaves for El Toboso.\nRemarkable composition and detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>25.4 SP’s embassy to Dulcinea;<br/>25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "In Sierra Morena, don Quixote remains alone performing his love penance while Sancho, on Rocinante, leaves for El Toboso. <br/>Remarkable composition and detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1916-Barcelona-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-031.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-031",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "ENCUENTRO DE LA HERMOSA DOROTEA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "24",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "In Sierra Morena, the priest, the barber and Cardenio encounter Dorotea, in man clothes, washing her feet beside a stream.\nWell-known scene, resolved with little novelty, but with good drawing; detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "In Sierra Morena, the priest, the barber and Cardenio encounter Dorotea, in man clothes, washing her feet beside a stream. <br/>Well-known scene, resolved with little novelty, but with good drawing; detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1916-Barcelona-01-032.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-032.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-032.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-032.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-032.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-032",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "LA REINA MICOMICONA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.2 Dorotea becomes princess Micomicona\n29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "25",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "In Sierra Morena, princess Micomicona (Dorotea), accompanied by her squire (the barber disguised with a fake beard) kneels before don Quixote begging for his help; Sancho advises the knight to help her.\nIn the background, hidden, the priest and Cardenio.\nDon Quixote's arms remain hung on a tree.\nWell-known scene.\nGood illustration with remarkable setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.2 Dorotea becomes princess Micomicona<br/>29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "In Sierra Morena, princess Micomicona (Dorotea), accompanied by her squire (the barber disguised with a fake beard) kneels before don Quixote begging for his help; Sancho advises the knight to help her. <br/>In the background, hidden, the priest and Cardenio. <br/>Don Quixote's arms remain hung on a tree. <br/>Well-known scene. <br/>Good illustration with remarkable setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "1916-Barcelona-01-033.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-033.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-033.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-033.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-033.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-033",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "LA CUADRILLA DE DON QUIJOTE EN LA VENTA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 32",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "26",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, accompanied by the priest, Dorotea, Sancho, the barber and Cardenio, returns to Juan Palomeque's inn; the innkeeper, hir wife, her daughter and Maritornes welcome them.\nVery remarkable composition and setting, highly detailed; the inn is more Catalan than Manchegan.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, accompanied by the priest, Dorotea, Sancho, the barber and Cardenio, returns to Juan Palomeque's inn; the innkeeper, hir wife, her daughter and Maritornes welcome them. <br/>Very remarkable composition and setting, highly detailed; the inn is more Catalan than Manchegan."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "1916-Barcelona-01-034.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-034.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-034.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-034.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-034.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-034",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DESCOMUNAL BATALLA CON LOS CUEROS DE VINO",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "27",
+    "Image Dimension": "100 x 148",
+    "Page Dimension": "165 x 245",
+    "Commentary": "At Juan Palomeque's inn, the innkeeper, followed by Sancho, the priest, the barber and others, enters don Quixote's room and discovers the knight in shirt, with a night cap, asleep, with his arm wrapped in a blanket and attacking some wineskins.\nWell-known scene.\nGood composition and detailed setting; well-drawn figures and remarkable light and shadow contrasts.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "At Juan Palomeque's inn, the innkeeper, followed by Sancho, the priest, the barber and others, enters don Quixote's room and discovers the knight in shirt, with a night cap, asleep, with his arm wrapped in a blanket and attacking some wineskins. <br/>Well-known scene. <br/>Good composition and detailed setting; well-drawn figures and remarkable light and shadow contrasts."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1916-Barcelona-01-035.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-035.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-035.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-035.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-035.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-035",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DISCURSO DE LAS ARMAS Y LAS LETRAS",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 38",
+    "Subject": "38.1 DQ speech of arms and letters continues",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "28",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, at the head of the table, continues his speech about arms and letters; at his right (accurate to Cervantes' text), the princess Micomicona (Dorotea), Luscinda, Zoraida, the priest and the barber; at his left, don Fernando, Cardenio and the captive; also in the scene, Sancho, the innkeeper, his wife and his daughter and don Fernando's companions.\nGood drawing and remarkable use of light and shadow contrasts.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Very influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "38.1 DQ speech of arms and letters continues<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, at the head of the table, continues his speech about arms and letters; at his right (accurate to Cervantes' text), the princess Micomicona (Dorotea), Luscinda, Zoraida, the priest and the barber; at his left, don Fernando, Cardenio and the captive; also in the scene, Sancho, the innkeeper, his wife and his daughter and don Fernando's companions. <br/>Good drawing and remarkable use of light and shadow contrasts.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Very influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1916-Barcelona-01-036.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-036.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-036.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-036.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-036.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-036",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "BURLA DE MARITORNES",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "29",
+    "Image Dimension": "100 x 141",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, standing on Rocinante, offers his hand to the \"lady of the castle\" (the innkeeper's daughter and Maritornes) through a window.\nGood illustration with remarkable use of light and shadow; excellent color.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, standing on Rocinante, offers his hand to the \"lady of the castle\" (the innkeeper's daughter and Maritornes) through a window. <br/>Good illustration with remarkable use of light and shadow; excellent color."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "1916-Barcelona-01-037.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-037.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-037.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-037.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-037.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-037",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "ENCANTAMIENTO DE DON QUIJOTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "30",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, \"enchanted\" into a cage on an oxcart, leaves the inn; two officers of the Holy Brotherhood escort the cart and Sancho, on his donkey, the barber and the priest, on horseback, follow it.\nWell-known image.\nWell-drawn figures and good setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, \"enchanted\" into a cage on an oxcart, leaves the inn; two officers of the Holy Brotherhood escort the cart and Sancho, on his donkey, the barber and the priest, on horseback, follow it. <br/>Well-known image. <br/>Well-drawn figures and good setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "1916-Barcelona-01-038.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-038.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-038.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-038.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-038.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 39,
+   "filename": "1916-Barcelona-01-039.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-039.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-039.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-039.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-039.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-039",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIJOTE ENFERMO",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "31",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, in bed, is visited by the priest and the barber to check if he is still mad.\nGood setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, in bed, is visited by the priest and the barber to check if he is still mad. <br/>Good setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "1916-Barcelona-01-040.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-040.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-040.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-040.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-040.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-040",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "EL BACHILLER SANSÓN CARRASCO",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 Sansón Carrasco visits DQ to tell him about the publication of his story, DQ Part I",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "32",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "The bachelor Sansón Carrasco knelt before don Quixote; also in the scene, Sancho.\nGood setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 Sansón Carrasco visits DQ to tell him about the publication of his story, DQ Part I<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "The bachelor Sansón Carrasco knelt before don Quixote; also in the scene, Sancho. <br/>Good setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "1916-Barcelona-01-041.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-041.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-041.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-041.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-041.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-041",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "INVENCIONES DE SANCHO",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 SP explains the robbery of his donkey",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "33",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "At night in Sierra Morena, don Quixote sleeping on Rocinante and Sancho on his packsaddle on four stakes (without noticing that Ginés de Pasamonte has stolen his donkey).\nGood coloring.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 SP explains the robbery of his donkey<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "At night in Sierra Morena, don Quixote sleeping on Rocinante and Sancho on his packsaddle on four stakes (without noticing that Ginés de Pasamonte has stolen his donkey). <br/>Good coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "1916-Barcelona-01-042.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-042.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-042.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-042.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-042.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-042",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "PLÁTICA ENTRE SANCHO PANZA Y SU MUJER",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "34",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Sancho talking to his wife about don Quixote's new sally plans.\nGood setting, realistic and picturesque.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho talking to his wife about don Quixote's new sally plans. <br/>Good setting, realistic and picturesque.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "1916-Barcelona-01-043.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-043.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-043.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-043.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-043.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-043",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "TERCERA SALIDA DE DON QUIJOTE",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 7",
+    "Subject": "7.3 Sansón Carrasco accompanies DQ and SP",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "35",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, mounted on Rocinante, and Sancho, on his donkey, begin their third sally; the bachelor Sansón Carrasco accompanies them for a while.\nGood coloring.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.3 Sansón Carrasco accompanies DQ and SP<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, and Sancho, on his donkey, begin their third sally; the bachelor Sansón Carrasco accompanies them for a while. <br/>Good coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 44,
+   "filename": "1916-Barcelona-01-044.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-044.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-044.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-044.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-044.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-044",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DULCINEA ENCANTADA",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "36",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote and Sancho knelt before three peasant girls on donkeys; Sancho introduces one of them to don Quixote as the enchanted Dulcinea.\nWell-known scene and composition, resolved with little novelty.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho knelt before three peasant girls on donkeys; Sancho introduces one of them to don Quixote as the enchanted Dulcinea. <br/>Well-known scene and composition, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 45,
+   "filename": "1916-Barcelona-01-045.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-045.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-045.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-045.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-045.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-045",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "LA CARRETA DE LAS CORTES DE LA MUERTE",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "37",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote and Sancho encounter a cart with the actors of Angulo el Malo's company, all disguised to perform Las Cortes de la Muerte (Devil, Cupid, Death, Emperor, Knight and others).\nIn the background, the bojiganga brandishing a stick with three blown bladders.\nDetailed setting (landscape).",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho encounter a cart with the actors of Angulo el Malo's company, all disguised to perform <i>Las Cortes de la Muerte</i> (Devil, Cupid, Death, Emperor, Knight and others). <br/>In the background, the <i>bojiganga</i> brandishing a stick with three blown bladders. <br/>Detailed setting (landscape)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 46,
+   "filename": "1916-Barcelona-01-046.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-046.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-046.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-046.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-046.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-046",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "AVENTURA DEL CABALLERO DEL BOSQUE",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "38",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Duel between don Quixote and the Knight of the Mirrors (Sansón Carrasco); observing the scene, Sancho, onto a tree, and the Knight of the Mirrors' squire (Tomé Cecial with a fake ugly nose).\nDetailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Duel between don Quixote and the Knight of the Mirrors (Sansón Carrasco); observing the scene, Sancho, onto a tree, and the Knight of the Mirrors' squire (Tomé Cecial with a fake ugly nose). <br/>Detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 47,
+   "filename": "1916-Barcelona-01-047.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-047.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-047.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-047.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-047.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-047",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "AVENTURA DE LOS LEONES",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "39",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, standing, ready to fight with a lion, but the animal remains into its cage although the lionkeeper has opened it.\nIn the background (left and right), Sancho, don Diego de Miranda and the carter with his mules.\nWell-known scene and composition.\nGood drawing and detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, standing, ready to fight with a lion, but the animal remains into its cage although the lionkeeper has opened it. <br/>In the background (left and right), Sancho, don Diego de Miranda and the carter with his mules. <br/>Well-known scene and composition. <br/>Good drawing and detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 48,
+   "filename": "1916-Barcelona-01-048.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-048.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-048.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-048.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-048.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-048",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "EN CASA DEL CABALLERO DEL VERDE GABÁN",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 DQ arrives at Don Diego’s house\n18.2 DQ meets Don Diego’s son Lorenzo",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "40",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Diego de Miranda introduces don Quixote to his wife, doña Cristina, and his son, don Lorenzo, while Sancho takes Rocinante and his donkey to the stable.\nVery remarkable illustration; detailed setting and carefully-done composition.\nNotice the \"tobosescas tinajas\".",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 DQ arrives at Don Diego’s house<br/>18.2 DQ meets Don Diego’s son Lorenzo<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Diego de Miranda introduces don Quixote to his wife, doña Cristina, and his son, don Lorenzo, while Sancho takes Rocinante and his donkey to the stable. <br/>Very remarkable illustration; detailed setting and carefully-done composition. <br/>Notice the \"tobosescas tinajas\".",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 49,
+   "filename": "1916-Barcelona-01-049.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-049.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-049.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-049.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-049.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-049",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "LAS BODAS DE CAMACHO",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 21",
+    "Subject": "21.1 Basilio’s deception",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "41",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "When Camacho and his companions discover the trick used by Basilio to marry Quiteria, they all draw their swords to take revenge; don Quixote's speech will calm them down.\nExcellent illustration, with great variety of figures, gestures and expressions, and carefully-done composition and setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.1 Basilio’s deception<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "When Camacho and his companions discover the trick used by Basilio to marry Quiteria, they all draw their swords to take revenge; don Quixote's speech will calm them down. <br/>Excellent illustration, with great variety of figures, gestures and expressions, and carefully-done composition and setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 50,
+   "filename": "1916-Barcelona-01-050.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-050.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-050.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-050.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-050.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-050",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "LAS MARAVILLAS DE LA CUEVA DE MONTESINOS",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ’s tale of his experience in the cave",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "42",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Montesinos (white bearded, in black and holding a rosary) shows to don Quixote Durandarte's tomb.\nIn the background, Belerma's procession.\nRemarkable illustration with a well-resolved mist effect; oniric atmosphere.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ’s tale of his experience in the cave<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Montesinos (white bearded, in black and holding a rosary) shows to don Quixote Durandarte's tomb. <br/>In the background, Belerma's procession. <br/>Remarkable illustration with a well-resolved mist effect; oniric atmosphere."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 51,
+   "filename": "1916-Barcelona-01-051.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-051.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-051.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-051.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-051.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-051",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "LOS MOROS Y CRISTIANOS DE UN TITERERO",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.2 Representation of Melisendra’s puppet show\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "43",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, during Melisendra's puppet show, stands up to help the lovers, don Gaiferos and Melisendra, against the Moors.\nAlso in the scene, Maese Pedro (behind the theater), his servant with a wand to explain the story, the monkey, Sancho, the bachelor's cousin and others.\nWell-known scene.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.2 Representation of Melisendra’s puppet show<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, during Melisendra's puppet show, stands up to help the lovers, don Gaiferos and Melisendra, against the Moors. <br/>Also in the scene, Maese Pedro (behind the theater), his servant with a wand to explain the story, the monkey, Sancho, the bachelor's cousin and others. <br/>Well-known scene.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 52,
+   "filename": "1916-Barcelona-01-052.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-052.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-052.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-052.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-052.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-052",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "EL PUEBLO DEL REBUZNO",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 27",
+    "Subject": "27.2 Episode of braying mayors",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "44",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote, accompanied by Sancho, talks to the members of the braying mayors squadron, armed with lances and halberds; one of them holds their banner with a braying donkey.\nRemarkable variety of detailed figures; good composition.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "27.2 Episode of braying mayors<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, accompanied by Sancho, talks to the members of the braying mayors squadron, armed with lances and halberds; one of them holds their banner with a braying donkey. <br/>Remarkable variety of detailed figures; good composition.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Influenced by Ricardo Balaca y Canseco's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 53,
+   "filename": "1916-Barcelona-01-053.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-053.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-053.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-053.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-053.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-053",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "FAMOSA AVENTURA DEL BARCO ENCANTADO",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "45",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote and Sancho, both in a boat in river Ebro, approach a mill; some millers appear holding poles to prevent the boat from crashing against the mill.\nRemarkable illustration; good figures and detailed setting; good landscape.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Influenced by José Luis Pellicer's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho, both in a boat in river Ebro, approach a mill; some millers appear holding poles to prevent the boat from crashing against the mill. <br/>Remarkable illustration; good figures and detailed setting; good landscape.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Influenced by José Luis Pellicer's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 54,
+   "filename": "1916-Barcelona-01-054.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-054.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-054.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-054.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-054.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-054",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DE CÓMO DON QUIJOTE CONOCIÓ A LOS DUQUES",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "46",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote and Sancho arrive at the castle of the Duke and the Duchess.\nRemarkable illustration with detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho arrive at the castle of the Duke and the Duchess. <br/>Remarkable illustration with detailed setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 55,
+   "filename": "1916-Barcelona-01-055.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-055.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-055.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-055.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-055.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-055",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "AFORTUNADA RESPUESTA DEL «CABALLERO DE LOS LEONES»",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.2 The Duke gives SP the governorship of insula Barataria",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "47",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Despite caption, illustration refers to the momento when Sancho, knelt before the Duke, thanks him for the governorship of Barataria Island.\nAlso in the scene, don Quixote, the Duchess and the ecclesiastic (choleric with the Dukes).\nRemarkable illustration; good figures and very detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Influenced (setting) by José Luis Pellicer's illustration for Barcelona: Montaner & Simón, 1880-83 (see \"The Duchess' damsels washing don Quixote's beard\")."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.2 The Duke gives SP the governorship of insula Barataria<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Despite caption, illustration refers to the momento when Sancho, knelt before the Duke, thanks him for the governorship of Barataria Island. <br/>Also in the scene, don Quixote, the Duchess and the ecclesiastic (choleric with the Dukes). <br/>Remarkable illustration; good figures and very detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Influenced (setting) by José Luis Pellicer's illustration for Barcelona: Montaner &amp; Simón, 1880-83 (see \"The Duchess' damsels washing don Quixote's beard\")."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 56,
+   "filename": "1916-Barcelona-01-056.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-056.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-056.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-056.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-056.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-056",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "AVENTURA DE «CLAVILEÑO EL ALÍGERO»",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "48",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "In the garden of the Duke's palace, don Quixote and Sancho mounted on Clavileño, both blindfolded, while some servants simulate its flight with pairs of bellows and torches.\nObserving the scene, the Duke, the Duchess and several maidens and servants.\nGood drawing and good use of light and shadow contrasts.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Very influenced by José Luis Pellicer's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "In the garden of the Duke's palace, don Quixote and Sancho mounted on Clavileño, both blindfolded, while some servants simulate its flight with pairs of bellows and torches. <br/>Observing the scene, the Duke, the Duchess and several maidens and servants. <br/>Good drawing and good use of light and shadow contrasts.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Very influenced by José Luis Pellicer's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 57,
+   "filename": "1916-Barcelona-01-057.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-057.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-057.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-057.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-057.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-057",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "SANCHO PANZA TOMA POSESIÓN DE LA ÍNSULA BARATARIA",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 SP arrives to Barataria",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "49",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Sancho, mounted on a mule, accompanied by his donkey and followed by several servants of the Duke, arrive to Barataria Island (a walled city).\nRemarkable variety of figures and gestures; very detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Very influenced by José Luis Pellicer's illustration (\"Sancho departs for Barataria Island\") for Barcelona: Montaner & Simón, 1880-83; Pahissa has added the setting and changed some figures."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 SP arrives to Barataria<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho, mounted on a mule, accompanied by his donkey and followed by several servants of the Duke, arrive to Barataria Island (a walled city). <br/>Remarkable variety of figures and gestures; very detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Very influenced by José Luis Pellicer's illustration (\"Sancho departs for Barataria Island\") for Barcelona: Montaner &amp; Simón, 1880-83; Pahissa has added the setting and changed some figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 58,
+   "filename": "1916-Barcelona-01-058.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-058.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-058.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-058.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-058.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-058",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "SANCHO Y EL DOCTOR RECIO",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "50",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "In Barataria Island, doctor Pedro Recio does not allow governor Sancho to eat and, pointing with his wand, orders the servants to take the dishes away.\nWell-known scene.\nGood figures and detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Very influenced by José Luis Pellicer's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "In Barataria Island, doctor Pedro Recio does not allow governor Sancho to eat and, pointing with his wand, orders the servants to take the dishes away. <br/>Well-known scene. <br/>Good figures and detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Very influenced by José Luis Pellicer's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 59,
+   "filename": "1916-Barcelona-01-059.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-059.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-059.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-059.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-059.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-059",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DE LO QUE SUCEDIÓ A DON QUIJOTE CON DOÑA RODRÍGUEZ",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "51",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Encounter at night between don Quixote, standing on his bed, wrapped in a blanket and bandaged, and doña Rodríguez, wearing spectacles and holding a candle; they scare each other.\nGood drawing, detailed setting and good use of light and shadow contrasts.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Very influenced by José Luis Pellicer's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Encounter at night between don Quixote, standing on his bed, wrapped in a blanket and bandaged, and doña Rodríguez, wearing spectacles and holding a candle; they scare each other. <br/>Good drawing, detailed setting and good use of light and shadow contrasts.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Very influenced by José Luis Pellicer's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 60,
+   "filename": "1916-Barcelona-01-060.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-060.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-060.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-060.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-060.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-060",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "FIN Y REMATE DEL GOBIERNO DE SANCHO",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.1 Invasion of Barataria",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "52",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Governor Sancho, bound between two shields and armed with a lance, is taken by a group of soldiers to defend Barataria Island.\nRemarkable variety of figures; good drawing and good use of light and shadow contrasts (torches).",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Influenced by Doré's illustration for Paris: Hachette, 1863."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.1 Invasion of Barataria<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Governor Sancho, bound between two shields and armed with a lance, is taken by a group of soldiers to defend Barataria Island. <br/>Remarkable variety of figures; good drawing and good use of light and shadow contrasts (torches).",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Influenced by Doré's illustration for Paris: Hachette, 1863."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 61,
+   "filename": "1916-Barcelona-01-061.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-061.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-061.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-061.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-061.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-061",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIJOTE ABANDONA EL CASTILLO DE LOS DUQUES",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 57",
+    "Subject": "57.1 DQ leaves duke’s palace\n57.2 Altisidora’s false love for DQ",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "53",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote and Sancho in the courtyard of the Duke's palace ready to leave; the Duke and the Duchess bid them farewell; beside them, Altisidora pretending to be afflicted.\nRemarkable detailed setting; well-drawn figures and good composition.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "57.1 DQ leaves duke’s palace<br/>57.2 Altisidora’s false love for DQ<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho in the courtyard of the Duke's palace ready to leave; the Duke and the Duchess bid them farewell; beside them, Altisidora pretending to be afflicted. <br/>Remarkable detailed setting; well-drawn figures and good composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 62,
+   "filename": "1916-Barcelona-01-062.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-062.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-062.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-062.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-062.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-062",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "ENTRADA DE DON QUIJOTE EN BARCELONA",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 61",
+    "Subject": "61.1 DQ arrives in Barcelona",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "54",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote and Sancho, accompanied by don Antonio Moreno and some friends, all on horseback, enter Barcelona surrounded by musicians, people cheering and children.\nRemarkable illustration; excellent variety of figures, gestures and expressions; good composition and very detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Compare with Doré's illustration for Paris: Hachette, 1863."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "61.1 DQ arrives in Barcelona<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho, accompanied by don Antonio Moreno and some friends, all on horseback, enter Barcelona surrounded by musicians, people cheering and children. <br/>Remarkable illustration; excellent variety of figures, gestures and expressions; good composition and very detailed setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Compare with Doré's illustration for Paris: Hachette, 1863."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 63,
+   "filename": "1916-Barcelona-01-063.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-063.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-063.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-063.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-063.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-063",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "EL «CABALLERO DE LA BLANCA LUNA» VENCE A DON QUIJOTE",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "55",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "On Barcelona beach, the Knight of the White Moon (Sansón Carrasco) defeats don Quixote.\nSancho, don Antonio Moreno, the viceroy and others observe the scene.\nWell-known episode.\nGood drawing and good composition.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Influenced by José Luis Pellicer's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "On Barcelona beach, the Knight of the White Moon (Sansón Carrasco) defeats don Quixote. <br/>Sancho, don Antonio Moreno, the viceroy and others observe the scene. <br/>Well-known episode. <br/>Good drawing and good composition.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Influenced by José Luis Pellicer's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 64,
+   "filename": "1916-Barcelona-01-064.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-064.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-064.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-064.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-064.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-064",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "LOS TRES MIL Y TRESCIENTOS AZOTES DE SANCHO",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 71",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "56",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Sancho begins to whip himself before don Quixote.\nGood drawing (Sancho's figure is very remarkable) and detailed setting/landscape.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho begins to whip himself before don Quixote. <br/>Good drawing (Sancho's figure is very remarkable) and detailed setting/landscape."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 65,
+   "filename": "1916-Barcelona-01-065.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-065.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-065.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-065.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-065.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-065",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON ALVARO TARFE Y DON QUIJOTE EL BUENO",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 72",
+    "Subject": "72.1 DQ meets Alvaro Tarfe at inn",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "57",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "At an inn, don Quixote asks don Alvaro Tarfe to testify before a mayor and a notary that he is not the same don Quixote that he had met before (Avellaneda's); aside, Sancho eating.\nVery remarkable drawing; carefully-done figures and setting.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "72.1 DQ meets Alvaro Tarfe at inn<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "At an inn, don Quixote asks don Alvaro Tarfe to testify before a mayor and a notary that he is not the same don Quixote that he had met before (Avellaneda's); aside, Sancho eating. <br/>Very remarkable drawing; carefully-done figures and setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 66,
+   "filename": "1916-Barcelona-01-066.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-066.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-066.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-066.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-066.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-066",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "CAMINO DE LA ALDEA",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 72",
+    "Subject": "72.2 SP and DQ arrive at their village",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "58",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Don Quixote and Sancho spy their village from the top of a hill; Sancho kneels and exclaims: \"Abre los ojos, deseada patria, y mira que vuelve a tí Sancho Panza, tu hijo, si no muy rico, muy bien azotado\" (72:2).\nWell-known scene.\nGood drawing.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898.\n2 - Influenced by José Luis Pellicer's illustration for Barcelona: Montaner & Simón, 1880-83."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "72.2 SP and DQ arrive at their village<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho spy their village from the top of a hill; Sancho kneels and exclaims: \"Abre los ojos, deseada patria, y mira que vuelve a tí Sancho Panza, tu hijo, si no muy rico, muy bien azotado\" (72:2). <br/>Well-known scene. <br/>Good drawing.",
+    "Notes": "1 - Compare with Pahissa's illustration for Barcelona: Miguel Seguí, 1898. <br/>2 - Influenced by José Luis Pellicer's illustration for Barcelona: Montaner &amp; Simón, 1880-83."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 67,
+   "filename": "1916-Barcelona-01-067.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-067.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-067.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-067.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-067.jpg"
+   },
+   "fields": {
+    "Image": "1916-Barcelona-01-067",
+    "Illustration No.": "1",
+    "Illustrator": "Jaume Pahissa y Laporta",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "ENFERMEDAD Y MUERTE DE DON QUIJOTE",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.1 DQ falls ill and recovers his sanity\n74.2 DQ makes his will\n74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "59",
+    "Image Dimension": "100 x 150",
+    "Page Dimension": "165 x 245",
+    "Commentary": "Alonso Quijano in his bed dictating his last will to a notary; also in the scene, the barber, the priest, Sancho, the housekeeper and the niece.\nComposition in keeping with 19th century Spanish History painting.\nAcceptable illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#381\">Jaume Pahissa y Laporta</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.1 DQ falls ill and recovers his sanity<br/>74.2 DQ makes his will<br/>74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Alonso Quijano in his bed dictating his last will to a notary; also in the scene, the barber, the priest, Sancho, the housekeeper and the niece. <br/>Composition in keeping with 19th century Spanish History painting. <br/>Acceptable illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 68,
+   "filename": "1916-Barcelona-01-068.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-068.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-068.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-068.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-068.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 69,
+   "filename": "1916-Barcelona-01-069.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/221/1916-Barcelona-01-069.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/221/1916-Barcelona-01-069.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/221/1916-Barcelona-01-069.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=221&image=1916-Barcelona-01-069.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

@@ -1,0 +1,704 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=40&orderBy=1",
+  "listing_page": 40,
+  "listing_position": 788,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=229&orderBy=1&page=1",
+  "gallery_image_count": 18
+ },
+ "edition_id": "229",
+ "fields": {
+  "Year": "c1924",
+  "Place": "Berlin-Grunewald",
+  "Publisher": "Herman Klemm",
+  "Title": "Leben und Taten des scharfsinnigen Edlen Don Quijote von La Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "GER",
+  "Vol.": "2",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains 32 chapter illustrations designed (and lithographed?) by Walter Klemm.",
+  "Description": "Printed in gothic font."
+ },
+ "fields_html": {
+  "Year": "<b>c1924 </b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-001-t.jpg\" target=\"_blank\">\n<i>Leben und Taten des scharfsinnigen Edlen Don Quijote von La Mancha </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=229&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/229.gif"
+ },
+ "edition_key": "229",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's third sally",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 7",
+    "Subject": "7.3 Sansón Carrasco accompanies DQ and SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 48",
+    "Image Dimension": "170 x 125",
+    "Page Dimension": "247 x 190",
+    "Commentary": "Don Quixote and Sancho begin a new sally (don Quixote's third sally) accompanied by Sansón Carrasco.\nRemarkable sketching style with expressionist effect.\nGood use of black and white contrast.",
+    "Notes": "1 - Illustration II 1."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "7.3 Sansón Carrasco accompanies DQ and SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote and Sancho begin a new sally (don Quixote's third sally) accompanied by Sansón Carrasco. <br/>Remarkable sketching style with expressionist effect. <br/>Good use of black and white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Rocinante leaning his head on Sancho's donkey",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 12",
+    "Subject": "12.3 Rocinante and SP’s donkey",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 80",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "247 x 190",
+    "Commentary": "Rocinante leaning his neck on Sancho's donkey; \"así como las dos bestias se juntaban, acudían a rascarse el uno al otro, y que después de cansados y satisfechos cruzaba Rocinante el pescuezo sobre el cuello del rucio\" (12:2).\nWell-known tender image.\nRemarkable sketching style with expressionist effect.",
+    "Notes": "1 - Illustration II 2."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "12.3 Rocinante and SP’s donkey<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Rocinante leaning his neck on Sancho's donkey; \"así como las dos bestias se juntaban, acudían a rascarse el uno al otro, y que después de cansados y satisfechos cruzaba Rocinante el pescuezo sobre el cuello del rucio\" (12:2). <br/>Well-known tender image. <br/>Remarkable sketching style with expressionist effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho before encountering the Knight of the Mirrors",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 12",
+    "Subject": "12.1 Encounter and adventure with the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 96",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "247 x 190",
+    "Commentary": "During the night in a forest, Sancho asleep and don Quixote slumbering; scene just before the appearance of the Knight of the Mirrors (Sansón Carrasco).\nRemarkable sketching style with expressionist effect.\nGood use of black and white contrast.",
+    "Notes": "1 - Illustration II 3."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "12.1 Encounter and adventure with the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "During the night in a forest, Sancho asleep and don Quixote slumbering; scene just before the appearance of the Knight of the Mirrors (Sansón Carrasco). <br/>Remarkable sketching style with expressionist effect. <br/>Good use of black and white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the Knight of the Mirrors fighting",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 112",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "247 x 190",
+    "Commentary": "Don Quixote attacks (and defeats) the Knight of the Mirrors (Sansón Carrasco); Sancho observes the scene climbed onto a tree.\nRemarkable sketching style with expressionist effect.\nGood use of black and white contrast.",
+    "Notes": "1 - Illustration II 4."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote attacks (and defeats) the Knight of the Mirrors (Sansón Carrasco); Sancho observes the scene climbed onto a tree. <br/>Remarkable sketching style with expressionist effect. <br/>Good use of black and white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho with the Duchess",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 224",
+    "Image Dimension": "170 x 120",
+    "Page Dimension": "247 x 190",
+    "Commentary": "Don Quixote and Sancho accompany the Duchess back to her palace; accurate to Cervantes' text, the Duchess appear on horseback and holding a goshawk.\nRemarkable sketching style with expressionist effect.\nGood use of black and white contrast.",
+    "Notes": "1 - Illustration II 5."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote and Sancho accompany the Duchess back to her palace; accurate to Cervantes' text, the Duchess appear on horseback and holding a goshawk. <br/>Remarkable sketching style with expressionist effect. <br/>Good use of black and white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote arrives at the Duke's palace",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 256",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "247 x 190",
+    "Commentary": "Don Quixote arrives to the Duke's palace; two maidens throw over his shoulders a large mantle and some servants bow before him.\nRemarkable sketching style with expressionist effect.\nGood use of black and white contrast.",
+    "Notes": "1 - Illustration II 6."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote arrives to the Duke's palace; two maidens throw over his shoulders a large mantle and some servants bow before him. <br/>Remarkable sketching style with expressionist effect. <br/>Good use of black and white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Sancho hanging over a wild boar",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 272",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "247 x 190",
+    "Commentary": "During the wild boar hunting with the Duke and Duchess, Sancho, scared, tries to climb a tree, but he falls and remains hanging from a branch upside down.\nRemarkable sketching style with expressionist effect (specially the wild boar).\nGood use of black and white contrast.",
+    "Notes": "1 - Illustration II 7."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "During the wild boar hunting with the Duke and Duchess, Sancho, scared, tries to climb a tree, but he falls and remains hanging from a branch upside down. <br/>Remarkable sketching style with expressionist effect (specially the wild boar). <br/>Good use of black and white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Arrival of Trifaldín",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 36",
+    "Subject": "36.1 Arrival of Trifaldín",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 288",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "247 x 190",
+    "Commentary": "White-bearded Trifaldín, countess Trifaldi's page, arrives to the Duke palace; two drummers in mourning accompany him.\nBeside Trifaldín there's a third figure in mourning and veiled (countes Trifaldi? she should not appear yet).\nRemarkable sketching style with expressionist effect.\nGood use of black and white contrast.",
+    "Notes": "1 - Illustration II 8."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "36.1 Arrival of Trifaldín<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "White-bearded Trifaldín, countess Trifaldi's page, arrives to the Duke palace; two drummers in mourning accompany him. <br/>Beside Trifaldín there's a third figure in mourning and veiled (countes Trifaldi? she should not appear yet). <br/>Remarkable sketching style with expressionist effect. <br/>Good use of black and white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Rocinante blows up",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 320",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "247 x 190",
+    "Commentary": "Clavileño, full of firecrackers, explodes, throwing don Quixote and Sancho into the air.\nRemarkable sketching style with expressionist effect; well-represented explosion.\nGood use of black and white contrast.",
+    "Notes": "1 - Illustration II 9."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Clavileño, full of firecrackers, explodes, throwing don Quixote and Sancho into the air. <br/>Remarkable sketching style with expressionist effect; well-represented explosion. <br/>Good use of black and white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote fighting with a cat",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 46",
+    "Subject": "46.1 Adventure of the cats",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 352",
+    "Image Dimension": "160 x 120",
+    "Page Dimension": "247 x 190",
+    "Commentary": "In the Duke's palace, don Quixote fighting with a cat that scratches his face.\nRemarkable sketching style with expressionist effect.\nGood use of black and white contrast.",
+    "Notes": "1 - Illustration II 10."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "46.1 Adventure of the cats<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "In the Duke's palace, don Quixote fighting with a cat that scratches his face. <br/>Remarkable sketching style with expressionist effect. <br/>Good use of black and white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Two maidens beating up doña Rodríguez",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 368",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "247 x 190",
+    "Commentary": "Two Duchess' maidens seizing doña Rodríguez and beating her bottom with a slipper.\nThe scene has been resolved with crude humor.\nRemarkable sketching style with expressionist effect.",
+    "Notes": "1 - Illustration II 11."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Two Duchess' maidens seizing doña Rodríguez and beating her bottom with a slipper. <br/>The scene has been resolved with crude humor. <br/>Remarkable sketching style with expressionist effect."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Sancho during the invasion of Barataria Island",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.1 Invasion of Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 416",
+    "Image Dimension": "170 x 125",
+    "Page Dimension": "247 x 190",
+    "Commentary": "Governor Sancho tied between two shields and fallen on the floor unable to move or rise while some soldiers fight around him and trample him.\nWell-represented movement.\nRemarkable sketching style with expressionist effect; notice Sancho's face.\nGood use of black and white contrast.",
+    "Notes": "1 - Illustration II 12."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "53.1 Invasion of Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Governor Sancho tied between two shields and fallen on the floor unable to move or rise while some soldiers fight around him and trample him. <br/>Well-represented movement. <br/>Remarkable sketching style with expressionist effect; notice Sancho's face. <br/>Good use of black and white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Sancho discovers some hanged men",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 60",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 480",
+    "Image Dimension": "170 x 125",
+    "Page Dimension": "247 x 190",
+    "Commentary": "Sancho running scared after discovering some hanged men among the trees.\nRemarkable sketching style with expressionist effect; notice Sancho's expression and also the figure of the hanged man over him.\nGood use of black and white contrast.",
+    "Notes": "1 - Illustration II 13."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Sancho running scared after discovering some hanged men among the trees. <br/>Remarkable sketching style with expressionist effect; notice Sancho's expression and also the figure of the hanged man over him. <br/>Good use of black and white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated by the Knight of the White Moon",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 512",
+    "Image Dimension": "170 x 125",
+    "Page Dimension": "247 x 190",
+    "Commentary": "Don Quixote lying defeated in Barcelona beach; the Knight of the White Moon (Sansón Carrasco), on horseback, aims his lance against don Quixote, ordering to surrrender.\nRemarkable sketching style with expressionist effect.\nGood use of black and white contrast; the Knight of the White Moon appears almost as a silhouette.",
+    "Notes": "1 - Illustration II 14."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote lying defeated in Barcelona beach; the Knight of the White Moon (Sansón Carrasco), on horseback, aims his lance against don Quixote, ordering to surrrender. <br/>Remarkable sketching style with expressionist effect. <br/>Good use of black and white contrast; the Knight of the White Moon appears almost as a silhouette."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho leaving Barcelona",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 66",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 528",
+    "Image Dimension": "165 x 115",
+    "Page Dimension": "247 x 190",
+    "Commentary": "When don Quixote and Sancho leave Barcelona to return to their village, don Quixote observes again the place where he was defeated.\nRemarkable sketching style with expressionist effect; don Quixote's sadness is well-suggested by the scene.\nGood use of black and white contrast; figures almost as silhouettes.",
+    "Notes": "1 - Illustration II 15."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "When don Quixote and Sancho leave Barcelona to return to their village, don Quixote observes again the place where he was defeated. <br/>Remarkable sketching style with expressionist effect; don Quixote's sadness is well-suggested by the scene. <br/>Good use of black and white contrast; figures almost as silhouettes."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1924-Berlin-Grunewald-Klemm-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/229/1924-Berlin-Grunewald-Klemm-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/229/1924-Berlin-Grunewald-Klemm-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/229/1924-Berlin-Grunewald-Klemm-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=229&image=1924-Berlin-Grunewald-Klemm-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1924-Berlin-Grunewald-Klemm-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Walter Klemm",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's death",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 560",
+    "Image Dimension": "165 x 120",
+    "Page Dimension": "247 x 190",
+    "Commentary": "Don Quixote lying dead in his bed, lighted by two large wax tapers; Sancho, knelt beside him, appears weeping.\nThe scene has been resolved with excessive drama; too much theatrical (the tapers, the bed as a catafalque...).\nRemarkable sketching style with expressionist effect.\nGood use of black and white contrast.",
+    "Notes": "1 - Illustration II 16."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#321\">Walter Klemm</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote lying dead in his bed, lighted by two large wax tapers; Sancho, knelt beside him, appears weeping. <br/>The scene has been resolved with excessive drama; too much theatrical (the tapers, the bed as a catafalque...). <br/>Remarkable sketching style with expressionist effect. <br/>Good use of black and white contrast."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

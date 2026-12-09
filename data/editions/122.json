@@ -1,0 +1,594 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=21&orderBy=1",
+  "listing_page": 21,
+  "listing_position": 412,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=122&orderBy=1&page=1",
+  "gallery_image_count": 17
+ },
+ "edition_id": "122",
+ "fields": {
+  "Year": "1848",
+  "Place": "Venezia",
+  "Publisher": "Sebastiano Tondelli",
+  "Title": "L´ingegnoso cittadino don Chisciotte della Mancia opera di Michele di Cervantes Saavedra",
+  "Author": "",
+  "Translator": "Bartolomeo Gamba",
+  "Editor": "",
+  "Lang.": "ITA",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "P53147; RR428",
+  "Library": "TAMU",
+  "Illustrations": "Contains a frontispiece (not specific about Don Quixote) and 11 illustrations designed by A. Berselli and P. Bedini and lithographed by Kirchmayr. These 11 illustrations are copied after Francesco Novelli's 32 plates for Venice: Alvisopoli, 1818 (and 1819); plates I, IV, VII - XII, XIV - XVII, XIX, XX, XXII, XXIII, XXV - XXIX have not been copied.",
+  "Description": "Palau indicates 10 illustrations and 1858 as year of publication."
+ },
+ "fields_html": {
+  "Year": "<b>1848</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-001-t.jpg\" target=\"_blank\">\n<i>L´ingegnoso cittadino don Chisciotte della Mancia opera di Michele di Cervantes Saavedra</i></a>",
+  "Illustrations": "Contains a frontispiece (not specific about <i>Don Quixote</i>) and 11 illustrations designed by A. Berselli and P. Bedini and lithographed by Kirchmayr. These 11 illustrations are copied after Francesco Novelli's 32 plates for Venice: Alvisopoli, 1818 (and 1819); plates I, IV, VII - XII, XIV - XVII, XIX, XX, XXII, XXIII, XXV - XXIX have not been copied."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=122&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/122.gif"
+ },
+ "edition_key": "122",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1848VeneziaTondelli-01-000-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-000-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-000-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-000-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-000-c.jpg"
+   },
+   "fields": {
+    "Image": "1848VeneziaTondelli-01-000-c",
+    "Illustration No.": "1",
+    "Illustrator": "A. Berselli",
+    "Engraver": "",
+    "Lithographer": "Kirchmayr",
+    "Title Caption": "",
+    "Title Supplied": "A 19th century library",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "186 x 127",
+    "Page Dimension": "261 x 175",
+    "Commentary": "Illustrated title page without any specific reference to Don Quixote.\nNotice the remarkable use of lithographic pencil; it imitates etching or burin engraving style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#536\">A. Berselli</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#535\">Kirchmayr</a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Illustrated title page without any specific reference to <i>Don Quixote</i>. <br/>Notice the remarkable use of lithographic pencil; it imitates etching or burin engraving style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1848VeneziaTondelli-01-001-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-001-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-001-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-001-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-001-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1848VeneziaTondelli-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1848VeneziaTondelli-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1848VeneziaTondelli-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-002.jpg"
+   },
+   "fields": {
+    "Image": "1848VeneziaTondelli-01-002",
+    "Illustration No.": "1",
+    "Illustrator": "A. Berselli (copied after Francesco Novelli)",
+    "Engraver": "",
+    "Lithographer": "Kirchmayr",
+    "Title Caption": "armossi di tutto punto salí sopra Ronzinate... usci alla campagna",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "156 x 106",
+    "Page Dimension": "261 x 175",
+    "Commentary": "Don Quixote mounted on Rocinante leaves his house courtyard; acceptable image of don Quixote.",
+    "Notes": "Copy after Francesco Novelli's plate II for Venice: Alvisopoli, 1818 (and 1819); Berselli's illustration is larger, but he has only enlarged the setting, not the figure."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#535\">Kirchmayr</a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1848VeneziaTondelli-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1848VeneziaTondelli-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1848VeneziaTondelli-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "A. Berselli (copied after Francesco Novelli)",
+    "Engraver": "",
+    "Lithographer": "Kirchmayr",
+    "Title Caption": "...alzo la mano, e gli diede un gran scappellotto...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 49",
+    "Image Dimension": "157 x 105",
+    "Page Dimension": "261 x 175",
+    "Commentary": "Well-known scene; don Quixote knighted by the innkeeper, who holds a book; also doña Molinera, doña Tolosa (with don Quixote's sword) and the boy with a candle.\nThe scene has been represented inside the inn.\nFigures without naturalism.",
+    "Notes": "Copy after Francesco Novelli's plate III for Venice: Alvisopoli, 1818 (and 1819); Berselli's illustration is larger, but he has only enlarged the setting and separate the figures, so the result is disproportionate.\nNovelli copied it partially from Madrid: Ibarra, 1780."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#535\">Kirchmayr</a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Well-known scene; don Quixote knighted by the innkeeper, who holds a book; also doña Molinera, doña Tolosa (with don Quixote's sword) and the boy with a candle. <br/>The scene has been represented inside the inn. <br/>Figures without naturalism.",
+    "Notes": "Copy after Francesco Novelli's plate III for Venice: Alvisopoli, 1818 (and 1819); Berselli's illustration is larger, but he has only enlarged the setting and separate the figures, so the result is disproportionate. <br/>Novelli copied it partially from Madrid: Ibarra, 1780."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1848VeneziaTondelli-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1848VeneziaTondelli-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1848VeneziaTondelli-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "A. Berselli (copied after Francesco Novelli)",
+    "Engraver": "",
+    "Lithographer": "Kirchmayr",
+    "Title Caption": "... posto Sancio in mezzo al copertojo cominciarono a sbalzarlo in alto...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 77",
+    "Image Dimension": "158 x 106",
+    "Page Dimension": "261 x 175",
+    "Commentary": "Sancho’s blanketing.\nWell-known scene and resolved with little novelty.\nAcceptable lithograph.",
+    "Notes": "Copy after Francesco Novelli's plate V for Venice: Alvisopoli, 1818 (and 1819); Berselli has eliminated don Quixote's figure behind the inn wall and a pair of figures.\nNovelly's illustration was an inverted copy from Paris: Huart, 1733 (also in Paris: David Fills Damonneville, 1741 engraved by Mathey)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#535\">Kirchmayr</a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Sancho’s blanketing. <br/>Well-known scene and resolved with little novelty. <br/>Acceptable lithograph.",
+    "Notes": "Copy after Francesco Novelli's plate V for Venice: Alvisopoli, 1818 (and 1819); Berselli has eliminated don Quixote's figure behind the inn wall and a pair of figures. <br/>Novelly's illustration was an inverted copy from Paris: Huart, 1733 (also in Paris: David Fills Damonneville, 1741 engraved by Mathey)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1848VeneziaTondelli-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1848VeneziaTondelli-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "A. Berselli (copied after Francesco Novelli)",
+    "Engraver": "",
+    "Lithographer": "Kirchmayr",
+    "Title Caption": "... e passando il bacino in mano del suo padrone, questi se lo pose sul fatto in testa...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 96",
+    "Image Dimension": "156 x 105",
+    "Page Dimension": "261 x 175",
+    "Commentary": "Don Quixote places the barber basin on his head as a helmet (Mambrino's helmet), while Sancho observes him.\nAcceptable lithograph, although the drawing has got some disproportions.",
+    "Notes": "Copy after Francesco Novelli's plate VI for Venice: Alvisopoli, 1818 (and 1819); Berselli has not copied either the barber's figure fleeing away or his mule fallen.\nNovelli copied the figures partially after Coypel (Paris: Surugue, 1724), but Coypel's landscape was substituted for another with an inn."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#535\">Kirchmayr</a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote places the barber basin on his head as a helmet (Mambrino's helmet), while Sancho observes him. <br/>Acceptable lithograph, although the drawing has got some disproportions.",
+    "Notes": "Copy after Francesco Novelli's plate VI for Venice: Alvisopoli, 1818 (and 1819); Berselli has not copied either the barber's figure fleeing away or his mule fallen. <br/>Novelli copied the figures partially after Coypel (Paris: Surugue, 1724), but Coypel's landscape was substituted for another with an inn."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1848VeneziaTondelli-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1848VeneziaTondelli-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown (copied after Francesco Novelli)",
+    "Engraver": "",
+    "Lithographer": "Kirchmayr",
+    "Title Caption": "non avea ancora gli occhi aperti, e stava sognando di combattere col gigante",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 184",
+    "Image Dimension": "156 x 106",
+    "Page Dimension": "261 x 175",
+    "Commentary": "Well-known scene; don Quixote, asleep and with a blanket around his arm, attacks the wineskins while the innkeeper catches his arm to stop him; the barber and the priest enter into the room.\nIllustration with little novelty.\nFigures without naturalism.",
+    "Notes": "It is not signed by any illustrator (maybe, P. Bedini or A. Berselli).\nCopy after Francesco Novelli's plate XIII for Venice: Alvisopoli, 1818 (and 1819); Sancho and Dorotea(?)'s figures have been eliminated.\nThe night light effect has been copied badly.\nNovelli copied it partially and simplified from Paris: Didot, 1799."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#535\">Kirchmayr</a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Well-known scene; don Quixote, asleep and with a blanket around his arm, attacks the wineskins while the innkeeper catches his arm to stop him; the barber and the priest enter into the room. <br/>Illustration with little novelty. <br/>Figures without naturalism.",
+    "Notes": "It is not signed by any illustrator (maybe, P. Bedini or A. Berselli). <br/>Copy after Francesco Novelli's plate XIII for Venice: Alvisopoli, 1818 (and 1819); Sancho and Dorotea(?)'s figures have been eliminated. <br/>The night light effect has been copied badly. <br/>Novelli copied it partially and simplified from Paris: Didot, 1799."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1848VeneziaTondelli-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1848VeneziaTondelli-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown (copied after Francesco Novelli)",
+    "Engraver": "",
+    "Lithographer": "Kirchmayr",
+    "Title Caption": "... Egli è vero dunque che corre per lo mondo la mia istoria?",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 Sansón Carrasco visits DQ to tell him about the publication of his story, DQ Part I",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 271",
+    "Image Dimension": "159 x 108",
+    "Page Dimension": "261 x 175",
+    "Commentary": "Sansón Carrasco arrives to visit don Quixote and to inform him about the publication of his adventures; also Sancho Panza and the housekeeper.\nArms and barber basin hanged on the wall.\nAcceptable lithograph.",
+    "Notes": "Wrongly-placed in chapter 1:2; it should appear in 3:2.\nCopy after Francesco Novelli's plate XVIII for Venice: Alvisopoli, 1818 (and 1819); Berselli's illustration is larger, but he has only enlarged the setting, not the figures; the housekeeper's position has been changed (now leaving the room).\nNovelli copied, inverted and simplified it from Paris: Didot, 1799; in 1799, this scene illustrated chapter 7:2 (Sansón Carrasco proposes himself to be don Quixote's squire); now and in 1818, it illustrates chapter 3:2."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#535\">Kirchmayr</a>",
+    "Subject": "3.1 Sansón Carrasco visits DQ to tell him about the publication of his story, DQ Part I<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Sansón Carrasco arrives to visit don Quixote and to inform him about the publication of his adventures; also Sancho Panza and the housekeeper. <br/>Arms and barber basin hanged on the wall. <br/>Acceptable lithograph.",
+    "Notes": "Wrongly-placed in chapter 1:2; it should appear in 3:2. <br/>Copy after Francesco Novelli's plate XVIII for Venice: Alvisopoli, 1818 (and 1819); Berselli's illustration is larger, but he has only enlarged the setting, not the figures; the housekeeper's position has been changed (now leaving the room). <br/>Novelli copied, inverted and simplified it from Paris: Didot, 1799; in 1799, this scene illustrated chapter 7:2 (Sansón Carrasco proposes himself to be don Quixote's squire); now and in 1818, it illustrates chapter 3:2."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1848VeneziaTondelli-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1848VeneziaTondelli-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "P. Bedini (copied after Francesco Novelli)",
+    "Engraver": "",
+    "Lithographer": "Kirchmayr",
+    "Title Caption": "Io conteró con questa corona le frustate che ti darei",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 71",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 313",
+    "Image Dimension": "155 x 104",
+    "Page Dimension": "261 x 175",
+    "Commentary": "Accurate to Cervantes' text, don Quixote counts with his rosary Sancho's lashes.\nScene represented during the day, but it should be at night.\nBad drawing; notice Sancho's figure; it has been resolved clumsily.",
+    "Notes": "Wrongly-placed in chapter 12:2; it should be in 71:2.\nCopy after Francesco Novelli's plate XXXII for Venice: Alvisopoli, 1818 (and 1819); Bedini has eliminated the full moon and the night light effects."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#535\">Kirchmayr</a>",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Accurate to Cervantes' text, don Quixote counts with his rosary Sancho's lashes. <br/>Scene represented during the day, but it should be at night. <br/>Bad drawing; notice Sancho's figure; it has been resolved clumsily.",
+    "Notes": "Wrongly-placed in chapter 12:2; it should be in 71:2. <br/>Copy after Francesco Novelli's plate XXXII for Venice: Alvisopoli, 1818 (and 1819); Bedini has eliminated the full moon and the night light effects."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1848VeneziaTondelli-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1848VeneziaTondelli-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown (copied after Francesco Novelli)",
+    "Engraver": "",
+    "Lithographer": "Kirchmayr",
+    "Title Caption": "Il solo don Chisciotte guatavalo bramando che ormai saltasse giu dal carro",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 328",
+    "Image Dimension": "159 x 106",
+    "Page Dimension": "261 x 175",
+    "Commentary": "In the foreground, don Quixote ready to fight with a lion, which still remains into the cage; over it, the lionkeeper opening the gate.\nWell-known scene since Savery (Dordrecht: Savery, 1657).\nLithograph with little quality.",
+    "Notes": "It is not signed by any illustrator (maybe, P. Bedini or A. Berselli).\nCopy after Francesco Novelli's plate XXI for Venice: Alvisopoli, 1818 (and 1819); Rocinante, Sancho and don Diego have been eliminated."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#535\">Kirchmayr</a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "In the foreground, don Quixote ready to fight with a lion, which still remains into the cage; over it, the lionkeeper opening the gate. <br/>Well-known scene since Savery (Dordrecht: Savery, 1657). <br/>Lithograph with little quality.",
+    "Notes": "It is not signed by any illustrator (maybe, P. Bedini or A. Berselli). <br/>Copy after Francesco Novelli's plate XXI for Venice: Alvisopoli, 1818 (and 1819); Rocinante, Sancho and don Diego have been eliminated."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1848VeneziaTondelli-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1848VeneziaTondelli-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown (copied after Francesco Novelli)",
+    "Engraver": "",
+    "Lithographer": "Kirchmayr",
+    "Title Caption": "Fermatevi, date indietro, malnata canaglia, non lo inseguite",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 368",
+    "Image Dimension": "158 x 105",
+    "Page Dimension": "261 x 175",
+    "Commentary": "Don Quixote attacks Maese Pedro's theater (he holds tight king Marsilio's puppet); Maese Pedro appears from behind the theater curtain while Sancho and others observe them with astonishment and laughing; also Maese Pedro's ape in the upper left corner.\nWell-known scene and many times represented.\nIllustration with little novelty; drawing and lithograph acceptable.",
+    "Notes": "It is not signed by any illustrator (maybe, P. Bedini or A. Berselli).\nCopy after Francesco Novelli's plate XXIV for Venice: Alvisopoli, 1818 (and 1819); some figures have been eliminated."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#535\">Kirchmayr</a>",
+    "Subject": "26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Don Quixote attacks Maese Pedro's theater (he holds tight king Marsilio's puppet); Maese Pedro appears from behind the theater curtain while Sancho and others observe them with astonishment and laughing; also Maese Pedro's ape in the upper left corner. <br/>Well-known scene and many times represented. <br/>Illustration with little novelty; drawing and lithograph acceptable.",
+    "Notes": "It is not signed by any illustrator (maybe, P. Bedini or A. Berselli). <br/>Copy after Francesco Novelli's plate XXIV for Venice: Alvisopoli, 1818 (and 1819); some figures have been eliminated."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1848VeneziaTondelli-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1848VeneziaTondelli-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "P. Bedini (copied after Francesco Novelli)",
+    "Engraver": "",
+    "Lithographer": "Kirchmayr",
+    "Title Caption": "Come, traditore, è egli possibile che tu giunga a tanto contro al tuo padrone?",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 60",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 401",
+    "Image Dimension": "156 x 105",
+    "Page Dimension": "261 x 175",
+    "Commentary": "When don Quixote tries to whip Sancho, the squire fights with don Quixote and throws him on the ground.\nIt has been represented during the day, but it should be at night.\nBad drawing and lithograph.",
+    "Notes": "Wrongly-placed in chapter 34:2; it should be in 60:2.\nCopy after Francesco Novelli's plate XXX for Venice: Alvisopoli, 1818 (and 1819); Bedini has eliminated Rocinante and the donkey and the night light effects; he is worse illustrator than Berselli.\nNovelli copied and inverted it after Bonard and Cars' illustration for Paris: Huart, 1733 (also in Paris: David Fills, Damonneville, 1741 by Bonard and Laurent). In 1733 and 1741, in the background, the hanged men were represented; now and in 1818, they do not appear.\nThe first representation of this scene appears in London: Tonson, 1738 by Vanderbank."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#535\">Kirchmayr</a>",
+    "Subject": "60.1 SP fights with DQ and finds some hanged men<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "When don Quixote tries to whip Sancho, the squire fights with don Quixote and throws him on the ground. <br/>It has been represented during the day, but it should be at night. <br/>Bad drawing and lithograph.",
+    "Notes": "Wrongly-placed in chapter 34:2; it should be in 60:2. <br/>Copy after Francesco Novelli's plate XXX for Venice: Alvisopoli, 1818 (and 1819); Bedini has eliminated Rocinante and the donkey and the night light effects; he is worse illustrator than Berselli. <br/>Novelli copied and inverted it after Bonard and Cars' illustration for Paris: Huart, 1733 (also in Paris: David Fills, Damonneville, 1741 by Bonard and Laurent). In 1733 and 1741, in the background, the hanged men were represented; now and in 1818, they do not appear. <br/>The first representation of this scene appears in London: Tonson, 1738 by Vanderbank."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1848VeneziaTondelli-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/122/1848VeneziaTondelli-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/122/1848VeneziaTondelli-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/122/1848VeneziaTondelli-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=122&image=1848VeneziaTondelli-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1848VeneziaTondelli-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "P. Bedini (copied after Francesco Novelli)",
+    "Engraver": "",
+    "Lithographer": "Kirchmayr",
+    "Title Caption": "... fece dare a Don Chisciotte ed al suo Ronzinante uno stramazzone sonoro...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Lithography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 512",
+    "Image Dimension": "156 x 104",
+    "Page Dimension": "261 x 175",
+    "Commentary": "In the foreground, in the beach of Barcelona, the Knight of the White Moon (Sansón Carrasco) defeats don Quixote.\nScene represented with the same basic composition since Savery (Dordrecht: Savery, 1657).\nDisproportionate figures.\nDrawing and lithograph of quite little quality.",
+    "Notes": "Bad copy after Francesco Novelli's plate XXXI for Venice: Alvisopoli, 1818 (and 1819); Bedini has eliminated the group of Sancho, the Viceroy and Antonio Moreno and several setting details.\nNovelli copied it after Bonard and Cars's illustration (Paris: Huart, 1733); also in Paris: David Fills Damonneville, 1741."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#535\">Kirchmayr</a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "In the foreground, in the beach of Barcelona, the Knight of the White Moon (Sansón Carrasco) defeats don Quixote. <br/>Scene represented with the same basic composition since Savery (Dordrecht: Savery, 1657). <br/>Disproportionate figures. <br/>Drawing and lithograph of quite little quality.",
+    "Notes": "Bad copy after Francesco Novelli's plate XXXI for Venice: Alvisopoli, 1818 (and 1819); Bedini has eliminated the group of Sancho, the Viceroy and Antonio Moreno and several setting details. <br/>Novelli copied it after Bonard and Cars's illustration (Paris: Huart, 1733); also in Paris: David Fills Damonneville, 1741."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

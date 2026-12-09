@@ -1,0 +1,118 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=25&orderBy=1",
+  "listing_page": 25,
+  "listing_position": 484,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1556&orderBy=1&page=1",
+  "gallery_image_count": 4
+ },
+ "edition_id": "1556",
+ "fields": {
+  "Year": "1870-C",
+  "Place": "London",
+  "Publisher": "Bell & Daldy",
+  "Title": "The Exemplary Novels",
+  "Author": "",
+  "Translator": "Walter K. Kelly",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Portrait of Cervantes designed by Vandergucht and engraved by John James Hinchliff. Same plate first engraved for London: Henry G. Bohn, 1855",
+  "Description": "Part of the Thomas F. Collison and Elizabeth Mason Collison Cervantes Collection donated by Bob and Malinda Wolter."
+ },
+ "fields_html": {
+  "Year": "<b>1870-C</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1556/1870-C-London-Bell-01-003-t.jpg\" target=\"_blank\">\n<i>The Exemplary Novels</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1556/1870-C-London-Bell-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1556&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1556.gif"
+ },
+ "edition_key": "1556",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1870-C-London-Bell-01-001-a.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1556/1870-C-London-Bell-01-001-a.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1556/1870-C-London-Bell-01-001-a.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1556/1870-C-London-Bell-01-001-a.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1556&image=1870-C-London-Bell-01-001-a.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1870-C-London-Bell-01-002-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1556/1870-C-London-Bell-01-002-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1556/1870-C-London-Bell-01-002-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1556/1870-C-London-Bell-01-002-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1556&image=1870-C-London-Bell-01-002-p.jpg"
+   },
+   "fields": {
+    "Image": "1870-C-London-Bell-01-002-p",
+    "Illustration No.": "1",
+    "Illustrator": "Vandergucht",
+    "Engraver": "John James Hinchliff",
+    "Lithographer": "",
+    "Title Caption": "Cervantes.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Burin engraving\nStipple / Crayon manner",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "116 x 83",
+    "Page Dimension": "",
+    "Commentary": "Portrait of Cervantes after William Kent's (London: Tonson, 1738).\nExcellent engraving.",
+    "Notes": "1 - Same plate first engraved for The Exemplary Novels (London: Henry G. Bohn, 1855)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#689\">John James Hinchliff</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Burin engraving<br/>Stipple / Crayon manner<br/>",
+    "Commentary": "Portrait of Cervantes after William Kent's (London: Tonson, 1738). <br/>Excellent engraving.",
+    "Notes": "1 - Same plate first engraved for <i>The Exemplary Novels</i> (London: Henry G. Bohn, 1855)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1870-C-London-Bell-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1556/1870-C-London-Bell-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1556/1870-C-London-Bell-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1556/1870-C-London-Bell-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1556&image=1870-C-London-Bell-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1870-C-London-Bell-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1556/1870-C-London-Bell-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1556/1870-C-London-Bell-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1556/1870-C-London-Bell-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1556&image=1870-C-London-Bell-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

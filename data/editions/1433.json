@@ -1,0 +1,1025 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=22&orderBy=1",
+  "listing_page": 22,
+  "listing_position": 430,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1433&orderBy=1&page=1",
+  "gallery_image_count": 26
+ },
+ "edition_id": "1433",
+ "fields": {
+  "Year": "1854",
+  "Place": "Madrid",
+  "Publisher": "Librería de Oliveres",
+  "Title": "Novelas ejemplares",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "a. Editions",
+  "References": "P53446",
+  "Library": "TAMU",
+  "Illustrations": "24 lithographs in 2 colors designed and lithographed by Domingo Valdivieso Henarejos, printed by J. J. Martínez (Madrid) and J. Donon (Madrid).",
+  "Description": ""
+ },
+ "fields_html": {
+  "Year": "<b>1854</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-001-t.jpg\" target=\"_blank\">\n<i>Novelas ejemplares</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1433&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1433.gif"
+ },
+ "edition_key": "1433",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1854-Madrid-Oliveres-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1854-Madrid-Oliveres-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1854-Madrid-Oliveres-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Y levantándose Diego Cortado abrazó á Rincón, y Rincón á él tierna y estrechamente.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 45",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "Rinconete y Cortadillo.",
+    "Notes": "1 - Printed by Lit. J. J. Martínez (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>Rinconete y Cortadillo</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1854-Madrid-Oliveres-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "y trabándoles de las manos, los presentó a Monipodio.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 24",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "Rinconete y Cortadillo.",
+    "Notes": "1 - Printed by Lit. J. J. Martínez (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>Rinconete y Cortadillo</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1854-Madrid-Oliveres-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Chiquiznaque y Maniferro no sabian si enojarse, ó si no.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 36",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "Rinconete y Cortadillo.",
+    "Notes": "1 - Printed by Lit. J. J. Martínez (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>Rinconete y Cortadillo</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1854-Madrid-Oliveres-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Soy caballero..._ Una sola joya tengo que la estimo mas que á la vida.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 59",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Little Gypsy Girl (La Gitanilla).",
+    "Notes": "1 - Printed by Lit. J. J. Martínez (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Little Gypsy Girl</i> (<i>La Gitanilla</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1854-Madrid-Oliveres-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Por ventura es poeta?_a serlo forzosamente habia de ser por ventura.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 64",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Little Gypsy Girl (La Gitanilla).",
+    "Notes": "1 - Printed by Lit. J. J. Martínez (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Little Gypsy Girl</i> (<i>La Gitanilla</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1854-Madrid-Oliveres-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Victor, victor el grande Andrés!",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 77",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Little Gypsy Girl (La Gitanilla).",
+    "Notes": "1 - Printed by Lit. J. J. Martínez (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Little Gypsy Girl</i> (<i>La Gitanilla</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1854-Madrid-Oliveres-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Y arremetiendo al soldado con mucha presteza y mas colera le arranco su misma espada de la vaina y se la envaino en el cuerpo.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 94",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Little Gypsy Girl (La Gitanilla).",
+    "Notes": "1 - Printed by Lit. J. J. Martínez (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Little Gypsy Girl</i> (<i>La Gitanilla</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1854-Madrid-Oliveres-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Id con Dios, que pues vais enamorado, como imagino, grandes cosas me prometo de vuestras hazañas.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 113",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Spanish-English Lady (La española inglesa).",
+    "Notes": "1 - Printed by Lit. J. J. Martínez (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Spanish-English Lady</i> (<i>La española inglesa</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1854-Madrid-Oliveres-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Detente Isabela, detente que mientras yo fuere vivo no puedes tú ser religiosa.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 139",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Spanish-English Lady (La española inglesa).",
+    "Notes": "1 - Printed by Lit. J. J. Martínez (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Spanish-English Lady</i> (<i>La española inglesa</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1854-Madrid-Oliveres-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "traidores pueden poco aunque sean muchos.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 148",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Lady Cornelia (La señora Cornelia).",
+    "Notes": "1 - Printed by Lit. J. J. Martínez (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Lady Cornelia</i> (<i>La señora Cornelia</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1854-Madrid-Oliveres-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "soy taimada, y sé do me aprieta el zapato.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 165",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Lady Cornelia (La señora Cornelia).",
+    "Notes": "1 - Printed by Lit. J. J. Martínez (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Lady Cornelia</i> (<i>La señora Cornelia</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1854-Madrid-Oliveres-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Arremetió Rodolfo con Leocadia, y cogiedola en brazos, dió á huir con ella.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 182",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Force of Blood (La fuerza de la sangre).",
+    "Notes": "1 - Printed by Lit. J. J. Martínez (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Force of Blood</i> (<i>La fuerza de la sangre</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1854-Madrid-Oliveres-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Esta desmayada que en los brazos tengo es tu verdadera esposa.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 198",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Force of Blood (La fuerza de la sangre).",
+    "Notes": "1 - Printed by Lit. de J. Donon (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Force of Blood</i> (<i>La fuerza de la sangre</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1854-Madrid-Oliveres-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Casármehe con ella, encerraréla haréla á mis mañas.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 204",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Jealous Extremaduran (El celoso extremeño).",
+    "Notes": "1 - Printed by Lit. de J. Donon (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Jealous Extremaduran</i> (<i>El celoso extremeño</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1854-Madrid-Oliveres-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Le parecia que se estremecia, y ella quedó mortál.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 221",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Jealous Extremaduran (El celoso extremeño).",
+    "Notes": "1 - Printed by Lit. de J. Donon (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Jealous Extremaduran</i> (<i>El celoso extremeño</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1854-Madrid-Oliveres-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Me quedé como estatua sin voz ni movimiento.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 241",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Liberal Lover (El amante liberal).",
+    "Notes": "1 - Printed by Lit. de J. Donon (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Liberal Lover</i> (<i>El amante liberal</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1854-Madrid-Oliveres-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Descubrió un rostro que deslumbró los ojos y alegró los corazones de los circunstantes.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 252",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Liberal Lover (El amante liberal).",
+    "Notes": "1 - Printed by Lit. de J. Donon (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Liberal Lover</i> (<i>El amante liberal</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1854-Madrid-Oliveres-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Y el Cadi le pidio le pusiese las manos sobre la cabeza.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 275",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Liberal Lover (El amante liberal).",
+    "Notes": "1 - Printed by Lit. de J. Donon (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Liberal Lover</i> (<i>El amante liberal</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1854-Madrid-Oliveres-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Bagages del ejercito de satanas alojados en el meson del infierno.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 291",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Glass Licentiate (El licenciado vidriera).",
+    "Notes": "1 - Printed by Lit. de J. Donon (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Glass Licentiate</i> (<i>El licenciado vidriera</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1854-Madrid-Oliveres-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Unos llorando de verse robados, otros riendo de ver los estraños trajes de los otros.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 319",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Two Damsels (Las dos doncellas).",
+    "Notes": "1 - Printed by Lit. de J. Donon (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Two Damsels</i> (<i>Las dos doncellas</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1854-Madrid-Oliveres-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Que color, que flaqueza es esa?",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 345",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Deceitful Marriage (El casamiento engañoso).",
+    "Notes": "1 - Printed by Lit. de J. Donon (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Deceitful Marriage</i> (<i>El casamiento engañoso</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1854-Madrid-Oliveres-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Ea tu intencion limpia aunque la lengua no lo parezca.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 365",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Dialogue of the Dogs (El coloquio de los perros).",
+    "Notes": "1 - Printed by Lit. de J. Donon (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Dialogue of the Dogs</i> (<i>El coloquio de los perros</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1854-Madrid-Oliveres-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "Digo, doncella, que no solamente os pueden llamar ilustre sino ilustrisima.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 452",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Illustrious Kitchen-Maid (La ilustre fregona).",
+    "Notes": "1 - Printed by Lit. de J. Donon (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Illustrious Kitchen-Maid</i> (<i>La ilustre fregona</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1854-Madrid-Oliveres-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1433/1854-Madrid-Oliveres-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1433/1854-Madrid-Oliveres-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1433/1854-Madrid-Oliveres-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1433&image=1854-Madrid-Oliveres-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1854-Madrid-Oliveres-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Domingo Valdivieso Henarejos",
+    "Engraver": "",
+    "Lithographer": "Domingo Valdivieso Henarejos",
+    "Title Caption": "V. se vuelva á poner su cadena caballero y mirenos con mejores ojos.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "Printed in black on sepia background with reserves in white",
+    "Volume": "I",
+    "Page Number": "f.p. 480",
+    "Image Dimension": "160 x 105",
+    "Page Dimension": "235 x 145",
+    "Commentary": "The Pretended Aunt (La tía fingida).",
+    "Notes": "1 - Printed by Lit. de J. Donon (Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#713\">Domingo Valdivieso Henarejos</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#713\">Domingo Valdivieso Henarejos</a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "<i>The Pretended Aunt</i> (<i>La tía fingida</i>)."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

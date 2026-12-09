@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=31&orderBy=1",
+  "listing_page": 31,
+  "listing_position": 617,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1587&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "1587",
+ "fields": {
+  "Year": "1899",
+  "Place": "New York",
+  "Publisher": "Puck",
+  "Title": "Our Don Quixote",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "F",
+  "Index": "f. Albums and Engravings",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Color lithograph by Louis Dalrymple;political cartoon depicting Don Quixote in a donkey as anti-trust guff attacking the trust windmills.",
+  "Description": "Vol. 46, n. 1180, October 18th, 1899."
+ },
+ "fields_html": {
+  "Year": "<b>1899</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1587/1899-New-York-Puck-01-001-t.jpg\" target=\"_blank\">\n<i>Our Don Quixote</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1587/1899-New-York-Puck-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1587&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1587.gif"
+ },
+ "edition_key": "1587",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1899-New-York-Puck-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1587/1899-New-York-Puck-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1587/1899-New-York-Puck-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1587/1899-New-York-Puck-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1587&image=1899-New-York-Puck-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1899-New-York-Puck-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1587/1899-New-York-Puck-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1587/1899-New-York-Puck-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1587/1899-New-York-Puck-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1587&image=1899-New-York-Puck-01-002.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

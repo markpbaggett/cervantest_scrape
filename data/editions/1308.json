@@ -1,0 +1,636 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=11&orderBy=1",
+  "listing_page": 11,
+  "listing_position": 201,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1308&orderBy=1&page=1",
+  "gallery_image_count": 21
+ },
+ "edition_id": "1308",
+ "fields": {
+  "Year": "1783",
+  "Place": "Dublin",
+  "Publisher": "Printed by Daniel Graisberry for Price et al",
+  "Title": "The History and Adventures of the Renowned Don Quixote",
+  "Author": "",
+  "Translator": "T. Smollett",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "4",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "S372; P52497; A42; RR466",
+  "Library": "TAMU",
+  "Illustrations": "12 chapter illustrations after Charles-Antoine Coypel´s designs newly-engraved by unknown engraver after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée & Merkus, 1755.",
+  "Description": "Ex libris Ramón Areny."
+ },
+ "fields_html": {
+  "Year": "<b>1783</b>",
+  "Publisher": "Printed by Daniel Graisberry for Price <i>et al</i>",
+  "Title": "<i>The History and Adventures of the Renowned Don Quixote</i>"
+ },
+ "links": {
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1308&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1308.gif"
+ },
+ "edition_key": "1308",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1783-Dublin-Graisberry-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-01-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1783-Dublin-Graisberry-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1783-Dublin-Graisberry-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1783-Dublin-Graisberry-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1783-Dublin-Graisberry-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote conducted by Love & Folly sets as a Knight Errant.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 8",
+    "Image Dimension": "122 x 75",
+    "Page Dimension": "180 [162] x 108",
+    "Commentary": "Don Quixote's first sally allegorical representation.\nDon Quixote, mounted on Rocinante, protected by Folly (with the barber basin and a jester scepter) and Love (Cupid holding a torch touching don Quixote's heart and pointing to Dulcinea).\nDulcinea appears as a French Lady carrying wheat, as Sancho refers in chapter 31:1.\nIn the background, a windmill half-transformed into a giant (8:1) and a flock of sheep with lances (18:1).\nDrawing and engraving poor.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée & Merkus, 1755.\n2 - Plate 1."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote's first sally allegorical representation. <br/>Don Quixote, mounted on Rocinante, protected by Folly (with the barber basin and a jester scepter) and Love (Cupid holding a torch touching don Quixote's heart and pointing to Dulcinea). <br/>Dulcinea appears as a French Lady carrying wheat, as Sancho refers in chapter 31:1. <br/>In the background, a windmill half-transformed into a giant (8:1) and a flock of sheep with lances (18:1). <br/>Drawing and engraving poor.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée &amp; Merkus, 1755. <br/>2 - Plate 1."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1783-Dublin-Graisberry-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1783-Dublin-Graisberry-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote dubbed a Knight by the Innkeeper.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 21",
+    "Image Dimension": "122 x 75",
+    "Page Dimension": "180 [165] x 108",
+    "Commentary": "Accurate to Cervantes' text, the innkeeper, holding a sword and a book, knights don Quixote, knelt before him.\nDoña Tolosa holds don Quixote's sword and doña Molinera a shield (it should be don Quixote's spurs).\nIt also appears the boy with a candle.\nTwo other women (the one next to a well is very remarkable), do not belong to Cervantes' text.\nDrawing and engraving are acceptable, but poor.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée & Merkus, 1755.\n2 - Plate 2."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Accurate to Cervantes' text, the innkeeper, holding a sword and a book, knights don Quixote, knelt before him. <br/>Doña Tolosa holds don Quixote's sword and doña Molinera a shield (it should be don Quixote's spurs). <br/>It also appears the boy with a candle. <br/>Two other women (the one next to a well is very remarkable), do not belong to Cervantes' text. <br/>Drawing and engraving are acceptable, but poor.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée &amp; Merkus, 1755. <br/>2 - Plate 2."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1783-Dublin-Graisberry-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1783-Dublin-Graisberry-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote takes the Barber's Bason for Mambrino's Helmet.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 162",
+    "Image Dimension": "122 x 75",
+    "Page Dimension": "180 [167] x 108",
+    "Commentary": "In the foreground, don Quixote, with great dignity, puts the barber basin on his head, while Sancho Panza laughs.\nIn the background, the barber running away and leaving his mule fallen.\nTwo women (not accurate to Cervantes' text) observe the scene.\nPoor drawing and engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée & Merkus, 1755.\n2 - Plate 3."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote, with great dignity, puts the barber basin on his head, while Sancho Panza laughs. <br/>In the background, the barber running away and leaving his mule fallen. <br/>Two women (not accurate to Cervantes' text) observe the scene. <br/>Poor drawing and engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée &amp; Merkus, 1755. <br/>2 - Plate 3."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1783-Dublin-Graisberry-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1783-Dublin-Graisberry-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Sancho in despair for the loss of his Ass which Giles de Passamont had stolen.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.2 SP’s donkey is stolen",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 187",
+    "Image Dimension": "122 x 75",
+    "Page Dimension": "180 [157] x 108",
+    "Commentary": "In the foreground, Sancho wakes up and discovers that Ginés de Pasamonte has stolen his donkey; Don Quixote observes him with astonishment.\nIn the background, Ginés de Pasamonte running away with the donkey, although in Cervantes' text it is said: \"y antes que amaneciese se halló bien lejos de poder ser hallado\" (23:1).\nThe complete description of this scene (the saddle on four stakes) appears in chapter 4:2.\nAcceptable drawing and engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée & Merkus, 1755.\n2 - Plate 4."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.2 SP’s donkey is stolen<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, Sancho wakes up and discovers that Ginés de Pasamonte has stolen his donkey; Don Quixote observes him with astonishment. <br/>In the background, Ginés de Pasamonte running away with the donkey, although in Cervantes' text it is said: \"y antes que amaneciese se halló bien lejos de poder ser hallado\" (23:1). <br/>The complete description of this scene (the saddle on four stakes) appears in chapter 4:2. <br/>Acceptable drawing and engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée &amp; Merkus, 1755. <br/>2 - Plate 4."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1783-Dublin-Graisberry-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1783-Dublin-Graisberry-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 10,
+   "filename": "1783-Dublin-Graisberry-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1783-Dublin-Graisberry-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "The false Princess of Micomicon solicits Don Quixote to restore her to her Kingdom.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 24",
+    "Image Dimension": "122 x 75",
+    "Page Dimension": "180 [157] x 108",
+    "Commentary": "The scene is resolved with the basic composition.\nMicomicona (Dorotea) kneels down before don Quixote and the knight tries to prevent her from doing it.\nThe barber, also knelt and disguised with a beard (ox tail), laughs, while Sancho holds the barber basin.\nBehind the trees, the priest and Cardenio are hidden.\nAcceptable drawing and engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée & Merkus, 1755.\n2 - Plate 5."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The scene is resolved with the basic composition. <br/>Micomicona (Dorotea) kneels down before don Quixote and the knight tries to prevent her from doing it. <br/>The barber, also knelt and disguised with a beard (ox tail), laughs, while Sancho holds the barber basin. <br/>Behind the trees, the priest and Cardenio are hidden. <br/>Acceptable drawing and engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée &amp; Merkus, 1755. <br/>2 - Plate 5."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1783-Dublin-Graisberry-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1783-Dublin-Graisberry-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote fastened to a Window by Maritornes.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 193",
+    "Image Dimension": "122 x 75",
+    "Page Dimension": "180 [157] x 108",
+    "Commentary": "Four travelers (four in the text, only two in the illustration) arrive to the inn and Rocinante begins to move to smell one of the mares, leaving don Quixote almost hanged by his hand tied to a window, but he has not fallen yet.\nDrawing and engraving are acceptable.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée & Merkus, 1755.\n2 - Plate 6."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Four travelers (four in the text, only two in the illustration) arrive to the inn and Rocinante begins to move to smell one of the mares, leaving don Quixote almost hanged by his hand tied to a window, but he has not fallen yet. <br/>Drawing and engraving are acceptable.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée &amp; Merkus, 1755. <br/>2 - Plate 6."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1783-Dublin-Graisberry-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-03-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 13,
+   "filename": "1783-Dublin-Graisberry-03-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-03-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-03-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-03-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-03-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 14,
+   "filename": "1783-Dublin-Graisberry-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1783-Dublin-Graisberry-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote mistakes the Puppets for Moors.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 204",
+    "Image Dimension": "122 x 75",
+    "Page Dimension": "180 [172] x 108",
+    "Commentary": "Don Quixote attacking and destroying Maese Pedro's theater and puppets; on the left, the innkeeper and others; on the right, Sancho, the broken theater and others.\nMaese Pedro appears from inside the theater and his servant running away.\nDrawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée & Merkus, 1755.\n2 - Plate without number."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote attacking and destroying Maese Pedro's theater and puppets; on the left, the innkeeper and others; on the right, Sancho, the broken theater and others. <br/>Maese Pedro appears from inside the theater and his servant running away. <br/>Drawing and engraving are quite acceptable.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée &amp; Merkus, 1755. <br/>2 - Plate without number."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1783-Dublin-Graisberry-03-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-03-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-03-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-03-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-03-004.jpg"
+   },
+   "fields": {
+    "Image": "1783-Dublin-Graisberry-03-004",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote sends Sancho to the Dutchess to demand permission to see Her.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 230",
+    "Image Dimension": "122 x 75",
+    "Page Dimension": "180 [162] x 108",
+    "Commentary": "Sancho, pointing to don Quixote, introduces him to the Duchess, who rides a white horse and holds a goshawk (accurate to Cervantes' text).\nQuite acceptable engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée & Merkus, 1755.\n2 - Plate without number."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Sancho, pointing to don Quixote, introduces him to the Duchess, who rides a white horse and holds a goshawk (accurate to Cervantes' text). <br/>Quite acceptable engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée &amp; Merkus, 1755. <br/>2 - Plate without number."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1783-Dublin-Graisberry-03-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-03-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-03-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-03-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-03-005.jpg"
+   },
+   "fields": {
+    "Image": "1783-Dublin-Graisberry-03-005",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote attended by the Maid Servants of the Dutchess.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 235",
+    "Image Dimension": "122 x 75",
+    "Page Dimension": "180 [162] x 108",
+    "Commentary": "Several Duchess' maidens help don Quixote to get dressed; aside, Sancho talking to a pair of maidens.\nRich setting (Dukes' palace).\nQuite acceptable engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée & Merkus, 1755.\n2 - Plate without number."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Several Duchess' maidens help don Quixote to get dressed; aside, Sancho talking to a pair of maidens. <br/>Rich setting (Dukes' palace). <br/>Quite acceptable engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée &amp; Merkus, 1755. <br/>2 - Plate without number."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1783-Dublin-Graisberry-03-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-03-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-03-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-03-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-03-006.jpg"
+   },
+   "fields": {
+    "Image": "1783-Dublin-Graisberry-03-006",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Cowardice of Sancho at a Boar-hunting.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 267",
+    "Image Dimension": "122 x 75",
+    "Page Dimension": "180 [173] x 108",
+    "Commentary": "In the center of the composition, don Quixote driving his sword into an enormous wild boar surrounded by hunting dogs.\nIn the background, the Duke embracing the Duchess.\nIn the foreground, but just at one side, the humorous part: Sancho runs away climbing up a tree.\nQuite acceptable engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée & Merkus, 1755.\n2 - Plate without number."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the center of the composition, don Quixote driving his sword into an enormous wild boar surrounded by hunting dogs. <br/>In the background, the Duke embracing the Duchess. <br/>In the foreground, but just at one side, the humorous part: Sancho runs away climbing up a tree. <br/>Quite acceptable engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée &amp; Merkus, 1755. <br/>2 - Plate without number."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1783-Dublin-Graisberry-04-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-04-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-04-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-04-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-04-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 19,
+   "filename": "1783-Dublin-Graisberry-04-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-04-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-04-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-04-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-04-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 20,
+   "filename": "1783-Dublin-Graisberry-04-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-04-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-04-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-04-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-04-003.jpg"
+   },
+   "fields": {
+    "Image": "1783-Dublin-Graisberry-04-003",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote & Sancho mounted on a Wooden Horse imagine they are carried through the Air to succour the injured Doloris.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 27",
+    "Image Dimension": "122 x 75",
+    "Page Dimension": "180 [162] x 108",
+    "Commentary": "Don Quixote and Sancho mounted on Clavileño while several servants simulate its flight with bellows and torches; one of them has lighted its fuse.\nThe Duke and Duchess observe the scene.\nQuite acceptable engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée & Merkus, 1755.\n2 - Plate without number."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho mounted on Clavileño while several servants simulate its flight with bellows and torches; one of them has lighted its fuse. <br/>The Duke and Duchess observe the scene. <br/>Quite acceptable engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée &amp; Merkus, 1755. <br/>2 - Plate without number."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1783-Dublin-Graisberry-04-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1308/1783-Dublin-Graisberry-04-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1308/1783-Dublin-Graisberry-04-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1308/1783-Dublin-Graisberry-04-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1308&image=1783-Dublin-Graisberry-04-004.jpg"
+   },
+   "fields": {
+    "Image": "1783-Dublin-Graisberry-04-004",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Sancho's Entry into the Isle of Barataria.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 SP arrives to Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 55",
+    "Image Dimension": "122 x 75",
+    "Page Dimension": "180 [162] x 108",
+    "Commentary": "Sancho, in Turkish clothes, is taken over shoulders through Barataria Island streets; several figures observe him from windows, stairs, walls, towers and balconies.\nQuite acceptable engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée & Merkus, 1755.\n2 - Plate without number."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 SP arrives to Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Sancho, in Turkish clothes, is taken over shoulders through Barataria Island streets; several figures observe him from windows, stairs, walls, towers and balconies. <br/>Quite acceptable engraving.",
+    "Notes": "1 - Copied with caption in English after Haia: P. Gosse y A. Moetjens, 1744, or Amsterdam y Leipzig: Arkstée &amp; Merkus, 1755. <br/>2 - Plate without number."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=36&orderBy=1",
+  "listing_page": 36,
+  "listing_position": 719,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1642&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "1642",
+ "fields": {
+  "Year": "1912",
+  "Place": "Londres",
+  "Publisher": "Thomas Nelson & Sons",
+  "Title": "Novelas ejemplares",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "12mo",
+  "Index": "a. Editions",
+  "References": "P53483",
+  "Library": "TAMU",
+  "Illustrations": "Includes 1 frontispiece in color, depicting Gitanilla; signed but unknown.",
+  "Description": "Texts in Spanish; it includes only La gitanilla, Rinconete y Cortadillo, El licenciado Vidriera, La fuerza de la sangre, La ilustre fregona and also La tía fingida."
+ },
+ "fields_html": {
+  "Year": "<b>1912</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1642/1912-London-Nelson-01-002.jpg\" target=\"_blank\">\n<i>Novelas ejemplares</i></a>",
+  "Description": "Texts in Spanish; it includes only <i>La gitanilla, Rinconete y Cortadillo, El licenciado Vidriera, La fuerza de la sangre, La ilustre fregona</i> and also <i>La tía fingida</i>."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1642/1912-London-Nelson-01-002.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1642&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1642.gif"
+ },
+ "edition_key": "1642",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1912-London-Nelson-01-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1642/1912-London-Nelson-01-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1642/1912-London-Nelson-01-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1642/1912-London-Nelson-01-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1642&image=1912-London-Nelson-01-001.jpg"
+   },
+   "fields": {
+    "Image": "1912-London-Nelson-01-001",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Little Gipsy (La gitanilla)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "110 x 90",
+    "Page Dimension": "149 x 95",
+    "Commentary": "The Little Gipsy (La gitanilla).",
+    "Notes": "1 - The illustration is signed, but the signature is unreadable."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "The Little Gipsy (<i>La gitanilla</i>)",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "The Little Gipsy (<i>La gitanilla</i>)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1912-London-Nelson-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1642/1912-London-Nelson-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1642/1912-London-Nelson-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1642/1912-London-Nelson-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1642&image=1912-London-Nelson-01-002.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1912-London-Nelson-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1642/1912-London-Nelson-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1642/1912-London-Nelson-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1642/1912-London-Nelson-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1642&image=1912-London-Nelson-01-003.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

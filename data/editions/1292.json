@@ -1,0 +1,2273 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=36&orderBy=1",
+  "listing_page": 36,
+  "listing_position": 713,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1292&orderBy=1&page=1",
+  "gallery_image_count": 56
+ },
+ "edition_id": "1292",
+ "fields": {
+  "Year": "c1910",
+  "Place": "Stuttgart",
+  "Publisher": "Gustav Weise's Verlag",
+  "Title": "Leben und Taten des scharfsinningen Edlen don Quixote",
+  "Author": "",
+  "Translator": "Ludwig Tieck",
+  "Editor": "Paul Heildelbach",
+  "Lang.": "GER",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains four color chapter illustrations and 49 b/w illustrations (4 chapter illus. and 45 vignettes) by Willy Planck. Also in Amsterdam: H. J. W. Becht, c1900 (only b/w illus.), and in Torino: Paravia, 1912 (including illustrations in color and b/w).",
+  "Description": "Abridged edition."
+ },
+ "fields_html": {
+  "Year": "<b>c1910</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-003-t.jpg\" target=\"_blank\">\n<i>Leben und Taten des scharfsinningen Edlen don Quixote</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1292&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1292.gif"
+ },
+ "edition_key": "1292",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "c1910-Hamburg-np-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 DQ’s second sally with Sancho",
+    "Illustration Type": "Front cover",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "202 x 150",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Canonical image of don Quixote mounted on Rocinante and accompanied by Sancho on his donkey; several windmills in background.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 DQ’s second sally with Sancho<br/>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "c1910-Hamburg-np-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote at his library",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration\nFrontispiece",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "150 x 100",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote reading chivalric books at his library and holding his sword.\nWell-known scene, but resolved with personality; notice the atmosphere of the room and don Quixote's expression.\nRemarkable drawing style.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>Frontispiece<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote reading chivalric books at his library and holding his sword. <br/>Well-known scene, but resolved with personality; notice the atmosphere of the room and don Quixote's expression. <br/>Remarkable drawing style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "c1910-Hamburg-np-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "c1910-Hamburg-np-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "c1910-Hamburg-np-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-005.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Alonso Quijano's food",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "1",
+    "Image Dimension": "40 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Alonso Quijano's food.\nGood drawing style; illustration resolved with picturesque realism.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Alonso Quijano's food. <br/>Good drawing style; illustration resolved with picturesque realism."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "c1910-Hamburg-np-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-006.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Rocinante",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "2",
+    "Image Dimension": "90 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote trying to decide the name of his horse (Rocinante).\nGood drawing style; illustration resolved with picturesque realism.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote trying to decide the name of his horse (Rocinante). <br/>Good drawing style; illustration resolved with picturesque realism."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "c1910-Hamburg-np-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-007.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dulcinea",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "3",
+    "Image Dimension": "227 x 155",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Composition with Dulcinea's portrait (very \"Spanish\") and a heart pierced by an arrow.\nGood drawing style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.3 AQ names self DQ, his horse (Rocinante), and lady (Dulcinea)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Composition with Dulcinea's portrait (very \"Spanish\") and a heart pierced by an arrow. <br/>Good drawing style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "c1910-Hamburg-np-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-008.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote begins his first sally",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "5",
+    "Image Dimension": "87 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote, mounted on Rocinante and completely armed, leaves his house in search of adventures.\nGood drawing style, with picturesque realism.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante and completely armed, leaves his house in search of adventures. <br/>Good drawing style, with picturesque realism."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "c1910-Hamburg-np-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-009.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's dinner at the inn",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.4. DQ’s dinner at inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "7",
+    "Image Dimension": "95 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote, unable to remove his helmet, is helped to eat and drink by the party girls (doña Tolosa and doña Molinera) and the innkeeper.\nGood drawing style; illustration resolved with picturesque realism.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.4. DQ’s dinner at inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, unable to remove his helmet, is helped to eat and drink by the party girls (doña Tolosa and doña Molinera) and the innkeeper. <br/>Good drawing style; illustration resolved with picturesque realism."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "c1910-Hamburg-np-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-010.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's vigil of arms",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 DQ at inn\n3.2 Vigil of arms",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "11",
+    "Image Dimension": "150 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote at the inn court during the vigil of his arms (placed on a water trough/well).\nGood drawing style; illustration resolved with picturesque realism and with good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 DQ at inn<br/>3.2 Vigil of arms<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote at the inn court during the vigil of his arms (placed on a water trough/well). <br/>Good drawing style; illustration resolved with picturesque realism and with good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "c1910-Hamburg-np-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-011.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote encounters the merchants from Toledo",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.4 Adventure of the merchants from Toledo",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "15",
+    "Image Dimension": "68 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote encounters a group of silk merchants from Toledo.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.4 Adventure of the merchants from Toledo<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote encounters a group of silk merchants from Toledo. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "c1910-Hamburg-np-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-012.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote rescued by Pedro Alonso",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 5",
+    "Subject": "5.2 DQ rescued by Pedro Alonso",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "17",
+    "Image Dimension": "50 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote, lying on Pedro Alonso's mule, is taken back home; Rocinante follows them carrying don Quixote's arms.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.2 DQ rescued by Pedro Alonso<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, lying on Pedro Alonso's mule, is taken back home; Rocinante follows them carrying don Quixote's arms. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "c1910-Hamburg-np-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-013.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The housekeeper burning don Quixote's books",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "7.1 Burning of DQ’s books",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "21",
+    "Image Dimension": "77 x 70",
+    "Page Dimension": "202 x 150",
+    "Commentary": "The housekeeper burns don Quixote's chivalric books.\nGood drawing style and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.1 Burning of DQ’s books<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The housekeeper burns don Quixote's chivalric books. <br/>Good drawing style and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "c1910-Hamburg-np-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-014.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the windmills",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "24",
+    "Image Dimension": "85 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote and Sancho discover several windmills.\nDutch windmills, not Spanish.\nGood drawing style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho discover several windmills. <br/>Dutch windmills, not Spanish. <br/>Good drawing style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "c1910-Hamburg-np-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-015.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated by the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "25",
+    "Image Dimension": "150 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote fallen on the ground with Rocinante after attacking the windmill.\nWell-known scene.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote fallen on the ground with Rocinante after attacking the windmill. <br/>Well-known scene. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "c1910-Hamburg-np-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-016.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote followed by Sancho eating",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "29",
+    "Image Dimension": "40 x 70",
+    "Page Dimension": "202 x 150",
+    "Commentary": "After the adventure with the windmill, don Quixote and Sancho pursue their journey; Sancho follows his master eating and drinking.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "After the adventure with the windmill, don Quixote and Sancho pursue their journey; Sancho follows his master eating and drinking. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "c1910-Hamburg-np-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-017.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Benedictine monks and the carriage of the Basque ladies",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.3 Episode with friars of St. Benedict\n8.4 Adventure with the Basque",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "30",
+    "Image Dimension": "35 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "A pair of Benedictine monks on their mules and holding parasols followed by a carriage.\nGood drawing style and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.3 Episode with friars of St. Benedict<br/>8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "A pair of Benedictine monks on their mules and holding parasols followed by a carriage. <br/>Good drawing style and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "c1910-Hamburg-np-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-018.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho lying on the ground defeated by the Yangüeses",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "36",
+    "Image Dimension": "103 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "After being beaten by a group of Yangüeses, don Quixote and Sancho remain fallen on the ground unable to stand up; Rocinante too.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "After being beaten by a group of Yangüeses, don Quixote and Sancho remain fallen on the ground unable to stand up; Rocinante too. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "c1910-Hamburg-np-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-019.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote observes Sancho's blanketing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 42",
+    "Image Dimension": "150 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote, standing on Rocinante and leaned on the inn wall, observes Sancho's blanketing.\nWell-known scene.\nGood drawing style; illustration resolved with picturesque realism.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, standing on Rocinante and leaned on the inn wall, observes Sancho's blanketing. <br/>Well-known scene. <br/>Good drawing style; illustration resolved with picturesque realism."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "c1910-Hamburg-np-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-020.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote explaining the armies to Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "44",
+    "Image Dimension": "60 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote, mounted on Rocinante, explains to Sancho the composition of both armies while pointing to a flock of sheep.\nGood drawing style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, explains to Sancho the composition of both armies while pointing to a flock of sheep. <br/>Good drawing style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "c1910-Hamburg-np-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-021.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the flock of sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "47",
+    "Image Dimension": "80 x 108",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a flock of sheep; in the background, several shepherds throwing stones against him.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against a flock of sheep; in the background, several shepherds throwing stones against him. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "c1910-Hamburg-np-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-022.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The barber wearing his basin on the head",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.2 Encounter with barber",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "55",
+    "Image Dimension": "66 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "A barber mounted on his mule and wearing his basin on his head.\nGood drawing style; illustration resolved with picturesque realism.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.2 Encounter with barber<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "A barber mounted on his mule and wearing his basin on his head. <br/>Good drawing style; illustration resolved with picturesque realism."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "c1910-Hamburg-np-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-023.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the galley slaves",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)\n22.2 Dialogue with galeotes\n22.3 Encounter with Ginés de Pasamonte",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "57",
+    "Image Dimension": "78 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote asking the galley slaves (Ginés de Pasamonte among them) about their crimes; also in the scene, Sancho and several officers on horseback and armed.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>22.2 Dialogue with galeotes<br/>22.3 Encounter with Ginés de Pasamonte<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote asking the galley slaves (Ginés de Pasamonte among them) about their crimes; also in the scene, Sancho and several officers on horseback and armed. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "c1910-Hamburg-np-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-024.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Ginés de Pasamonte steals Sancho's donkey",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.2 SP’s donkey is stolen",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "61",
+    "Image Dimension": "65 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "In Sierra Morena, Ginés de Pasamonte steals Sancho's donkey while he and don Quixote are sleeping.\nThe illustration does not follow Sancho's explanation (chapter 4:2).\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.2 SP’s donkey is stolen<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, Ginés de Pasamonte steals Sancho's donkey while he and don Quixote are sleeping. <br/>The illustration does not follow Sancho's explanation (chapter 4:2). <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "c1910-Hamburg-np-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-025.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote finds the place for his love penance in Sierra Morena",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea\n25.6 DQ frees Rocinante",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "65",
+    "Image Dimension": "150 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote finds the place to perform his love penance in Sierra Morena; Sancho observes him.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>25.6 DQ frees Rocinante<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote finds the place to perform his love penance in Sierra Morena; Sancho observes him. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "c1910-Hamburg-np-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-026.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho leaves for El Toboso",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.4 SP’s embassy to Dulcinea;\n25.5 DQ performs mad acts",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "70",
+    "Image Dimension": "86 x 80",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Sancho, mounted on Rocinante, leaves for El Toboso while don Quixote begins his love penance (some somersaults).\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.4 SP’s embassy to Dulcinea;<br/>25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho, mounted on Rocinante, leaves for El Toboso while don Quixote begins his love penance (some somersaults). <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "c1910-Hamburg-np-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-027.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Princess Micomicona, the barber and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.2 Dorotea becomes princess Micomicona",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "73",
+    "Image Dimension": "48 x 114",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Dorotea (as Princess Micomicona), the barber (as her squire with a fake beard) and Sancho go in search of don Quixote.\nGood drawing style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.2 Dorotea becomes princess Micomicona<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Dorotea (as Princess Micomicona), the barber (as her squire with a fake beard) and Sancho go in search of don Quixote. <br/>Good drawing style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "c1910-Hamburg-np-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-028.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Princess Micomicona knelt before don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "76",
+    "Image Dimension": "110 x 115",
+    "Page Dimension": "202 x 150",
+    "Commentary": "In Sierra Morena, Princess Micomicona (Dorotea) kneels before don Quixote begging for his help.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, Princess Micomicona (Dorotea) kneels before don Quixote begging for his help. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "c1910-Hamburg-np-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-029.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho embracing his donkey",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.2 Recovery of Sancho´s donkey",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "82",
+    "Image Dimension": "45 x 50",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Sancho embraces his donkey after recovering it; in the background, Ginés de Pasamonte running away.\nTender scene.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.2 Recovery of Sancho´s donkey<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho embraces his donkey after recovering it; in the background, Ginés de Pasamonte running away. <br/>Tender scene. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "c1910-Hamburg-np-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-030.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho asking for help",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "84",
+    "Image Dimension": "60 x 80",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Sancho looking for someone to help his master (fighting with wineskins/giant).\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho looking for someone to help his master (fighting with wineskins/giant). <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "c1910-Hamburg-np-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-031.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-031",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote fighting with the wineskins",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "85",
+    "Image Dimension": "150 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote, asleep and with a blanket around his arm, attacks several wineskins at the inn.\nWell-known scene, but remarkable figure.\nGood drawing style and good use of black & white contrast; very expressive.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, asleep and with a blanket around his arm, attacks several wineskins at the inn. <br/>Well-known scene, but remarkable figure. <br/>Good drawing style and good use of black &amp; white contrast; very expressive."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "c1910-Hamburg-np-01-032.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-032.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-032.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-032.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-032.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-032",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The barber and the priest as enchanters",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "90",
+    "Image Dimension": "78 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "The barber and the priest, disguised as enchanters, follow the ox-cart with the cage where don Quixote has been \"enchanted\".\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": "1 - The illustration has been divided in two vignettes, this and the next one."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The barber and the priest, disguised as enchanters, follow the ox-cart with the cage where don Quixote has been \"enchanted\". <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "c1910-Hamburg-np-01-033.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-033.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-033.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-033.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-033.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-033",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote enchanted in a cage",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "91",
+    "Image Dimension": "78 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote is taken back home \"enchanted\" into a cage on an ox-cart; Sancho follows him and two officers on horseback escort them.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": "1 - The illustration has been divided in two vignettes, this and the previous one."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote is taken back home \"enchanted\" into a cage on an ox-cart; Sancho follows him and two officers on horseback escort them. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "c1910-Hamburg-np-01-034.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-034.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-034.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-034.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-034.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-034",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho begin their third sally",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 Third sally",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "100",
+    "Image Dimension": "52 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote and Sancho leave their village in search of new adventures; canonical image.\nGood drawing style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 Third sally<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho leave their village in search of new adventures; canonical image. <br/>Good drawing style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "c1910-Hamburg-np-01-035.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-035.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-035.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-035.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-035.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-035",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho thinking about his embassy to El Toboso",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.1 SP goes in search of Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "103",
+    "Image Dimension": "65 x 70",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Sancho, sent by don Quixote to El Toboso in search of Dulcinea, sits at the foot of a tree thinking what to do.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.1 SP goes in search of Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho, sent by don Quixote to El Toboso in search of Dulcinea, sits at the foot of a tree thinking what to do. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "c1910-Hamburg-np-01-036.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-036.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-036.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-036.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-036.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-036",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The three peasant girls",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "105",
+    "Image Dimension": "80 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Three peasant girls from El Toboso on their donkeys.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Three peasant girls from El Toboso on their donkeys. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "c1910-Hamburg-np-01-037.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-037.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-037.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-037.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-037.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-037",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho leave El Toboso",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "107",
+    "Image Dimension": "40 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "After the adventure with the three peasant girls, don Quixote and Sancho pursue their journey.\nGood drawing style and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "After the adventure with the three peasant girls, don Quixote and Sancho pursue their journey. <br/>Good drawing style and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "c1910-Hamburg-np-01-038.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-038.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-038.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-038.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-038.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-038",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho encounter the Knight of the Mirrors",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 12",
+    "Subject": "12.1 Encounter and adventure with the knight of the Mirrors\n12.3 Rocinante and SP’s donkey",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "108",
+    "Image Dimension": "70 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "In the foreground, the friendship between Rocinante and Sancho's donkey.\nIn the background, don Quixote and Sancho observe the Knight of the Mirrors (Sansón Carrasco).\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "12.1 Encounter and adventure with the knight of the Mirrors<br/>12.3 Rocinante and SP’s donkey<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In the foreground, the friendship between Rocinante and Sancho's donkey. <br/>In the background, don Quixote and Sancho observe the Knight of the Mirrors (Sansón Carrasco). <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "c1910-Hamburg-np-01-039.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-039.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-039.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-039.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-039.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-039",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Duel between don Quixote and the Knight of the Mirrors",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 114",
+    "Image Dimension": "150 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote (from the background) charges against the Knight of the Mirrors (Sansón Carrasco); Sancho observes the scene from the top of a tree.\nGood drawing style; illustration resolved with picturesque realism.",
+    "Notes": "1 - The illustration is signed by the initials W.P. (Willy Planck)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote (from the background) charges against the Knight of the Mirrors (Sansón Carrasco); Sancho observes the scene from the top of a tree. <br/>Good drawing style; illustration resolved with picturesque realism."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "c1910-Hamburg-np-01-040.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-040.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-040.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-040.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-040.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-040",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote observes the curds in his helmet",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.1 The cheese in DQ’s helmet",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "119",
+    "Image Dimension": "60 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote discovers the curds placed by Sancho into his helmet; also in the scene, don Diego de Miranda.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.1 The cheese in DQ’s helmet<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote discovers the curds placed by Sancho into his helmet; also in the scene, don Diego de Miranda. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "c1910-Hamburg-np-01-041.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-041.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-041.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-041.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-041.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-041",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "121",
+    "Image Dimension": "",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote stays still before the cage with a lion while the lionkeeper opens it and don Diego de Miranda, Sancho and the carter run away (background).\nWell-known scene.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote stays still before the cage with a lion while the lionkeeper opens it and don Diego de Miranda, Sancho and the carter run away (background). <br/>Well-known scene. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "c1910-Hamburg-np-01-042.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-042.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-042.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-042.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-042.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-042",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho arrive to Montesinos' cave",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Head vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "124",
+    "Image Dimension": "27 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "The bachelor's cousin leads don Quixote and Sancho to Montesinos' cave.\nOriginal illustration.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Head vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The bachelor's cousin leads don Quixote and Sancho to Montesinos' cave. <br/>Original illustration. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "c1910-Hamburg-np-01-043.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-043.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-043.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-043.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-043.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-043",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho encounter the Duchess",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "131",
+    "Image Dimension": "64 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote and Sancho encounter the Duchess.\nIllustration resolved with good composition.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho encounter the Duchess. <br/>Illustration resolved with good composition. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 44,
+   "filename": "c1910-Hamburg-np-01-044.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-044.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-044.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-044.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-044.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-044",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Duchess' maidens washing don Quixote's beard",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.3 Washing of beards episode",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "136",
+    "Image Dimension": "70 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Duchess' maidens washing don Quixote's beard.\nGood drawing style and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.3 Washing of beards episode<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Duchess' maidens washing don Quixote's beard. <br/>Good drawing style and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 45,
+   "filename": "c1910-Hamburg-np-01-045.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-045.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-045.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-045.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-045.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-045",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the Dukes during the wild boar hunt",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "137",
+    "Image Dimension": "68 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote and the Dukes get ready to hunt a wild boar.\nGood drawing style, detailed figures and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and the Dukes get ready to hunt a wild boar. <br/>Good drawing style, detailed figures and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 46,
+   "filename": "c1910-Hamburg-np-01-046.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-046.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-046.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-046.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-046.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-046",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The enchanters' carts",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "139",
+    "Image Dimension": "94 x 112",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Appearance of several ox-carts with enchanters.\nGood drawing style and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Appearance of several ox-carts with enchanters. <br/>Good drawing style and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 47,
+   "filename": "c1910-Hamburg-np-01-047.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-047.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-047.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-047.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-047.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-047",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho departs for Barataria Island followed by his donkey",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 44",
+    "Subject": "44.1 SP departs for Barataria;",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "144",
+    "Image Dimension": "57 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Sancho, dressed as a lawyer/governor and mounted on a mule, departs for Barataria Island followed by his donkey.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.1 SP departs for Barataria;<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho, dressed as a lawyer/governor and mounted on a mule, departs for Barataria Island followed by his donkey. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 48,
+   "filename": "c1910-Hamburg-np-01-048.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-048.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-048.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-048.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-048.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-048",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Governor Sancho and doctor Pedro Recio",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "145",
+    "Image Dimension": "50 x 65",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Doctor Pedro Recio does not allow Sancho to eat and, pointing with his wand, orders the pages to take away all the dishes.\nWell-known scene.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Doctor Pedro Recio does not allow Sancho to eat and, pointing with his wand, orders the pages to take away all the dishes. <br/>Well-known scene. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 49,
+   "filename": "c1910-Hamburg-np-01-049.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-049.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-049.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-049.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-049.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-049",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho leaves Barataria Island",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.2 End of SP’s government\n53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "150",
+    "Image Dimension": "35 x 30",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Sancho leaves Barataria Island mounted on his donkey.\nGood drawing style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.2 End of SP’s government<br/>53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho leaves Barataria Island mounted on his donkey. <br/>Good drawing style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 50,
+   "filename": "c1910-Hamburg-np-01-050.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-050.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-050.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-050.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-050.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-050",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the bulls",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.3 DQ is trampled by bulls",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "152",
+    "Image Dimension": "55 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "After being trampled by a herd of bulls, don Quixote stands up claiming for revenge.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.3 DQ is trampled by bulls<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "After being trampled by a herd of bulls, don Quixote stands up claiming for revenge. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 51,
+   "filename": "c1910-Hamburg-np-01-051.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-051.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-051.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-051.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-051.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-051",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote, Sancho and the herd of bulls",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.3 DQ is trampled by bulls",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 152",
+    "Image Dimension": "150 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote, mounted on Rocinante, stays still before a herd of bulls; beside him, Sancho trying to convince him of moving away.\nGood drawing style; illustration resolved with picturesque realism.",
+    "Notes": "1 - Illustration signed with the initials W.P. (Willy Planck)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.3 DQ is trampled by bulls<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, stays still before a herd of bulls; beside him, Sancho trying to convince him of moving away. <br/>Good drawing style; illustration resolved with picturesque realism."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 52,
+   "filename": "c1910-Hamburg-np-01-052.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-052.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-052.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-052.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-052.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-052",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote with his name on his back",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.2 DQ with his name on his back",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "153",
+    "Image Dimension": "75 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote, accompanied by Antonio Moreno, visits Barcelona with his name on his back.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.2 DQ with his name on his back<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, accompanied by Antonio Moreno, visits Barcelona with his name on his back. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 53,
+   "filename": "c1910-Hamburg-np-01-053.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-053.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-053.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-053.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-053.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-053",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated by the Knight of the White Moon",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "156",
+    "Image Dimension": "110 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote is defeated by the Knight of the White Moon (Sansón Carrasco) on Barcelona beach.\nGood drawing style and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote is defeated by the Knight of the White Moon (Sansón Carrasco) on Barcelona beach. <br/>Good drawing style and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 54,
+   "filename": "c1910-Hamburg-np-01-054.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-054.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-054.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-054.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-054.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-054",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho leave Barcelona",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 66",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "159",
+    "Image Dimension": "90 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "While leaving Barcelona, don Quixote and Sancho return to the place where don Quixote was defeated by the Knight of the White Moon.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "While leaving Barcelona, don Quixote and Sancho return to the place where don Quixote was defeated by the Knight of the White Moon. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 55,
+   "filename": "c1910-Hamburg-np-01-055.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-055.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-055.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-055.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-055.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-055",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho arrive to their village",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 72",
+    "Subject": "72.2 SP and DQ arrive at their village",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "161",
+    "Image Dimension": "60 x 110",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Don Quixote and Sancho arrive at their village and the squire kneels.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "72.2 SP and DQ arrive at their village<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho arrive at their village and the squire kneels. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 56,
+   "filename": "c1910-Hamburg-np-01-056.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1292/c1910-Hamburg-np-01-056.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1292/c1910-Hamburg-np-01-056.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1292/c1910-Hamburg-np-01-056.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1292&image=c1910-Hamburg-np-01-056.jpg"
+   },
+   "fields": {
+    "Image": "c1910-Hamburg-np-01-056",
+    "Illustration No.": "1",
+    "Illustrator": "Willy Planck",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's death",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Vignette",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "167",
+    "Image Dimension": "50 x 90",
+    "Page Dimension": "202 x 150",
+    "Commentary": "Alonso Quijano dies sane in his bed surrounded by his niece, the priest, Sancho, the bachelor Sansón Carrasco, the barber and the housekeeper.\nGood drawing style; illustration resolved with picturesque realism and good use of black & white contrast.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#621\">Willy Planck</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Alonso Quijano dies sane in his bed surrounded by his niece, the priest, Sancho, the bachelor Sansón Carrasco, the barber and the housekeeper. <br/>Good drawing style; illustration resolved with picturesque realism and good use of black &amp; white contrast."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

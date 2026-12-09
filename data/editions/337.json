@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=43&orderBy=1",
+  "listing_page": 43,
+  "listing_position": 847,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=337&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "337",
+ "fields": {
+  "Year": "1931",
+  "Place": "Cambridge",
+  "Publisher": "Harvard University Press",
+  "Title": "Cervantes: a Tentative Bibliography of his Works and of the Bibliographical and Critical Material Concerning Him.",
+  "Author": "Jeremiah D.M. Ford & Ruth Lansing",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "V. Bibliographies and Catalogues",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": ""
+ },
+ "fields_html": {
+  "Year": "<b>1931</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/337/1931-Cambridge-Harvard-01-001-t.jpg\" target=\"_blank\">\n<i>Cervantes: a Tentative Bibliography of his Works and of the Bibliographical and Critical Material Concerning Him.</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/337/1931-Cambridge-Harvard-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=337&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/337.gif"
+ },
+ "edition_key": "337",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1931-Cambridge-Harvard-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/337/1931-Cambridge-Harvard-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/337/1931-Cambridge-Harvard-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/337/1931-Cambridge-Harvard-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=337&image=1931-Cambridge-Harvard-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1931-Cambridge-Harvard-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/337/1931-Cambridge-Harvard-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/337/1931-Cambridge-Harvard-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/337/1931-Cambridge-Harvard-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=337&image=1931-Cambridge-Harvard-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

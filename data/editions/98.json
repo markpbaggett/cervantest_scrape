@@ -1,0 +1,707 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=18&orderBy=1",
+  "listing_page": 18,
+  "listing_position": 342,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=98&orderBy=1&page=1",
+  "gallery_image_count": 18
+ },
+ "edition_id": "98",
+ "fields": {
+  "Year": "1832",
+  "Place": "Barcelona",
+  "Publisher": "Imprenta de la Viuda e Hijos de Gorchs",
+  "Title": "El ingenioso hidalgo Don Quijote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "4",
+  "Size": "8vo large",
+  "Index": "b. Editions",
+  "References": "A166; S98; G642; P52061; RR114; BN89",
+  "Library": "TAMU",
+  "Illustrations": "Contains a portrait of Cervantes after José del Castillo's design (Madrid: Ibarra, 1780) engraved by Amills and 15 chapter illustrations after José del Castillo's designs (2; Madrid: Ibarra, 1780), Antonio Carnicero's (1; Madrid: Ibarra, 1780) and José Rivelles' (12; Madrid: Imprenta Real, 1819) newly engraved by Masferrer (only three illus. are signed).\nAshbee refers to one portrait + 16 engravings (one more after José del Castillo engraved by Masferrer in volume I) + one map. \"The engraving is not bad, nor are the designs turned, although the architectural and other details are frequently modified\" (Ashbee).\nRío y Rico refers to 16 illustrations only.",
+  "Description": "Text of RAE Madrid 1780 edition with Pellicer's notes. It is nicely printed with beautiful types. Four volumes in two.\nIn 1834 vol. V (Vida de Cervantes by Navarrete), and in 1835 vol. VI (Nuevas anotaciones) were added, also at the Cushing."
+ },
+ "fields_html": {
+  "Year": "<b>1832</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-01-002-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo Don Quijote de la Mancha </i></a>",
+  "Description": "Text of RAE Madrid 1780 edition with Pellicer's notes. It is nicely printed with beautiful types. Four volumes in two.\nIn 1834 vol. V (<i>Vida de Cervantes</i> by Navarrete), and in 1835 vol. VI (<i>Nuevas anotaciones</i>) were added, also at the Cushing."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=98&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/98.gif"
+ },
+ "edition_key": "98",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1832-Barcelona-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "José del Castillo (copied after)",
+    "Engraver": "Amills",
+    "Lithographer": "",
+    "Title Caption": "Miguel de Cervantes SAAVEDRA.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Portrait",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "62 x 60",
+    "Page Dimension": "204 x 124",
+    "Commentary": "Cervantes' portrait; vignetted.\nQuite acceptable engraving.",
+    "Notes": "1 - Turned copy after José del Castillo's design (Madrid: Ibarra, 1780).\n2 - Ashbee refers to it as \"a very poor production\"."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#249\">Amills</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Cervantes' portrait; vignetted. <br/>Quite acceptable engraving.",
+    "Notes": "1 - Turned copy after José del Castillo's design (Madrid: Ibarra, 1780). <br/>2 - Ashbee refers to it as \"a very poor production\"."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1832-Barcelona-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1832-Barcelona-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "José del Castillo (copied after)",
+    "Engraver": "Masferrer",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote at his library",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 5",
+    "Image Dimension": "125 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "Don Quixote, reading chivalry books in his library, becomes mad (see his gesture and eyes).\nForced position and gesture.\nDetails from the text: arms abandoned at a corner, the skinny greyhound...\nInterest in a realistic setting (period clothes and furniture).\nGood drawing and engraving, but the plate seems worn (or deficient printing/preservation).",
+    "Notes": "1 - Copy after José del Castillo's illustration for Madrid: Ibarra, 1780."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#250\">Masferrer</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote, reading chivalry books in his library, becomes mad (see his gesture and eyes). <br/>Forced position and gesture. <br/>Details from the text: arms abandoned at a corner, the skinny greyhound... <br/>Interest in a realistic setting (period clothes and furniture). <br/>Good drawing and engraving, but the plate seems worn (or deficient printing/preservation)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1832-Barcelona-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "José del Castillo (copied after)",
+    "Engraver": "Masferrer",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho beaten by the yangüeses",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 135",
+    "Image Dimension": "125 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "In the foreground, don Quixote fallen on the ground and beaten by a pair of yangüeses.\nBehind, Sancho is beaten by other yangüés.\nIn the background (left), the mares.\nNotice don Quixote´s representation as a classical sculpture; compare with \"Dying Gaul\" or \"Discobolo-warrior\" (Capitoline Museum, Rome).\nDrawing and engraving are quite remarkable.",
+    "Notes": "1 - Copy after José del Castillo's illustration for Madrid: Ibarra, 1780."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#250\">Masferrer</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote fallen on the ground and beaten by a pair of yangüeses. <br/>Behind, Sancho is beaten by other yangüés. <br/>In the background (left), the mares. <br/>Notice don Quixote´s representation as a classical sculpture; compare with \"Dying Gaul\" or \"Discobolo-warrior\" (Capitoline Museum, Rome). <br/>Drawing and engraving are quite remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1832-Barcelona-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Carnicero (copied after)",
+    "Engraver": "Masferrer",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote puts the barber basin (Mambrino's helmet) on his head",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 218",
+    "Image Dimension": "125 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "Don Quixote tries to fit the barber basin on his head, while Sancho saddles his donkey up with the conquered packsaddle.\nIn the background, the defeated barber flees away leaving his mule fallen.\nAccurate details in the background: fulling mills and rain.\nDrawing with some notable faults (Rocinante), but not bad as a whole; deficient inking/printing; the plate seems worn.",
+    "Notes": "1 - Copy after Antonio Carnicero's illustration for Madrid: Ibarra, 1780."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#250\">Masferrer</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote tries to fit the barber basin on his head, while Sancho saddles his donkey up with the conquered packsaddle. <br/>In the background, the defeated barber flees away leaving his mule fallen. <br/>Accurate details in the background: fulling mills and rain. <br/>Drawing with some notable faults (Rocinante), but not bad as a whole; deficient inking/printing; the plate seems worn."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1832-Barcelona-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "José Rivelles (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote meets Princess Micomicona",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)\nBurin engraving",
+    "Color": "Black and white",
+    "Volume": "II (bound with vol. I in tome I)",
+    "Page Number": "f.p. 32",
+    "Image Dimension": "127 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "In the foreground, in Sierra Morena, Micomicona (Dorotea) knelt before don Quixote, who takes her hand to stand her up; on the left, the barber disguised as her page with a fake beard (ox-tail) and, on the right, Sancho.\nIn the background, the priest hidden (Cardenio should appear too).\nDrawing and engraving of unequal quality.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819; Cardenio's figure has not been copied.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>Burin engraving<br/>",
+    "Commentary": "In the foreground, in Sierra Morena, Micomicona (Dorotea) knelt before don Quixote, who takes her hand to stand her up; on the left, the barber disguised as her page with a fake beard (ox-tail) and, on the right, Sancho. <br/>In the background, the priest hidden (Cardenio should appear too). <br/>Drawing and engraving of unequal quality.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819; Cardenio's figure has not been copied. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1832-Barcelona-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "José Rivelles (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote trying to punish Andrés",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.2 Reappearance of Andrés",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II (bound with vol. I in tome I)",
+    "Page Number": "f.p. 71",
+    "Image Dimension": "127 x 75",
+    "Page Dimension": "204 x 124",
+    "Commentary": "Don Quixote tries to punish Andrés, but the priest prevents him from doing it.\nAndrés appears running away.\nAlso Dorotea, Cardenio, Sancho and the barber (disguised with a fake beard) during their meal.\nDrawing and engraving are acceptable as a whole, but not in details (notice faces)",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.2 Reappearance of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote tries to punish Andrés, but the priest prevents him from doing it. <br/>Andrés appears running away. <br/>Also Dorotea, Cardenio, Sancho and the barber (disguised with a fake beard) during their meal. <br/>Drawing and engraving are acceptable as a whole, but not in details (notice faces)",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1832-Barcelona-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "José Rivelles (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking the wineskins",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II (bound with vol. I in tome I)",
+    "Page Number": "f.p. 140",
+    "Image Dimension": "128 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "At the inn, the innkeeper (holding and oil lamp) discovers don Quixote attacking some wineskins and Sancho looking for giant Pandafilando's head.\nDon Quixote's figure (accurate to Cervantes' text; asleep, holding his sword and his arm wrapped with a blanket) is quite remakable.\nThe priest and barber observe the scene.\nDrawing and engraving are quite good.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819; Cardenio's figure has not been copied.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At the inn, the innkeeper (holding and oil lamp) discovers don Quixote attacking some wineskins and Sancho looking for giant Pandafilando's head. <br/>Don Quixote's figure (accurate to Cervantes' text; asleep, holding his sword and his arm wrapped with a blanket) is quite remakable. <br/>The priest and barber observe the scene. <br/>Drawing and engraving are quite good.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819; Cardenio's figure has not been copied. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1832-Barcelona-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "José Rivelles (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote hanged by his hand tied to a window",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II (bound with vol. I in tome I)",
+    "Page Number": "f.p. 272",
+    "Image Dimension": "127 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "Rocinante has moved to smell one mare, making don Quixote fall down and leaving him completely hanged with his hand tied to a window of the inn.\nThree travelers (servants of don Luis' father; four in Cervantes' text) observe him.\nDrawing and engraving are very remarkable.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819; the innkeeper's figure has not been copied.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Rocinante has moved to smell one mare, making don Quixote fall down and leaving him completely hanged with his hand tied to a window of the inn. <br/>Three travelers (servants of don Luis' father; four in Cervantes' text) observe him. <br/>Drawing and engraving are very remarkable.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819; the innkeeper's figure has not been copied. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1832-Barcelona-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1832-Barcelona-02-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-02-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-02-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-02-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-02-002.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-02-002",
+    "Illustration No.": "1",
+    "Illustrator": "José Rivelles (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho talking with his wife Teresa Panza",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III (bound with vol. IV in tome II)",
+    "Page Number": "f.p. 49",
+    "Image Dimension": "127 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "Sancho explains to his wife, Teresa, his decision about a new sally; Teresa gesticulates arguing: \"sin gobierno salistéis del vientre de vuestra madre, sin gobierno habéis vivido hasta ahora, y sin gobierno os iréis o os llevarán a la sepultura\" (5:2).\nDrawing and engraving are quite acceptable; notice Sancho's figure and gesture.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819; some setting details have not been copied.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Sancho explains to his wife, Teresa, his decision about a new sally; Teresa gesticulates arguing: \"sin gobierno salistéis del vientre de vuestra madre, sin gobierno habéis vivido hasta ahora, y sin gobierno os iréis o os llevarán a la sepultura\" (5:2). <br/>Drawing and engraving are quite acceptable; notice Sancho's figure and gesture.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819; some setting details have not been copied. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1832-Barcelona-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "José Rivelles (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho kissing don Diego's feet",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 16",
+    "Subject": "16.1 Encounter with knight of the green coat, Don Diego de Miranda",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III (bound with vol. IV in tome II)",
+    "Page Number": "f.p. 151",
+    "Image Dimension": "127 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "Sancho decides to kiss don Diego de Miranda's feet, thinking that he is almost a saint; don Quixote observes him.\nDrawing and engraving are very acceptable (see don Diego's gesture), despite some faults (notice both horses).",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.1 Encounter with knight of the green coat, Don Diego de Miranda<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Sancho decides to kiss don Diego de Miranda's feet, thinking that he is almost a saint; don Quixote observes him. <br/>Drawing and engraving are very acceptable (see don Diego's gesture), despite some faults (notice both horses).",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1832-Barcelona-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "José Rivelles (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho meets Maese Pedro and his ape",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 25",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III (bound with vol. IV in tome II)",
+    "Page Number": "f.p. 261",
+    "Image Dimension": "127 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "After asking Sancho to Maese Pedro's ape what is his wife doing, the monkey jumps onto Maese Pedro's shoulder to \"tell\" him the answer; don Quixote and others observe them.\nDon Quixote's figure is remarkable, sat and leaned on his sword looking at the ape with attention.\nGood drawing and engraving as a whole.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819; the setting has been simplified and one figure has not been copied.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "After asking Sancho to Maese Pedro's ape what is his wife doing, the monkey jumps onto Maese Pedro's shoulder to \"tell\" him the answer; don Quixote and others observe them. <br/>Don Quixote's figure is remarkable, sat and leaned on his sword looking at the ape with attention. <br/>Good drawing and engraving as a whole.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819; the setting has been simplified and one figure has not been copied. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1832-Barcelona-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "José Rivelles (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho in the enchanted boat",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III (bound with vol. IV in tome II)",
+    "Page Number": "f.p. 299",
+    "Image Dimension": "127 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "In the foreground, don Quixote and Sancho in the \"enchanted\" boat in river Ebro; don Quixote with dignity holding his lance.\nIn the background, Rocinante and the donkey braying.\nDrawing and engraving are quite acceptable.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote and Sancho in the \"enchanted\" boat in river Ebro; don Quixote with dignity holding his lance. <br/>In the background, Rocinante and the donkey braying. <br/>Drawing and engraving are quite acceptable.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1832-Barcelona-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "José Rivelles (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Altisidora's love song for don Quixote",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 44",
+    "Subject": "44.3 DQ alone at palace is accosted by Altisidora",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV (bound with vol. III in tome II)",
+    "Page Number": "f.p. 73",
+    "Image Dimension": "127 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "After Sancho's departure, don Quixote remains alone in the palace and is accosted by Altisidora and Emerencia during the night.\nAccurate to Cervantes' text, Atisidora is playing the harp in the garden, while don Quixote (with serious face) hears her song through the bars of the window.\nDrawing and engraving of unequal quality; good and detailed setting but light disproportions in figures (Altisidora).",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.3 DQ alone at palace is accosted by Altisidora<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "After Sancho's departure, don Quixote remains alone in the palace and is accosted by Altisidora and Emerencia during the night. <br/>Accurate to Cervantes' text, Atisidora is playing the harp in the garden, while don Quixote (with serious face) hears her song through the bars of the window. <br/>Drawing and engraving of unequal quality; good and detailed setting but light disproportions in figures (Altisidora).",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1832-Barcelona-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "José Rivelles (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Invasion of Barataria Island",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.1 Invasion of Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV (bound with vol. III in tome II)",
+    "Page Number": "f.p. 167",
+    "Image Dimension": "127 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "Governor Sancho, in nightdress and with frightened expression, surrounded by soldiers that arrive to inform him about the invasion of Barataria Island; \"más de veinte personas con hachas encendidas, y con las espadas desenvainadas, gritando todos a grandes voces\" (51:2).\nDrawing and engraving are quite acceptable.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819; the setting has been simplified.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.1 Invasion of Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Governor Sancho, in nightdress and with frightened expression, surrounded by soldiers that arrive to inform him about the invasion of Barataria Island; \"más de veinte personas con hachas encendidas, y con las espadas desenvainadas, gritando todos a grandes voces\" (51:2). <br/>Drawing and engraving are quite acceptable.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819; the setting has been simplified. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1832-Barcelona-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "José Rivelles (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho encounter two shepherdesses",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV (bound with vol. III in tome II)",
+    "Page Number": "f.p. 217",
+    "Image Dimension": "127 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "When don Quixote tries to cut some nets, two shepherdesses appear and recognize don Quixote and Sancho (notice their gestures).\nSimple composition: on the left, don Quixote and Sancho and, on the right, the two shepherdesses; behind them, the net.\nSome interesting details: a cage with one of the birds that they have caught.\nDrawing and engraving are quite acceptable as a whole despite some faults.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "When don Quixote tries to cut some nets, two shepherdesses appear and recognize don Quixote and Sancho (notice their gestures). <br/>Simple composition: on the left, don Quixote and Sancho and, on the right, the two shepherdesses; behind them, the net. <br/>Some interesting details: a cage with one of the birds that they have caught. <br/>Drawing and engraving are quite acceptable as a whole despite some faults.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1832-Barcelona-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/98/1832-Barcelona-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/98/1832-Barcelona-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/98/1832-Barcelona-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=98&image=1832-Barcelona-02-009.jpg"
+   },
+   "fields": {
+    "Image": "1832-Barcelona-02-009",
+    "Illustration No.": "1",
+    "Illustrator": "José Rivelles (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho whipping himself",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 71",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV (bound with vol. III in tome II)",
+    "Page Number": "f.p. 344",
+    "Image Dimension": "129 x 77",
+    "Page Dimension": "204 x 124",
+    "Commentary": "In the foreground, Sancho whipping himself while, in the middle ground, don Quixote counts the lashes with his rosary; in the left background, Rocinante and the donkey.\nThe shading of Sancho's half-naked and in escorzo body is remarkable, although his arm is lightly disproportionate.\nDrawing and engraving are quite acceptable as a whole.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, Sancho whipping himself while, in the middle ground, don Quixote counts the lashes with his rosary; in the left background, Rocinante and the donkey. <br/>The shading of Sancho's half-naked and in <i>escorzo</i> body is remarkable, although his arm is lightly disproportionate. <br/>Drawing and engraving are quite acceptable as a whole.",
+    "Notes": "1 - Copy after Rivelles' illustration for Madrid: Imprenta Real, 1819. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

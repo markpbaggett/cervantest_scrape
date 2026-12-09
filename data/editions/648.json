@@ -1,0 +1,104 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=51&orderBy=1",
+  "listing_page": 51,
+  "listing_position": 1002,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=648&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "648",
+ "fields": {
+  "Year": "1954",
+  "Place": "Buenos Aires",
+  "Publisher": "Librería Hachette",
+  "Title": "Cervantes y la invención del Quijote",
+  "Author": "Arturo Marasso",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Criticism",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "1 frontispiece reproducing Víctor Manzano y Mejorada's original engraving after his own painting (1863-64).",
+  "Description": ""
+ },
+ "fields_html": {
+  "Year": "<b>1954</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/648/1954-Buenos-Aires-Hachette-01-002-t.jpg\" target=\"_blank\">\n<i>Cervantes y la invención del Quijote</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/648/1954-Buenos-Aires-Hachette-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=648&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/648.gif"
+ },
+ "edition_key": "648",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1954-Buenos-Aires-Hachette-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/648/1954-Buenos-Aires-Hachette-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/648/1954-Buenos-Aires-Hachette-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/648/1954-Buenos-Aires-Hachette-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=648&image=1954-Buenos-Aires-Hachette-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1954-Buenos-Aires-Hachette-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Víctor Manzano y Mejorada",
+    "Engraver": "Víctor Manzano y Mejorada (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration\nFrontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "128 x 94",
+    "Page Dimension": "209 x 135",
+    "Commentary": "Don Quixote reading chivalry books at his library and holding his sword.",
+    "Notes": "1 - Process reproduction of Víctor Manzano y Mejorada's original etching after his own painting (1863-64); the canvas was painted for Countess de Velle, and was exhibited at the Exposición Nacional de Bellas Artes (1864)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#699\">Víctor Manzano y Mejorada</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1954-Buenos-Aires-Hachette-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/648/1954-Buenos-Aires-Hachette-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/648/1954-Buenos-Aires-Hachette-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/648/1954-Buenos-Aires-Hachette-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=648&image=1954-Buenos-Aires-Hachette-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1954-Buenos-Aires-Hachette-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/648/1954-Buenos-Aires-Hachette-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/648/1954-Buenos-Aires-Hachette-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/648/1954-Buenos-Aires-Hachette-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=648&image=1954-Buenos-Aires-Hachette-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

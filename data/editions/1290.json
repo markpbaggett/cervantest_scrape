@@ -1,0 +1,79 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=33&orderBy=1",
+  "listing_page": 33,
+  "listing_position": 658,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1290&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "1290",
+ "fields": {
+  "Year": "1904",
+  "Place": "New York",
+  "Publisher": "Hispanic Society of America",
+  "Title": "Tirant lo Blanc",
+  "Author": "Joanot Martorell",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "CAT",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "a. Sources",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Facsimile edition of early chivalric story first published in Valencia (1490), and praised in the Quixote for his realism: \"I swear to you, my friend, it's the best book of its kind in the world.\" Rpt. of 1967 first edition."
+ },
+ "fields_html": {
+  "Year": "<b>1904</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1290/1904-NY-Hispanic-01-001-t.jpg\" target=\"_blank\">\n<i>Tirant lo Blanc</i></a>",
+  "Description": "Facsimile edition of early chivalric story first published in Valencia (1490), and praised in the <i>Quixote</i> for his realism: \"I swear to you, my friend, it's the best book of its kind in the world.\" Rpt. of 1967 first edition."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1290/1904-NY-Hispanic-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1290&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1290.gif"
+ },
+ "edition_key": "1290",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1904-NY-Hispanic-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1290/1904-NY-Hispanic-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1290/1904-NY-Hispanic-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1290/1904-NY-Hispanic-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1290&image=1904-NY-Hispanic-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1904-NY-Hispanic-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1290/1904-NY-Hispanic-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1290/1904-NY-Hispanic-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1290/1904-NY-Hispanic-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1290&image=1904-NY-Hispanic-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1904-NY-Hispanic-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1290/1904-NY-Hispanic-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1290/1904-NY-Hispanic-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1290/1904-NY-Hispanic-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1290&image=1904-NY-Hispanic-01-003.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

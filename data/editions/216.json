@@ -1,0 +1,979 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=36&orderBy=1",
+  "listing_page": 36,
+  "listing_position": 717,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=216&orderBy=1&page=1",
+  "gallery_image_count": 23
+ },
+ "edition_id": "216",
+ "fields": {
+  "Year": "1911",
+  "Place": "London",
+  "Publisher": "G. Bell and Sons, Ltd.",
+  "Title": "The Adventures of Don Quixote",
+  "Author": "",
+  "Translator": "Peter Motteux",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "S505: P52662; LC546",
+  "Library": "TAMU",
+  "Illustrations": "Includes 20 chapter illustrations (eight in color + 12 black and white) and an illustrated title page designed by Paul Hardy.\nAlso with decorated front cover and endpapers.",
+  "Description": "Adaptation for young readers."
+ },
+ "fields_html": {
+  "Year": "<b>1911</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-004-t.jpg\" target=\"_blank\">\n<i>The Adventures of Don Quixote </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-004-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=216&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/216.gif"
+ },
+ "edition_key": "216",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1911-London-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Front cover",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "201 x 130",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Don Quixote armed with his sword and shield and treading on a snake (symbol of the victory of the virtue over the vice?).\nOriginal image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote armed with his sword and shield and treading on a snake (symbol of the victory of the virtue over the vice?). <br/>Original image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1911-London-01-002-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-002-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-002-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-002-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-002-c.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-002-c",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho Panza",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "End papers",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "End papers",
+    "Image Dimension": "201 x 260",
+    "Page Dimension": "201 x 260",
+    "Commentary": "Canonical images of don Quixote mounted on Rocinante and followed by Sancho on his donkey.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "End papers<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1911-London-01-003-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-003-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-003-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-003-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-003-f.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-003-f",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "He passed his time in reading books of knight-errantry.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "147 x 100",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Well-known image of Alonso Quijano/don Quixote (as an old man) reading chivalric books at his library; books and arms all around the room; rich setting.\nGood drawing and coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Well-known image of Alonso Quijano/don Quixote (as an old man) reading chivalric books at his library; books and arms all around the room; rich setting. <br/>Good drawing and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1911-London-01-004-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-004-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-004-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-004-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-004-t.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-004-t",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE ADVENTURES OF DON QUIXOTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Tile page",
+    "Image Dimension": "165 x 96",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Canonical image od don Quixote mounted on Rocinante after leaving his house in search of adventures.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Canonical image od don Quixote mounted on Rocinante after leaving his house in search of adventures. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1911-London-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The first thing he did was to scour a suit of armour that had belonged to his great-grandfather.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 2",
+    "Image Dimension": "139 x 95",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Don Quixote cleaning the armour of his ancestors; his niece and the housekeeper observe him upset.\nGood drawing and remarkable image of don Quixote; notice his expression.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote cleaning the armour of his ancestors; his niece and the housekeeper observe him upset. <br/>Good drawing and remarkable image of don Quixote; notice his expression."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1911-London-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Discorteous knight, 'tis an unworthy act to strike a person who is not able to defend himself.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 20",
+    "Image Dimension": "136 x 94",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders Juan Haldudo to stop whipping Andrés, tied to a tree.\nWell-known scene, resolved with little novelty but good drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders Juan Haldudo to stop whipping Andrés, tied to a tree. <br/>Well-known scene, resolved with little novelty but good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1911-London-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "And running his lance into the sail...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 36",
+    "Image Dimension": "146 x 101",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Well-known image of don Quixote, mounted on Rocinante, charging against the windmill sail; in the background, Sancho gesticulates to stop him.\nGood drawing and coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Well-known image of don Quixote, mounted on Rocinante, charging against the windmill sail; in the background, Sancho gesticulates to stop him. <br/>Good drawing and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1911-London-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The Yanguesians, seeing themselves thus rudely handled, betook themselves to their levers and pack-staves.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.1 Episode of Rocinante and the mares\n15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 48",
+    "Image Dimension": "143 x 95",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Don Quixote, Sancho and Rocinante beaten by a group of Yangüeses.\nThe realistic figures of the Yangüeses are highly remarkable; excellent drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.1 Episode of Rocinante and the mares<br/>15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, Sancho and Rocinante beaten by a group of Yangüeses. <br/>The realistic figures of the Yangüeses are highly remarkable; excellent drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1911-London-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Yield, and beg thy life, or thou diest.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 68",
+    "Image Dimension": "135 x 95",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Don Quixote aims his lance against the defeated Alonso López, fallen on the ground beside his mule and a lighted torch (accurate to Cervantes' text); the other ecclesiastics run away leaving the bier with the dead body.\nWell-resolved night setting; good light and shadow contrasts.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote aims his lance against the defeated Alonso López, fallen on the ground beside his mule and a lighted torch (accurate to Cervantes' text); the other ecclesiastics run away leaving the bier with the dead body. <br/>Well-resolved night setting; good light and shadow contrasts. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1911-London-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Mambrino's helmet.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 80",
+    "Image Dimension": "140 x 95",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Don Quixote, victorious, raises Mambrino's helmet (basin barber); Sancho, astonished, observes him.\nWell-known scene, with little novelty.\nGood drawing; notice don Quixote's expression, very remarkable.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, victorious, raises Mambrino's helmet (basin barber); Sancho, astonished, observes him. <br/>Well-known scene, with little novelty. <br/>Good drawing; notice don Quixote's expression, very remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1911-London-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "They... pelted don Quixote with a shower of stones.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)\n22.4 Liberation of galeotes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 88",
+    "Image Dimension": "146 x 102",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Don Quixote and Sancho stoned by the galley slaves (Ginés de Pasamonte among them) after releasing them.\nWell-known scene, resolved with little originality, but with good drawing and coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>22.4 Liberation of galeotes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho stoned by the galley slaves (Ginés de Pasamonte among them) after releasing them. <br/>Well-known scene, resolved with little originality, but with good drawing and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1911-London-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Look, Master Doctor, is not that Sancho Panza?",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 26",
+    "Subject": "26.2 SP encounters priest and barber",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 110",
+    "Image Dimension": "139 x 94",
+    "Page Dimension": "201 x 130",
+    "Commentary": "At Juan Palomeque's inn, the priest and the barber observe Sancho mounted on Rocinante approaching.\nOriginal image and good drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.2 SP encounters priest and barber<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At Juan Palomeque's inn, the priest and the barber observe Sancho mounted on Rocinante approaching. <br/>Original image and good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1911-London-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'Thrice valorous and invincible knight', said she.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 132",
+    "Image Dimension": "139 x 95",
+    "Page Dimension": "201 x 130",
+    "Commentary": "In Sierra Morena, well-known image of princess Micomicona (Dorotea) knelt before don Quixote and begging for his help; don Quixote asks her to stand up.\nOn the left, the barber disguised with a fake beard (ox tail) as Micomicona's squire; on the right, Sancho holding don Quixote's armour.\nScene with little novelty, but resolved with good drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, well-known image of princess Micomicona (Dorotea) knelt before don Quixote and begging for his help; don Quixote asks her to stand up. <br/>On the left, the barber disguised with a fake beard (ox tail) as Micomicona's squire; on the right, Sancho holding don Quixote's armour. <br/>Scene with little novelty, but resolved with good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1911-London-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "What jewel did she present you at your departure?",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 152",
+    "Image Dimension": "140 x 100",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Don Quixote, mounted on Rocinante, asks Sancho about his embassy to El Toboso and Dulcinea; in the background, the priest, princess Micomicona (Dorotea) and the barber (Cardenio has not been represented, but he should also appear).\nGood drawing and remarkable coloring; notice the dust from the road.\nNotice Sancho's expression, worried because he did not go to El Toboso and lied to don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, asks Sancho about his embassy to El Toboso and Dulcinea; in the background, the priest, princess Micomicona (Dorotea) and the barber (Cardenio has not been represented, but he should also appear). <br/>Good drawing and remarkable coloring; notice the dust from the road. <br/>Notice Sancho's expression, worried because he did not go to El Toboso and lied to don Quixote."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1911-London-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "He had inevitably fallen to the ground, had not his wrist been securely fastened to the rope.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 174",
+    "Image Dimension": "140 x 95",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Well-known image of don Quixote completely hanged by his hand at Juan Palomeque's inn; a pair of officers of the Holy Brotherhood (?) / servants of don Luis' father (?) arrive to help him.\nScene resolved without originality, but with good drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Well-known image of don Quixote completely hanged by his hand at Juan Palomeque's inn; a pair of officers of the Holy Brotherhood (?) / servants of don Luis' father (?) arrive to help him. <br/>Scene resolved without originality, but with good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1911-London-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Queen, and princess, and duchess of beauty.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 220",
+    "Image Dimension": "148 x 102",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Well-known image of don Quixote and Sancho knelt before three peasant girls on donkeys; Sancho introduces one of them to don Quixote as the enchanted Dulcinea.\nRemarkable realistic representation of the three peasant girls.\nGood drawing and coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Well-known image of don Quixote and Sancho knelt before three peasant girls on donkeys; Sancho introduces one of them to don Quixote as the enchanted Dulcinea. <br/>Remarkable realistic representation of the three peasant girls. <br/>Good drawing and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1911-London-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The Knight of the Mirrors was hurried, in spite of himself, over his horse's crupper.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 242",
+    "Image Dimension": "141 x 94",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Don Quixote defeats the Knight of the Mirrors (Sansón Carrasco); the scene is witnessed by Sancho (on a tree); the Knight of the Mirrors' squire (Tomé Cecial) has not been represented.\nWell-known and typified scene.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote defeats the Knight of the Mirrors (Sansón Carrasco); the scene is witnessed by Sancho (on a tree); the Knight of the Mirrors' squire (Tomé Cecial) has not been represented. <br/>Well-known and typified scene. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1911-London-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Thus accouted he entered the state room.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 266",
+    "Image Dimension": "147 x 101",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Don Quixote, dressed with a scarlet cloak and a green satin cap and followed by Sancho, enters a room to have lunch with the Duke and the Duchess.\nDignified image of don Quixote.\nRemarkable drawing and coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, dressed with a scarlet cloak and a green satin cap and followed by Sancho, enters a room to have lunch with the Duke and the Duchess. <br/>Dignified image of don Quixote. <br/>Remarkable drawing and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1911-London-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Sancho and the Duchess.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 33",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 278",
+    "Image Dimension": "141 x 94",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Sancho tells the Duchess all the truth about Dulcinea's enchantment; also two maidens in the scene.\nWell-known scene.\nRemarkable drawing; notice the contrast between the noble figure of the Duchess and Sancho's, more popular.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "33.1 SP speaks with Duchess and reveals mock enchantment of Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho tells the Duchess all the truth about Dulcinea's enchantment; also two maidens in the scene. <br/>Well-known scene. <br/>Remarkable drawing; notice the contrast between the noble figure of the Duchess and Sancho's, more popular."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1911-London-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Then the figure in the gown stood up.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 35",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 292",
+    "Image Dimension": "147 x 102",
+    "Page Dimension": "201 x 130",
+    "Commentary": "The Duke, the Duchess, don Quixote and Sancho witness the arrival of Merlin's cart followed by several penitents in white and holding lighted torches; Merlin, represented as Death, is accompanied by the enchanted Dulcinea.\nGood composition dividing with a diagonal the scene in the foreground (more real, with warm colors) and the one in the background (more oniric, with cold colors).\nRemarkable illustration.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "The Duke, the Duchess, don Quixote and Sancho witness the arrival of Merlin's cart followed by several penitents in white and holding lighted torches; Merlin, represented as Death, is accompanied by the enchanted Dulcinea. <br/>Good composition dividing with a diagonal the scene in the foreground (more real, with warm colors) and the one in the background (more oniric, with cold colors). <br/>Remarkable illustration."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1911-London-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote began to turn the pin.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 316",
+    "Image Dimension": "138 x 94",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on Clavileño; don Quixote turns the peg on the forehead of the wooden horse to make it fly; the Duke and the Duchess observe the scene while their servants simulate its flight with a pair of bellows and a torch.\nWell-known scene, resolved with little originality but with accuracy and good drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on Clavileño; don Quixote turns the peg on the forehead of the wooden horse to make it fly; the Duke and the Duchess observe the scene while their servants simulate its flight with a pair of bellows and a torch. <br/>Well-known scene, resolved with little originality but with accuracy and good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1911-London-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The Knight of the White Moon.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 356",
+    "Image Dimension": "151 x 102",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Encounter between don Quixote and the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona.\nHardy has chosen a less represented moment from the whole episode; traditionally, it is represented the instant when the Knight of the White Moon defeats don Quixote.\nGood drawing and coloring; notice the rich figure of the Knight.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Encounter between don Quixote and the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona. <br/>Hardy has chosen a less represented moment from the whole episode; traditionally, it is represented the instant when the Knight of the White Moon defeats don Quixote. <br/>Good drawing and coloring; notice the rich figure of the Knight."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1911-London-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/216/1911-London-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/216/1911-London-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/216/1911-London-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=216&image=1911-London-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1911-London-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Hardy",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "They descried their village.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 72",
+    "Subject": "72.2 SP and DQ arrive at their village",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 368",
+    "Image Dimension": "140 x 94",
+    "Page Dimension": "201 x 130",
+    "Commentary": "Sancho, observing his village, falls on his knees and exclaims: \"Abre los ojos, deseada patria, y mira que vuelve a ti Sancho Panza, tu hijo\" (72:2); also in the scene, don Quixote on Rocinante.\nWell-known scene, chosen as the last of the edition, not don Quixote's death.\nGood drawing.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#467\">Paul Hardy</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "72.2 SP and DQ arrive at their village<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho, observing his village, falls on his knees and exclaims: \"Abre los ojos, deseada patria, y mira que vuelve a ti Sancho Panza, tu hijo\" (72:2); also in the scene, don Quixote on Rocinante. <br/>Well-known scene, chosen as the last of the edition, not don Quixote's death. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

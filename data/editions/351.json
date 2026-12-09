@@ -1,0 +1,92 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=2&orderBy=1",
+  "listing_page": 2,
+  "listing_position": 26,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=351&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "351",
+ "fields": {
+  "Year": "1615 (1897)",
+  "Place": "Madrid",
+  "Publisher": "Juan de la Cuesta",
+  "Title": "El ingenioso hidalgo don Qvixote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "S260; P52219; BN246",
+  "Library": "TAMU",
+  "Illustrations": "Reproduction of 1615 title page with Juan de la Cuesta's printing emblem.",
+  "Description": "Facsimile edition of 1615 princeps (Part II of Don Quixote), published in Barcelona: Montaner y Simón Editores, 1897."
+ },
+ "fields_html": {
+  "Year": "<b>1615 (1897)</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/351/1615(1897)-Madrid-delaCuesta-01-001-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo don Qvixote de la Mancha </i></a>",
+  "Description": "Facsimile edition of 1615 <i>princeps</i> (Part II of <i>Don Quixote</i>), published in Barcelona: Montaner y Simón Editores, 1897."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/351/1615(1897)-Madrid-delaCuesta-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=351&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/351.gif"
+ },
+ "edition_key": "351",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1615(1897)-Madrid-delaCuesta-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/351/1615%281897%29-Madrid-delaCuesta-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/351/1615%281897%29-Madrid-delaCuesta-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/351/1615%281897%29-Madrid-delaCuesta-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=351&image=1615%281897%29-Madrid-delaCuesta-01-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1615(1897)-Madrid-delaCuesta-01-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Juan de la Cuesta's emblem",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Title page engraving",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "85 x 70",
+    "Page Dimension": "220 x 150",
+    "Commentary": "Juan de la Cuesta's emblem (taken from Pedro de Madrigal) as appeared in 1605 and 1615 princeps editions.\nThe emblem presents a lion asleep and a hawk surrounded by the quotation \"Post tenebras spero lucem\" (After darkness I hope for light); this Latin dictum appears in Job Book: XVII, 12 and don Quixote uses it in chapter 68, part II.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Title page engraving<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Juan de la Cuesta's emblem (taken from Pedro de Madrigal) as appeared in 1605 and 1615 <i>princeps</i> editions. <br/>The emblem presents a lion asleep and a hawk surrounded by the quotation \"Post tenebras spero lucem\" (After darkness I hope for light); this Latin dictum appears in Job Book: XVII, 12 and don Quixote uses it in chapter 68, part II."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1615(1897)-Madrid-delaCuesta-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/351/1615%281897%29-Madrid-delaCuesta-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/351/1615%281897%29-Madrid-delaCuesta-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/351/1615%281897%29-Madrid-delaCuesta-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=351&image=1615%281897%29-Madrid-delaCuesta-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

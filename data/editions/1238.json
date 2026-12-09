@@ -1,0 +1,339 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=3&orderBy=1",
+  "listing_page": 3,
+  "listing_position": 51,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1238&orderBy=1&page=1",
+  "gallery_image_count": 9
+ },
+ "edition_id": "1238",
+ "fields": {
+  "Year": "1677",
+  "Place": "Roma",
+  "Publisher": "Giuseppe Coruo e Bartolomeo Lupardi",
+  "Title": "L´ingegnoso Cittadino Don Chisciotte della Mancia",
+  "Author": "",
+  "Translator": "Lorenzo Franciosini Fiorentino",
+  "Editor": "",
+  "Lang.": "ITA",
+  "Vol.": "2",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "A11; RR420; R783; S831; LC697",
+  "Library": "TAMU",
+  "Illustrations": "2 frontispieces and 16 chapter illustrations newly-engraved by unknown engraver after Bruselas: Mommarte, 1662 edition with illustrations by Jacob Savery.\n\"The frontispieces are very badly reproduced [...] The execution of the engravings is better\" (Ashbee).",
+  "Description": "2nd complete edition in Italian of both parts after 1625 first edition, third edition overall in Italian, same as 1622 first edition, and first illustrated in Italy. All preliminaries have been eliminated but includes 2 Introductions to the reader by the printers and translator. Cushing has vol. 1, Part I (1605) only (7 illus. only; 1 illus., \"Cardenio attacks DQ\", and frontis missing), rebound in vellum with new endpapers.\nA gift of Lynn Holleran and Chuck Bowman."
+ },
+ "fields_html": {
+  "Year": "<b>1677</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1238/1677-Roma-Coruo-01-001-t.jpg\" target=\"_blank\">\n<i>L´ingegnoso Cittadino Don Chisciotte della Mancia</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1238/1677-Roma-Coruo-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1238&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1238.gif"
+ },
+ "edition_key": "1238",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1677-Roma-Coruo-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1238/1677-Roma-Coruo-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1238/1677-Roma-Coruo-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1238/1677-Roma-Coruo-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1238&image=1677-Roma-Coruo-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1677-Roma-Coruo-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1238/1677-Roma-Coruo-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1238/1677-Roma-Coruo-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1238/1677-Roma-Coruo-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1238&image=1677-Roma-Coruo-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1677-Roma-Coruo-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1238/1677-Roma-Coruo-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1238/1677-Roma-Coruo-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1238/1677-Roma-Coruo-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1238&image=1677-Roma-Coruo-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1677-Roma-Coruo-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote fighting against the windmills / Don Quixote fighting against the Basque",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)\n8.3 Episode with friars of St. Benedict\n8.4 Adventure with the Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 72",
+    "Image Dimension": "141 x 81",
+    "Page Dimension": "165 x 105",
+    "Commentary": "Three different scenes in the same plate (archaic):\nIn the background, the first one: don Quixote attacks the windmills while Sancho tries to stop him.\nIn the middle ground, the second one: Sancho is beaten by the Benedictine monks' servants.\nIn the foreground, don Quixote fights with the Basque, while a Basque lady observes them from her carriage.\nThe Basque holding a stool is not accurate to Cervantes' text; it should be a cushion.\nAcceptable engraving.",
+    "Notes": "1 - Copied by unknown engraver after Bruselas: Mommarte, 1662."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>8.3 Episode with friars of St. Benedict<br/>8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Three different scenes in the same plate (archaic): <br/>In the background, the first one: don Quixote attacks the windmills while Sancho tries to stop him. <br/>In the middle ground, the second one: Sancho is beaten by the Benedictine monks' servants. <br/>In the foreground, don Quixote fights with the Basque, while a Basque lady observes them from her carriage. <br/>The Basque holding a stool is not accurate to Cervantes' text; it should be a cushion. <br/>Acceptable engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1677-Roma-Coruo-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1238/1677-Roma-Coruo-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1238/1677-Roma-Coruo-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1238/1677-Roma-Coruo-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1238&image=1677-Roma-Coruo-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1677-Roma-Coruo-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Grisóstomo's burial and Marcela's speech",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation\n14.2 Grisóstomo´s song\n14.3 Marcela’s appearance and speech\n14.4 Burial of Grisóstomo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 114",
+    "Image Dimension": "141 x 81",
+    "Page Dimension": "165 x 105",
+    "Commentary": "The background is divided in two parts: underneath, the dead shepherd Grisóstomo, his friend Ambrosio, Vivaldo reading Grisóstomo's song and don Quixote; above, Marcela's appearance and speech.\nIn the foreground, several shepherds digging Grisóstomo's grave.\nAcceptable engraving.",
+    "Notes": "1 - Copied by unknown engraver after Bruselas: Mommarte, 1662."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation<br/>14.2 Grisóstomo´s song<br/>14.3 Marcela’s appearance and speech<br/>14.4 Burial of Grisóstomo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The background is divided in two parts: underneath, the dead shepherd Grisóstomo, his friend Ambrosio, Vivaldo reading Grisóstomo's song and don Quixote; above, Marcela's appearance and speech. <br/>In the foreground, several shepherds digging Grisóstomo's grave. <br/>Acceptable engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1677-Roma-Coruo-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1238/1677-Roma-Coruo-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1238/1677-Roma-Coruo-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1238/1677-Roma-Coruo-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1238&image=1677-Roma-Coruo-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1677-Roma-Coruo-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Night adventure with Maritornes",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.2 Episode of Maritornes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 156",
+    "Image Dimension": "141 x 81",
+    "Page Dimension": "165 x 105",
+    "Commentary": "In the foreground, don Quixote lying on the broken bed; meanwhile, in the background, the fight between Sancho, Maritornes and the muleteer is discovered by the innkeeper, who holds a candle.\nAcceptable engraving.",
+    "Notes": "1 - Copied by unknown engraver after Bruselas: Mommarte, 1662."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.2 Episode of Maritornes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote lying on the broken bed; meanwhile, in the background, the fight between Sancho, Maritornes and the muleteer is discovered by the innkeeper, who holds a candle. <br/>Acceptable engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1677-Roma-Coruo-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1238/1677-Roma-Coruo-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1238/1677-Roma-Coruo-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1238/1677-Roma-Coruo-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1238&image=1677-Roma-Coruo-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1677-Roma-Coruo-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho Panza's blanketing / Don Quixote fighting with the flock of sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 170",
+    "Image Dimension": "141 x 81",
+    "Page Dimension": "165 x 105",
+    "Commentary": "Two different scenes in the same plate (archaic):\nIn the foreground, Sancho's blanketing observed by don Quixote from behind the inn wall.\nIn the background, don Quixote fighting with a flock of sheep.\nAcceptable engraving, but poor.",
+    "Notes": "1 - Copied by unknown engraver after Bruselas: Mommarte, 1662."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Two different scenes in the same plate (archaic): <br/>In the foreground, Sancho's blanketing observed by don Quixote from behind the inn wall. <br/>In the background, don Quixote fighting with a flock of sheep. <br/>Acceptable engraving, but poor."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1677-Roma-Coruo-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1238/1677-Roma-Coruo-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1238/1677-Roma-Coruo-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1238/1677-Roma-Coruo-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1238&image=1677-Roma-Coruo-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1677-Roma-Coruo-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dispute at the inn about Mambrino's helmet (barber basin) and packsaddle",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 369",
+    "Image Dimension": "141 x 81",
+    "Page Dimension": "165 x 105",
+    "Commentary": "In the center of the composition, don Quixote with Mambrino's helmet (barber basin) shouting to calm down the fighting around him (Agramante's Camp); also don Fernando, officers of justice, innkeeper...\nOn the left, Sancho and the barber fighting for the packsaddle.\nAcceptable engraving.",
+    "Notes": "1 - Copied by unknown engraver after Bruselas: Mommarte, 1662.\n2 - Copy lacks previous illustration: \"Cardenio attacks don Quixote\"."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the center of the composition, don Quixote with Mambrino's helmet (barber basin) shouting to calm down the fighting around him (Agramante's Camp); also don Fernando, officers of justice, innkeeper... <br/>On the left, Sancho and the barber fighting for the packsaddle. <br/>Acceptable engraving.",
+    "Notes": "1 - Copied by unknown engraver after Bruselas: Mommarte, 1662. <br/>2 - Copy lacks previous illustration: \"Cardenio attacks don Quixote\"."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1677-Roma-Coruo-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1238/1677-Roma-Coruo-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1238/1677-Roma-Coruo-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1238/1677-Roma-Coruo-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1238&image=1677-Roma-Coruo-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1677-Roma-Coruo-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dorotea knelt before don Fernando",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 36",
+    "Subject": "36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 473",
+    "Image Dimension": "141 x 81",
+    "Page Dimension": "165 x 105",
+    "Commentary": "Dorotea recognises don Fernando and Luscinda, who has lost her mask (tafetán), and, knelt down before don Fernando, begs him to let Luscinda go with Cardenio; Sancho, the priest and the barber observe them.\nAcceptable engraving.",
+    "Notes": "1 - Copied by unknown engraver after Bruselas: Mommarte, 1662."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Dorotea recognises don Fernando and Luscinda, who has lost her mask (<i>tafetán</i>), and, knelt down before don Fernando, begs him to let Luscinda go with Cardenio; Sancho, the priest and the barber observe them. <br/>Acceptable engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1677-Roma-Coruo-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1238/1677-Roma-Coruo-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1238/1677-Roma-Coruo-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1238/1677-Roma-Coruo-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1238&image=1677-Roma-Coruo-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1677-Roma-Coruo-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Savery (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote punishing Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.3 DQ punishes SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 604",
+    "Image Dimension": "141 x 81",
+    "Page Dimension": "165 x 105",
+    "Commentary": "Dorotea (Micomicona) prevents don Quixote from punishing Sancho for having preferred Micomicona's beauty to Dulcinea's.\nAlso the priest, Cardenio and the barber, disguised as Micomicona's page with a fake beard.\nAcceptable engraving.",
+    "Notes": "1 - Copied by unknown engraver after Bruselas: Mommarte, 1662."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.3 DQ punishes SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Dorotea (Micomicona) prevents don Quixote from punishing Sancho for having preferred Micomicona's beauty to Dulcinea's. <br/>Also the priest, Cardenio and the barber, disguised as Micomicona's page with a fake beard. <br/>Acceptable engraving."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

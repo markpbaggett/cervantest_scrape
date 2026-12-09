@@ -1,0 +1,79 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=2&orderBy=1",
+  "listing_page": 2,
+  "listing_position": 21,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1011&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "1011",
+ "fields": {
+  "Year": "1613 (1981)",
+  "Place": "Madrid",
+  "Publisher": "Juan de la Cuesta",
+  "Title": "Novelas exemplares de Migvel de Cervantes Saavedra",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "a. Editions",
+  "References": "P51914",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Facsimile of the princeps edition; reprint of the RAE facsimile edition in 7 vols. (1917-23) using the same plates, now restored; vol. 4 (1981)."
+ },
+ "fields_html": {
+  "Year": "<b>1613 (1981)</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1011/1613-(1981)-Madrid-Cuesta-01-001-t.jpg\" target=\"_blank\">\n<i>Novelas exemplares de Migvel de Cervantes Saavedra</i></a>",
+  "Description": "Facsimile of the <i>princeps</i> edition; reprint of the RAE facsimile edition in 7 vols. (1917-23) using the same plates, now restored; vol. 4 (1981)."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1011/1613-(1981)-Madrid-Cuesta-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1011&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1011.gif"
+ },
+ "edition_key": "1011",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1613-(1981)-Madrid-Cuesta-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1011/1613-%281981%29-Madrid-Cuesta-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1011/1613-%281981%29-Madrid-Cuesta-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1011/1613-%281981%29-Madrid-Cuesta-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1011&image=1613-%281981%29-Madrid-Cuesta-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1613-(1981)-Madrid-Cuesta-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1011/1613-%281981%29-Madrid-Cuesta-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1011/1613-%281981%29-Madrid-Cuesta-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1011/1613-%281981%29-Madrid-Cuesta-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1011&image=1613-%281981%29-Madrid-Cuesta-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1613-(1981)-Madrid-Cuesta-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1011/1613-%281981%29-Madrid-Cuesta-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1011/1613-%281981%29-Madrid-Cuesta-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1011/1613-%281981%29-Madrid-Cuesta-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1011&image=1613-%281981%29-Madrid-Cuesta-01-003.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

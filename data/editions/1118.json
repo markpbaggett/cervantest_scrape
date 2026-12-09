@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=36&orderBy=1",
+  "listing_page": 36,
+  "listing_position": 712,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1118&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "1118",
+ "fields": {
+  "Year": "1910",
+  "Place": "Paris",
+  "Publisher": "Heugel & Cie",
+  "Title": "Don Quichotte, Comédie Héroique en 5 actes",
+  "Author": "Jules Massenet",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Adaptations",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Musical score. Libretto by Henri Cain after Jacques Le Lorrain's stage adaptation, divided into 5 acts: \"Une place publique,\" \"Les Moulins,\" \"Dans la Sierra,\" \"Le patio de la belle Dulcinée,\" and \"La morte de Don Quichotte.\" First performed February 19, 1910, at the Théatre de Monte-Carlo."
+ },
+ "fields_html": {
+  "Year": "<b>1910</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1118/1910-Paris-Heugel-01-001.jpg\" target=\"_blank\">\n<i>Don Quichotte, Comédie Héroique en 5 actes</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1118/1910-Paris-Heugel-01-001.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1118&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1118.gif"
+ },
+ "edition_key": "1118",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1910-Paris-Heugel-01-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1118/1910-Paris-Heugel-01-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1118/1910-Paris-Heugel-01-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1118/1910-Paris-Heugel-01-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1118&image=1910-Paris-Heugel-01-001.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1910-Paris-Heugel-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1118/1910-Paris-Heugel-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1118/1910-Paris-Heugel-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1118/1910-Paris-Heugel-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1118&image=1910-Paris-Heugel-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

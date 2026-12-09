@@ -1,0 +1,299 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=26&orderBy=1",
+  "listing_page": 26,
+  "listing_position": 520,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=470&orderBy=1&page=1",
+  "gallery_image_count": 8
+ },
+ "edition_id": "470",
+ "fields": {
+  "Year": "1877",
+  "Place": "Sevilla",
+  "Publisher": "Librería de José G. Fernández",
+  "Title": "El ingenioso hidalgo Don Quijote de la Mancha: abreviado para los niños",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "2",
+  "Size": "12mo",
+  "Index": "d. Children's Editions",
+  "References": "S196-197; BN768; A410; RR182",
+  "Library": "TAMU",
+  "Illustrations": "Complete edition contains a portrait and 17 chromolithographies (according to Rico).",
+  "Description": "First edition. Abridged edition for children. Cushing has volume II (with six illustrations of Part I)."
+ },
+ "fields_html": {
+  "Year": "<b>1877</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/470/1877-Sevilla-Fernandez-02-001-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo Don Quijote de la Mancha: abreviado para los niños </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/470/1877-Sevilla-Fernandez-02-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=470&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/470.gif"
+ },
+ "edition_key": "470",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1877-Sevilla-Fernandez-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/470/1877-Sevilla-Fernandez-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/470/1877-Sevilla-Fernandez-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/470/1877-Sevilla-Fernandez-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=470&image=1877-Sevilla-Fernandez-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1877-Sevilla-Fernandez-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/470/1877-Sevilla-Fernandez-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/470/1877-Sevilla-Fernandez-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/470/1877-Sevilla-Fernandez-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=470&image=1877-Sevilla-Fernandez-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1877-Sevilla-Fernandez-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/470/1877-Sevilla-Fernandez-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/470/1877-Sevilla-Fernandez-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/470/1877-Sevilla-Fernandez-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=470&image=1877-Sevilla-Fernandez-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1877-Sevilla-Fernandez-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Y por la puerta falsa de un corral salió...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 12",
+    "Image Dimension": "95 x 53",
+    "Page Dimension": "133 x 94",
+    "Commentary": "Don Quixote leaves his house in search of adventures mounted on Rocinante and completely armed.\nAcceptable, but without great artistic merit.",
+    "Notes": "1 - Wrongly-placed in chapter 1:2."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote leaves his house in search of adventures mounted on Rocinante and completely armed. <br/>Acceptable, but without great artistic merit."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1877-Sevilla-Fernandez-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/470/1877-Sevilla-Fernandez-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/470/1877-Sevilla-Fernandez-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/470/1877-Sevilla-Fernandez-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=470&image=1877-Sevilla-Fernandez-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1877-Sevilla-Fernandez-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Y sentándose en el lecho como pudo",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.1 DQ and SP arrival at second inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 80",
+    "Image Dimension": "95 x 53",
+    "Page Dimension": "133 x 94",
+    "Commentary": "At the inn, the innkeeper's wife takes care of don Quixote; also in the scene, the innkeeper's daughter and Sancho.\nAcceptable, but without great artistic merit.",
+    "Notes": "1 - Wrongly-placed in chapter 10:2 (V in this abridged edition)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "16.1 DQ and SP arrival at second inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "At the inn, the innkeeper's wife takes care of don Quixote; also in the scene, the innkeeper's daughter and Sancho. <br/>Acceptable, but without great artistic merit."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1877-Sevilla-Fernandez-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/470/1877-Sevilla-Fernandez-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/470/1877-Sevilla-Fernandez-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/470/1877-Sevilla-Fernandez-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=470&image=1877-Sevilla-Fernandez-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1877-Sevilla-Fernandez-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Deteneos caballeros...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 118",
+    "Image Dimension": "95 x 53",
+    "Page Dimension": "133 x 94",
+    "Commentary": "Don Quixote, accompanied by Sancho, orders a procession of clergymen (carrying a dead body) to stop.\nAcceptable, but without great artistic merit.",
+    "Notes": "1 - Wrongly-placed in chapters 12-14:2 (VIII in this abridged edition)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote, accompanied by Sancho, orders a procession of clergymen (carrying a dead body) to stop. <br/>Acceptable, but without great artistic merit."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1877-Sevilla-Fernandez-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/470/1877-Sevilla-Fernandez-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/470/1877-Sevilla-Fernandez-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/470/1877-Sevilla-Fernandez-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=470&image=1877-Sevilla-Fernandez-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1877-Sevilla-Fernandez-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Bendito sea el Cielo que nos ha deparado una aventura...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ and SP enter Sierra Morena\n23.3 Finding of suitcase",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 168",
+    "Image Dimension": "95 x 53",
+    "Page Dimension": "133 x 94",
+    "Commentary": "In Sierra Morena, don Quixote and Sancho find a portmanteau (Cardenio's) with some clothes,a book and money.\nAcceptable, but without great artistic merit.",
+    "Notes": "1 - Wrongly-placed in chapters 19-20:2 (X in this abridged edition)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "23.1 DQ and SP enter Sierra Morena<br/>23.3 Finding of suitcase<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "In Sierra Morena, don Quixote and Sancho find a portmanteau (Cardenio's) with some clothes,a book and money. <br/>Acceptable, but without great artistic merit."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1877-Sevilla-Fernandez-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/470/1877-Sevilla-Fernandez-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/470/1877-Sevilla-Fernandez-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/470/1877-Sevilla-Fernandez-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=470&image=1877-Sevilla-Fernandez-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1877-Sevilla-Fernandez-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Se fue á incar de rodillas ante D. Quijote.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 210",
+    "Image Dimension": "95 x 53",
+    "Page Dimension": "133 x 94",
+    "Commentary": "In Sierra morena, Princess Micomina (Dorotea) kneels before don Quixote begging for his help; don Quixote orders her to stand up (notice his gesture); also in the scene, Sancho and Micomicona's squire (the barber).\nAcceptable, but without great artistic merit.",
+    "Notes": "1 - Wrongly-placed in chapter 25:2 (XI in this abridged edition)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "In Sierra morena, Princess Micomina (Dorotea) kneels before don Quixote begging for his help; don Quixote orders her to stand up (notice his gesture); also in the scene, Sancho and Micomicona's squire (the barber). <br/>Acceptable, but without great artistic merit."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1877-Sevilla-Fernandez-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/470/1877-Sevilla-Fernandez-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/470/1877-Sevilla-Fernandez-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/470/1877-Sevilla-Fernandez-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=470&image=1877-Sevilla-Fernandez-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1877-Sevilla-Fernandez-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "Unknown",
+    "Title Caption": "Le recibieron, le desnudaron y le metieron en la cama.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.5 Housekeeper and niece put DQ to bed",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 348",
+    "Image Dimension": "95 x 53",
+    "Page Dimension": "133 x 94",
+    "Commentary": "Don Quixote in bed with the housekeeper and his niece; end of second sally.\nAcceptable, but without great artistic merit.",
+    "Notes": "1 - Wrongly-placed in chapter 49:2 (XII in this abridged edition)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Subject": "52.5 Housekeeper and niece put DQ to bed<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Don Quixote in bed with the housekeeper and his niece; end of second sally. <br/>Acceptable, but without great artistic merit."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

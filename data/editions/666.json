@@ -1,0 +1,118 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=30&orderBy=1",
+  "listing_page": 30,
+  "listing_position": 592,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=666&orderBy=1&page=1",
+  "gallery_image_count": 4
+ },
+ "edition_id": "666",
+ "fields": {
+  "Year": "1895",
+  "Place": "London",
+  "Publisher": "Adam & Charles Black",
+  "Title": "Miguel de Cervantes: His Life and Works",
+  "Author": "Henry Edward Watts",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "a. Biography",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Includes a portrait of Cervantes as frontispiece (detail of the boatman in the painting by Pacheco) and a facsimile document (\"Letter by Miguel de Cervantes to the Archbishop of Toledo\").",
+  "Description": "A new edition revised and enlarged of the biography of Cervantes first published in the London 1888 edition of the Quixote by Watts, with a complete bibliography and Index."
+ },
+ "fields_html": {
+  "Year": "<b>1895</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/666/1895-London-Adam-01-002-t.jpg\" target=\"_blank\">\n<i>Miguel de Cervantes: His Life and Works</i></a>",
+  "Description": "A new edition revised and enlarged of the biography of Cervantes first published in the London 1888 edition of the <i>Quixote</i> by Watts, with a complete bibliography and Index."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/666/1895-London-Adam-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=666&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/666.gif"
+ },
+ "edition_key": "666",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1895-London-Adam-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/666/1895-London-Adam-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/666/1895-London-Adam-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/666/1895-London-Adam-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=666&image=1895-London-Adam-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1895-London-Adam-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Francisco Pacheco (after)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Cervantes (el barquero)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "128 x 100",
+    "Page Dimension": "204 x 135",
+    "Commentary": "Cervantes' portrait as supposedly it appears in Francisco Pacheco's painting San Pedro Nolasco en uno de los pasos de su vida (detail of the boatman).",
+    "Notes": "1 - Also in New York: Crowell, c1900."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait as supposedly it appears in Francisco Pacheco's painting <i>San Pedro Nolasco en uno de los pasos de su vida</i> (detail of the boatman)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1895-London-Adam-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/666/1895-London-Adam-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/666/1895-London-Adam-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/666/1895-London-Adam-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=666&image=1895-London-Adam-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1895-London-Adam-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/666/1895-London-Adam-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/666/1895-London-Adam-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/666/1895-London-Adam-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=666&image=1895-London-Adam-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1895-London-Adam-01-004-s.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/666/1895-London-Adam-01-004-s.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/666/1895-London-Adam-01-004-s.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/666/1895-London-Adam-01-004-s.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=666&image=1895-London-Adam-01-004-s.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

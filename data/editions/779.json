@@ -1,0 +1,66 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=14&orderBy=1",
+  "listing_page": 14,
+  "listing_position": 266,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=779&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "779",
+ "fields": {
+  "Year": "1808",
+  "Place": "London",
+  "Publisher": "Printed for Appleyards, by G.E. Miles",
+  "Title": "Plot and Counterplot, or The Portrait of Michael Cervantes",
+  "Author": "Michel Dieulafoy",
+  "Translator": "Charles Kemble",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "g. Other",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "A farce in two acts performed at the Theater Royal, Haymarket. A translation adapting Le portrait de Michel Cervantes, ou L´Intrigue espagnole by Michel Dieulafoy. It first appeared on stage in 1799, and was published in 1802."
+ },
+ "fields_html": {
+  "Year": "<b>1808</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/779/1808-London-Appleyards-01-001-t.jpg\" target=\"_blank\">\n<i>Plot and Counterplot, or The Portrait of Michael Cervantes</i></a>",
+  "Description": "A farce in two acts performed at the Theater Royal, Haymarket. A translation adapting <i>Le portrait de Michel Cervantes, ou L´Intrigue espagnole</i> by Michel Dieulafoy. It first appeared on stage in 1799, and was published in 1802."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/779/1808-London-Appleyards-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=779&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/779.gif"
+ },
+ "edition_key": "779",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1808-London-Appleyards-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/779/1808-London-Appleyards-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/779/1808-London-Appleyards-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/779/1808-London-Appleyards-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=779&image=1808-London-Appleyards-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1808-London-Appleyards-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/779/1808-London-Appleyards-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/779/1808-London-Appleyards-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/779/1808-London-Appleyards-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=779&image=1808-London-Appleyards-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

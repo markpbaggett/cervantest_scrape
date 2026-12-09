@@ -1,0 +1,106 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=29&orderBy=1",
+  "listing_page": 29,
+  "listing_position": 568,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=880&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "880",
+ "fields": {
+  "Year": "1888",
+  "Place": "Chicago; New York; San Francisco",
+  "Publisher": "Belford, Clarke & Co.",
+  "Title": "Adventures of Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "Charles Jarvis",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "P52612",
+  "Library": "TAMU",
+  "Illustrations": "1 frontispiece reproducing one of Gustave Doré's illus. for Paris: Hachette, 1863.",
+  "Description": "Popular edition published in the Caxton series."
+ },
+ "fields_html": {
+  "Year": "<b>1888</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/880/1888-Chicago-Belford-01-002-t.jpg\" target=\"_blank\">\n<i>Adventures of Don Quixote de la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/880/1888-Chicago-Belford-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=880&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/880.gif"
+ },
+ "edition_key": "880",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1888-Chicago-Belford-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/880/1888-Chicago-Belford-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/880/1888-Chicago-Belford-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/880/1888-Chicago-Belford-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=880&image=1888-Chicago-Belford-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1888-Chicago-Belford-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Paul Gustave Louis Christophe Doré",
+    "Engraver": "Héliodore Joseph Pisan (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote's hard, scanty, beggarly, crazy bed stood in the middle of the cock-loft.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Balsam of Fierabrás taken by DQ and SP",
+    "Illustration Type": "Chapter illustration\nFrontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "159 x 95",
+    "Page Dimension": "185 x 120",
+    "Commentary": "After drinking Fierabrás' balsam, Sancho begins to retch (notice his expression); don Quixote holds his head.\nExcellent representation of both characters; good drawing.",
+    "Notes": "1 - Process reproduction after Doré's illus. for Paris: Hachette, 1863.\n2 - Caption does not refer to this scene, but to previous chapter (16:1)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#59\">Paul Gustave Louis Christophe Doré</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Balsam of Fierabrás taken by DQ and SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "After drinking Fierabrás' balsam, Sancho begins to retch (notice his expression); don Quixote holds his head. <br/>Excellent representation of both characters; good drawing.",
+    "Notes": "1 - Process reproduction after Doré's illus. for Paris: Hachette, 1863. <br/>2 - Caption does not refer to this scene, but to previous chapter (16:1)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1888-Chicago-Belford-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/880/1888-Chicago-Belford-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/880/1888-Chicago-Belford-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/880/1888-Chicago-Belford-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=880&image=1888-Chicago-Belford-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1888-Chicago-Belford-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/880/1888-Chicago-Belford-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/880/1888-Chicago-Belford-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/880/1888-Chicago-Belford-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=880&image=1888-Chicago-Belford-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

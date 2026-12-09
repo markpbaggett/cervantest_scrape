@@ -1,0 +1,541 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=5&orderBy=1",
+  "listing_page": 5,
+  "listing_position": 88,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=545&orderBy=1&page=1",
+  "gallery_image_count": 12
+ },
+ "edition_id": "545",
+ "fields": {
+  "Year": "s1723",
+  "Place": "Paris",
+  "Publisher": "Chez L. Surugue",
+  "Title": "A set of Illustrations of Don Quixote",
+  "Author": "Charles-Antoine Coypel",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "F",
+  "Index": "f. Albums and Engravings",
+  "References": "A22",
+  "Library": "TAMU",
+  "Illustrations": "The complete set consists of 25 illustrations designed by Charles-Antoine Coypel and engraved by Louis Surugue père (8), Charles-Nicolas Cochin père (3), François Joullain (3), Nicolas-Henri Tardieu (2), Simon-François Ravenet (1), Nicolas Charles de Silvestre (1), Jean-Baptiste Haussard (1), Nicolas-Dauphin de Beauvais (2), François de Poilly le Jeune (1), Louise-Magdeleine Horthemels (2) y Bernard Lépicié (1).\nCushing has 12 of them. Six of these engravings are included in Cushing's extra illustrated copy of John Bowle's edition of the Quixote (London, 1781).",
+  "Description": "Originally done as cartoons for tapestries. They were later engraved and published in series in Paris since 1723 and sold separately. For details see Fernando González Moreno and Eduardo Urbina, “Don Quichotte conduit par la Folie: la herencia de Charles-Antoine Coypel en las ediciones ilustradas del Quijote.” Anuario de Estudios Cervantinos 4 (2008): 23-66."
+ },
+ "fields_html": {
+  "Year": "<b>s1723</b>",
+  "Title": "<i>A set of Illustrations of Don Quixote</i>",
+  "Illustrations": "The complete set consists of 25 illustrations designed by Charles-Antoine Coypel and engraved by Louis Surugue père (8), Charles-Nicolas Cochin père (3), François Joullain (3), Nicolas-Henri Tardieu (2), Simon-François Ravenet (1), Nicolas Charles de Silvestre (1), Jean-Baptiste Haussard (1), Nicolas-Dauphin de Beauvais (2), François de Poilly le Jeune (1), Louise-Magdeleine Horthemels (2) y Bernard Lépicié (1).\nCushing has 12 of them. Six of these engravings are included in Cushing's extra illustrated copy of John Bowle's edition of the <i>Quixote</i> (London, 1781).",
+  "Description": "Originally done as cartoons for tapestries. They were later engraved and published in series in Paris since 1723 and sold separately. For details see Fernando González Moreno and Eduardo Urbina, “<i>Don Quichotte conduit par la Folie</i>: la herencia de Charles-Antoine Coypel en las ediciones ilustradas del <i>Quijote</i>.” <i>Anuario de Estudios Cervantinos</i> 4 (2008): 23-66."
+ },
+ "links": {
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=545&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/545.gif"
+ },
+ "edition_key": "545",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "s1723-Paris-Surugue-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/545/s1723-Paris-Surugue-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/545/s1723-Paris-Surugue-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/545/s1723-Paris-Surugue-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=545&image=s1723-Paris-Surugue-001.jpg"
+   },
+   "fields": {
+    "Image": "s1723-Paris-Surugue-001",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "François Joullain",
+    "Lithographer": "",
+    "Title Caption": "Dom Quichotte attaché a une fenestre par la malice de Maritorne",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 456",
+    "Image Dimension": "272 x 283",
+    "Page Dimension": "318 x 301",
+    "Commentary": "Rocinante begins to move closer to one of the travelers' mares (four in the text, only two in the illustration), leaving don Quixote almost hold by his hand, but he has not fallen yet.\nThe innkeeper, his daughter and Maritornes should not appear yet, but Coypel prefers theatrical compositions plenty of figures.\nExcellent composition; drawing, engraving and shading of great quality.",
+    "Notes": "1 - From set sold \"A Paris chez Surugue rue des Noyers vis-a-vis S. Yves\" (Paris: Surugue, c. 1728-30).\n2 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#107\">François Joullain</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Rocinante begins to move closer to one of the travelers' mares (four in the text, only two in the illustration), leaving don Quixote almost hold by his hand, but he has not fallen yet. <br/>The innkeeper, his daughter and Maritornes should not appear yet, but Coypel prefers theatrical compositions plenty of figures. <br/>Excellent composition; drawing, engraving and shading of great quality.",
+    "Notes": "1 - From set sold \"A Paris chez Surugue rue des Noyers vis-a-vis S. Yves\" (Paris: Surugue, c. 1728-30). <br/>2 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "s1723-Paris-Surugue-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/545/s1723-Paris-Surugue-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/545/s1723-Paris-Surugue-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/545/s1723-Paris-Surugue-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=545&image=s1723-Paris-Surugue-002.jpg"
+   },
+   "fields": {
+    "Image": "s1723-Paris-Surugue-002",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Nicolas Charles de Silvestre",
+    "Lithographer": "",
+    "Title Caption": "Le Bachelier Sanson Carasco, sous le nom du Chevalier des Miroirs, est vaincu par Don Quichotte qui lui ordenne d'aller se jetter aux pieds de Dulcinée",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 82",
+    "Image Dimension": "262 x 291",
+    "Page Dimension": "304 x 310",
+    "Commentary": "Perfectly-balanced composition.\nDon Quixote, with a clemency gesture, orders the Knight of the Mirrors (Sansón Carrasco) to go and prostrate himself at the feet of Dulcinea.\nHis squire, Tomé Cecial (right), takes off his false big nose to show don Quixote who they really are, amazing Sancho.\nWell-detailed engraving (see don Quixote's right hand gesture, clothes, armours); large plate of excellent drawing and engraving.",
+    "Notes": "1 - Wrongly placed in chapter 12:2; it belongs to 14:2.\n2 - From set sold \"A Paris chez Surugue rue des Noyers vis-a-vis S. Yves\" (Paris: Surugue, c. 1728-30).\n3 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#190\">Nicolas Charles de Silvestre</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Perfectly-balanced composition. <br/>Don Quixote, with a clemency gesture, orders the Knight of the Mirrors (Sansón Carrasco) to go and prostrate himself at the feet of Dulcinea. <br/>His squire, Tomé Cecial (right), takes off his false big nose to show don Quixote who they really are, amazing Sancho. <br/>Well-detailed engraving (see don Quixote's right hand gesture, clothes, armours); large plate of excellent drawing and engraving.",
+    "Notes": "1 - Wrongly placed in chapter 12:2; it belongs to 14:2. <br/>2 - From set sold \"A Paris chez Surugue rue des Noyers vis-a-vis S. Yves\" (Paris: Surugue, c. 1728-30). <br/>3 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "s1723-Paris-Surugue-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/545/s1723-Paris-Surugue-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/545/s1723-Paris-Surugue-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/545/s1723-Paris-Surugue-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=545&image=s1723-Paris-Surugue-003.jpg"
+   },
+   "fields": {
+    "Image": "s1723-Paris-Surugue-003",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Louise-Magdeleine Cochin Horthemels",
+    "Lithographer": "",
+    "Title Caption": "Entrée de L´amour et de la Richesse aux Noces de Gamache",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Wedding of Camacho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f. title page",
+    "Image Dimension": "273 x 300",
+    "Page Dimension": "296 x 327",
+    "Commentary": "Rich and great scene where it is reflected 18th century liking for court theater and allegorical and symbolic literature.\nIn the well-ballanced composition, the center is Cupid, dancing in front of a castle where a Virgin is protected.\nOn the right, as part of Cupid's retinue, Poetry (with Fame's trumpet), Prudence (as a prudent virgin with a small oil lamp), Nobility/Valour (with a crown) and Wisdom (Athena); Wisdom doesn't appear in Cervantes' text, but she does in the French translations (sagesse).\nOn the right, Wealth's retinue: Liberality (with the \"cornucopia\" and a pair of compasses) and Largesse (embracing Liberality). They should also appear Treasure and Quiet Possession, but they have not been represented.\nThe first retinue refers to Basilio, the second one to Camacho.\nSancho only eats while don Quixote observes this performance.\nDrawing, engraving, shading and details are of excellent quality.\nAllegorical figures of great beauty.",
+    "Notes": "1 - From set Paris: Surugue, c. 1724.\n2 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#42\">Louise-Magdeleine Cochin Horthemels</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Wedding of Camacho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Rich and great scene where it is reflected 18th century liking for court theater and allegorical and symbolic literature. <br/>In the well-ballanced composition, the center is Cupid, dancing in front of a castle where a Virgin is protected. <br/>On the right, as part of Cupid's retinue, Poetry (with Fame's trumpet), Prudence (as a prudent virgin with a small oil lamp), Nobility/Valour (with a crown) and Wisdom (Athena); Wisdom doesn't appear in Cervantes' text, but she does in the French translations (sagesse). <br/>On the right, Wealth's retinue: Liberality (with the \"cornucopia\" and a pair of compasses) and Largesse (embracing Liberality). They should also appear Treasure and Quiet Possession, but they have not been represented. <br/>The first retinue refers to Basilio, the second one to Camacho. <br/>Sancho only eats while don Quixote observes this performance. <br/>Drawing, engraving, shading and details are of excellent quality. <br/>Allegorical figures of great beauty.",
+    "Notes": "1 - From set Paris: Surugue, c. 1724. <br/>2 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "s1723-Paris-Surugue-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/545/s1723-Paris-Surugue-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/545/s1723-Paris-Surugue-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/545/s1723-Paris-Surugue-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=545&image=s1723-Paris-Surugue-004.jpg"
+   },
+   "fields": {
+    "Image": "s1723-Paris-Surugue-004",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Louis Surugue père",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 231",
+    "Image Dimension": "278 x 292",
+    "Page Dimension": "327 x 307",
+    "Commentary": "This gallant scene, with not many changes, is habitual in 18th and 19th centuries editions.\nSancho speaks to the Duchess, who rides a white horse and holds a goshawk (accurate to Cervantes' text), and points to don Quixote (in the background). Just one maiden accompanies the Duchess; in other illustrations, her retinue is larger.\nEngraving of great quality; Duchess' figure is excellent (face, gesture, clothes , horse...); remarkable lighting.",
+    "Notes": "1 - From set \"Se vend a paris chez Surugue au bas de la Montagne Ste. Genvieve avec privilege du Roi\" (Paris: Surugue, 1723).\n2 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#201\">Louis Surugue père</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "This gallant scene, with not many changes, is habitual in 18th and 19th centuries editions. <br/>Sancho speaks to the Duchess, who rides a white horse and holds a goshawk (accurate to Cervantes' text), and points to don Quixote (in the background). Just one maiden accompanies the Duchess; in other illustrations, her retinue is larger. <br/>Engraving of great quality; Duchess' figure is excellent (face, gesture, clothes , horse...); remarkable lighting.",
+    "Notes": "1 - From set \"Se vend a paris chez Surugue au bas de la Montagne Ste. Genvieve avec privilege du Roi\" (Paris: Surugue, 1723). <br/>2 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "s1723-Paris-Surugue-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/545/s1723-Paris-Surugue-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/545/s1723-Paris-Surugue-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/545/s1723-Paris-Surugue-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=545&image=s1723-Paris-Surugue-005.jpg"
+   },
+   "fields": {
+    "Image": "s1723-Paris-Surugue-005",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Charles-Nicolas Cochin père",
+    "Lithographer": "",
+    "Title Caption": "Poltronerie de Sancho a la Chasse",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 268",
+    "Image Dimension": "272 x 330",
+    "Page Dimension": "327 x 344",
+    "Commentary": "Coypel emphasizes drama in this scene.\nAn enormous wild boar, surrounded by hunting dogs, is in the composition center; don Quixote's figure, driving his sword into the animal, is highlighted with dignity.\nIn the background, the Duke embraces the Duchess; she seems a new Diana.\nIn the foreground, but just in one side, the humorous part: Sancho flees away climbing a tree.\nIn keeping with 17th and 18th centuries liking for hunting paintings.\nDrawing and engraving are excellent; detailed faces (don Quixote and frightened Sancho); figures of great beauty (servants, Duke and Duchess); variety of positions; well-resolved movement and drama (dogs); detailed nature.",
+    "Notes": "1 - From set \"Se vend a Paris chez Surugue rüe des Noyer avec Privilege\" (Paris: Surugue, c. 1728-30).\n2 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#40\">Charles-Nicolas Cochin père</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Coypel emphasizes drama in this scene. <br/>An enormous wild boar, surrounded by hunting dogs, is in the composition center; don Quixote's figure, driving his sword into the animal, is highlighted with dignity. <br/>In the background, the Duke embraces the Duchess; she seems a new Diana. <br/>In the foreground, but just in one side, the humorous part: Sancho flees away climbing a tree. <br/>In keeping with 17th and 18th centuries liking for hunting paintings. <br/>Drawing and engraving are excellent; detailed faces (don Quixote and frightened Sancho); figures of great beauty (servants, Duke and Duchess); variety of positions; well-resolved movement and drama (dogs); detailed nature.",
+    "Notes": "1 - From set \"Se vend a Paris chez Surugue rüe des Noyer avec Privilege\" (Paris: Surugue, c. 1728-30). <br/>2 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "s1723-Paris-Surugue-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/545/s1723-Paris-Surugue-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/545/s1723-Paris-Surugue-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/545/s1723-Paris-Surugue-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=545&image=s1723-Paris-Surugue-006.jpg"
+   },
+   "fields": {
+    "Image": "s1723-Paris-Surugue-006",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "François Joullain",
+    "Lithographer": "",
+    "Title Caption": "Memorable Jugement de Sancho",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 SP’s judgments at Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 342",
+    "Image Dimension": "276 x 332",
+    "Page Dimension": "321 x 337",
+    "Commentary": "Great and theatrical setting (Sancho is highlighted before two columns and one curtain).\nPerfectly-balanced composition.\nIn the center, Sancho with the secretary and the steward/majordomo.\nAt each side, one group of characters (one with the accused and other with the accusing man).\nThe stolen coins have just been discovered into a walking stick; Sancho looks at the accused man (left) out of the corner of his eye.\nLarge plate of excellent drawing, engraving and shading.\nReal portraits (old men on the left, Sancho and figures of the right).",
+    "Notes": "1 - From set sold \"A Paris chez Surugue graveur du Roi rüe des Noyers vis-a-vis S. Yves avec privilege du Roi\" (Paris: Surugue, c. 1731-43).\n2 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#107\">François Joullain</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 SP’s judgments at Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Great and theatrical setting (Sancho is highlighted before two columns and one curtain). <br/>Perfectly-balanced composition. <br/>In the center, Sancho with the secretary and the steward/majordomo. <br/>At each side, one group of characters (one with the accused and other with the accusing man). <br/>The stolen coins have just been discovered into a walking stick; Sancho looks at the accused man (left) out of the corner of his eye. <br/>Large plate of excellent drawing, engraving and shading. <br/>Real portraits (old men on the left, Sancho and figures of the right).",
+    "Notes": "1 - From set sold \"A Paris chez Surugue graveur du Roi rüe des Noyers vis-a-vis S. Yves avec privilege du Roi\" (Paris: Surugue, c. 1731-43). <br/>2 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "s1723-Paris-Surugue-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/545/s1723-Paris-Surugue-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/545/s1723-Paris-Surugue-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/545/s1723-Paris-Surugue-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=545&image=s1723-Paris-Surugue-007.jpg"
+   },
+   "fields": {
+    "Image": "s1723-Paris-Surugue-007",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Charles-Nicolas Cochin père",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quichotte est delivré de sa folie par la Sagesse.",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.1 DQ falls ill and recovers his sanity",
+    "Illustration Type": "Illustration",
+    "Technique": "Burin engraving\nEtching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "w/v",
+    "Page Number": "w/p",
+    "Image Dimension": "272 x 307",
+    "Page Dimension": "324 x 344",
+    "Commentary": "Don Quixote, asleep, dreams with Minerva/Wisdom while Sancho remains captivated by Folly, holding a jester's scepter (Folly's symbol) and a crown and a castle (reference to the promised Island).\nDon Quixote's arms and Mambrino's helmet (basin barber) stay aside abandoned.\nThe quality of drawing and engraving is masterly; figures of great beauty; worth-noting allegorical scene.",
+    "Notes": "1 - \"A Paris chez Surugue rue des Noyers\".\n2 - This print was published in Paris by Louis Surugue c. 1728-30 after Coypel's design for a tapestry."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#40\">Charles-Nicolas Cochin père</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.1 DQ falls ill and recovers his sanity<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Burin engraving<br/>Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote, asleep, dreams with Minerva/Wisdom while Sancho remains captivated by Folly, holding a jester's scepter (Folly's symbol) and a crown and a castle (reference to the promised Island). <br/>Don Quixote's arms and Mambrino's helmet (basin barber) stay aside abandoned. <br/>The quality of drawing and engraving is masterly; figures of great beauty; worth-noting allegorical scene.",
+    "Notes": "1 - \"A Paris chez Surugue rue des Noyers\". <br/>2 - This print was published in Paris by Louis Surugue c. 1728-30 after Coypel's design for a tapestry."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "s1723-Paris-Surugue-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/545/s1723-Paris-Surugue-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/545/s1723-Paris-Surugue-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/545/s1723-Paris-Surugue-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=545&image=s1723-Paris-Surugue-008.jpg"
+   },
+   "fields": {
+    "Image": "s1723-Paris-Surugue-008",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Louis Surugue père",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte conduit par la Folie et Embrasé de l'Amour extravaguant de Dulcinée sort de chez luy pour estre Chevalier Errant",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "w/v",
+    "Page Number": "w/p",
+    "Image Dimension": "276 x 293",
+    "Page Dimension": "330 x 350",
+    "Commentary": "Don Quixote's first sally allegorical representation.\nDon Quixote, mounted on Rocinante, protected by Folly (with the barber basin and a jester scepter) and Love (Cupid holding a torch touching don Quixote's heart and pointing to Dulcinea).\nDulcinea appears as a French Lady carrying wheat, as Sancho refers in chapter 31:1.\nIn the background, a windmill half-transformed into a giant (8:1) and a flock of sheep with lances (18:1).\nDrawing and engraving are excellent.",
+    "Notes": "1 - \"A Paris chez Surugue Montagne Ste. Genevieve proche le Colege de Laon\".\n2 - This print was published in Paris by Louis Surugue c. 1723-25 after Coypel's design for a tapestry."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#201\">Louis Surugue père</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote's first sally allegorical representation. <br/>Don Quixote, mounted on Rocinante, protected by Folly (with the barber basin and a jester scepter) and Love (Cupid holding a torch touching don Quixote's heart and pointing to Dulcinea). <br/>Dulcinea appears as a French Lady carrying wheat, as Sancho refers in chapter 31:1. <br/>In the background, a windmill half-transformed into a giant (8:1) and a flock of sheep with lances (18:1). <br/>Drawing and engraving are excellent.",
+    "Notes": "1 - \"A Paris chez Surugue Montagne Ste. Genevieve proche le Colege de Laon\". <br/>2 - This print was published in Paris by Louis Surugue c. 1723-25 after Coypel's design for a tapestry."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "s1723-Paris-Surugue-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/545/s1723-Paris-Surugue-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/545/s1723-Paris-Surugue-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/545/s1723-Paris-Surugue-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=545&image=s1723-Paris-Surugue-009.jpg"
+   },
+   "fields": {
+    "Image": "s1723-Paris-Surugue-009",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Louis Surugue père",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte est servi par les demoiselles de la Duchesse",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "w/v",
+    "Page Number": "w/p",
+    "Image Dimension": "273 x 333",
+    "Page Dimension": "320 x 360",
+    "Commentary": "Coypel chose a great number of episodes about don Quixote and the Dukes because these allowed him theatrical, court and baroque compositions.\nThis is one of those great and theatrical illustrations (with rich clothes, many figures, detailed baroque arquitectures, French gardens, curtains...), but the result is not too much accurate to Cervantes' text.\nDon Quixote was undressed by the Duchess' maidens, but he dressed himself alone, just with Sancho.\nThe maiden (right) who looks at the viewer and points to the scene is very remarkable.\nCarefully-drawn and engraved gestures (hands); these gestures establish relations between characters.\nExcellent engraving.",
+    "Notes": "1 - This print was published in Paris by Louis Surugue in 1724 after Coypel's design for a tapestry."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#201\">Louis Surugue père</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Coypel chose a great number of episodes about don Quixote and the Dukes because these allowed him theatrical, court and baroque compositions. <br/>This is one of those great and theatrical illustrations (with rich clothes, many figures, detailed baroque arquitectures, French gardens, curtains...), but the result is not too much accurate to Cervantes' text. <br/>Don Quixote was undressed by the Duchess' maidens, but he dressed himself alone, just with Sancho. <br/>The maiden (right) who looks at the viewer and points to the scene is very remarkable. <br/>Carefully-drawn and engraved gestures (hands); these gestures establish relations between characters. <br/>Excellent engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "s1723-Paris-Surugue-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/545/s1723-Paris-Surugue-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/545/s1723-Paris-Surugue-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/545/s1723-Paris-Surugue-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=545&image=s1723-Paris-Surugue-010.jpg"
+   },
+   "fields": {
+    "Image": "s1723-Paris-Surugue-010",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Simon François Ravenet",
+    "Lithographer": "",
+    "Title Caption": "Sancho s'Eveille et se desespere de ne plus retrouver son cher grison que Gines de passamont luy Enleve.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.2 SP’s donkey is stolen",
+    "Illustration Type": "Illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "w/v",
+    "Page Number": "w/p",
+    "Image Dimension": "275 x 314",
+    "Page Dimension": "333 x 350",
+    "Commentary": "In the foreground, Sancho wakes up and discovers that Ginés de Pasamonte has stolen his donkey; Don Quixote observes him with astonishment.\nIn the background, Ginés de Pasamonte running away with the donkey, although in Cervantes' text it is said: \"y antes que amaneciese se halló bien lejos de poder ser hallado\" (23:1).\nThe complete description of this scene (the saddle on four stakes) appears in chapter 4:2.\nExcellent drawing and engraving.",
+    "Notes": "1 - \"A Paris chez Surrugue rue des Noyer vis a vis S. Yves\".\n2 - This print was published in Paris by Louis Surugue c. 1728-31 after Coypel's design for a tapestry."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#171\">Simon François Ravenet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.2 SP’s donkey is stolen<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, Sancho wakes up and discovers that Ginés de Pasamonte has stolen his donkey; Don Quixote observes him with astonishment. <br/>In the background, Ginés de Pasamonte running away with the donkey, although in Cervantes' text it is said: \"y antes que amaneciese se halló bien lejos de poder ser hallado\" (23:1). <br/>The complete description of this scene (the saddle on four stakes) appears in chapter 4:2. <br/>Excellent drawing and engraving.",
+    "Notes": "1 - \"A Paris chez Surrugue rue des Noyer vis a vis S. Yves\". <br/>2 - This print was published in Paris by Louis Surugue c. 1728-31 after Coypel's design for a tapestry."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "s1723-Paris-Surugue-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/545/s1723-Paris-Surugue-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/545/s1723-Paris-Surugue-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/545/s1723-Paris-Surugue-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=545&image=s1723-Paris-Surugue-011.jpg"
+   },
+   "fields": {
+    "Image": "s1723-Paris-Surugue-011",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "François de Poilly le Jeune",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte prenant des Marionnettes pour des Maures croit en les combattant secourir deux Amans fugitifs.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "w/v",
+    "Page Number": "w/p",
+    "Image Dimension": "269 x 282",
+    "Page Dimension": "333 x 350",
+    "Commentary": "Centrifugal composition (more movement) where don Quixote is the center and the other figures form a \"V\".\nOn the right, the innkeeper and others.\nOn the left, Sancho, the broken theater and others.\nMaese Pedro appears from inside the theater and his servant running away.\nTheatrical and baroque composition; all the characters are placed looking at the viewer and before a big curtain (backdrop).\nDrawing and engraving are masterly.",
+    "Notes": "1 - \"A Paris chez Surrugue au bas de la montagne Ste. Genevieve\".\n2 - This print was published in Paris by Louis Surugue c. 1723-25 after Coypel's design for a tapestry."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#582\">François de Poilly le Jeune</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Centrifugal composition (more movement) where don Quixote is the center and the other figures form a \"V\". <br/>On the right, the innkeeper and others. <br/>On the left, Sancho, the broken theater and others. <br/>Maese Pedro appears from inside the theater and his servant running away. <br/>Theatrical and baroque composition; all the characters are placed looking at the viewer and before a big curtain (backdrop). <br/>Drawing and engraving are masterly.",
+    "Notes": "1 - \"A Paris chez Surrugue au bas de la montagne Ste. Genevieve\". <br/>2 - This print was published in Paris by Louis Surugue c. 1723-25 after Coypel's design for a tapestry."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "s1723-Paris-Surugue-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/545/s1723-Paris-Surugue-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/545/s1723-Paris-Surugue-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/545/s1723-Paris-Surugue-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=545&image=s1723-Paris-Surugue-012.jpg"
+   },
+   "fields": {
+    "Image": "s1723-Paris-Surugue-012",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel",
+    "Engraver": "Jean-Baptiste Haussard",
+    "Lithographer": "Unknown",
+    "Title Caption": "Don Quichotte trompé par Sancho prend une paysanne pour Dulcinée",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Illustration",
+    "Technique": "Burin engraving",
+    "Color": "Colored",
+    "Volume": "w/v",
+    "Page Number": "w/p",
+    "Image Dimension": "275 x 317",
+    "Page Dimension": "330 x 350",
+    "Commentary": "Scene resolved with a basic composition.\nDon Quixote and Sancho kneel before three peasant girls mounted on donkeys.\nSancho introduces one of the peasant girls as the enchanted Dulcinea and don Quixote tries to kiss her foot.\nThe three peasant girls are represented as French maidens.\nBaroque landscape including a lake with fishermen (very different from La Mancha landscape).\nExcellent drawing and engraving.",
+    "Notes": "1 - This print was published in Paris by Louis Surugue c. 1728-31 after Coypel's design for a tapestry."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#46\">Charles-Antoine Coypel</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#583\">Jean-Baptiste Haussard</a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Scene resolved with a basic composition. <br/>Don Quixote and Sancho kneel before three peasant girls mounted on donkeys. <br/>Sancho introduces one of the peasant girls as the enchanted Dulcinea and don Quixote tries to kiss her foot. <br/>The three peasant girls are represented as French maidens. <br/>Baroque landscape including a lake with fishermen (very different from La Mancha landscape). <br/>Excellent drawing and engraving."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

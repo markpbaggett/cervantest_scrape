@@ -1,0 +1,103 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=29&orderBy=1",
+  "listing_page": 29,
+  "listing_position": 574,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=897&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "897",
+ "fields": {
+  "Year": "1891",
+  "Place": "Barcelona",
+  "Publisher": "Tip. de F. Altés",
+  "Title": "L´enginyós cavaller Don Quixot de la Manxa",
+  "Author": "",
+  "Translator": "Antoni Bulbena y Tusell",
+  "Editor": "",
+  "Lang.": "CAT",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "S323; P53379; A410; RR282",
+  "Library": "TAMU",
+  "Illustrations": "Contains a portrait of Cervantes as frontispiece by García and engraved by E. G. (after painting attributed to Velázquez).",
+  "Description": "Numbered edition limited to 350 copies; Cushing´s copy is one of 25 on linen paper, num. 25. The copy is signed by the translator with a dedication to his brother. Bound by Brugalla."
+ },
+ "fields_html": {
+  "Year": "<b>1891</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/897/1891-Barcelona-Altes-01-001-t.jpg\" target=\"_blank\">\n<i>L´enginyós cavaller Don Quixot de la Manxa </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/897/1891-Barcelona-Altes-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=897&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/897.gif"
+ },
+ "edition_key": "897",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1891-Barcelona-Altes-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/897/1891-Barcelona-Altes-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/897/1891-Barcelona-Altes-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/897/1891-Barcelona-Altes-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=897&image=1891-Barcelona-Altes-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1891-Barcelona-Altes-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/897/1891-Barcelona-Altes-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/897/1891-Barcelona-Altes-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/897/1891-Barcelona-Altes-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=897&image=1891-Barcelona-Altes-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1891-Barcelona-Altes-01-003-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/897/1891-Barcelona-Altes-01-003-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/897/1891-Barcelona-Altes-01-003-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/897/1891-Barcelona-Altes-01-003-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=897&image=1891-Barcelona-Altes-01-003-p.jpg"
+   },
+   "fields": {
+    "Image": "1891-Barcelona-Altes-01-003-p",
+    "Illustration No.": "1",
+    "Illustrator": "García (after painting attributed to Velázquez)",
+    "Engraver": "E. G.",
+    "Lithographer": "",
+    "Title Caption": "Miguel Cervantes Saavedra",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "156 x 107",
+    "Page Dimension": "254 x 164",
+    "Commentary": "Cervantes' portrait copied after painting attributed to Velázquez (or Francisco Pacheco).\nThe painting appeared in Switzerland around 1850 (private collection).\nQuite acceptable drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Cervantes' portrait copied after painting attributed to Velázquez (or Francisco Pacheco). <br/>The painting appeared in Switzerland around 1850 (private collection). <br/>Quite acceptable drawing and engraving."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

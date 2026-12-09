@@ -1,0 +1,66 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=26&orderBy=1",
+  "listing_page": 26,
+  "listing_position": 506,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=386&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "386",
+ "fields": {
+  "Year": "1874",
+  "Place": "Madrid",
+  "Publisher": "A. de Carlos e Hijo",
+  "Title": "Varias obras inéditas de Cervantes sacadas de los códices de la Biblioteca Colombina, con nuevas ilustraciones sobre la vida del autor y el Quijote",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Adolfo de Castro",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "c. Other",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Part I only of works attributed to Cervantes: Diálogo de Sillenia y Selanio, and the \"entremeses\" Los Mirones, Doña Justina y Calahorra and Refranes."
+ },
+ "fields_html": {
+  "Year": "<b>1874</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/386/1874-Madrid-Hijo-01-001-t.jpg\" target=\"_blank\">\n<i>Varias obras inéditas de Cervantes sacadas de los códices de la Biblioteca Colombina, con nuevas ilustraciones sobre la vida del autor y el Quijote</i></a>",
+  "Description": "Part I only of works attributed to Cervantes: <i>Diálogo de Sillenia y Selanio</i>, and the \"entremeses\" <i>Los Mirones</i>, <i>Doña Justina y Calahorra</i> and <i>Refranes</i>."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/386/1874-Madrid-Hijo-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=386&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/386.gif"
+ },
+ "edition_key": "386",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1874-Madrid-Hijo-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/386/1874-Madrid-Hijo-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/386/1874-Madrid-Hijo-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/386/1874-Madrid-Hijo-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=386&image=1874-Madrid-Hijo-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1874-Madrid-Hijo-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/386/1874-Madrid-Hijo-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/386/1874-Madrid-Hijo-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/386/1874-Madrid-Hijo-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=386&image=1874-Madrid-Hijo-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

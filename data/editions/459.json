@@ -1,0 +1,521 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=17&orderBy=1",
+  "listing_page": 17,
+  "listing_position": 327,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=459&orderBy=1&page=1",
+  "gallery_image_count": 33
+ },
+ "edition_id": "459",
+ "fields": {
+  "Year": "1826",
+  "Place": "Paris",
+  "Publisher": "En la librería hispano-francesa de Bossange padre",
+  "Title": "Obras escogidas de Miguel de Cervantes",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Agustín García de Arrieta",
+  "Lang.": "SPA",
+  "Vol.": "10",
+  "Size": "16mo",
+  "Index": "I. Complete Works",
+  "References": "A116; S84; P51905; LC10",
+  "Library": "TAMU",
+  "Illustrations": "Edition contains a portrait of Cervantes by an unknown engraver, after José del Castillo's design (Madrid: Ibarra, 1780), one map (lithographed after Paris/London: Bossange y Masson, 1814) and facsimile of a letter signed by Cervantes (same as in vol. 5, Madrid: Imprenta Real, 1819).",
+  "Description": "First edition of selected works by Cervantes, \"nueva edición clásica.\" Printed by Fermin Didot (I-VI) and Rignoux (VII-X). Vol. I contains the Life of Cervantes by Martín de Navarrete; vols. II-VI Don Quixote, and vols. VII-X the Novelas and plays. The notes are from the Madrid, 1819 RAE edition, and also by other editors. Ex libris Robert Frederick Green."
+ },
+ "fields_html": {
+  "Year": "<b>1826</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-01-003-t.jpg\" target=\"_blank\">\n<i>Obras escogidas de Miguel de Cervantes</i></a>",
+  "Description": "First edition of selected works by Cervantes, \"nueva edición clásica.\" Printed by Fermin Didot (I-VI) and Rignoux (VII-X). Vol. I contains the <i>Life of Cervantes</i> by Martín de Navarrete; vols. II-VI <i>Don Quixote</i>, and vols. VII-X the <i>Novelas</i> and plays. The notes are from the Madrid, 1819 RAE edition, and also by other editors. Ex libris Robert Frederick Green."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=459&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/459.gif"
+ },
+ "edition_key": "459",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1826-Paris-Bossange-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-01-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1826-Paris-Bossange-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1826-Paris-Bossange-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "José del Castillo (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Portrait",
+    "Technique": "Burin engraving\nStipple / Crayon manner",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "73 x 57",
+    "Page Dimension": "112 x 70",
+    "Commentary": "Copy after the portrait designed by José del Castillo and engraved by Manuel Salvador Carmona for Madrid: Ibarra, 1780 based on a painting attributed to Alonso del Arco (donated by the Count of Aguilar to the Spanish Royal Academy; maybe a copy of some painting done during Cervantes' life); now turned and without symbolic elements.\nVery remarkable engraving.",
+    "Notes": "1 - Same plate engraved for Paris: Bossange y Masson, 1814 edition."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Burin engraving<br/>Stipple / Crayon manner<br/>",
+    "Commentary": "Copy after the portrait designed by José del Castillo and engraved by Manuel Salvador Carmona for Madrid: Ibarra, 1780 based on a painting attributed to Alonso del Arco (donated by the Count of Aguilar to the Spanish Royal Academy; maybe a copy of some painting done during Cervantes' life); now turned and without symbolic elements. <br/>Very remarkable engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1826-Paris-Bossange-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1826-Paris-Bossange-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1826-Paris-Bossange-01-005-s.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-01-005-s.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-01-005-s.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-01-005-s.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-01-005-s.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1826-Paris-Bossange-02-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-02-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-02-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-02-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-02-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1826-Paris-Bossange-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-02-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 8,
+   "filename": "1826-Paris-Bossange-02-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-02-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-02-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-02-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-02-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1826-Paris-Bossange-02-004-m.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-02-004-m.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-02-004-m.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-02-004-m.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-02-004-m.jpg"
+   },
+   "fields": {
+    "Image": "1826-Paris-Bossange-02-004-m",
+    "Illustration No.": "1",
+    "Illustrator": "François Cosnier (after Ambrosio Tardieu)",
+    "Engraver": "",
+    "Lithographer": "François Cosnier",
+    "Title Caption": "CARTA GEOGRÁFICA DE LOS VIAGES DE DON QUIXOTE, Y SITIOS DE SUS AVENTURAS.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Map",
+    "Technique": "Lithography",
+    "Color": "Colored",
+    "Volume": "II",
+    "Page Number": "f.p. 1",
+    "Image Dimension": "147 x 230",
+    "Page Dimension": "195 x 245",
+    "Commentary": "Map with a portion of Spain (central and East) including 45 points of don Quixote's route (10 more than in Madrid: Ibarra, 1780) accompanied by an \"ESPLICACION DE SUS AVENTURAS\".\nRoute of first sally colored in pink (1 - 4); second sally colored in yellow (5 - 16); third sally colored in green (17 - 45).\nExcellent lithograph imitating engraving.",
+    "Notes": "1 - Based on the \"MAPA DE UNA PORCION DEL REYNO DE ESPAÑA QUE COMPRENDE LOS PARAGES POR DONDE ANDUVO DON QUIXOTE Y LOS SITIOS DE SUS AVENTURAS\" designed by Tomás López, geographer of His Majesty, according to the observations done on the spot by José de Hermosilla, captain of engineers for Madrid: Ibarra, 1780 (also in Madrid: Ibarra, 1782).\n2 - Copied after the map published in Paris/London: Bossange y Masson, 1814."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Illustration Type": "Map<br/>",
+    "Technique": "Lithography<br/>",
+    "Commentary": "Map with a portion of Spain (central and East) including 45 points of don Quixote's route (10 more than in Madrid: Ibarra, 1780) accompanied by an \"ESPLICACION DE SUS AVENTURAS\". <br/>Route of first sally colored in pink (1 - 4); second sally colored in yellow (5 - 16); third sally colored in green (17 - 45). <br/>Excellent lithograph imitating engraving.",
+    "Notes": "1 - Based on the \"MAPA DE UNA PORCION DEL REYNO DE ESPAÑA QUE COMPRENDE LOS PARAGES POR DONDE ANDUVO DON QUIXOTE Y LOS SITIOS DE SUS AVENTURAS\" designed by Tomás López, geographer of His Majesty, according to the observations done on the spot by José de Hermosilla, captain of engineers for Madrid: Ibarra, 1780 (also in Madrid: Ibarra, 1782). <br/>2 - Copied after the map published in Paris/London: Bossange y Masson, 1814."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1826-Paris-Bossange-03-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-03-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-03-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-03-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-03-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1826-Paris-Bossange-03-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-03-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-03-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-03-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-03-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 12,
+   "filename": "1826-Paris-Bossange-03-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-03-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-03-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-03-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-03-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 13,
+   "filename": "1826-Paris-Bossange-04-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-04-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-04-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-04-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-04-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 14,
+   "filename": "1826-Paris-Bossange-04-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-04-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-04-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-04-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-04-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 15,
+   "filename": "1826-Paris-Bossange-04-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-04-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-04-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-04-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-04-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 16,
+   "filename": "1826-Paris-Bossange-05-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-05-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-05-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-05-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-05-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 17,
+   "filename": "1826-Paris-Bossange-05-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-05-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-05-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-05-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-05-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 18,
+   "filename": "1826-Paris-Bossange-05-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-05-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-05-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-05-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-05-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 19,
+   "filename": "1826-Paris-Bossange-06-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-06-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-06-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-06-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-06-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 20,
+   "filename": "1826-Paris-Bossange-06-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-06-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-06-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-06-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-06-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 21,
+   "filename": "1826-Paris-Bossange-06-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-06-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-06-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-06-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-06-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 22,
+   "filename": "1826-Paris-Bossange-07-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-07-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-07-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-07-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-07-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 23,
+   "filename": "1826-Paris-Bossange-07-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-07-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-07-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-07-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-07-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 24,
+   "filename": "1826-Paris-Bossange-07-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-07-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-07-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-07-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-07-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 25,
+   "filename": "1826-Paris-Bossange-08-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-08-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-08-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-08-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-08-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 26,
+   "filename": "1826-Paris-Bossange-08-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-08-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-08-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-08-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-08-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 27,
+   "filename": "1826-Paris-Bossange-08-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-08-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-08-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-08-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-08-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 28,
+   "filename": "1826-Paris-Bossange-09-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-09-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-09-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-09-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-09-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 29,
+   "filename": "1826-Paris-Bossange-09-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-09-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-09-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-09-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-09-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 30,
+   "filename": "1826-Paris-Bossange-09-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-09-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-09-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-09-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-09-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 31,
+   "filename": "1826-Paris-Bossange-10-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-10-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-10-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-10-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-10-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 32,
+   "filename": "1826-Paris-Bossange-10-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-10-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-10-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-10-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-10-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 33,
+   "filename": "1826-Paris-Bossange-10-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/459/1826-Paris-Bossange-10-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/459/1826-Paris-Bossange-10-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/459/1826-Paris-Bossange-10-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=459&image=1826-Paris-Bossange-10-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

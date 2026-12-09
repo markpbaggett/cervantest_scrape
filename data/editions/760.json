@@ -1,0 +1,795 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=15&orderBy=1",
+  "listing_page": 15,
+  "listing_position": 299,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=760&orderBy=1&page=1",
+  "gallery_image_count": 25
+ },
+ "edition_id": "760",
+ "fields": {
+  "Year": "1820b",
+  "Place": "Paris",
+  "Publisher": "Chez Ant. Aug. Renouard",
+  "Title": "Don Quichotte de la Manche",
+  "Author": "",
+  "Translator": "Florian",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "4",
+  "Size": "8vo small",
+  "Index": "b. Editions",
+  "References": "A128; S594; P52773",
+  "Library": "TAMU",
+  "Illustrations": "16 illustrations newly engraved by Antoine-Jean-Baptiste Coupé (5), Louis Hercule Sisco (2), Barthélemey Joseph Fulcran Roger (3), Johannot (2), Leroux (2) and Alexandre Vincent Sixdeniers (2) after 10 designs by Richard Westall (London: Hurst, Robinson & Co., 1820), 1 design by Agustín Navarro (Madrid: Sancha, 1797), 3 by Robert Smirke (London: Cadell & Davies, 1818), 1 by Antonio Carnicero (Madrid: Ibarra, 1780) and 1 by Coypel (Paris: Surugue, 1723-24 and others). \"A very pretty set\" (Ashbee). Also in Paris: Ladrange, 1829; Paris: Victor Lecou, 1845; and Paris: Clarey, 1847.",
+  "Description": "Part of Florian's Ouvrage Posthume."
+ },
+ "fields_html": {
+  "Year": "<b>1820b</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-01-003-t.jpg\" target=\"_blank\">\n<i>Don Quichotte de la Manche</i></a>",
+  "Description": "Part of Florian's <i>Ouvrage Posthume</i>."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=760&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/760.gif"
+ },
+ "edition_key": "760",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1820b-Paris-Renouard-01-001-x.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-01-001-x.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-01-001-x.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-01-001-x.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-01-001-x.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1820b-Paris-Renouard-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Agustín Navarro (copied after)",
+    "Engraver": "Antoine-Jean-Baptiste Coupé",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote observing his lance",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "89 x 65",
+    "Page Dimension": "180 x 105",
+    "Commentary": "Don Quixote testing his arms at his library.\nDon Quixote's representation is more serious than comical.\nThe room is quite tidied up; in contrast, other illustrations represent the library in a mess as a symbol of don Quixote becoming mad.\nGood drawing and engraving; academic.",
+    "Notes": "1 - Turned and good copy after Agustín Navarro's illustration for Madrid: Sancha, 1797-98.\n2 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#45\">Antoine-Jean-Baptiste Coupé</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote testing his arms at his library. <br/>Don Quixote's representation is more serious than comical. <br/>The room is quite tidied up; in contrast, other illustrations represent the library in a mess as a symbol of don Quixote becoming mad. <br/>Good drawing and engraving; academic.",
+    "Notes": "1 - Turned and good copy after Agustín Navarro's illustration for Madrid: Sancha, 1797-98. <br/>2 - Placed as frontispiece."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1820b-Paris-Renouard-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1820b-Paris-Renouard-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1820b-Paris-Renouard-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Antoine-Jean-Baptiste Coupé",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's dinner at the inn",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.4. DQ’s dinner at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 29",
+    "Image Dimension": "87 x 72",
+    "Page Dimension": "180 x 105",
+    "Commentary": "The innkeeper helps don Quixote to drink with a cane through his helmet; also doña Molinera and doña Tolosa.\nThe realism of the setting is remarkable (see clothes, architecture...) and the carefully-done engraving too.\nPrint with a good humorous tone (see don Quixote's face, the innkeeper...).\nGood drawing and engraving.",
+    "Notes": "1 - Copy after Westall's illustration for London: Hurst, Robinson & C., 1820."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#45\">Antoine-Jean-Baptiste Coupé</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.4. DQ’s dinner at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The innkeeper helps don Quixote to drink with a cane through his helmet; also doña Molinera and doña Tolosa. <br/>The realism of the setting is remarkable (see clothes, architecture...) and the carefully-done engraving too. <br/>Print with a good humorous tone (see don Quixote's face, the innkeeper...). <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1820b-Paris-Renouard-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Robert Smirke (copied after)",
+    "Engraver": "Antoine-Jean-Baptiste Coupé",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted by the innkeeper",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 36",
+    "Image Dimension": "95 x 69",
+    "Page Dimension": "180 x 105",
+    "Commentary": "Well-known scene with the basic characters: don Quixote, knelt and still with his helmet, knighted by the innkeeper, holding a sword and a book; doña Molinera and doña Tolosa, with don Quixote's sword; and the boy with the candle; also a woman at the window and some men.\nThe figures of doña Tolosa and doña Molinera are resolved as idealized and Romantic images.\nGood light and shadow effects (produced by the candle and the moon among clouds).\nFaces are excellently drawn and engraved (see the innkeeper, woman at the window...).",
+    "Notes": "1 - Good copy after Robert Smirke's illustration for London: Cadell & Davies, 1818."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#45\">Antoine-Jean-Baptiste Coupé</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Well-known scene with the basic characters: don Quixote, knelt and still with his helmet, knighted by the innkeeper, holding a sword and a book; doña Molinera and doña Tolosa, with don Quixote's sword; and the boy with the candle; also a woman at the window and some men. <br/>The figures of doña Tolosa and doña Molinera are resolved as idealized and Romantic images. <br/>Good light and shadow effects (produced by the candle and the moon among clouds). <br/>Faces are excellently drawn and engraved (see the innkeeper, woman at the window...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1820b-Paris-Renouard-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Antoine-Jean-Baptiste Coupé",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho defeated by muleteers",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 117",
+    "Image Dimension": "91 x 73",
+    "Page Dimension": "180 x 105",
+    "Commentary": "In the foreground, don Quixote, Sancho and Rocinante lie on the ground beaten by the yangüeses (who have already left); in the background, Sancho's donkey safe and sound.\nIt has not been represented the previous fight, but its consecuence.\nSancho's aching gesture is remarkable.\nDrawing and engraving are good.",
+    "Notes": "1 - Good copy after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#45\">Antoine-Jean-Baptiste Coupé</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote, Sancho and Rocinante lie on the ground beaten by the yangüeses (who have already left); in the background, Sancho's donkey safe and sound. <br/>It has not been represented the previous fight, but its consecuence. <br/>Sancho's aching gesture is remarkable. <br/>Drawing and engraving are good."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1820b-Paris-Renouard-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1820b-Paris-Renouard-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 10,
+   "filename": "1820b-Paris-Renouard-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Louis Hercule Sisco",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho trying to convince Don Quixote to leave Sierra Morena",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 SP talks to the Priest and barber about DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 1",
+    "Image Dimension": "100 x 65",
+    "Page Dimension": "180 x 105",
+    "Commentary": "This scene alludes to what Sancho tells to the priest and the barber about how he had found don Quixote; \"desnudo en camisa, flaco, amarillo y muerto de hambre, y suspirando por su señora Dulcinea; y [...] que estaba determinado de no parecer ante su fermosura hasta que hobiese hecho hazañas que le hiciesen digno de su gracia\" (29:1).\nLiking for scenes without too many characters.\nDon Quixote and Sancho's gestures are remarkable.\nGood drawing and engraving.",
+    "Notes": "1 - Good copy after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820; Sisco has eliminated Rocinante."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#192\">Louis Hercule Sisco</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 SP talks to the Priest and barber about DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "This scene alludes to what Sancho tells to the priest and the barber about how he had found don Quixote; \"desnudo en camisa, flaco, amarillo y muerto de hambre, y suspirando por su señora Dulcinea; y [...] que estaba determinado de no parecer ante su fermosura hasta que hobiese hecho hazañas que le hiciesen digno de su gracia\" (29:1). <br/>Liking for scenes without too many characters. <br/>Don Quixote and Sancho's gestures are remarkable. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1820b-Paris-Renouard-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Barthélemy Joseph Fulcran Roger",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Dorotea in Sierra Morena",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 39",
+    "Image Dimension": "87 x 67",
+    "Page Dimension": "180 x 105",
+    "Commentary": "Dorotea washing her feet by a stream and \"combing\" her hair; neither the priest, nor Cardenio, nor the barber appear, but their presence is suggested by Dorotea's glance.\nRomantic setting, a leafy landscape.\nGood drawing and engraving.",
+    "Notes": "1 - Good copy after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#177\">Barthélemy Joseph Fulcran Roger</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Dorotea washing her feet by a stream and \"combing\" her hair; neither the priest, nor Cardenio, nor the barber appear, but their presence is suggested by Dorotea's glance. <br/>Romantic setting, a leafy landscape. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1820b-Paris-Renouard-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Robert Smirke (copied after)",
+    "Engraver": "Antoine-Jean-Baptiste Coupé",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Princess Micomicona knelt before Don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 55",
+    "Image Dimension": "96 x 66",
+    "Page Dimension": "180 x 105",
+    "Commentary": "Micomicona (Dorotea) kneels down before don Quixote accompanied by the barber disguised as her squire.\nWell-known scene and composition since Coypel (Paris: Surugue, 1724).\nPrint with little novelty in content but with good drawing and engraving.\nDorotea's beauty and detailed face are remarkable.\nAlso Sancho (with suspicious looking).",
+    "Notes": "1 - Good copy after Robert Smirke's illustration for London: Cadell & Davies, 1818; Coupé eliminated the priest and Cardenio."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#45\">Antoine-Jean-Baptiste Coupé</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Micomicona (Dorotea) kneels down before don Quixote accompanied by the barber disguised as her squire. <br/>Well-known scene and composition since Coypel (Paris: Surugue, 1724). <br/>Print with little novelty in content but with good drawing and engraving. <br/>Dorotea's beauty and detailed face are remarkable. <br/>Also Sancho (with suspicious looking)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1820b-Paris-Renouard-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Louis Hercule Sisco",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defending Mambrino's helmet before the barber",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 191",
+    "Image Dimension": "96 x 66",
+    "Page Dimension": "180 x 105",
+    "Commentary": "Don Quixote tries to make peace between Sancho and the barber, who were fighting for the packsaddle; don Quixote holds the barber basin (Mambrino's helmet).\nFrom the whole group, don Quixote's figure is quite remarkable, strong, firm and dignified (see the good engraving in his face).\nSurrounding them, from left to right, don Fernando and his companions, the barber Nicolás and the priest.\nGood drawing and engraving; remarkable expressions.",
+    "Notes": "1 - Good copy after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#192\">Louis Hercule Sisco</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote tries to make peace between Sancho and the barber, who were fighting for the packsaddle; don Quixote holds the barber basin (Mambrino's helmet). <br/>From the whole group, don Quixote's figure is quite remarkable, strong, firm and dignified (see the good engraving in his face). <br/>Surrounding them, from left to right, don Fernando and his companions, the barber Nicolás and the priest. <br/>Good drawing and engraving; remarkable expressions."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1820b-Paris-Renouard-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-03-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 15,
+   "filename": "1820b-Paris-Renouard-03-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-03-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-03-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-03-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-03-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 16,
+   "filename": "1820b-Paris-Renouard-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Carnicero (copied after)",
+    "Engraver": "Johannot (Alfred Johannot? or Tony Johannot?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the three peasant girls",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 54",
+    "Image Dimension": "92 x 66",
+    "Page Dimension": "180 x 105",
+    "Commentary": "Don Quixote and Sancho kneel before three peasant girls and Sancho introduces one of them as the enchanted Dulcinea.\nIn the background, El Toboso with its church.\nWell-known composition since Vanderbank (London: Tonson, 1738).\nGood drawing and engraving.",
+    "Notes": "1 - Good copy after Antonio Carnicero's illustration for Madrid: Ibarra, 1780."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho kneel before three peasant girls and Sancho introduces one of them as the enchanted Dulcinea. <br/>In the background, El Toboso with its church. <br/>Well-known composition since Vanderbank (London: Tonson, 1738). <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1820b-Paris-Renouard-03-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-03-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-03-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-03-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-03-004.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-03-004",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Leroux (Jean Marie Leroux?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho frightened by Tomé Cecial's fake big nose",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 84",
+    "Image Dimension": "86 x 65",
+    "Page Dimension": "180 x 105",
+    "Commentary": "At dawn, Sancho discovers the big and ugly nose of the Knight of the Mirrors' squire (Tomé Cecial disguised), getting frightened. Although the nose is false, it has been represented as real.\nComical episode associated only with Sancho, without don Quixote.\nGood drawing and engraving.",
+    "Notes": "1 - Good copy after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At dawn, Sancho discovers the big and ugly nose of the Knight of the Mirrors' squire (Tomé Cecial disguised), getting frightened. Although the nose is false, it has been represented as real. <br/>Comical episode associated only with Sancho, without don Quixote. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1820b-Paris-Renouard-03-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-03-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-03-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-03-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-03-005.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-03-005",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Johannot (Alfred Johannot? or Tony Johannot?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defending Basilio",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 21",
+    "Subject": "21.1 Basilio’s deception\n21.2 Marriage of Basilio and Quiteria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 147",
+    "Image Dimension": "93 x 66",
+    "Page Dimension": "180 x 105",
+    "Commentary": "In the center: Quiteria and Basilio, pretending to have stabbed himself. In the right, Camacho ready to draw his sword. From the left, don Quixote moves to stop him, while Sancho is only interested in protecting his food. Also the priest.\nGood drawing and engraving.",
+    "Notes": "1 - Good turned, reduced and vignetted copy after Coypel's illustration for Paris: Surugue, c. 1723-24 (also in London: Knaplock, 1725; La Haye: Pierre de Hondt, 1746; and others); Johannot eliminated some figures."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.1 Basilio’s deception<br/>21.2 Marriage of Basilio and Quiteria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the center: Quiteria and Basilio, pretending to have stabbed himself. In the right, Camacho ready to draw his sword. From the left, don Quixote moves to stop him, while Sancho is only interested in protecting his food. Also the priest. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1820b-Paris-Renouard-03-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-03-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-03-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-03-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-03-006.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-03-006",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Leroux (Jean Marie Leroux?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote standing to attack maese Pedro's theater",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 187",
+    "Image Dimension": "93 x 66",
+    "Page Dimension": "180 x 105",
+    "Commentary": "Don Quixote stands up ready to attack Maese Pedro's theater.\nIt is more usual the representation of don Quixote attacking the theater; this is the very previous moment; Sancho and others observe him alarmed.\nGood drawing and engraving.",
+    "Notes": "1 - Good copy after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote stands up ready to attack Maese Pedro's theater. <br/>It is more usual the representation of don Quixote attacking the theater; this is the very previous moment; Sancho and others observe him alarmed. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1820b-Paris-Renouard-04-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-04-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-04-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-04-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-04-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 21,
+   "filename": "1820b-Paris-Renouard-04-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-04-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-04-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-04-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-04-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 22,
+   "filename": "1820b-Paris-Renouard-04-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-04-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-04-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-04-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-04-003.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-04-003",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Westall (copied from)",
+    "Engraver": "Alexandre Vincent Sixdeniers",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and doña Rodríguez",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 105",
+    "Image Dimension": "85 x 66",
+    "Page Dimension": "180 x 105",
+    "Commentary": "Well-known scene; doña Rodríguez enters don Quixote's room at night and they both get scared from each other; doña Rodríguez' candle lights don Quixote, looking like a real ghost.\nGood drawing and engraving.",
+    "Notes": "1 - Good copy after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#193\">Alexandre Vincent Sixdeniers</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Well-known scene; doña Rodríguez enters don Quixote's room at night and they both get scared from each other; doña Rodríguez' candle lights don Quixote, looking like a real ghost. <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1820b-Paris-Renouard-04-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-04-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-04-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-04-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-04-004.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-04-004",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Westall",
+    "Engraver": "Barthélemy Joseph Fulcran Roger",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Teresa Panza and the Duchess' page",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 50",
+    "Subject": "50.1 Duchess’s page takes letter and presents to SP’s wife",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 122",
+    "Image Dimension": "84 x 68",
+    "Page Dimension": "180 x 105",
+    "Commentary": "The Duchess' page kneels before Teresa Panza, accompanied by her daughter Sanchica, and gives her letters and presents from the Duchess and Sancho.\nWell-known scene since Vanderbank (London: Tonson, 1738) and later illustrations with similar composition.\nBucolic setting (see architecture, trees, clothes...).\nGood drawing and engraving.",
+    "Notes": "1 - Good copy with light changes after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#218\">Richard Westall</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#177\">Barthélemy Joseph Fulcran Roger</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "50.1 Duchess’s page takes letter and presents to SP’s wife<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The Duchess' page kneels before Teresa Panza, accompanied by her daughter Sanchica, and gives her letters and presents from the Duchess and Sancho. <br/>Well-known scene since Vanderbank (London: Tonson, 1738) and later illustrations with similar composition. <br/>Bucolic setting (see architecture, trees, clothes...). <br/>Good drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1820b-Paris-Renouard-04-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-04-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-04-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-04-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-04-005.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-04-005",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Westall (copied after)",
+    "Engraver": "Alexandre Vincent Sixdeniers",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho embracing his donkey",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.3 SP reunited with his donkey renounces to his post and leaves island",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 141",
+    "Image Dimension": "89 x 72",
+    "Page Dimension": "180 x 105",
+    "Commentary": "Accurate to Cervantes' text, Sancho reunites with his donkey and embraces it before leaving Barataria Island; from the stable door, the secretary, the steward, the majordomo and Pedro Recio observe him.\nTender scene; print of quality.\nThe figure of the donkey is remarkable; it has been carefully engraved.",
+    "Notes": "1 - Good and vignetted copy after Richard Westall's illustration for London: Hurst, Robinson & Co., 1820."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#193\">Alexandre Vincent Sixdeniers</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.3 SP reunited with his donkey renounces to his post and leaves island<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Accurate to Cervantes' text, Sancho reunites with his donkey and embraces it before leaving Barataria Island; from the stable door, the secretary, the steward, the majordomo and Pedro Recio observe him. <br/>Tender scene; print of quality. <br/>The figure of the donkey is remarkable; it has been carefully engraved."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1820b-Paris-Renouard-04-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/760/1820b-Paris-Renouard-04-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/760/1820b-Paris-Renouard-04-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/760/1820b-Paris-Renouard-04-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=760&image=1820b-Paris-Renouard-04-006.jpg"
+   },
+   "fields": {
+    "Image": "1820b-Paris-Renouard-04-006",
+    "Illustration No.": "1",
+    "Illustrator": "Robert Smirke (copied after)",
+    "Engraver": "Barthélemy Joseph Fulcran Roger",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's penance",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 71",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 205",
+    "Image Dimension": "94 x 70",
+    "Page Dimension": "180 x 105",
+    "Commentary": "Sancho lashes himself while don Quixote observes him and counts the lashes.\nPrint of great quality because of Sancho's representation; good drawing and engraving for Sancho's anatomy.",
+    "Notes": "1 - Good copy after Robert Smirke's illustration for London: Cadell & Davies, 1818; Roger has inverted the position of both characters."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#177\">Barthélemy Joseph Fulcran Roger</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Sancho lashes himself while don Quixote observes him and counts the lashes. <br/>Print of great quality because of Sancho's representation; good drawing and engraving for Sancho's anatomy."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

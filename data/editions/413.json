@@ -1,0 +1,1592 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=9&orderBy=1",
+  "listing_page": 9,
+  "listing_position": 166,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=413&orderBy=1&page=1",
+  "gallery_image_count": 41
+ },
+ "edition_id": "413",
+ "fields": {
+  "Year": "1771",
+  "Place": "Madrid",
+  "Publisher": "Por D. Joachín de Ibarra, Impresor de Cámara de S.M.",
+  "Title": "Vida, y hechos del ingenioso caballero Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "4",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "A64; S56; P52022; RR76; BN53",
+  "Library": "TAMU",
+  "Illustrations": "Has two frontispieces designed by José Camarón Bonanat and engraved by Manuel Monfort y Asensi and 31 chapter illustrations engraved by Manuel Monfort. Río y Rico attributes their design to José Camarón too, but they are unsigned.\n\"More curious than beautiful\" (A64).\n\"Ilustrado con varias láminas finas\" (title page).\nThese same illustrations appear in Madrid: Sancha, 1777.",
+  "Description": "Vida de Cervantes, by G. Mayans in volume II. It is a beautiful edition printed by Ibarra, a costa de la Real Compañía de Impresores, y Libreros del Reyno."
+ },
+ "fields_html": {
+  "Year": "<b>1771</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-002-t.jpg\" target=\"_blank\">\n<i>Vida, y hechos del ingenioso caballero Don Quixote de la Mancha </i></a>",
+  "Description": "<i>Vida de Cervantes</i>, by G. Mayans in volume II. It is a beautiful edition printed by Ibarra, a costa de la Real Compañía de Impresores, y Libreros del Reyno."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=413&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/413.gif"
+ },
+ "edition_key": "413",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1771-Madrid-Ibarra-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "D. QUIJOTE DE LA MANCHA CAVALLERO DE LA TRISTE FIGURA Y DE LOS LEONES",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.2 Quixote illustration",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "145 x 85",
+    "Page Dimension": "175 x 114",
+    "Commentary": "In the upper part, a medallion with don Quixote's portrait (his profile, as a classical figure) and the inscription: \"D. QUIJOTE DE LA MANCHA CAVALLERO DE LA TRISTE FIGURA Y DE LOS LEONES\"; around it, different symbols from the novel: windmill, lance, barber basin, wax taper, scimitar, club, chains and wineskin.\nIn the lower part, Sancho with his sword (as represented since Paris: Jacques du Clou and Denis Moreau, 1618; and London: Blounte, 1620), his donkey and Rocinante.\nGood drawing and engraving; classicist.\nDon Quixote has been represented with certain dignity that does not appear in the following illustrations.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#35\">José Camarón Bonanat</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.2 Quixote illustration<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the upper part, a medallion with don Quixote's portrait (his profile, as a classical figure) and the inscription: \"D. QUIJOTE DE LA MANCHA CAVALLERO DE LA TRISTE FIGURA Y DE LOS LEONES\"; around it, different symbols from the novel: windmill, lance, barber basin, wax taper, scimitar, club, chains and wineskin. <br/>In the lower part, Sancho with his sword (as represented since Paris: Jacques du Clou and Denis Moreau, 1618; and London: Blounte, 1620), his donkey and Rocinante. <br/>Good drawing and engraving; classicist. <br/>Don Quixote has been represented with certain dignity that does not appear in the following illustrations."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1771-Madrid-Ibarra-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Emblem of the Real Compañía de Impresores y Libreros del Reino",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page",
+    "Technique": "Woodcut",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "33 x 42",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Emblem of the Real Compañía de Impresores y Libreros del Reino: Phoebus' head lighting the alphabet with the Latin motto \"VIS BENE CONIUNCTIS\", two trumpets and laurel wreaths.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Woodcut<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1771-Madrid-Ibarra-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1771-Madrid-Ibarra-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 22",
+    "Image Dimension": "145 x 84",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Well-known scene with the four main characters: don Quixote, knelt down, the innkeeper, doña Tolosa and doña Molinera.\nAll the figures in the foreground; as background, an architecture with certain deficiencies in its perspective.\nRemarkable light and shadow contrasts.\nThe quality of the drawing and engraving is not the same for all the figures; the woman on the left is quite remarkable (dress, face...), but don Quixote's figure looks unfinished, without details.",
+    "Notes": "1 - The plate is not signed by the illustrator.\n2 - This illustration has been included following the program created by Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Well-known scene with the four main characters: don Quixote, knelt down, the innkeeper, doña Tolosa and doña Molinera. <br/>All the figures in the foreground; as background, an architecture with certain deficiencies in its perspective. <br/>Remarkable light and shadow contrasts. <br/>The quality of the drawing and engraving is not the same for all the figures; the woman on the left is quite remarkable (dress, face...), but don Quixote's figure looks unfinished, without details.",
+    "Notes": "1 - The plate is not signed by the illustrator. <br/>2 - This illustration has been included following the program created by Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1771-Madrid-Ibarra-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote frees Andrés",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.3 DQ frees Andrés from Juan Haldudo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 34",
+    "Image Dimension": "140 x 82",
+    "Page Dimension": "175 x 114",
+    "Commentary": "In the foreground, the main figures resolved with a big size: don Quixote on Rocinante, Juan Haldudo and Andrés.\nComposition with remarkable movement; notice Andrés' foreshortened figure, don Quixote riding Rocinante...\nThe quality of drawing and engraving is not the same in all the figures; don Quixote and Rocinante have been resolved with little detail; the landscape with more.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.3 DQ frees Andrés from Juan Haldudo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, the main figures resolved with a big size: don Quixote on Rocinante, Juan Haldudo and Andrés. <br/>Composition with remarkable movement; notice Andrés' foreshortened figure, don Quixote riding Rocinante... <br/>The quality of drawing and engraving is not the same in all the figures; don Quixote and Rocinante have been resolved with little detail; the landscape with more.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1771-Madrid-Ibarra-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The merchants' groom beating don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.4 Adventure of the merchants from Toledo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 45",
+    "Image Dimension": "138 x 80",
+    "Page Dimension": "175 x 114",
+    "Commentary": "In the foreground, one of the merchants' grooms beating don Quixote, fallen on the ground.\nOn the right, the merchants from Toledo; one of them with a gesture to stop the groom.\nGood details accurate to Cervantes' text: the broken lance, don Quixote's expression: \"amenazando al cielo, y a la tierra, y a los malandrines, que tal le parecían\" (4:1).\nIn the background, a second scene: Pedro Alonso rescues don Quixote and takes him back to his home (5:1).",
+    "Notes": "1 - The plate is not signed by any illustrator."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.4 Adventure of the merchants from Toledo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, one of the merchants' grooms beating don Quixote, fallen on the ground. <br/>On the right, the merchants from Toledo; one of them with a gesture to stop the groom. <br/>Good details accurate to Cervantes' text: the broken lance, don Quixote's expression: \"amenazando al cielo, y a la tierra, y a los malandrines, que tal le parecían\" (4:1). <br/>In the background, a second scene: Pedro Alonso rescues don Quixote and takes him back to his home (5:1)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1771-Madrid-Ibarra-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote wakes up after his first sally",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 7",
+    "Subject": "7.1 Burning of DQ’s books",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 54",
+    "Image Dimension": "145 x 81",
+    "Page Dimension": "175 x 114",
+    "Commentary": "During the scrutiny of the library (left background), don Quixote wakes up shouting; \"levantado de la cama, y proseguía con sus voces, y en sus desatinos, dando cuchilladas, y reveses a todas partes\" (7:1).\nThe housekeeper continues burning don Quixote's books, throwing them to the courtyard, while the niece, the barber and the priest go to see don Quixote.\nBoth scenes have been separated by a column; good composition.\nThe quality of drawing and engraving is not the same in all the figures; the figures of the niece (drawn and engraved with detail) and the housekeeper (sketched in the background) are quite remarkable.\nDon Quixote's figure is quite ridiculous.",
+    "Notes": "1 - The plate is not signed by any illustrator."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.1 Burning of DQ’s books<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "During the scrutiny of the library (left background), don Quixote wakes up shouting; \"levantado de la cama, y proseguía con sus voces, y en sus desatinos, dando cuchilladas, y reveses a todas partes\" (7:1). <br/>The housekeeper continues burning don Quixote's books, throwing them to the courtyard, while the niece, the barber and the priest go to see don Quixote. <br/>Both scenes have been separated by a column; good composition. <br/>The quality of drawing and engraving is not the same in all the figures; the figures of the niece (drawn and engraved with detail) and the housekeeper (sketched in the background) are quite remarkable. <br/>Don Quixote's figure is quite ridiculous."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1771-Madrid-Ibarra-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote fighting with the Basque",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)\n8.4 Adventure with the Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 75",
+    "Image Dimension": "141 x 83",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Two well-known scenes in one plate (archaic).\nIn the background, the first one: don Quixote attacking the windmills (with disproportionate sails).\nIn the foreground, the second one: don Quixote fighting with the Basque.\nIllustration with little quality; the perspective has been resolved badly (notice the carriage, too small); don Quixote's figure is completly covered by his shield; the mule and Rocinante do not express any kind of movement.",
+    "Notes": "1 - The illustration is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Two well-known scenes in one plate (archaic). <br/>In the background, the first one: don Quixote attacking the windmills (with disproportionate sails). <br/>In the foreground, the second one: don Quixote fighting with the Basque. <br/>Illustration with little quality; the perspective has been resolved badly (notice the carriage, too small); don Quixote's figure is completly covered by his shield; the mule and Rocinante do not express any kind of movement.",
+    "Notes": "1 - The illustration is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1771-Madrid-Ibarra-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Marcela's appearance and speech",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 14",
+    "Subject": "14.3 Marcela’s appearance and speech\n14.4 Burial of Grisóstomo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 134",
+    "Image Dimension": "141 x 80",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Well-known scene; the composition has been resolved with a diagonal.\nIn the lower part, Grisóstomo's burial (don Quixote on Rocinante, Vivaldo Ambrosio, Grisóstomo's corpse and some shepherds digging the tomb).\nIn the upper part, Marcela's appearance (as a court shepherdess; slender figure).\nDon Quixote's figure has been represented with little detail.",
+    "Notes": "1 - The illustration is not signed by any illustrator.\n2 - Signed in Valencia, 1760.\n3 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.3 Marcela’s appearance and speech<br/>14.4 Burial of Grisóstomo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Well-known scene; the composition has been resolved with a diagonal. <br/>In the lower part, Grisóstomo's burial (don Quixote on Rocinante, Vivaldo Ambrosio, Grisóstomo's corpse and some shepherds digging the tomb). <br/>In the upper part, Marcela's appearance (as a court shepherdess; slender figure). <br/>Don Quixote's figure has been represented with little detail.",
+    "Notes": "1 - The illustration is not signed by any illustrator. <br/>2 - Signed in Valencia, 1760. <br/>3 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1771-Madrid-Ibarra-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Night adventure with Maritornes",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.2 Episode of Maritornes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 181",
+    "Image Dimension": "140 x 80",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Don Quixote seizes Maritornes fast while the muleteer hits him; Sancho remains asleep.\nNotice Maritornes' gesture; she has just noticed that the innkeeper is arriving with a lamp.\nSome figures have been drawn and engraved better than others; Maritornes is very remarkable (as a Venus/Diana/Susanna after Tiziano or Rubens, but not accurate to Cervantes' description); Sancho's figure is quite clumsy.",
+    "Notes": "1 - The illustration is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.2 Episode of Maritornes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote seizes Maritornes fast while the muleteer hits him; Sancho remains asleep. <br/>Notice Maritornes' gesture; she has just noticed that the innkeeper is arriving with a lamp. <br/>Some figures have been drawn and engraved better than others; Maritornes is very remarkable (as a Venus/Diana/Susanna after Tiziano or Rubens, but not accurate to Cervantes' description); Sancho's figure is quite clumsy.",
+    "Notes": "1 - The illustration is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1771-Madrid-Ibarra-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's blanketing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 211",
+    "Image Dimension": "140 x 81",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Two well-known scenes in the same plate (archaic).\nIn the foreground, Sancho's blanketing observed by don Quixote from behind the inn wall; in the background, don Quixote attacking the flock of sheep.\nIllustration with little novelty and quality.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Two well-known scenes in the same plate (archaic). <br/>In the foreground, Sancho's blanketing observed by don Quixote from behind the inn wall; in the background, don Quixote attacking the flock of sheep. <br/>Illustration with little novelty and quality.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1771-Madrid-Ibarra-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeating Alonso López",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 230",
+    "Image Dimension": "140 x 81",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Composition with good movement resolved with a diagonal.\nOn the right, don Quixote on Rocinante attacking and defeating Alonso López; notice that don Quixote is wearing some kind of cloak to reinforce the idea of movement; Sancho in the background.\nOn the left, the ecclesiastics running away.\nDrawing and engraving are acceptable.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Composition with good movement resolved with a diagonal. <br/>On the right, don Quixote on Rocinante attacking and defeating Alonso López; notice that don Quixote is wearing some kind of cloak to reinforce the idea of movement; Sancho in the background. <br/>On the left, the ecclesiastics running away. <br/>Drawing and engraving are acceptable.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1771-Madrid-Ibarra-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote charges against the barber",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 269",
+    "Image Dimension": "140 x 81",
+    "Page Dimension": "175 x 114",
+    "Commentary": "The barber (wearing his barber basin on his head) lets himself fall down from his mule to the ground to avoid don Quixote's attack; on the right, Sancho observing the scene.\nDrawing and engraving of unequal quality; Rocinante's figure is disproportionate and its movement bad-resolved.\nThe figures have been engraved with strength; the lines are too thick and the print dark.",
+    "Notes": "1 - The plate is not signed by any illustrator."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The barber (wearing his barber basin on his head) lets himself fall down from his mule to the ground to avoid don Quixote's attack; on the right, Sancho observing the scene. <br/>Drawing and engraving of unequal quality; Rocinante's figure is disproportionate and its movement bad-resolved. <br/>The figures have been engraved with strength; the lines are too thick and the print dark."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1771-Madrid-Ibarra-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The galley slaves stone don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 290",
+    "Image Dimension": "145 x 82",
+    "Page Dimension": "175 x 114",
+    "Commentary": "From the background, the released galley slaves stone don Quixote and Sancho; don Quixote falls from Rocinante on the ground and Sancho protects himself behind his donkey (foreground).\nIn the background, the soldiers flee away.\nInteresting figures, but the engraving and printing are quite bad (the print looks dirty).",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "From the background, the released galley slaves stone don Quixote and Sancho; don Quixote falls from Rocinante on the ground and Sancho protects himself behind his donkey (foreground). <br/>In the background, the soldiers flee away. <br/>Interesting figures, but the engraving and printing are quite bad (the print looks dirty).",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1771-Madrid-Ibarra-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Cardenio attacking don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.3 Cardenio attacks DQ and SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 347",
+    "Image Dimension": "141 x 82",
+    "Page Dimension": "175 x 114",
+    "Commentary": "In Sierra Morena, after attacking don Quixote, Cardenio fights with Sancho too, trampling his back (accurate to Cervantes' text); the goatherd tries to stop him.\nGood drawing and engraving; well-detailed figures.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.3 Cardenio attacks DQ and SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In Sierra Morena, after attacking don Quixote, Cardenio fights with Sancho too, trampling his back (accurate to Cervantes' text); the goatherd tries to stop him. <br/>Good drawing and engraving; well-detailed figures.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1771-Madrid-Ibarra-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-02-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-02-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Emblem of the Real Compañía de Impresores y Libreros del Reino",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page",
+    "Technique": "Woodcut",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "Title page",
+    "Image Dimension": "33 x 42",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Emblem of the Real Compañía de Impresores y Libreros del Reino: Phoebus' head lighting the alphabet with the Latin motto \"VIS BENE CONIUNCTIS\", two trumpets and laurel wreaths.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Woodcut<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1771-Madrid-Ibarra-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 18,
+   "filename": "1771-Madrid-Ibarra-02-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-02-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-02-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-02-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-02-003-t.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-02-003-t",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The priest, barber and Cardenio encounter Dorotea",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 1",
+    "Image Dimension": "145 x 83",
+    "Page Dimension": "175 x 114",
+    "Commentary": "The priest, barber and Cardenio, hidden in the foreground, observe Dorotea (background); the scene has been resolved with certain novelty.\nDorotea's figure, almost voluptuous, is the center of the composition.\nGood drawing and engraving; notice the short burin lines.",
+    "Notes": "1 - The plate is not signed by any illustrator."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The priest, barber and Cardenio, hidden in the foreground, observe Dorotea (background); the scene has been resolved with certain novelty. <br/>Dorotea's figure, almost voluptuous, is the center of the composition. <br/>Good drawing and engraving; notice the short burin lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1771-Madrid-Ibarra-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Princess Micomicona keels down before don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 39",
+    "Image Dimension": "143 x 82",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Princess Micomicona (Dorotea), accompanied by the barber disguised, kneels down before don Quixote; both characters form a diagonal that divides the illustration; on the right, Sancho; on the left; the priest and Cardenio hidden.\nGood details; on one trunk it is written: \"Mi Dulcinea del Toboso...\"; reference to don Quixote's penance; \"escribiendo, y grabando por las cortezas de los árboles, y por la menuda arena muchos versos, todos acomodados a su tristeza, y algunos en alabanza de Dulcinea\" (26:1).\nGood drawing and engraving; see Micomicona's detailed figure (face, gesture, hands, dress...).\nThis is one of the best illustrations of this edition.",
+    "Notes": "1 - The plate is not signed by any illustrator."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Princess Micomicona (Dorotea), accompanied by the barber disguised, kneels down before don Quixote; both characters form a diagonal that divides the illustration; on the right, Sancho; on the left; the priest and Cardenio hidden. <br/>Good details; on one trunk it is written: \"Mi Dulcinea del Toboso...\"; reference to don Quixote's penance; \"escribiendo, y grabando por las cortezas de los árboles, y por la menuda arena muchos versos, todos acomodados a su tristeza, y algunos en alabanza de Dulcinea\" (26:1). <br/>Good drawing and engraving; see Micomicona's detailed figure (face, gesture, hands, dress...). <br/>This is one of the best illustrations of this edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1771-Madrid-Ibarra-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote punishing Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 30",
+    "Subject": "30.3 DQ punishes SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 63",
+    "Image Dimension": "143 x 82",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Don Quixote punishes Sancho because the squire prefers Micomicona's beauty to Dulcinea's; Micomicona (Dorotea) tries to stop him; the priest, barber and Cardenio observe them.\nDrawing and engraving are quite bad, without details and with some disproportions.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - The characters have not been drawn as in the previous illustration, so, maybe, the illustrators are different.\n3 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.3 DQ punishes SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote punishes Sancho because the squire prefers Micomicona's beauty to Dulcinea's; Micomicona (Dorotea) tries to stop him; the priest, barber and Cardenio observe them. <br/>Drawing and engraving are quite bad, without details and with some disproportions.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - The characters have not been drawn as in the previous illustration, so, maybe, the illustrators are different. <br/>3 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1771-Madrid-Ibarra-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Resolution of love affairs of Cardenio and Luscinda, Dorotea and don Fernando",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 36",
+    "Subject": "36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 200",
+    "Image Dimension": "141 x 81",
+    "Page Dimension": "175 x 114",
+    "Commentary": "It has not been chosen the moment with more drama, but the resolution of the scene: Cardenio embraces Luscinda and Dorotea, to prevent don Fernando from drawing his sword, kneels down before him and embraces him; the priest, Sancho and don Fernando's companions observe the scene; a woman too.\nDrawing and engraving are acceptable, but without too much quality.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "36.2 Resolution of love affairs of Cardenio and Luscinda, Dorotea and Don Fernando<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "It has not been chosen the moment with more drama, but the resolution of the scene: Cardenio embraces Luscinda and Dorotea, to prevent don Fernando from drawing his sword, kneels down before him and embraces him; the priest, Sancho and don Fernando's companions observe the scene; a woman too. <br/>Drawing and engraving are acceptable, but without too much quality.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1771-Madrid-Ibarra-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote hanged by his hand at the inn",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 339",
+    "Image Dimension": "142 x 83",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Don Quixote remains standing on Rocinante and with his hand tied to the inn window when four travelers arrive; the innkeeper has been represented too, but he should not appear until don Quixote falls down.\nDrawing and engraving are acceptable as a whole, but some details (notice the window) have been done with little care.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote remains standing on Rocinante and with his hand tied to the inn window when four travelers arrive; the innkeeper has been represented too, but he should not appear until don Quixote falls down. <br/>Drawing and engraving are acceptable as a whole, but some details (notice the window) have been done with little care.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1771-Madrid-Ibarra-03-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-03-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-03-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-03-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-03-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-03-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "LA SIN PAR DULCINEA DEL TOBOSO ALIAS ALDONZA LORENZO",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.2 Other representative illustration",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 1",
+    "Image Dimension": "145 x 85",
+    "Page Dimension": "175 x 114",
+    "Commentary": "A medallion with Dulcinea's portrait and the inscription: \"LA SIN PAR DULCINEA DEL TOBOSO ALIAS ALDONZA LORENZO\" surrounded by a curtain and some wheat ears on it. On the left, Sancho, and on the right, don Quixote as the Knight of the Lions.\nGood drawing and engraving; remarkable shading.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#35\">José Camarón Bonanat</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.2 Other representative illustration<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "A medallion with Dulcinea's portrait and the inscription: \"LA SIN PAR DULCINEA DEL TOBOSO ALIAS ALDONZA LORENZO\" surrounded by a curtain and some wheat ears on it. On the left, Sancho, and on the right, don Quixote as the Knight of the Lions. <br/>Good drawing and engraving; remarkable shading."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1771-Madrid-Ibarra-03-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-03-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-03-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-03-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-03-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-03-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Emblem of the Real Compañía de Impresores y Libreros del Reino",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Title page engraving",
+    "Illustration Type": "Title page",
+    "Technique": "Woodcut",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "Title page",
+    "Image Dimension": "33 x 42",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Emblem of the Real Compañía de Impresores y Libreros del Reino: Phoebus' head lighting the alphabet with the Latin motto \"VIS BENE CONIUNCTIS\", two trumpets and laurel wreaths.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Title page engraving<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Woodcut<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1771-Madrid-Ibarra-03-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-03-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-03-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-03-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-03-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 26,
+   "filename": "1771-Madrid-Ibarra-03-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-03-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-03-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-03-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-03-004.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-03-004",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho on Clavileño",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 29",
+    "Image Dimension": "145 x 81",
+    "Page Dimension": "175 x 114",
+    "Commentary": "The scene has been resolved with certain originality compared to previous illustrations about this same episode.\nIn the background, the firecrackers inside Clavileño begin to explode, throwing Sancho to the ground; don Quixote still remains on it.\nIn the foreground, the Duke and the Duchess; her figure is specially remarkable (notice her detailed dress, face...).\nGood illustration.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - The plate includes the reference \"T. III\", where it has been placed, but the scene belongs to the volume IV.\n3 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "The scene has been resolved with certain originality compared to previous illustrations about this same episode. <br/>In the background, the firecrackers inside Clavileño begin to explode, throwing Sancho to the ground; don Quixote still remains on it. <br/>In the foreground, the Duke and the Duchess; her figure is specially remarkable (notice her detailed dress, face...). <br/>Good illustration.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - The plate includes the reference \"T. III\", where it has been placed, but the scene belongs to the volume IV. <br/>3 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1771-Madrid-Ibarra-03-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-03-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-03-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-03-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-03-005.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-03-005",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the enchanted Dulcinea",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 119",
+    "Image Dimension": "140 x 82",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Don Quixote and Sancho kneel down before the enchanted Dulcinea, accompanied by two other peasant girls.\nThe image has been resolved following Bouttat's illustration (Amberes: Verdussen, 1672-73), but now it only appears one scene; Dulcinea running away has been eliminated.\nGood drawing and engraving.\nIn the background, a view of El Toboso with its church.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho kneel down before the enchanted Dulcinea, accompanied by two other peasant girls. <br/>The image has been resolved following Bouttat's illustration (Amberes: Verdussen, 1672-73), but now it only appears one scene; Dulcinea running away has been eliminated. <br/>Good drawing and engraving. <br/>In the background, a view of El Toboso with its church.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1771-Madrid-Ibarra-03-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-03-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-03-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-03-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-03-006.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-03-006",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the cart with actors",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 130",
+    "Image Dimension": "141 x 81",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Image based on Savery's illustration (Dordrecht: Savery, 1657).\nOn the left, the cart with the actors of Angulo el Malo's company (disguised as Devil, Cupid, Emperor, Queen, Soldier and Death).\nIn the foreground, the \"bojiganga\" (represented as a Chinese) mounting Sancho's donkey while the squire runs to help don Quixote (fallen with Rocinante in the background).\nGood engraving in some details.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Image based on Savery's illustration (Dordrecht: Savery, 1657). <br/>On the left, the cart with the actors of Angulo el Malo's company (disguised as Devil, Cupid, Emperor, Queen, Soldier and Death). <br/>In the foreground, the \"bojiganga\" (represented as a Chinese) mounting Sancho's donkey while the squire runs to help don Quixote (fallen with Rocinante in the background). <br/>Good engraving in some details.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1771-Madrid-Ibarra-03-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-03-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-03-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-03-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-03-007.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-03-007",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeats the Knight of the Mirrors",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 177",
+    "Image Dimension": "144 x 85",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Image based on Bouttats' illustration (Amberes: Verdussen, 1672-73).\nIn the foreground, don Quixote aims his lance at the Knight of the Mirrors' face while his squire (Tomé Cecial disguised) takes off his false nose, surprising Sancho.\nIn the background, a second scene: Sancho and the Knight of the Mirrors' squire eating and talking during the previous night.\nGood drawing and engraving in some details, as don Quixote's figure.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Image based on Bouttats' illustration (Amberes: Verdussen, 1672-73). <br/>In the foreground, don Quixote aims his lance at the Knight of the Mirrors' face while his squire (Tomé Cecial disguised) takes off his false nose, surprising Sancho. <br/>In the background, a second scene: Sancho and the Knight of the Mirrors' squire eating and talking during the previous night. <br/>Good drawing and engraving in some details, as don Quixote's figure.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1771-Madrid-Ibarra-03-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-03-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-03-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-03-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-03-008.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-03-008",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 214",
+    "Image Dimension": "140 x 82",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Don Quixote ready to fight against a lion that remains into its cage although the lionkeeper has opened it; in the background, Sancho, don Diego de Miranda and the carter move away.\nThe same composition is used during all the 18th century in many other editions.\nSome remarkable details and good engraving.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote ready to fight against a lion that remains into its cage although the lionkeeper has opened it; in the background, Sancho, don Diego de Miranda and the carter move away. <br/>The same composition is used during all the 18th century in many other editions. <br/>Some remarkable details and good engraving.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1771-Madrid-Ibarra-03-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-03-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-03-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-03-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-03-009.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-03-009",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote descending into Montesinos' cave",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 292",
+    "Image Dimension": "141 x 81",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Don Quixote descends into Montesinos' cave tied to a rope that Sancho and the cousin hold.\nNotice Sancho's accurate gesture: \"... echándole Sancho su bendición...\" (22:2).\nGood drawing and engraving; don Quixote's figure has been resolved well, with naturalism.\nGood and detailed setting too.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote descends into Montesinos' cave tied to a rope that Sancho and the cousin hold. <br/>Notice Sancho's accurate gesture: \"... echándole Sancho su bendición...\" (22:2). <br/>Good drawing and engraving; don Quixote's figure has been resolved well, with naturalism. <br/>Good and detailed setting too.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1771-Madrid-Ibarra-03-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-03-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-03-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-03-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-03-010.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-03-010",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking Maese Pedro's theater",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 351",
+    "Image Dimension": "143 x 83",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Theatrical image; the upper part of the illustration has been completed with a curtain.\nDon Quixote's movement, attacking Maese Pedro's theater, has been resolved well.\nDetails accurate to Cervantes' text: Maese Pedro with a patch on his left eye.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Theatrical image; the upper part of the illustration has been completed with a curtain. <br/>Don Quixote's movement, attacking Maese Pedro's theater, has been resolved well. <br/>Details accurate to Cervantes' text: Maese Pedro with a patch on his left eye.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "1771-Madrid-Ibarra-03-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-03-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-03-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-03-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-03-011.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-03-011",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the braying mayors squadron",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 27",
+    "Subject": "27.2 Episode of braying mayors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 370",
+    "Image Dimension": "142 x 83",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Two different scenes in the same plate (archaic).\nThe first one, in the foreground: the members of the braying mayors squadron attack don Quixote and Sancho; the squire is falling from his donkey and don Quixote surrounded by the whole group.\nAccurate to Cervantes' text, a standard with \"un asno como un pequeño sardesco, la cabeza levantada, la boca abierta, y la lengua de fuera, en acto, y postura como si estuviera rebuznando\" (27:2). Also with the inscription: \"No rebuznaron en valde, el uno y el otro alcalde\".\nThe second one, in the background: don Quixote and Sancho running away.\nGood group illustration; movement and mess well-represented.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "27.2 Episode of braying mayors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Two different scenes in the same plate (archaic). <br/>The first one, in the foreground: the members of the braying mayors squadron attack don Quixote and Sancho; the squire is falling from his donkey and don Quixote surrounded by the whole group. <br/>Accurate to Cervantes' text, a standard with \"un asno como un pequeño sardesco, la cabeza levantada, la boca abierta, y la lengua de fuera, en acto, y postura como si estuviera rebuznando\" (27:2). Also with the inscription: \"No rebuznaron en valde, el uno y el otro alcalde\". <br/>The second one, in the background: don Quixote and Sancho running away. <br/>Good group illustration; movement and mess well-represented.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "1771-Madrid-Ibarra-03-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-03-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-03-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-03-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-03-012.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-03-012",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Duke's servants trying to wash Sancho's beard",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.3 Washing of beards episode",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 438",
+    "Image Dimension": "143 x 83",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Sancho bursts into the room begging for the Duchess' help because the Duke's servants want to wash his beard with dirty water; also the Duke and don Quixote observing the scene.\nAustere but good court setting; Sancho's figure is lightly disproportionate.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.3 Washing of beards episode<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Sancho bursts into the room begging for the Duchess' help because the Duke's servants want to wash his beard with dirty water; also the Duke and don Quixote observing the scene. <br/>Austere but good court setting; Sancho's figure is lightly disproportionate.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1771-Madrid-Ibarra-03-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-03-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-03-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-03-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-03-013.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-03-013",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Merlín's cart",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 35",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 470",
+    "Image Dimension": "141 x 83",
+    "Page Dimension": "175 x 114",
+    "Commentary": "In the foreground, don Quixote, Sancho, the Duchess and the Duke observing Merlín's cart; notice Sancho, almost as a child.\nAccurate to Cervantes' text, a cart of triumph with penitents in white robes holding lighted wax tapers; on it, Merlin and Dulcinea.\nWell-resolved composition; good engraving.\nInteresting classical image of don Quixote.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote, Sancho, the Duchess and the Duke observing Merlín's cart; notice Sancho, almost as a child. <br/>Accurate to Cervantes' text, a cart of triumph with penitents in white robes holding lighted wax tapers; on it, Merlin and Dulcinea. <br/>Well-resolved composition; good engraving. <br/>Interesting classical image of don Quixote.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1771-Madrid-Ibarra-04-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-04-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-04-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-04-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-04-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-04-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Emblem of the Real Compañía de Impresores y Libreros del Reino",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Title page engraving",
+    "Illustration Type": "Title page",
+    "Technique": "Woodcut",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "Title page",
+    "Image Dimension": "33 x 42",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Emblem of the Real Compañía de Impresores y Libreros del Reino: Phoebus' head lighting the alphabet with the Latin motto \"VIS BENE CONIUNCTIS\", two trumpets and laurel wreaths.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Title page engraving<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Woodcut<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "1771-Madrid-Ibarra-04-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-04-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-04-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-04-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-04-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 38,
+   "filename": "1771-Madrid-Ibarra-04-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-04-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-04-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-04-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-04-003.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-04-003",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho judging between the woman and the man accused of rape",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 SP’s judgments at Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 81",
+    "Image Dimension": "146 x 82",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Governor Sancho, accompanied by his secretary and others, judges between a man and the woman who has accused him of having raped her; both appears in the foreground fighting.\nThe setting, quite theatrical and baroque, seems based on Coypel's illustration (Paris: Surugue, c. 1731).\nThis is one of the best illustrations of this edition.\nNotice the female figure in the left background; her engraving is quite remarkable.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 SP’s judgments at Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Governor Sancho, accompanied by his secretary and others, judges between a man and the woman who has accused him of having raped her; both appears in the foreground fighting. <br/>The setting, quite theatrical and baroque, seems based on Coypel's illustration (Paris: Surugue, c. 1731). <br/>This is one of the best illustrations of this edition. <br/>Notice the female figure in the left background; her engraving is quite remarkable.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "1771-Madrid-Ibarra-04-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-04-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-04-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-04-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-04-004.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-04-004",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Doña Rodríguez beaten by Duchess' maidens",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 124",
+    "Image Dimension": "142 x 82",
+    "Page Dimension": "175 x 114",
+    "Commentary": "In the foreground, two maidens of the Duchess beat doña Rodríguez' bottom while, in the background, don Quixote remains in his bed.\nThe image is quite in keeping with the humour of the first illustrated editions.\nDrawing and engraving are acceptable.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, two maidens of the Duchess beat doña Rodríguez' bottom while, in the background, don Quixote remains in his bed. <br/>The image is quite in keeping with the humour of the first illustrated editions. <br/>Drawing and engraving are acceptable.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "1771-Madrid-Ibarra-04-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-04-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-04-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-04-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-04-005.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-04-005",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The enchanted head",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.4 Episode of the enchanted head",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 322",
+    "Image Dimension": "140 x 82",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Don Antonio Moreno shows the enchanted head to don Quixote; also Sancho (as a child in the foreground) and don Antonio's wife and friends.\nSancho appears almost as a ridiculous buffoon, while the other figures are quite stylized.\nAustere but good setting; notice the detailed engraving in the curtain.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.4 Episode of the enchanted head<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Antonio Moreno shows the enchanted head to don Quixote; also Sancho (as a child in the foreground) and don Antonio's wife and friends. <br/>Sancho appears almost as a ridiculous buffoon, while the other figures are quite stylized. <br/>Austere but good setting; notice the detailed engraving in the curtain.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "1771-Madrid-Ibarra-04-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/413/1771-Madrid-Ibarra-04-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/413/1771-Madrid-Ibarra-04-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/413/1771-Madrid-Ibarra-04-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=413&image=1771-Madrid-Ibarra-04-006.jpg"
+   },
+   "fields": {
+    "Image": "1771-Madrid-Ibarra-04-006",
+    "Illustration No.": "1",
+    "Illustrator": "José Camarón Bonanat (?)",
+    "Engraver": "Manuel Monfort y Asensi",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated by the Knight of the White Moon",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 357",
+    "Image Dimension": "141 x 80",
+    "Page Dimension": "175 x 114",
+    "Commentary": "Savery's composition (Dordrecht: Savery, 1657) has been used here.\nIn the foreground, don Quixote defeated by the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona.\nIn the background, Sancho, don Antonio Moreno, the Viceroy and others observe the scene.\nAlso the same setting (a port wall, galleys...).\nHere, don Quixote's figure is more ridiculous, more defeated.\nAcceptable drawing and engraving.",
+    "Notes": "1 - The plate is not signed by any illustrator.\n2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#139\">Manuel Monfort y Asensi</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Savery's composition (Dordrecht: Savery, 1657) has been used here. <br/>In the foreground, don Quixote defeated by the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona. <br/>In the background, Sancho, don Antonio Moreno, the Viceroy and others observe the scene. <br/>Also the same setting (a port wall, galleys...). <br/>Here, don Quixote's figure is more ridiculous, more defeated. <br/>Acceptable drawing and engraving.",
+    "Notes": "1 - The plate is not signed by any illustrator. <br/>2 - This illustration has been included following the program created by Savery (Dordrecht: Savery, 1657) and Bouttats (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

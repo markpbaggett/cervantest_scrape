@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=13&orderBy=1",
+  "listing_page": 13,
+  "listing_position": 260,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=869&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "869",
+ "fields": {
+  "Year": "1807",
+  "Place": "Boston",
+  "Publisher": "Etheridge and Bliss",
+  "Title": "Don Quixote at College; or, a History of the Gallant Adventures lately achieved by the combined students of Harvard University...",
+  "Author": "By a Senior (Joseph Tufts)",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "g. Other",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "First edition. A pamphlet about the famous uprising of Harvard students in 1807, known as the \"Rotten Cabbage Rebellion\"; very rare."
+ },
+ "fields_html": {
+  "Year": "<b>1807</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/869/1807-Boston-Etheridge-01-001-t.jpg\" target=\"_blank\">\n<i>Don Quixote at College; or, a History of the Gallant Adventures lately achieved by the combined students of Harvard University...</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/869/1807-Boston-Etheridge-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=869&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/869.gif"
+ },
+ "edition_key": "869",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1807-Boston-Etheridge-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/869/1807-Boston-Etheridge-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/869/1807-Boston-Etheridge-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/869/1807-Boston-Etheridge-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=869&image=1807-Boston-Etheridge-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1807-Boston-Etheridge-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/869/1807-Boston-Etheridge-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/869/1807-Boston-Etheridge-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/869/1807-Boston-Etheridge-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=869&image=1807-Boston-Etheridge-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

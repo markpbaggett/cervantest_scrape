@@ -1,0 +1,65 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=7&orderBy=1",
+  "listing_page": 7,
+  "listing_position": 138,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=472&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "472",
+ "fields": {
+  "Year": "1752",
+  "Place": "London",
+  "Publisher": "A. Millar",
+  "Title": "The Female Quixote, or, the Adventures of Arabella",
+  "Author": "Charlotte Lennox",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "2",
+  "Size": "12mo",
+  "Index": "e. Continuations and Imitations",
+  "References": "R487",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "First edition. The dedication is written by Samuel Johnson. Following Don Quixote's example, Arabella goes mad reading translations of French romances. After many adventures, she finds a suitor who, recognizing her delusions, dresses up in a plate of armor to woo her.\nCushing has volume I, volume II wanting."
+ },
+ "fields_html": {
+  "Year": "<b>1752</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/472/1752-London-Millar-01-001-t.jpg\" target=\"_blank\">\n<i>The Female Quixote, or, the Adventures of Arabella</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/472/1752-London-Millar-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=472&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/472.gif"
+ },
+ "edition_key": "472",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1752-London-Millar-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/472/1752-London-Millar-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/472/1752-London-Millar-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/472/1752-London-Millar-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=472&image=1752-London-Millar-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1752-London-Millar-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/472/1752-London-Millar-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/472/1752-London-Millar-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/472/1752-London-Millar-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=472&image=1752-London-Millar-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

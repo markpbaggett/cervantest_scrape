@@ -1,0 +1,106 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=28&orderBy=1",
+  "listing_page": 28,
+  "listing_position": 559,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=889&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "889",
+ "fields": {
+  "Year": "1885",
+  "Place": "New York",
+  "Publisher": "R. Worthington",
+  "Title": "The Adventures of the Ingenious Gentleman Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "Peter Moteux",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "16 chapter illustrations by L. Hopkins. Same first published in New York: Hurst & Co., 1870.",
+  "Description": "Probably a later reprint (c1888). Cushing's copy lacks 15 illus. (only 1, \"DQ beards the Lion in his Den\", placed as frontis). See complete set in New York: Hurst & Co., 1870."
+ },
+ "fields_html": {
+  "Year": "<b>1885</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/889/1885-NY-Worthington-01-002-t.jpg\" target=\"_blank\">\n<i>The Adventures of the Ingenious Gentleman Don Quixote de la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/889/1885-NY-Worthington-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=889&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/889.gif"
+ },
+ "edition_key": "889",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1885-NY-Worthington-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/889/1885-NY-Worthington-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/889/1885-NY-Worthington-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/889/1885-NY-Worthington-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=889&image=1885-NY-Worthington-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1885-NY-Worthington-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "L. Hopkins",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote beards the Lion in his Den",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration\nFrontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "88 x 128",
+    "Page Dimension": "122 x 180",
+    "Commentary": "Don Quixote standing before the opened cage of a lion ready to fight with it, but the lion remains inside with its back turned on don Quixote.\nWell-known scene resolved with the basic elements and figures; the lionkeeper, the carter, Sancho and don Diego have not been represented.\nGood drawing.",
+    "Notes": "1 - Same illus. first-appeared in New York: Hurst and Co., 1870."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#431\">L. Hopkins</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote standing before the opened cage of a lion ready to fight with it, but the lion remains inside with its back turned on don Quixote. <br/>Well-known scene resolved with the basic elements and figures; the lionkeeper, the carter, Sancho and don Diego have not been represented. <br/>Good drawing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1885-NY-Worthington-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/889/1885-NY-Worthington-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/889/1885-NY-Worthington-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/889/1885-NY-Worthington-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=889&image=1885-NY-Worthington-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1885-NY-Worthington-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/889/1885-NY-Worthington-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/889/1885-NY-Worthington-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/889/1885-NY-Worthington-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=889&image=1885-NY-Worthington-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

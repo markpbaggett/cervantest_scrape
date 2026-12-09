@@ -1,0 +1,39 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=26&orderBy=1",
+  "listing_page": 26,
+  "listing_position": 512,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=885&orderBy=1&page=1",
+  "gallery_image_count": 0
+ },
+ "edition_id": "885",
+ "fields": {
+  "Year": "1876",
+  "Place": "Cádiz",
+  "Publisher": "Tip. La Mercantil",
+  "Title": "Vida de Miguel de Cervantes Saavedra",
+  "Author": "Ramón León Mainez",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo small",
+  "Index": "a. Biography",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Published as volume I of León Mainez´s edition of the Quijote, which is also at the Cushing."
+ },
+ "fields_html": {
+  "Year": "<b>1876</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/885/1876 Cadiz Mercantil-01-001-t.jpg\" target=\"_blank\">\n<i>Vida de Miguel de Cervantes Saavedra</i></a>",
+  "Description": "Published as volume I of León Mainez´s edition of the <i>Quijote</i>, which is also at the Cushing."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/885/1876 Cadiz Mercantil-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=885&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/885.gif"
+ },
+ "edition_key": "885",
+ "images": []
+}

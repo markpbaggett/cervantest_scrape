@@ -1,0 +1,134 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=20&orderBy=1",
+  "listing_page": 20,
+  "listing_position": 391,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=529&orderBy=1&page=1",
+  "gallery_image_count": 3
+ },
+ "edition_id": "529",
+ "fields": {
+  "Year": "1844",
+  "Place": "Paris",
+  "Publisher": "Librería de Carlos Hingray",
+  "Title": "El Ingenioso Hidalgo Don Quijote de la Mancha. Edited by Eugenio de Ochoa.",
+  "Author": "",
+  "Translator": "",
+  "Editor": "E. de Ochoa",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "8vo small",
+  "Index": "b. Editions",
+  "References": "S119; BN114; RR129; A205",
+  "Library": "TAMU",
+  "Illustrations": "Contains a frontispiece and one illustrated title page designed by Tony Johannot and engraved by Paul Constant Soyer (frontis; title page unsigned) for Paris: Dubochet, 1836-37.\nAlso in Paris: Libreria de Ch. Fouraut et fils, n/d.",
+  "Description": "First ´corrected´edition by Ochoa, following text and notes by Clemencin. Both parts are in one volume, printed by H. Fournier."
+ },
+ "fields_html": {
+  "Year": "<b>1844</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/529/1844-Paris-Hingray-01-002-t.jpg\" target=\"_blank\">\n<i>El Ingenioso Hidalgo Don Quijote de la Mancha. Edited by Eugenio de Ochoa.</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/529/1844-Paris-Hingray-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=529&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/529.gif"
+ },
+ "edition_key": "529",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1844-Paris-Hingray-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/529/1844-Paris-Hingray-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/529/1844-Paris-Hingray-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/529/1844-Paris-Hingray-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=529&image=1844-Paris-Hingray-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1844-Paris-Hingray-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Paul Constant Soyer",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho talking about the wages of the squire",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 7",
+    "Subject": "7.1 Preparations for third sally",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. illustrated title page",
+    "Image Dimension": "115 x 100",
+    "Page Dimension": "175 x 110",
+    "Commentary": "Sancho asks don Quixote to settle some wages for him.\nThe representation of both figures is excellent, with carefully done gestures; drawing and engraving are masterly.",
+    "Notes": "1 - Same illustration first used for Paris: Dubochet, 1836-37.\n2 - Placed as frontispiece.\n3 - The engraver's signature has been erased."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#199\">Paul Constant Soyer</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.1 Preparations for third sally<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho asks don Quixote to settle some wages for him. <br/>The representation of both figures is excellent, with carefully done gestures; drawing and engraving are masterly.",
+    "Notes": "1 - Same illustration first used for Paris: Dubochet, 1836-37. <br/>2 - Placed as frontispiece. <br/>3 - The engraver's signature has been erased."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1844-Paris-Hingray-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/529/1844-Paris-Hingray-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/529/1844-Paris-Hingray-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/529/1844-Paris-Hingray-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=529&image=1844-Paris-Hingray-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1844-Paris-Hingray-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho weeping over don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Title page",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Illustrated title page",
+    "Image Dimension": "54 x 85",
+    "Page Dimension": "175 x 110",
+    "Commentary": "After having been beaten by one of the penitents, don Quixote lies almost dead; Sancho, knelt by his side, weeps; \"¡Oh flor de la caballería, que con sólo un garrotazo acabaste la carrera de tus tan bien gastados años!\" (52:1).\nImage of great tenderness.",
+    "Notes": "1 - Same illustration first used for Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "After having been beaten by one of the penitents, don Quixote lies almost dead; Sancho, knelt by his side, weeps; \"¡Oh flor de la caballería, que con sólo un garrotazo acabaste la carrera de tus tan bien gastados años!\" (52:1). <br/>Image of great tenderness."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1844-Paris-Hingray-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/529/1844-Paris-Hingray-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/529/1844-Paris-Hingray-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/529/1844-Paris-Hingray-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=529&image=1844-Paris-Hingray-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

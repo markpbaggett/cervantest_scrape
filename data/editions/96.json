@@ -1,0 +1,117 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=17&orderBy=1",
+  "listing_page": 17,
+  "listing_position": 337,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=96&orderBy=1&page=1",
+  "gallery_image_count": 6
+ },
+ "edition_id": "96",
+ "fields": {
+  "Year": "1830-1832",
+  "Place": "Berlin",
+  "Publisher": "G. Reimer",
+  "Title": "Leben und Thaten des scharfsinnigen Edlen Don Quixote von la Mancha",
+  "Author": "",
+  "Translator": "L. Tieck",
+  "Editor": "",
+  "Lang.": "GER",
+  "Vol.": "4",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "S766; G626; P53050",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "This is a reissue of the first edition published in 1799-1801 by Unger. Vol. 1 (1831), vol. 2 (1832), vols. 3 & 4 (1830)."
+ },
+ "fields_html": {
+  "Year": "<b>1830-1832</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/96/1830-1832-Berlin-Reimer-02-001-t.jpg\" target=\"_blank\">\n<i>Leben und Thaten des scharfsinnigen Edlen Don Quixote von la Mancha </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/96/1830-1832-Berlin-Reimer-02-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=96&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/96.gif"
+ },
+ "edition_key": "96",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1830-1832-Berlin-Reimer-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/96/1830-1832-Berlin-Reimer-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/96/1830-1832-Berlin-Reimer-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/96/1830-1832-Berlin-Reimer-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=96&image=1830-1832-Berlin-Reimer-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1830-1832-Berlin-Reimer-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/96/1830-1832-Berlin-Reimer-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/96/1830-1832-Berlin-Reimer-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/96/1830-1832-Berlin-Reimer-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=96&image=1830-1832-Berlin-Reimer-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1830-1832-Berlin-Reimer-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/96/1830-1832-Berlin-Reimer-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/96/1830-1832-Berlin-Reimer-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/96/1830-1832-Berlin-Reimer-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=96&image=1830-1832-Berlin-Reimer-03-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1830-1832-Berlin-Reimer-03-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/96/1830-1832-Berlin-Reimer-03-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/96/1830-1832-Berlin-Reimer-03-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/96/1830-1832-Berlin-Reimer-03-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=96&image=1830-1832-Berlin-Reimer-03-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1830-1832-Berlin-Reimer-04-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/96/1830-1832-Berlin-Reimer-04-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/96/1830-1832-Berlin-Reimer-04-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/96/1830-1832-Berlin-Reimer-04-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=96&image=1830-1832-Berlin-Reimer-04-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1830-1832-Berlin-Reimer-04-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/96/1830-1832-Berlin-Reimer-04-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/96/1830-1832-Berlin-Reimer-04-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/96/1830-1832-Berlin-Reimer-04-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=96&image=1830-1832-Berlin-Reimer-04-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=16&orderBy=1",
+  "listing_page": 16,
+  "listing_position": 301,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=87&orderBy=1&page=1",
+  "gallery_image_count": 8
+ },
+ "edition_id": "87",
+ "fields": {
+  "Year": "1821",
+  "Place": "London",
+  "Publisher": "Printed by W. Wilson, for J. Bumpus et al",
+  "Title": "The Life and Exploits of Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "Charles Jarvis",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "4",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "A137; S401; G576; RR490; P52524",
+  "Library": "TAMU",
+  "Illustrations": "Has a portrait of Cervantes engraved by Freeman and three chapter illustrations (placed as frontispieces) engraved by Wainwright after Richard Corbould's illustrations for London: Cooke, c1799.",
+  "Description": "Contains Life of Cervantes based on Mayans' work (1737)."
+ },
+ "fields_html": {
+  "Year": "<b>1821</b>",
+  "Publisher": "Printed by W. Wilson, for J. Bumpus <i>et al</i>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/87/1821-London-01-002-t.jpg\" target=\"_blank\">\n<i>The Life and Exploits of Don Quixote de la Mancha </i></a>",
+  "Description": "Contains <i>Life of Cervantes</i> based on Mayans' work (1737)."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/87/1821-London-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=87&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/87.gif"
+ },
+ "edition_key": "87",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1821-London-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/87/1821-London-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/87/1821-London-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/87/1821-London-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=87&image=1821-London-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1821-London-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Samuel Freeman",
+    "Lithographer": "",
+    "Title Caption": "CERVANTES",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Stipple / Crayon manner",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "92 x 70",
+    "Page Dimension": "140 x 85",
+    "Commentary": "Cervantes' portrait in a frame.\nGood use of crayon manner.",
+    "Notes": "1 - The portrait follows the designs of William Kent (London: Tonson, 1738) and José del Castillo (Madrid: Ibarra, 1780)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#482\">Samuel Freeman</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Stipple / Crayon manner<br/>",
+    "Commentary": "Cervantes' portrait in a frame. <br/>Good use of crayon manner."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1821-London-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/87/1821-London-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/87/1821-London-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/87/1821-London-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=87&image=1821-London-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1821-London-02-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/87/1821-London-02-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/87/1821-London-02-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/87/1821-London-02-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=87&image=1821-London-02-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1821-London-02-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould (copied after)",
+    "Engraver": "Wainwright",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 44",
+    "Subject": "44.3 Beginning of the dispute about the packsaddle",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f. title page",
+    "Image Dimension": "73 x 65",
+    "Page Dimension": "140 x 85",
+    "Commentary": "In the inn stable, the barber (basin's owner) encounters Sancho and demands him his packsaddle and basin; they are not fighting yet.\nAcceptable drawing and engraving.",
+    "Notes": "1 - Placed as frontispiece.\n2 - Copied after Corbould's illustration for London: Cooke, c1799."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#483\">Wainwright</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "44.3 Beginning of the dispute about the packsaddle<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the inn stable, the barber (basin's owner) encounters Sancho and demands him his packsaddle and basin; they are not fighting yet. <br/>Acceptable drawing and engraving.",
+    "Notes": "1 - Placed as frontispiece. <br/>2 - Copied after Corbould's illustration for London: Cooke, c1799."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1821-London-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/87/1821-London-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/87/1821-London-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/87/1821-London-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=87&image=1821-London-02-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1821-London-03-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/87/1821-London-03-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/87/1821-London-03-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/87/1821-London-03-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=87&image=1821-London-03-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1821-London-03-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould (copied after)",
+    "Engraver": "Wainwright",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.3 Finding of suitcase",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f. title page",
+    "Image Dimension": "73 x 62",
+    "Page Dimension": "140 x 85",
+    "Commentary": "In Sierra Morena, don Quixote and Sancho find a portmanteau (Cardenio's) with rich clothes, money and a pocket-book; don Quixote begins to read it.\nAcceptable drawing and engraving, but poor in details.",
+    "Notes": "1 - Placed as frontispiece.\n2 - Copied after Corbould's illustration for London: Cooke, c1799."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#483\">Wainwright</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.3 Finding of suitcase<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In Sierra Morena, don Quixote and Sancho find a portmanteau (Cardenio's) with rich clothes, money and a pocket-book; don Quixote begins to read it. <br/>Acceptable drawing and engraving, but poor in details.",
+    "Notes": "1 - Placed as frontispiece. <br/>2 - Copied after Corbould's illustration for London: Cooke, c1799."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1821-London-03-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/87/1821-London-03-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/87/1821-London-03-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/87/1821-London-03-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=87&image=1821-London-03-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 7,
+   "filename": "1821-London-04-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/87/1821-London-04-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/87/1821-London-04-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/87/1821-London-04-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=87&image=1821-London-04-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1821-London-04-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Richard Corbould (copied after)",
+    "Engraver": "Wainwright",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f. title page",
+    "Image Dimension": "73 x 63",
+    "Page Dimension": "140 x 85",
+    "Commentary": "In the foreground, don Quixote and Rocinante fallen on the ground after attacking a windmill.\nFrom the background, Sancho mounted on his donkey arriving to help his master.\nDutch windmills.\nAcceptable drawing and engraving.",
+    "Notes": "1 - Placed as frontispiece.\n2 - Copied after Corbould's illustration for London: Cooke, c1799."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#483\">Wainwright</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote and Rocinante fallen on the ground after attacking a windmill. <br/>From the background, Sancho mounted on his donkey arriving to help his master. <br/>Dutch windmills. <br/>Acceptable drawing and engraving.",
+    "Notes": "1 - Placed as frontispiece. <br/>2 - Copied after Corbould's illustration for London: Cooke, c1799."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1821-London-04-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/87/1821-London-04-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/87/1821-London-04-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/87/1821-London-04-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=87&image=1821-London-04-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

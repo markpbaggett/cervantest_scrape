@@ -1,0 +1,718 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=48&orderBy=1",
+  "listing_page": 48,
+  "listing_position": 944,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=804&orderBy=1&page=1",
+  "gallery_image_count": 18
+ },
+ "edition_id": "804",
+ "fields": {
+  "Year": "1947",
+  "Place": "Paris",
+  "Publisher": "Hier et Aujourd'hui",
+  "Title": "L'Ingénieux hidalgo don Quichotte de la Manche",
+  "Author": "",
+  "Translator": "José Gonzales",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "15 b/w chapter illustrations and pictorial front and back covers by G. Rival.",
+  "Description": "Abridged edition for young readers."
+ },
+ "fields_html": {
+  "Year": "<b>1947</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-003-t.jpg\" target=\"_blank\">\n<i>L'Ingénieux hidalgo don Quichotte de la Manche </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=804&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/804.gif"
+ },
+ "edition_key": "804",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1947-Paris-Hier-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Front cover",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "190 x 125",
+    "Page Dimension": "190 x 125",
+    "Commentary": "Canonical images of don Quixote, mounted on Rocinante, and Sancho Panza on his donkey both as silhouettes; in the background, several windmills (not Manchegan).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1947-Paris-Hier-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Il vit alors, attaché à un chêne, un jeune garçon à moitiè nu",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés\n4.3 DQ frees Andrés from Juan Haldudo",
+    "Illustration Type": "Chapter illustration\nFrontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "135 x 96",
+    "Page Dimension": "180 x 130",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders Juan Haldudo to stop lashing Andrés, tied to a tree.\nWell-known scene, resolved with little novelty.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>4.3 DQ frees Andrés from Juan Haldudo<br/>",
+    "Illustration Type": "Chapter illustration<br/>Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, orders Juan Haldudo to stop lashing Andrés, tied to a tree. <br/>Well-known scene, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1947-Paris-Hier-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1947-Paris-Hier-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1947-Paris-Hier-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Ah quels vaillants seigneurs! Comme je voudrais leur ressembler",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels\n1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "11",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "Don Quixote, seated on several books, reading chivalric books at his library and brandishing his sword; in the background, Rocinante.\nWell-known scene, resolved with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, seated on several books, reading chivalric books at his library and brandishing his sword; in the background, Rocinante. <br/>Well-known scene, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1947-Paris-Hier-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "...Mettez-vouz à genoux et je vais commencer la cérémonie",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 DQ at inn\n3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "15",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper; also in the scene, both party girls (doña Tolosa and doña Molinera) and a boy holding a candle.\nWell-known scene, resolved with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 DQ at inn<br/>3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper; also in the scene, both party girls (doña Tolosa and doña Molinera) and a boy holding a candle. <br/>Well-known scene, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1947-Paris-Hier-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte s'élança au galop",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "29",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against one of the windmills (not Manchegan); in the background, Sancho on his donkey.\nWell-known scene, resolved with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charges against one of the windmills (not Manchegan); in the background, Sancho on his donkey. <br/>Well-known scene, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1947-Paris-Hier-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Puis ils placèrent Sancho dans une couverture et, la tenant chacun d'un côté, ils firent sauter en l'air",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "41",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "The innkeeper Juan Palomeque and several guests blanketing Sancho; don Quixote observes the scene from behind the inn wall.\nWell-known scene, resolved with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The innkeeper Juan Palomeque and several guests blanketing Sancho; don Quixote observes the scene from behind the inn wall. <br/>Well-known scene, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1947-Paris-Hier-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Ils virent venir une douzaine d'hommes à pied, enfilés comme des grains dans une lourde chaîne...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "57",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "Don Quixote and Sancho encounter a chain of galley-slaves escorted by soldiers on horseback.\nWell-known scene, resolved with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho encounter a chain of galley-slaves escorted by soldiers on horseback. <br/>Well-known scene, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1947-Paris-Hier-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Cardenio saisit une grosse pierre et la jeta de toute sa force à la poitrine de Don Quichotte",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.3 Cardenio attacks DQ and SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "65",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "In Sierra Morena, mad Cardenio throws a stone against don Quixote; in the background, Sancho.\nWell-known scene, resolved with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.3 Cardenio attacks DQ and SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, mad Cardenio throws a stone against don Quixote; in the background, Sancho. <br/>Well-known scene, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1947-Paris-Hier-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte plongé dans sa méditation",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 26",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "67",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "Don Quixote remains alone in Sierra Morena seated on a high rock; aside, his arms (love penance).\nWell-known scene, resolved with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote remains alone in Sierra Morena seated on a high rock; aside, his arms (love penance). <br/>Well-known scene, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1947-Paris-Hier-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Le pauvre chevalier perdit l'équilibre et se trouva suspendu au-dessus du sol par le poignet",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "87",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "Don Quixote hanging from his hand tied to the inn window; Rocinante has already moved aside.\nWell-known scene, resolved with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote hanging from his hand tied to the inn window; Rocinante has already moved aside. <br/>Well-known scene, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1947-Paris-Hier-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Sancho riait des fadaises de son maître",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "105",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "Sancho laughing because don Quixote has believed his lie about Dulcinea's enchantment.\nOriginal choice.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho laughing because don Quixote has believed his lie about Dulcinea's enchantment. <br/>Original choice."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1947-Paris-Hier-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Il me conduisit à un tombeau de marbre sur lequel reposait une statue",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ’s tale of his experience in the cave",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "121",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "Montesinos shows to don Quixote Durandarte's tomb; in the background, Belerma's procession and retinue.\nWell-known scene, resolved with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ’s tale of his experience in the cave<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Montesinos shows to don Quixote Durandarte's tomb; in the background, Belerma's procession and retinue. <br/>Well-known scene, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1947-Paris-Hier-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte s'étala aux pieds de la duchesse",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "137",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "Don Quixote and Sancho falling before the Duchess.\nWell-known scene, resolved with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho falling before the Duchess. <br/>Well-known scene, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1947-Paris-Hier-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "On fit approcher deux hommes. l'un était un paysan, l'autre un tailleur",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 SP’s judgments at Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "151",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "Sancho judging in Barataria island between a laborer and a tailor.\nWell-known scene, resolved with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 SP’s judgments at Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho judging in Barataria island between a laborer and a tailor. <br/>Well-known scene, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1947-Paris-Hier-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quichotte et Sancho sentirent leurs cheveux se dresser sur la tête",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.4 Episode of the enchanted head",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "167",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "Don Quixote and Sancho listening to the enchanted head; in the background, don Antonio Moreno's wife and a friend.\nWell-known scene, resolved with little novelty.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.4 Episode of the enchanted head<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho listening to the enchanted head; in the background, don Antonio Moreno's wife and a friend. <br/>Well-known scene, resolved with little novelty."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1947-Paris-Hier-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/804/1947-Paris-Hier-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/804/1947-Paris-Hier-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/804/1947-Paris-Hier-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=804&image=1947-Paris-Hier-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1947-Paris-Hier-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "G. Rival",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Il n'est pas de meilleure mort que celle qui nous arrive dans notre lit",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.1 DQ falls ill and recovers his sanity\n74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "183",
+    "Image Dimension": "135 x 100",
+    "Page Dimension": "180 x 130",
+    "Commentary": "Don Quixote dies sane as Alonso Quijano.\nQuite acceptable portrait.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#644\">G. Rival</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.1 DQ falls ill and recovers his sanity<br/>74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote dies sane as Alonso Quijano. <br/>Quite acceptable portrait."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=39&orderBy=1",
+  "listing_page": 39,
+  "listing_position": 776,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1550&orderBy=1&page=1",
+  "gallery_image_count": 14
+ },
+ "edition_id": "1550",
+ "fields": {
+  "Year": "1923",
+  "Place": "Berlin",
+  "Publisher": "",
+  "Title": "Don Quixote",
+  "Author": "",
+  "Translator": "C.N. Bialik",
+  "Editor": "",
+  "Lang.": "HEB",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "P53376",
+  "Library": "TAMU",
+  "Illustrations": "Contains a portrait of Cervantes designed by Luis Madrazo y Kuntz and engraved by Pedro Hortigosa, and 9 chapters illustrations designed by Joaquín Espalter y Rull (1), Luis Ferrant y Llausas (2), Luis de Madrazo (1), José María Bracho y Murillo (1), Carlos Luis de Ribera y Fieve (1), Miguel Fluyxench y Trell (1), Ramón Martí y Alsina (1), and Adolph Schrödter (1, copied after) and engraved by Estevanillo or Estebanillo (4), D. Martínez (1), Pedro Hortigosa (1), Ángel Fatjó y Bartra (2) and Joaquín Furnó y Abad (1).\nProcess reproductions after the originals from Barcelona: Tomás Gorchs, 1859 (not including Schrödter's illus.) and Barcelona: Espasa, 1880 (including Schrödter's illus.).",
+  "Description": "Deluxe edition."
+ },
+ "fields_html": {
+  "Year": "<b>1923</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quixote</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1550&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1550.gif"
+ },
+ "edition_key": "1550",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1923-Berlin-Bjalik-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1923-Berlin-Bjalik-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1923-Berlin-Bjalik-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1923-Berlin-Bjalik-01-004-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-004-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-004-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-004-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-004-p.jpg"
+   },
+   "fields": {
+    "Image": "1923-Berlin-Bjalik-01-004-p",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Madrazo y Kuntz",
+    "Engraver": "Pedro Hortigosa (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "Miguel de Cervantes Saavedra",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "After title page",
+    "Image Dimension": "147 x 118",
+    "Page Dimension": "246 x 188",
+    "Commentary": "Cervantes' portrait designed by Madrazo and engraved by Hortigosa for Barcelona: Imprenta de Tomás Gorchs, 1859.\nUnderneath, it has been included a facsimile of Cervantes' signature.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#124\">Luis Madrazo y Kuntz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait designed by Madrazo and engraved by Hortigosa for Barcelona: Imprenta de Tomás Gorchs, 1859. <br/>Underneath, it has been included a facsimile of Cervantes' signature."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1923-Berlin-Bjalik-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1923-Berlin-Bjalik-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Joaquín Espalter y Rull",
+    "Engraver": "Estevanillo (process reproduced after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted by the innkeeper",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 34",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "246 x 188",
+    "Commentary": "Well-known scene; don Quixote is knighted by the innkepper, who holds the sword and a book, while a youth holds a candle, doña Molinera the spurs and doña Tolosa the scabbard.\nThe scene has been resolved with quite little novelty and it reminds the style of 18th century Spanish illustrated editions (as Madrid: Ibarra, 1780).",
+    "Notes": "1 - Process reproduction after Barcelona: Tomás Gorchs, 1859."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#65\">Joaquín Espalter y Rull</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Well-known scene; don Quixote is knighted by the innkepper, who holds the sword and a book, while a youth holds a candle, doña Molinera the spurs and doña Tolosa the scabbard. <br/>The scene has been resolved with quite little novelty and it reminds the style of 18th century Spanish illustrated editions (as Madrid: Ibarra, 1780)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1923-Berlin-Bjalik-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1923-Berlin-Bjalik-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Ferrant y Llausas",
+    "Engraver": "D. Martínez (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote healed by the innkeeper's wife",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.1 DQ and SP arrival at second inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 70",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "246 x 188",
+    "Commentary": "At the inn, the housekeeper's wife and her daughter take care of don Quixote, in bed, while Maritornes holds an oil lamp; Sancho complains about his back.\nThis illustration reminds quite much the one designed by Agustín Navarro for Madrid: Gabriel Sancha, 1797-1798. The position and gestures of the characters have been changed, but the whole composition is very similar.",
+    "Notes": "1 - Process reproduction after Barcelona: Tomás Gorchs, 1859."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#69\">Luis Ferrant y Llausas</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.1 DQ and SP arrival at second inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At the inn, the housekeeper's wife and her daughter take care of don Quixote, in bed, while Maritornes holds an oil lamp; Sancho complains about his back. <br/>This illustration reminds quite much the one designed by Agustín Navarro for Madrid: Gabriel Sancha, 1797-1798. The position and gestures of the characters have been changed, but the whole composition is very similar."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1923-Berlin-Bjalik-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1923-Berlin-Bjalik-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Luis de Madrazo",
+    "Engraver": "Estevanillo (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the Princess Micomicona",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 130",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "246 x 188",
+    "Commentary": "Well-known scene; Princess Micomicona (Dorotea) kneels down before don Quixote asking for his help while he tries to make her stand up. Also Sancho, trying to convince don Quixote to help the Princess, and the barber disguised as Micomicona's page with a beard (oxtail).\nIn the background, the priest and Cardenio hidden.\nThe whole scene is quite similar to Antonio Carnicero's illustration for Madrid: Ibarra, 1780.",
+    "Notes": "1 - Process reproduction after Barcelona: Tomás Gorchs, 1859."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#125\">Luis de Madrazo</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Well-known scene; Princess Micomicona (Dorotea) kneels down before don Quixote asking for his help while he tries to make her stand up. Also Sancho, trying to convince don Quixote to help the Princess, and the barber disguised as Micomicona's page with a beard (oxtail). <br/>In the background, the priest and Cardenio hidden. <br/>The whole scene is quite similar to Antonio Carnicero's illustration for Madrid: Ibarra, 1780."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1923-Berlin-Bjalik-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1923-Berlin-Bjalik-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "José María Bracho y Murillo",
+    "Engraver": "Estevanillo (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote returns enchanted to his house",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village\n52.4 Reunion of SP and wife",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 144",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "246 x 188",
+    "Commentary": "Don Quixote arrives at home into a cage on an oxcart; the cage has been drawn open to show don Quixote's figure complete. His portrait is quite remarkable (notice his expression and eyes).\nMeanwhile, Sancho is welcome by his wife and daughter, and the priest and barber salute to the niece and housekeeper, who appears gesticulating.\nSome children appear to see don Quixote too.",
+    "Notes": "1 - Process reproduction after Barcelona: Tomás Gorchs, 1859."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#224\">José María Bracho y Murillo</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village<br/>52.4 Reunion of SP and wife<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote arrives at home into a cage on an oxcart; the cage has been drawn open to show don Quixote's figure complete. His portrait is quite remarkable (notice his expression and eyes). <br/>Meanwhile, Sancho is welcome by his wife and daughter, and the priest and barber salute to the niece and housekeeper, who appears gesticulating. <br/>Some children appear to see don Quixote too."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1923-Berlin-Bjalik-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1923-Berlin-Bjalik-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Adolf Schrödter (copied after)",
+    "Engraver": "Joaquín Furnó y Abad (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote reading chivalry books in his library",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Prev. to p. 147",
+    "Image Dimension": "160 x 125",
+    "Page Dimension": "246 x 188",
+    "Commentary": "Don Quixote reading chivalry books at his library (and becoming mad).\nOne of the most remarkable visions of don Quixote.",
+    "Notes": "1 - The scene belongs to chapter 1, part I, but the illustration has been place between the title page and chapter 1 of the second part.\n2 - Process reproduction after Barcelona: Espasa, 1880 (by Furnó after Schrödter's illustration, Altona: G. Mayer, 1863)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote reading chivalry books at his library (and becoming mad). <br/>One of the most remarkable visions of don Quixote.",
+    "Notes": "1 - The scene belongs to chapter 1, part I, but the illustration has been place between the title page and chapter 1 of the second part. <br/>2 - Process reproduction after Barcelona: Espasa, 1880 (by Furnó after Schrödter's illustration, Altona: G. Mayer, 1863)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1923-Berlin-Bjalik-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1923-Berlin-Bjalik-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Carlos Luis de Ribera y Fieve",
+    "Engraver": "Pedro Hortigosa (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the actors",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 166",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "246 x 188",
+    "Commentary": "Well-known scene; don Quixote encounters a cart with the actors of Las Cortes de la Muerte (Devil, Angel, Cupid, Death, Emperor, Queen and Knight) and a bojiganga frightens Rocinante shaking three blown bladders fixed to a stick.\nThe scene has been resolved with little humor.\nSome details are remarkable, as don Quixote's face or the figure of Cupid.",
+    "Notes": "1 - Process reproduction after Barcelona: Tomás Gorchs, 1859."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#174\">Carlos Luis de Ribera y Fieve</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Well-known scene; don Quixote encounters a cart with the actors of <i>Las Cortes de la Muerte</i> (Devil, Angel, Cupid, Death, Emperor, Queen and Knight) and a <i>bojiganga</i> frightens Rocinante shaking three blown bladders fixed to a stick. <br/>The scene has been resolved with little humor. <br/>Some details are remarkable, as don Quixote's face or the figure of Cupid."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1923-Berlin-Bjalik-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1923-Berlin-Bjalik-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Miguel Fluyxench y Trell",
+    "Engraver": "Ángel Fatjó y Bartra (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's encounter with the Dukes",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 228",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "246 x 188",
+    "Commentary": "When dismounting, don Quixote and Sancho fall down before the Duke and Duchess.\nAll the figures have not been drawn and engraved with the same quality. The Duke and Duchess are very remarkable and very elegant, but don Quixote, Sancho and his donkey are quite worse.",
+    "Notes": "1 - Process reproduction after Barcelona: Tomás Gorchs, 1859."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#73\">Miguel Fluyxench y Trell</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "When dismounting, don Quixote and Sancho fall down before the Duke and Duchess. <br/>All the figures have not been drawn and engraved with the same quality. The Duke and Duchess are very remarkable and very elegant, but don Quixote, Sancho and his donkey are quite worse."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1923-Berlin-Bjalik-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1923-Berlin-Bjalik-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Ferrant y Llausas",
+    "Engraver": "Estevanillo (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho mounted on Clavileño",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 258",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "246 x 188",
+    "Commentary": "Well-known scene; don Quixote and Sancho mounted on Clavileño while some of the Duke's servants enact its flight with bellows and torches. The Duke, Duchess, Countess Trifaldi and her three pages observe the scene.",
+    "Notes": "1 - Process reproduction after Barcelona: Tomás Gorchs, 1859."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#69\">Luis Ferrant y Llausas</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1923-Berlin-Bjalik-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1923-Berlin-Bjalik-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Ramón Martí y Alsina",
+    "Engraver": "Ángel Fatjó y Bartra (process reproduction after)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho rescued from the pit",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 55",
+    "Subject": "55.2 SP is rescued by DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 285",
+    "Image Dimension": "165 x 125",
+    "Page Dimension": "246 x 188",
+    "Commentary": "After having fallen into a pit, Sancho is rescued by some of the Duke's servants; the donkey too.\nAlso in the scene, don Quixote and a student in reference to a latter comment: \"Desta manera habían de salir de sus gobiernos todos los malos gobernadores\" (2:55).\nIn the background, a view of the palace.",
+    "Notes": "1 - Process reproduction after Barcelona: Tomás Gorchs, 1859."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#129\">Ramón Martí y Alsina</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "55.2 SP is rescued by DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "After having fallen into a pit, Sancho is rescued by some of the Duke's servants; the donkey too. <br/>Also in the scene, don Quixote and a student in reference to a latter comment: \"Desta manera habían de salir de sus gobiernos todos los malos gobernadores\" (2:55). <br/>In the background, a view of the palace."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1923-Berlin-Bjalik-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1550/1923-Berlin-Bjalik-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1550/1923-Berlin-Bjalik-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1550/1923-Berlin-Bjalik-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1550&image=1923-Berlin-Bjalik-01-014.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

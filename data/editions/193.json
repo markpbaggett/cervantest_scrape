@@ -1,0 +1,727 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=32&orderBy=1",
+  "listing_page": 32,
+  "listing_position": 629,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=193&orderBy=1&page=1",
+  "gallery_image_count": 20
+ },
+ "edition_id": "193",
+ "fields": {
+  "Year": "1900",
+  "Place": "New York",
+  "Publisher": "Appleton",
+  "Title": "Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "Henry Edward Watts",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "2",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "LC478",
+  "Library": "TAMU",
+  "Illustrations": "Contains a portrait of Cervantes after one painting attributed to Velázquez (copied after Pacheco). It also has a portrait of don Quixote by Charles Roberts Leslie (first published in Philadelphia: Porter, c1876) and 12 photo-etchings by Adolphe Lalauze (after Edinburgh: W. Paterson, 1879-84).\nAlso includes three chapter illustrations in color from Famous and unique manuscript and book illustrations. A series of fac-similes, showing the development of manuscript and book illustrating during four thousand years.",
+  "Description": "Aldine edition in the The World's Great Books collection; Critical and biographical introduction by J. O'Connor."
+ },
+ "fields_html": {
+  "Year": "<b>1900</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quixote de la Mancha</i></a>",
+  "Illustrations": "Contains a portrait of Cervantes after one painting attributed to Velázquez (copied after Pacheco). It also has a portrait of don Quixote by Charles Roberts Leslie (first published in Philadelphia: Porter, c1876) and 12 photo-etchings by Adolphe Lalauze (after Edinburgh: W. Paterson, 1879-84).\nAlso includes three chapter illustrations in color from <i>Famous and unique manuscript and book illustrations. A series of fac-similes, showing the development of manuscript and book illustrating during four thousand years</i>.",
+  "Description": "Aldine edition in the <i>The World's Great Books</i> collection; Critical and biographical introduction by J. O'Connor."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=193&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/193.gif"
+ },
+ "edition_key": "193",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1898-New-York-Appleton-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "Diego de Velázquez (after Francisco Pacheco) (attributed)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "MIGUEL DE CERVANTES SAAVEDRA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "132 x 105",
+    "Page Dimension": "230 x 150",
+    "Commentary": "Photogravure from a painting attributed to Velázquez (copied after an original lost by Pacheco).The painting appeared in Switzerland around 1850.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1898-New-York-Appleton-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1898-New-York-Appleton-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1898-New-York-Appleton-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "Julius Bien & Co.",
+    "Title Caption": "Angels presenting the souls of the redeemed",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. xviii",
+    "Image Dimension": "147 x 102",
+    "Page Dimension": "230 x 150",
+    "Commentary": "Illustration from Famous and unique manuscript and book illustrations. A series of fac-similes, showing the development of manuscript and book illustrating during four thousand years included in Cervantes' biography.",
+    "Notes": "1 - Facsimile of a miniature in a manuscript of the 15th century, preserved in the Library of St. Mark (Venice)."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Illustration from <i>Famous and unique manuscript and book illustrations. A series of fac-similes, showing the development of manuscript and book illustrating during four thousand years</i> included in Cervantes' biography."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1898-New-York-Appleton-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by photo-etching)",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE AND THE WINDMILLS.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 46",
+    "Image Dimension": "135 x 95",
+    "Page Dimension": "230 x 150",
+    "Commentary": "Sancho arrives on his donkey (quite calmly) to help don Quixote, lying on the ground defeated by a windmill; on the background, Rocinante lying at the foot of one of the windmills.\nAlthough Lalauze visited Spain, these windmills are not from La Mancha (more Dutch).\nExcellent drawing and engraving; Sancho's figure is specially remarkable, notice his gestures.",
+    "Notes": "1 - Photo-etching after Edinburgh: W. Paterson, 1879-84 (and later editions)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho arrives on his donkey (quite calmly) to help don Quixote, lying on the ground defeated by a windmill; on the background, Rocinante lying at the foot of one of the windmills. <br/>Although Lalauze visited Spain, these windmills are not from La Mancha (more Dutch). <br/>Excellent drawing and engraving; Sancho's figure is specially remarkable, notice his gestures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1898-New-York-Appleton-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by photo-etching)",
+    "Lithographer": "",
+    "Title Caption": "DEFEAT OF THE VISCAYAN.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 9",
+    "Subject": "9.2 Conclusion of adventure with Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 58",
+    "Image Dimension": "135 x 95",
+    "Page Dimension": "230 x 150",
+    "Commentary": "The Basque Lady begs don Quixote not to hurt her squire, lying defeated on the ground.\nMasterly drawing, engraving and setting; carefully-done illustration; notice the lady dressed in black, her face and expression.",
+    "Notes": "1 - Photo-etching after Edinburgh: W. Paterson, 1879-84 (and later editions)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "9.2 Conclusion of adventure with Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The Basque Lady begs don Quixote not to hurt her squire, lying defeated on the ground. <br/>Masterly drawing, engraving and setting; carefully-done illustration; notice the lady dressed in black, her face and expression."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1898-New-York-Appleton-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by photo-etching)",
+    "Lithographer": "",
+    "Title Caption": "MAMBRINO'S HELMET.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 24",
+    "Subject": "24.3 Cardenio attacks DQ and SP",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 152",
+    "Image Dimension": "135 x 95",
+    "Page Dimension": "230 x 150",
+    "Commentary": "In Sierra Morena, Cardenio picking up a stone to attack don Quixote for interrupting him; Sancho and the goatherd with gestures to calm him down.\nExcellent drawing and engraving and detailed setting; notice the figure of the goatherd and don Quixote's gesture (accusing Cardenio of having insulted Queen Madasima).",
+    "Notes": "1 - Photo-etching after Edinburgh: W. Paterson, 1879-84 (and later editions).\n2 - Title caption is wrong."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "24.3 Cardenio attacks DQ and SP<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, Cardenio picking up a stone to attack don Quixote for interrupting him; Sancho and the goatherd with gestures to calm him down. <br/>Excellent drawing and engraving and detailed setting; notice the figure of the goatherd and don Quixote's gesture (accusing Cardenio of having insulted Queen Madasima).",
+    "Notes": "1 - Photo-etching after Edinburgh: W. Paterson, 1879-84 (and later editions). <br/>2 - Title caption is wrong."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1898-New-York-Appleton-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by photo-etching)",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE ATTACKING THE WINE-SKINS.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 290",
+    "Image Dimension": "135 x 95",
+    "Page Dimension": "230 x 150",
+    "Commentary": "The innkeeper Juan Palomeque, followed by the priest, the barber and Dorotea, enters the room and discovers don Quixote attacking several wineskins while Sancho searches giant Pandafilando's head under the bed.\nAccurate to Cervantes' text, don Quixote appears asleep, in shirt, with a night cap on his head, a blanket wrapping his arm and brandishing his sword.\nWell-known scene, but Lalauze's remarkable and personal style makes it unique and very worth-noting.\nExcellent drawing and engraving; remarkable light and shadow contrasts.",
+    "Notes": "1 - Photo-etching after Edinburgh: W. Paterson, 1879-84 (and later editions)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The innkeeper Juan Palomeque, followed by the priest, the barber and Dorotea, enters the room and discovers don Quixote attacking several wineskins while Sancho searches giant Pandafilando's head under the bed. <br/>Accurate to Cervantes' text, don Quixote appears asleep, in shirt, with a night cap on his head, a blanket wrapping his arm and brandishing his sword. <br/>Well-known scene, but Lalauze's remarkable and personal style makes it unique and very worth-noting. <br/>Excellent drawing and engraving; remarkable light and shadow contrasts."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1898-New-York-Appleton-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by photo-etching)",
+    "Lithographer": "",
+    "Title Caption": "ZORAYDA'S FATHER ON THE SEA-SHORE.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato\n41.2 The captive and Zoraida’s escape in boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 350",
+    "Image Dimension": "135 x 95",
+    "Page Dimension": "230 x 150",
+    "Commentary": "Zoraida's father, Agi Morato, is abandoned in Cava Rumia.\nWell-known scene and composition (in the foreground Agi Morato desperate on the beach; in the background, the boat with Zoraida and the captive), but Lalauze's personal and remarkable style makes this illustration unique.\nExcellent drawing and engraving; illustration resolved with great force.",
+    "Notes": "1 - Photo-etching after Edinburgh: W. Paterson, 1879-84 (and later editions)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato<br/>41.2 The captive and Zoraida’s escape in boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Zoraida's father, Agi Morato, is abandoned in Cava Rumia. <br/>Well-known scene and composition (in the foreground Agi Morato desperate on the beach; in the background, the boat with Zoraida and the captive), but Lalauze's personal and remarkable style makes this illustration unique. <br/>Excellent drawing and engraving; illustration resolved with great force."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1898-New-York-Appleton-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by photo-etching)",
+    "Lithographer": "",
+    "Title Caption": "MY LORD JUDGE AND DON QUIXOTE.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 42",
+    "Subject": "42.1 Arrival of judge (oidor) and lady (Clara) at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 360",
+    "Image Dimension": "135 x 95",
+    "Page Dimension": "230 x 150",
+    "Commentary": "Don Quixote welcomes the judge don Juan Pérez de Viedma and his daughter doña Clara to Juan Palomeque's inn.\nExcellent drawing and engraving; the figure of the judge is specially remarkable, very elegant and venerable; notice also don Quixote, his stylized figure results ridiculous.\nRemarkable picturesque setting.",
+    "Notes": "1 - Photo-etching after Edinburgh: W. Paterson, 1879-84 (and later editions)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "42.1 Arrival of judge (oidor) and lady (Clara) at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote welcomes the judge don Juan Pérez de Viedma and his daughter doña Clara to Juan Palomeque's inn. <br/>Excellent drawing and engraving; the figure of the judge is specially remarkable, very elegant and venerable; notice also don Quixote, his stylized figure results ridiculous. <br/>Remarkable picturesque setting."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1898-New-York-Appleton-02-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-02-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-02-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-02-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-02-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-02-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Charles Robert Leslie",
+    "Engraver": "Moseley Isaac Danforth (reproduced by photogravure)",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "02. Frontispiece",
+    "Subject": "",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f. title page",
+    "Image Dimension": "140 x 100",
+    "Page Dimension": "230 x 150",
+    "Commentary": "Don Quixote's portrait.\nDrawing and engraving and more than remarkable; excellent expression, looking, modelling and shading.",
+    "Notes": "1 - Photogravure after the portrait appeared in Philadelphia: Porter, c1876."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#544\">Charles Robert Leslie</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote's portrait. <br/>Drawing and engraving and more than remarkable; excellent expression, looking, modelling and shading."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1898-New-York-Appleton-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-02-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 13,
+   "filename": "1898-New-York-Appleton-02-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-02-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-02-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-02-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-02-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 14,
+   "filename": "1898-New-York-Appleton-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "Julios Bien & Co.",
+    "Title Caption": "Illuminated Roman History",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Chromolithography",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. vi",
+    "Image Dimension": "170 x 120",
+    "Page Dimension": "230 x 150",
+    "Commentary": "Illustration from Famous and unique manuscript and book illustrations. A series of fac-similes, showing the development of manuscript and book illustrating during four thousand years included in the author's preface.",
+    "Notes": "1 - From a manuscript in the Library of the Arsenal at Paris."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Chromolithography<br/>",
+    "Commentary": "Illustration from <i>Famous and unique manuscript and book illustrations. A series of fac-similes, showing the development of manuscript and book illustrating during four thousand years</i> included in the author's preface."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1898-New-York-Appleton-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Poetry of the Spanish Troubadours",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. viii",
+    "Image Dimension": "150 x 102",
+    "Page Dimension": "230 x 150",
+    "Commentary": "Illustration from Famous and unique manuscript and book illustrations. A series of fac-similes, showing the development of manuscript and book illustrating during four thousand years included in the author's preface.",
+    "Notes": "1 - A love song of the 15th century."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Illustration from <i>Famous and unique manuscript and book illustrations. A series of fac-similes, showing the development of manuscript and book illustrating during four thousand years</i> included in the author's preface."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1898-New-York-Appleton-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by photo-etching)",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE DEFEATS THE KNIGHT OF THE MIRRORS.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 100",
+    "Image Dimension": "133 x 93",
+    "Page Dimension": "230 x 150",
+    "Commentary": "Well-known scene, but Lalauze's illustration is specially remarkable.\nScene resolved with great force and violence; perfectly-resolved action only with the main characters (don Quixote and the Knight of the Mirrors/Sansón Carrasco), without anecdotal or secondary characters (Sancho and the Knight of the Mirrors' squire/Tomé Cecial).\nExcellent drawing and engraving; carefully-detailed figures.",
+    "Notes": "1 - Photo-etching after Edinburgh: W. Paterson, 1879-84 (and later editions)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Well-known scene, but Lalauze's illustration is specially remarkable. <br/>Scene resolved with great force and violence; perfectly-resolved action only with the main characters (don Quixote and the Knight of the Mirrors/Sansón Carrasco), without anecdotal or secondary characters (Sancho and the Knight of the Mirrors' squire/Tomé Cecial). <br/>Excellent drawing and engraving; carefully-detailed figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1898-New-York-Appleton-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by photo-etching)",
+    "Lithographer": "",
+    "Title Caption": "SANCHO PANZA ASSAILED FOR BRAYING.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 27",
+    "Subject": "27.2 Episode of braying mayors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 206",
+    "Image Dimension": "135 x 95",
+    "Page Dimension": "230 x 150",
+    "Commentary": "Don Quixote and Sancho attacked by the members of the braying mayors squadron.\nThe banner of the squadron with a braying donkey has not been represented.\nExcellent drawing and engraving; good variety of gestures and expressions and well-resolved action; the figure of the man in the foreground attacking Sancho is specially remarkable.",
+    "Notes": "1 - Photo-etching after Edinburgh: W. Paterson, 1879-84 (and later editions)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "27.2 Episode of braying mayors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho attacked by the members of the braying mayors squadron. <br/>The banner of the squadron with a braying donkey has not been represented. <br/>Excellent drawing and engraving; good variety of gestures and expressions and well-resolved action; the figure of the man in the foreground attacking Sancho is specially remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1898-New-York-Appleton-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by photo-etching)",
+    "Lithographer": "",
+    "Title Caption": "SANCHO PANZA RETURNS TO THE DUCHESS.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 55",
+    "Subject": "55.3 SP and the Dukes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 410",
+    "Image Dimension": "135 x 95",
+    "Page Dimension": "230 x 150",
+    "Commentary": "Sancho Panza, after leaving Barataria Island, returns to the Duke's castle and, knelt before the Duke and the Duchess, informs them about the end of his government; also in the scene, don Quixote and several servants and maidens.\nExcellent drawing and engraving and remarkable setting and group composition.",
+    "Notes": "1 - Photo-etching after Edinburgh: W. Paterson, 1879-84 (and later editions)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "55.3 SP and the Dukes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho Panza, after leaving Barataria Island, returns to the Duke's castle and, knelt before the Duke and the Duchess, informs them about the end of his government; also in the scene, don Quixote and several servants and maidens. <br/>Excellent drawing and engraving and remarkable setting and group composition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1898-New-York-Appleton-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-02-009.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-02-009",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by photo-etching)",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE WITH THE SHEPHERDESS.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 426",
+    "Image Dimension": "135 x 95",
+    "Page Dimension": "230 x 150",
+    "Commentary": "Dialogue among don Quixote, Sancho and two shepherdesses; bucolic and calm scene.\nExcellent drawing and engraving; both female figures, of great beauty and carefully-etched, are specially remarkable.",
+    "Notes": "1 - Photo-etching after Edinburgh: W. Paterson, 1879-84 (and later editions)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.2 DQ encounter with 2 ladies and bird nets; Arcadia<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Dialogue among don Quixote, Sancho and two shepherdesses; bucolic and calm scene. <br/>Excellent drawing and engraving; both female figures, of great beauty and carefully-etched, are specially remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1898-New-York-Appleton-02-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/193/1898-New-York-Appleton-02-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/193/1898-New-York-Appleton-02-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/193/1898-New-York-Appleton-02-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=193&image=1898-New-York-Appleton-02-010.jpg"
+   },
+   "fields": {
+    "Image": "1898-New-York-Appleton-02-010",
+    "Illustration No.": "1",
+    "Illustrator": "Adolphe Lalauze",
+    "Engraver": "Adolphe Lalauze (reproduced by photo-etching)",
+    "Lithographer": "",
+    "Title Caption": "THE DEATH OF DON QUIXOTE.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 538",
+    "Image Dimension": "135 x 95",
+    "Page Dimension": "230 x 150",
+    "Commentary": "Despite the title caption, the scene represents Alonso Quijano still alive and sane (his arms hanged on the wall) talking to Sancho (grief-stricken), the priest, the barber, the bachelor Sansón Carrasco, the housekeeper and the niece.\nExcellent drawing and engraving; remarkable image of don Quixote, carefully-etched (highlighted in white on a black background), and detailed and realistic setting.",
+    "Notes": "1 - Photo-etching after Edinburgh: W. Paterson, 1879-84 (and later editions)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#430\">Adolphe Lalauze</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Despite the title caption, the scene represents Alonso Quijano still alive and sane (his arms hanged on the wall) talking to Sancho (grief-stricken), the priest, the barber, the bachelor Sansón Carrasco, the housekeeper and the niece. <br/>Excellent drawing and engraving; remarkable image of don Quixote, carefully-etched (highlighted in white on a black background), and detailed and realistic setting."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

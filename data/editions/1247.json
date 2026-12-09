@@ -1,0 +1,4306 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=70&orderBy=1",
+  "listing_page": 70,
+  "listing_position": 1395,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1247&orderBy=1&page=1",
+  "gallery_image_count": 111
+ },
+ "edition_id": "1247",
+ "fields": {
+  "Year": "2005",
+  "Place": "Buenos Aires",
+  "Publisher": "Ediciones de la Flor",
+  "Title": "Pequeño Quijote ilustrado",
+  "Author": "Eduardo Stilman",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "1",
+  "Size": "4to",
+  "Index": "d. Children's Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Illustrated in color by Luis Scafati: front and back covers, end papers, illustrated title page, 42 chapter illustrations, and 58 vignettes.",
+  "Description": "© 2005 / 1st ed. 2006."
+ },
+ "fields_html": {
+  "Year": "<b>2005 </b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-003-t.jpg\" target=\"_blank\">\n<i>Pequeño Quijote ilustrado</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=1247&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/1247.gif"
+ },
+ "edition_key": "1247",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote on Rocinante",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Front cover",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote mounted on Rocinante and holding his lance.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote mounted on Rocinante and holding his lance. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-002-e.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-002-e.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-002-e.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-002-e.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-002-e.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-002-e",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Characters from Don Quixote",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "End papers",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "End papers",
+    "Image Dimension": "295 x 430",
+    "Page Dimension": "295 x 430",
+    "Commentary": "Several characters from Don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "Characters from <i>Don Quixote</i>",
+    "Illustration Type": "End papers<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Several characters from <i>Don Quixote</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-003-t.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-003-t",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote mounted on Rocinante",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Title page",
+    "Image Dimension": "195 x 140",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote mounted on Rocinante and holding his lance.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote mounted on Rocinante and holding his lance. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-005.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "2",
+    "Image Dimension": "295 x 150",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote's shadow over the windmill.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": "1 - This is a detail from the complete illustration in p. 17."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote's shadow over the windmill. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-006.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Don Quixote 1605 princeps",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.2 Quixote illustration",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "5",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote 1605 princeps title page superposed with the image of don Quixote mounted on Rocinante.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "Don Quixote and <i>Don Quixote 1605 princeps</i>",
+    "Subject": "02.2 Quixote illustration<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "<i>Don Quixote 1605 princeps</i> title page superposed with the image of don Quixote mounted on Rocinante. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-007.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote reading chivalry books at his library",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels\n1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "6",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Alonso Quijano/don Quixote reading chivalry books at his library; around, all the knight-errants and monsters imagined by him.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Alonso Quijano/don Quixote reading chivalry books at his library; around, all the knight-errants and monsters imagined by him. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-008.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote in search of adventures",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 First sally",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "8",
+    "Image Dimension": "75 x 85",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote, mounted on Rocinante, in search of adventures; beginning of first sally.\nScafati's personal and characteristic style is outstanding.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 First sally<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, in search of adventures; beginning of first sally. <br/>Scafati's personal and characteristic style is outstanding."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-009.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote encounters Juan Haldudo whipping Andrés",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "11",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote, mounted on Rocinante, encounters Juan Haldudo lashing Andrés, tied to a tree.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, encounters Juan Haldudo lashing Andrés, tied to a tree. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-010.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "El Caballero de la Triste Figura",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.2 SP names DQ, knight of the sad countenance (triste figura)",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "12",
+    "Image Dimension": "120 x 95",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote's portrait as the Knight of the sad countenance.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.2 SP names DQ, knight of the sad countenance (triste figura)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote's portrait as the Knight of the sad countenance. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-011.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 12,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-012.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "17",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacking one of the windmills (we only see his shadow over the windmill); sails with a monstrous face as imagined by don Quixote.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacking one of the windmills (we only see his shadow over the windmill); sails with a monstrous face as imagined by don Quixote. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-013.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rocinante",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.4 Adventure with the Basque",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "19",
+    "Image Dimension": "55 x 70",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Rocinante.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-014.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Basque",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.4 Adventure with the Basque",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "20",
+    "Image Dimension": "60 x 130",
+    "Page Dimension": "295 x 215",
+    "Commentary": "The Basque.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-015.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacks the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "23",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote, mounted on Rocinante, charging against one of the windmills.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, charging against one of the windmills. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-016.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Encounter with shepherds, real and pretended",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "24",
+    "Image Dimension": "95 x 110",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote, mounted on Rocinante, following Sancho.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Encounter with shepherds, real and pretended<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-017.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote mounted on Rocinante as a toy",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "27",
+    "Image Dimension": "75 x 65",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote mounted on Rocinante as a toy.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-018.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the Basque",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.4 Adventure with the Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "29",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote, mounted on Rocinante and raising his sword, and the Basque, on his mule(?) and raising his sword too, charging against each other; aside, the carriage with the ladies.\nDon Quixote is imitating what he has read in his chivalry books (image included by Scafati).\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante and raising his sword, and the Basque, on his mule(?) and raising his sword too, charging against each other; aside, the carriage with the ladies. <br/>Don Quixote is imitating what he has read in his chivalry books (image included by Scafati). <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-019.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "30",
+    "Image Dimension": "65 x 75",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Sancho.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-020.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated by the Yangüeses",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "33",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote (represented as a real knight errant) remains defeated on the ground while the Yangüeses continue their journey.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": "1 - The image of the fallen knight has been drawn after Paolo Ucello's Niccolò Mauruzi da Tolentino at the Battle of San Romano (c. 1438–1440, National Gallery, London)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote (represented as a real knight errant) remains defeated on the ground while the Yangüeses continue their journey. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": "1 - The image of the fallen knight has been drawn after Paolo Ucello's <i>Niccolò Mauruzi da Tolentino at the Battle of San Romano</i> (c. 1438–1440, National Gallery, London)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-021.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote charging at full gallop",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "35",
+    "Image Dimension": "100 x 110",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote mounted on Rocinante charging at full gallop.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-022.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Maritornes",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.2 Episode of Maritornes",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "37",
+    "Image Dimension": "140 x 95",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Maritornes.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.2 Episode of Maritornes<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-023.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's blanketing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "39",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Sancho's blanketing observed by don Quixote.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho's blanketing observed by don Quixote. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-024.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Dulcinea",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "40",
+    "Image Dimension": "95 x 76",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Dulcinea as a piece of jewelry.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-025.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote mounted on Rocinante",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 19",
+    "Subject": "19.1 Adventure of the dead body",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "43",
+    "Image Dimension": "135 x 95",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote mounted on Rocinante.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "19.1 Adventure of the dead body<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-026.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking a flock of sheep",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "45",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacking a flock of sheep.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacking a flock of sheep. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-027.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "46",
+    "Image Dimension": "95 x 75",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Sancho.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-028.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A frog",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "47",
+    "Image Dimension": "25 x 25",
+    "Page Dimension": "295 x 215",
+    "Commentary": "A frog; detail related to illustration in p. 51 (\"SP's mishap\").",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-029.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 30,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-030.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DULCINEA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "49",
+    "Image Dimension": "95 x 80",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Dulcinea (don Quixote orders the galley-slaves to go to El Toboso to prostrate themselves before Dulcinea).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-031.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-031",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho's mishap",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)\n20.3 SP’s tricks DQ\n20.4 SP’s mishap (cagada)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "51",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Sancho doing what no one else could do for him; next to him, don Quixote mounted on Rocinante (notice Rocinante's expression).\nScafati's personal and characteristic style is outstanding; highly expressive image (and crude).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>20.3 SP’s tricks DQ<br/>20.4 SP’s mishap (cagada)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho doing what no one else could do for him; next to him, don Quixote mounted on Rocinante (notice Rocinante's expression). <br/>Scafati's personal and characteristic style is outstanding; highly expressive image (and crude)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-032.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-032.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-032.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-032.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-032.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-032",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ and SP enter Sierra Morena",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "52",
+    "Image Dimension": "115 x 80",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ and SP enter Sierra Morena<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-033.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-033.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-033.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-033.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-033.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-033",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the galley-slaves",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "55",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Sancho encounter a chain of galley-slaves.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho encounter a chain of galley-slaves. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 34,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-034.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-034.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-034.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-034.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-034.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-034",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's letter for Dulcinea",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.3 DQ’s letter to Dulcinea",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "56",
+    "Image Dimension": "115 x 85",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Reference to don Quixote's letter for Dulcinea.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.3 DQ’s letter to Dulcinea<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-035.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-035.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-035.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-035.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-035.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-035",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote arguing with Sancho",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "59",
+    "Image Dimension": "140 x 120",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote arguing with Sancho.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-036.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-036.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-036.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-036.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-036.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-036",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DULCINEA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 DQ love madness",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "61",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote remains alone in Sierra Morena thinking about Dulcinea (his only thought).\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 DQ love madness<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote remains alone in Sierra Morena thinking about Dulcinea (his only thought). <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-037.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-037.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-037.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-037.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-037.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-037",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "La sin par Dulcinea",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 DQ love madness",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "63",
+    "Image Dimension": "145 x 70",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Dulcinea.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 DQ love madness<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-038.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-038.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-038.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-038.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-038.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 39,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-039.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-039.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-039.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-039.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-039.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-039",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Chivalry books",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 32",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque\n32.4 The innkeeper’s books",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "67",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Chivalry books.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque<br/>32.4 The innkeeper’s books<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Chivalry books. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-040.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-040.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-040.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-040.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-040.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-040",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 37",
+    "Subject": "37.3 DQ speech of arms and letters",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "71",
+    "Image Dimension": "140 x 100",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "37.3 DQ speech of arms and letters<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-041.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-041.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-041.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-041.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-041.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-041",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote fighting against the wineskins",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "73",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote attacking several wineskins.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote attacking several wineskins. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-042.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-042.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-042.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-042.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-042.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-042",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Rocinante",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "77",
+    "Image Dimension": "70 x 100",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Rocinante.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-043.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-043.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-043.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-043.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-043.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-043",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The imaginary castle",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 32",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "79",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Sancho arrives to Juan Palomeque's inn (imagined as a castle by don Quixote).\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho arrives to Juan Palomeque's inn (imagined as a castle by don Quixote). <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 44,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-044.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-044.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-044.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-044.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-044.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-044",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote enchanted",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 46",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "83",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote enchanted into a cage; around, the enchanters (the priest and others disguised).\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": "1 - Details drawn after Pieter Bruegel the Elder's The Blind Leading the Blind (1568, Museo di Capodimonte, Naples), among others."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote enchanted into a cage; around, the enchanters (the priest and others disguised). <br/>Scafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": "1 - Details drawn after Pieter Bruegel the Elder's <i>The Blind Leading the Blind</i> (1568, Museo di Capodimonte, Naples), among others."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 45,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-045.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-045.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-045.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-045.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-045.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-045",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Zoraida(?)",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "87",
+    "Image Dimension": "100 x 80",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Zoraida(?).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 46,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-046.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-046.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-046.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-046.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-046.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-046",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote defeated by the penitents",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "89",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote helped by Sancho after being defeated by one of the penitents; in the background, the procession.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote helped by Sancho after being defeated by one of the penitents; in the background, the procession. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 47,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-047.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-047.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-047.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-047.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-047.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-047",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote de la Mancha",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "90",
+    "Image Dimension": "120 x 95",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 48,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-048.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-048.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-048.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-048.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-048.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-048",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho Panza",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 Third sally",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "95",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Sancho Panza; beginning of third sally; canonical image.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 Third sally<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho Panza; beginning of third sally; canonical image. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 49,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-049.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-049.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-049.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-049.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-049.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-049",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "99",
+    "Image Dimension": "120 x 110",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 50,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-050.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-050.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-050.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-050.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-050.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-050",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "100",
+    "Image Dimension": "235 x 190",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 51,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-051.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-051.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-051.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-051.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-051.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-051",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A frog",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "101",
+    "Image Dimension": "45 x 45",
+    "Page Dimension": "295 x 215",
+    "Commentary": "A frog.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 52,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-052.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-052.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-052.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-052.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-052.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 53,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-053.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-053.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-053.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-053.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-053.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-053",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote on Rocinante",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "103",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote fully armed and mounted on Rocinante.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote fully armed and mounted on Rocinante. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 54,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-054.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-054.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-054.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-054.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-054.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 55,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-055.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-055.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-055.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-055.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-055.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-055",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's third sally",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 8",
+    "Subject": "8.1 Third sally\n8.3 DQ and SP on the road to El Toboso to visit Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "107",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Sancho on their way to El Toboso.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.1 Third sally<br/>8.3 DQ and SP on the road to El Toboso to visit Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho on their way to El Toboso. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 56,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-056.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-056.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-056.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-056.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-056.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-056",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "111",
+    "Image Dimension": "100 x 65",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 57,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-057.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-057.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-057.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-057.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-057.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-057",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The cart with the actors of Angulo el malo's company",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "113",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "The cart with the actors of Angulo el malo's company, disguised to perform Las cortes de la muerte (Death, Cupid, Devil, Knight, Angel...); also the bojiganga.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "The cart with the actors of Angulo el malo's company, disguised to perform <i>Las cortes de la muerte</i> (Death, Cupid, Devil, Knight, Angel...); also the <i>bojiganga</i>. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 58,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-058.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-058.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-058.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-058.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-058.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-058",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Diego de Miranda",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 16",
+    "Subject": "16.1 Encounter with knight of the green coat, Don Diego de Miranda",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "115",
+    "Image Dimension": "90 x 60",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Diego de Miranda.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.1 Encounter with knight of the green coat, Don Diego de Miranda<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 59,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-059.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-059.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-059.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-059.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-059.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-059",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DULCINEA",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "119",
+    "Image Dimension": "97 x 75",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Dulcinea.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 60,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-060.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-060.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-060.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-060.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-060.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-060",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the lion",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "121",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote standing ready to fight against a lion.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote standing ready to fight against a lion. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 61,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-061.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-061.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-061.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-061.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-061.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-061",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho eating",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 13",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "124",
+    "Image Dimension": "95 x 105",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Sancho eating.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "13.1 SP speaks with the knight of the Mirror’s squire<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 62,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-062.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-062.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-062.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-062.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-062.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-062",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Maese Pedro and his ape",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 25",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "127",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Maese Pedro and his ape; in the background, don Quixote and Sancho.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.2 DQ meets Maese Pedro and his monkey<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Maese Pedro and his ape; in the background, don Quixote and Sancho. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 63,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-063.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-063.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-063.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-063.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-063.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-063",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "An inn",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "129",
+    "Image Dimension": "45 x 115",
+    "Page Dimension": "295 x 215",
+    "Commentary": "An inn.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 64,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-064.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-064.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-064.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-064.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-064.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-064",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Rocinante",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "130",
+    "Image Dimension": "125 x 70",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Rocinante.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 65,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-065.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-065.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-065.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-065.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-065.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-065",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Maese Pedro and his puppets",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.2 Representation of Melisendra’s puppet show",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "135",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Sancho observing Maese Pedro (and his ape) with the puppets.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.2 Representation of Melisendra’s puppet show<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho observing Maese Pedro (and his ape) with the puppets. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 66,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-066.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-066.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-066.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-066.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-066.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-066",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The enchanted Dulcinea",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 35",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "138",
+    "Image Dimension": "95 x 85",
+    "Page Dimension": "295 x 215",
+    "Commentary": "The enchanted Dulcinea.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 67,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-067.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-067.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-067.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-067.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-067.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-067",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Merlin and the enchanted Dulcinea",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 35",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "141",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Merlin and the enchanted Dulcinea.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Merlin and the enchanted Dulcinea. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 68,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-068.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-068.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-068.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-068.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-068.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-068",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Clavileño",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "143",
+    "Image Dimension": "90 x 130",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Clavileño.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 69,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-069.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-069.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-069.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-069.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-069.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-069",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "El caballo Clavileño",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "149",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on wooden horse Clavileño.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho, both blindfolded, mounted on wooden horse Clavileño. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 70,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-070.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-070.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-070.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-070.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-070.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-070",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The Dukes' ecclesiastic",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.1 DQ and the ecclesiastic",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "153",
+    "Image Dimension": "140 x 105",
+    "Page Dimension": "295 x 215",
+    "Commentary": "The Dukes' ecclesiastic.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.1 DQ and the ecclesiastic<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 71,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-071.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-071.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-071.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-071.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-071.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-071",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote bandaged",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "155",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote standing bandaged.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote standing bandaged. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 72,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-072.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-072.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-072.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-072.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-072.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-072",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "158",
+    "Image Dimension": "145 x 105",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 73,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-073.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-073.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-073.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-073.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-073.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-073",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Tosilos",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 56",
+    "Subject": "56.1 DQ agrees to fight Tosilos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "163",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Tosilos get ready for their combat.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "56.1 DQ agrees to fight Tosilos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Tosilos get ready for their combat. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 74,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-074.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-074.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-074.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-074.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-074.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-074",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A bull",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.3 DQ is trampled by bulls",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "165",
+    "Image Dimension": "80 x 110",
+    "Page Dimension": "295 x 215",
+    "Commentary": "A bull.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.3 DQ is trampled by bulls<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 75,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-075.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-075.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-075.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-075.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-075.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-075",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote bandaged",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "167",
+    "Image Dimension": "295 x 95",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote standing bandaged.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote standing bandaged. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 76,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-076.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-076.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-076.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-076.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-076.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-076",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote trampled by a herd of bulls",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 58",
+    "Subject": "58.3 DQ is trampled by bulls",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "171",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote trampled by a herd of bulls.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "58.3 DQ is trampled by bulls<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote trampled by a herd of bulls. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 77,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-077.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-077.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-077.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-077.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-077.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-077",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Altisidora / the Duchess",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "175",
+    "Image Dimension": "95 x 70",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Altisidora / The Duchess.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 78,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-078.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-078.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-078.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-078.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-078.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-078",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and the enchanted head",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.4 Episode of the enchanted head",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "177",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Antonio Moreno shows the enchanted head to don Quixote.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.4 Episode of the enchanted head<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Antonio Moreno shows the enchanted head to don Quixote. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 79,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-079.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-079.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-079.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-079.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-079.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-079",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DULCINEA",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "178",
+    "Image Dimension": "110 x 75",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Dulcinea.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 80,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-080.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-080.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-080.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-080.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-080.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-080",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Governor Sancho",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 45",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "182",
+    "Image Dimension": "85 x 85",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Governor Sancho.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 81,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-081.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-081.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-081.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-081.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-081.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-081",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Antonio Moreno and don Quixote",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "183",
+    "Image Dimension": "65 x 90",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and don Antonio Moreno.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 82,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-082.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-082.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-082.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-082.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-082.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-082",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote y el Caballero de la Blanca Luna",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "185",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote encounters the Knight of the White Moon (Sansón Carrasco).\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote encounters the Knight of the White Moon (Sansón Carrasco). <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 83,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-083.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-083.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-083.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-083.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-083.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-083",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Birds",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "186",
+    "Image Dimension": "90 x 105",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Birds.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 84,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-084.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-084.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-084.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-084.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-084.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-084",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote entering Montesinos' cave",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "189",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote, entering Montesinos' cave, is surprised by a flock of birds.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, entering Montesinos' cave, is surprised by a flock of birds. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 85,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-085.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-085.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-085.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-085.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-085.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-085",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote descending into Montesinos' cave",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "192",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote, tied up to a rope, descending into Montesinos' cave.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, tied up to a rope, descending into Montesinos' cave. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 86,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-086.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-086.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-086.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-086.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-086.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 87,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-087.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-087.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-087.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-087.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-087.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-087",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A knight errant",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "197",
+    "Image Dimension": "70 x 80",
+    "Page Dimension": "295 x 215",
+    "Commentary": "A knight errant.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 88,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-088.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-088.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-088.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-088.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-088.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-088",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A landscape",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "198",
+    "Image Dimension": "55 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "A landscape.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 89,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-089.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-089.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-089.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-089.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-089.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-089",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Merlin el Mago",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 35",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "201",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote encounters Merlin.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.1 Merlin’s prophecy about Dulcinea and remedy for her enchantment<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote encounters Merlin. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 90,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-090.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-090.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-090.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-090.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-090.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-090",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote on Rocinante",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "202",
+    "Image Dimension": "105 x 90",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote on Rocinante.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 91,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-091.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-091.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-091.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-091.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-091.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-091",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A jester",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "205",
+    "Image Dimension": "120 x 70",
+    "Page Dimension": "295 x 215",
+    "Commentary": "A jester.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 92,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-092.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-092.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-092.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-092.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-092.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-092",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote's heart",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "207",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote's heart (Dulcinea).\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote's heart (Dulcinea). <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 93,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-093.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-093.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-093.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-093.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-093.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-093",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "209",
+    "Image Dimension": "190 x 110",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 94,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-094.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-094.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-094.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-094.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-094.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-094",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A knight errant riding motorcycle",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "213",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "A knight errant riding a motorcycle.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "A knight errant riding a motorcycle. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 95,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-095.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-095.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-095.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-095.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-095.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-095",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Imaginary characters",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "214",
+    "Image Dimension": "45 x 105",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Imaginary creatures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 96,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-096.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-096.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-096.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-096.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-096.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-096",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Dulcinea del Toboso",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "217",
+    "Image Dimension": "170 x 75",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Dulcinea del Toboso as a real princess.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 97,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-097.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-097.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-097.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-097.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-097.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-097",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Chivalry books",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "219",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Sancho on the road (accompanied by chivalry books).\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho on the road (accompanied by chivalry books). <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 98,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-098.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-098.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-098.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-098.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-098.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-098",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Chivalry books",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "221",
+    "Image Dimension": "70 x 105",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Chivalry books.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 99,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-099.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-099.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-099.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-099.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-099.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-099",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "223",
+    "Image Dimension": "85 x 90",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 100,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-100.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-100.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-100.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-100.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-100.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-100",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "El Caballero de la Trista Figura",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels\n1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "225",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Alonso Quijano, Knight of the Sad Countenance.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": "1 - Based on El Greco's A Gentleman with his Hand on his Chest (c. 1580, El Prado Museum, Madrid)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Alonso Quijano, Knight of the Sad Countenance. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": "1 - Based on El Greco's <i>A Gentleman with his Hand on his Chest</i> (c. 1580, El Prado Museum, Madrid)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 101,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-101.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-101.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-101.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-101.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-101.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-101",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The enchanted Dulcinea",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "228",
+    "Image Dimension": "135 x 85",
+    "Page Dimension": "295 x 215",
+    "Commentary": "The enchanted Dulcinea.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 102,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-102.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-102.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-102.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-102.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-102.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-102",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Grisóstomo",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation\n14.4 Burial of Grisóstomo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "230",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Grisóstomo's corpse; in the background, several windmills.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": "1 - Based on the photographs of Che Guevara's death."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation<br/>14.4 Burial of Grisóstomo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Grisóstomo's corpse; in the background, several windmills. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 103,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-103.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-103.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-103.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-103.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-103.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-103",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Alonso Quijano at his library",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "236",
+    "Image Dimension": "240 x 100",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Alonso Quijano at his library.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Alonso Quijano at his library. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 104,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-104.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-104.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-104.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-104.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-104.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-104",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "SANCHO PANZA",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "238",
+    "Image Dimension": "65 x 70",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Sancho Panza on his donkey.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 105,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-105.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-105.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-105.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-105.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-105.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-105",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho Panza",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "241",
+    "Image Dimension": "295 x 190",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Sancho Panza; canonical images.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho Panza; canonical images. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 106,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-106.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-106.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-106.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-106.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-106.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-106",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Alonso Quijano / Cervantes",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "241",
+    "Image Dimension": "175 x 110",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Alonso Quijano(?) / Cervantes(?).\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Alonso Quijano(?) / Cervantes(?). <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 107,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-107.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-107.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-107.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-107.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-107.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-107",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Governor Sancho",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Vignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "253",
+    "Image Dimension": "105 x 80",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Governor Sancho.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Vignette<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 108,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-108.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-108.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-108.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-108.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-108.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-108",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "254",
+    "Image Dimension": "295 x 215",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote and Sancho Panza; canonical image.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho Panza; canonical image. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 109,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-109.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-109.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-109.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-109.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-109.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-109",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote knighted by the innkeeper",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Tailpiece\nVignette",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "256",
+    "Image Dimension": "50 x 70",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper; scene represented on a pig.\nScafati's personal and characteristic style is outstanding; highly expressive image.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Tailpiece<br/>Vignette<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, knelt, knighted by the innkeeper; scene represented on a pig. <br/>Scafati's personal and characteristic style is outstanding; highly expressive image."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 110,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-110.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-110.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-110.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-110.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-110.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-110",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Several characters from Don Quixote",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "End papers",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "End papers",
+    "Image Dimension": "295 x 430",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Characters from Don Quixote.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Title Supplied": "Several characters from <i>Don Quixote</i>",
+    "Illustration Type": "End papers<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Characters from <i>Don Quixote</i>."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 111,
+   "filename": "2005-Buenos-Aires-DeLaFlor-01-111-c-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/1247/2005-Buenos-Aires-DeLaFlor-01-111-c-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/1247/2005-Buenos-Aires-DeLaFlor-01-111-c-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/1247/2005-Buenos-Aires-DeLaFlor-01-111-c-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=1247&image=2005-Buenos-Aires-DeLaFlor-01-111-c-2.jpg"
+   },
+   "fields": {
+    "Image": "2005-Buenos-Aires-DeLaFlor-01-111-c-2",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Scafati",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote attacking the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Back cover",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Back cover",
+    "Image Dimension": "60 x 60",
+    "Page Dimension": "295 x 215",
+    "Commentary": "Don Quixote, mounted on Rocinante, charging against a windmill/giant.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#700\">Luis Scafati</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Back cover<br/>",
+    "Technique": "Offset<br/>"
+   },
+   "has_detail_table": true
+  }
+ ]
+}

@@ -1,0 +1,584 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=8&orderBy=1",
+  "listing_page": 8,
+  "listing_position": 160,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=31&orderBy=1&page=1",
+  "gallery_image_count": 14
+ },
+ "edition_id": "31",
+ "fields": {
+  "Year": "1769",
+  "Place": "London",
+  "Publisher": "E. Carpenter",
+  "Title": "The Life and Exploits of the Ingenious Gentleman Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "Peter Motteux",
+  "Editor": "George Kelly",
+  "Lang.": "ENG",
+  "Vol.": "4",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "A59; S363; P52492; RR459",
+  "Library": "Library of Congress",
+  "Illustrations": "14 chapter illustrations newly engraved by unknown engraver after designs by Francis Hayman (12; London: Millar, 1755), Pierre-Charles Trémolières (1; La Haye: Hondt, 1746) and Charles-Antoine Coypel (1; La Haye: Hondt, 1746).\nAshbee and Río y Rico refer to 16 illustrations.\n\"A made-up series, of no artistic value\" (Ashbee).",
+  "Description": "Digital images from copy at the Library of Congress."
+ },
+ "fields_html": {
+  "Year": "<b>1769</b>",
+  "Title": "<i>The Life and Exploits of the Ingenious Gentleman Don Quixote de la Mancha </i>"
+ },
+ "links": {
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=31&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/31.gif"
+ },
+ "edition_key": "31",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1769-London-01-001.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-01-001.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-01-001.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-01-001.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-01-001.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-01-001",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "The Burial of Chriysostome.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation\n14.3 Marcela’s appearance and speech\n14.4 Burial of Grisóstomo",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "In the foreground, two shepherds digging Grisóstomo's grave.\nIn the background (down), Grisóstomo's corpse surrounded by don Quixote, Sancho, Ambrosio and Vivaldo; they all look at Marcela (up).\nConventional composition and deficient engraving.",
+    "Notes": "1 - Clumsy and turned copy after Hayman's illustration for London: Millar, 1755; some figures from the original have not been copied."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 Episode of Grisóstomo and Marcela, continuation<br/>14.3 Marcela’s appearance and speech<br/>14.4 Burial of Grisóstomo<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, two shepherds digging Grisóstomo's grave. <br/>In the background (down), Grisóstomo's corpse surrounded by don Quixote, Sancho, Ambrosio and Vivaldo; they all look at Marcela (up). <br/>Conventional composition and deficient engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1769-London-01-002.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-01-002.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-01-002.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-01-002.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-01-002.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-01-002",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre-Charles Trémolières (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Sancho tost in a Blanket.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "Sancho's blanketing in the courtyard of Juan Palomeque's inn; don Quixote observes the scene from behind the inn wall.\nWell-known scene and conventional composition.\nDeficient engraving.",
+    "Notes": "1 - Turned copy after Trémolières' illustration for La Haye: Hondt, 1746."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Sancho's blanketing in the courtyard of Juan Palomeque's inn; don Quixote observes the scene from behind the inn wall. <br/>Well-known scene and conventional composition. <br/>Deficient engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1769-London-01-003.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-01-003.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-01-003.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-01-003.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-01-003.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote takes the Barbers bason for Mambrinos helmet.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "In the foreground, don Quixote, mounted on Rocinante, raises a barber basin (Mambrino´s helmet); Sancho observes him and laughs.\nIn the background, the defeated barber running away.\nAcceptable engraving, but with faults.",
+    "Notes": "1 - Copy after Hayman's illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote, mounted on Rocinante, raises a barber basin (Mambrino´s helmet); Sancho observes him and laughs. <br/>In the background, the defeated barber running away. <br/>Acceptable engraving, but with faults."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1769-London-02-001.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-02-001.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-02-001.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-02-001.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-02-001.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-02-001",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Dorothea begging a boon of Don Quixote.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.3 Dorotea kneels before DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "In the foreground, princess Micomicona (Dorotea) kneels before don Quixote, who tries to make her stand up, while Sancho introduces her to the knight; also the barber disguised with a beard as her squire.\nIn the background, the priest and Cardenio \"hidden\".\nTypified composition in 18th century editions.\nDon Quixote's arms remain hanged on a tree (reference to his previous penance).\nAcceptable engraving, but with deficiencies.",
+    "Notes": "1 - Turned copy after Hayman's illustration for London: Millar, 1755; the figure of a man on the right in Hayman's illustration has not been copied, making the illustration more accurate to Cervantes' text."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.3 Dorotea kneels before DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, princess Micomicona (Dorotea) kneels before don Quixote, who tries to make her stand up, while Sancho introduces her to the knight; also the barber disguised with a beard as her squire. <br/>In the background, the priest and Cardenio \"hidden\". <br/>Typified composition in 18th century editions. <br/>Don Quixote's arms remain hanged on a tree (reference to his previous penance). <br/>Acceptable engraving, but with deficiencies."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1769-London-02-002.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-02-002.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-02-002.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-02-002.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-02-002.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-02-002",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote fighting with the wine-skins.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "Don Quixote attacking the wineskins (accurate to Cervantes' text: asleep, dressing his shirt, a night-cap, a blanket wrapped around his left arm and brandishing his sword).\nThe innkeeper, prepared to hit him, tries to stop him; the barber, the priest, Sancho and Dorotea observe the scene.\nPoor drawing and engraving.",
+    "Notes": "1 - Copy after Hayman's illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote attacking the wineskins (accurate to Cervantes' text: asleep, dressing his shirt, a night-cap, a blanket wrapped around his left arm and brandishing his sword). <br/>The innkeeper, prepared to hit him, tries to stop him; the barber, the priest, Sancho and Dorotea observe the scene. <br/>Poor drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1769-London-02-003.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-02-003.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-02-003.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-02-003.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-02-003.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote & his squire disputing about Mambrino's helmet & Co.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "In the center, the barber maese Nicolás declares before the mocked barber that the basin is Mambrino's helmet; on the left, don Quixote seizes Sancho, who wants to recuperate the stolen packsaddle; the priest and several characters (don Fernando, officers of justice...) observe the scene.\nPoor drawing and engraving; Sancho figures is specially bad.",
+    "Notes": "1 - Copy after Hayman's illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the center, the barber maese Nicolás declares before the mocked barber that the basin is Mambrino's helmet; on the left, don Quixote seizes Sancho, who wants to recuperate the stolen packsaddle; the priest and several characters (don Fernando, officers of justice...) observe the scene. <br/>Poor drawing and engraving; Sancho figures is specially bad."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1769-London-03-001.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-03-001.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-03-001.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-03-001.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-03-001.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-03-001",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote takes a Country Girl for Dulcinea.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "Don Quixote and Sancho kneel before three peasant girls while Sancho introduces one of them as the enchanted Dulcinea and holds the reins of her donkey.\nScene resolved with 18th century conventional composition.\nAcceptable engraving, but with little quality.",
+    "Notes": "1 - Turned copy after Hayman's illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho kneel before three peasant girls while Sancho introduces one of them as the enchanted Dulcinea and holds the reins of her donkey. <br/>Scene resolved with 18th century conventional composition. <br/>Acceptable engraving, but with little quality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1769-London-03-002.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-03-002.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-03-002.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-03-002.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-03-002.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-03-002",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Sampson Carrasco Vanquis'd by Don Quixote.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "Don Quixote defeats the Knight of the Mirrors (Sansón Carrasco) and his squire (Tomé Cecial) takes off his fake nose to show to don Quixote who they really are.\nSancho remains on the tree.\nAcceptable engraving, but with little quality.",
+    "Notes": "1 - Copy after Hayman's illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote defeats the Knight of the Mirrors (Sansón Carrasco) and his squire (Tomé Cecial) takes off his fake nose to show to don Quixote who they really are. <br/>Sancho remains on the tree. <br/>Acceptable engraving, but with little quality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1769-London-03-003.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-03-003.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-03-003.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-03-003.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-03-003.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Basils trick to obtain Quiteria.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 21",
+    "Subject": "21.1 Basilio’s deception\n21.2 Marriage of Basilio and Quiteria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "Not available",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "On the right, the priest marrying Basilio, \"deadly injured\", and Quiteria; Sancho observes them with distrust.\nOn the left, don Quixote stops Camacho to allow the wedding.\nIn the background, several figures.\nAcceptable drawing, but with little quality.",
+    "Notes": "1 - Turned copy after Hayman's illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.1 Basilio’s deception<br/>21.2 Marriage of Basilio and Quiteria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "On the right, the priest marrying Basilio, \"deadly injured\", and Quiteria; Sancho observes them with distrust. <br/>On the left, don Quixote stops Camacho to allow the wedding. <br/>In the background, several figures. <br/>Acceptable drawing, but with little quality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1769-London-03-004.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-03-004.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-03-004.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-03-004.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-03-004.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-03-004",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote at the puppet Shew",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "Not available",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "Don Quixote attacking the puppets of Maese Pedro's theater; Sancho tries to stop him and Maese Pedro appears from behind the set (he should wear a patch); in the foreground, the boy, Maese Pedro's servant, who was telling the story.\nOther figures observe the scene with astonishment and laughing.\nAcceptable engraving.",
+    "Notes": "1 - Copy after Hayman's illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote attacking the puppets of Maese Pedro's theater; Sancho tries to stop him and Maese Pedro appears from behind the set (he should wear a patch); in the foreground, the boy, Maese Pedro's servant, who was telling the story. <br/>Other figures observe the scene with astonishment and laughing. <br/>Acceptable engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1769-London-04-001.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-04-001.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-04-001.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-04-001.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-04-001.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-04-001",
+    "Illustration No.": "1",
+    "Illustrator": "Charles-Antoine Coypel (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote & Sancho on the Wooden Horse.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "Don Quixote and Sancho blindfolded and mounted on Clavileño while several servants simulate its flight with a pair of bellows and torches; one of them has lighted its fuse.\nThe Duke and Duchess observe the scene.\nAcceptable engraving, but with little quality.",
+    "Notes": "1 - Turned copy after Coypel's illustration published in La Haye: Hondt, 1746 (first appeared in Paris: Surugue, c. 1728-30)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho blindfolded and mounted on Clavileño while several servants simulate its flight with a pair of bellows and torches; one of them has lighted its fuse. <br/>The Duke and Duchess observe the scene. <br/>Acceptable engraving, but with little quality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1769-London-04-002.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-04-002.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-04-002.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-04-002.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-04-002.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-04-002",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Sancho tantalized at his own Table.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "In Barataria Island, Sancho sat upset at an empty table while doctor Pedro Recio orders one servant to take away the dishes.\nAcceptable engraving as a whole, but with notable deficiencies (see the figure of the servant).",
+    "Notes": "1 - Turned copy after Hayman's illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In Barataria Island, Sancho sat upset at an empty table while doctor Pedro Recio orders one servant to take away the dishes. <br/>Acceptable engraving as a whole, but with notable deficiencies (see the figure of the servant)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1769-London-04-003.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-04-003.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-04-003.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-04-003.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-04-003.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-04-003",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote consulting the Brazen Head.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.4 Episode of the enchanted head",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "After hearing the answer of the enchanted head, Sancho gets angry and don Quixote shouts him: \"Bestia [...], ¿qué quieres que te responda?\" (62:2).\nSancho's gesture has been exaggerated.\nDon Antonio, his wife and friends observe the scene.\nQuite acceptable engraving.",
+    "Notes": "1 - Copy after Hayman's illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.4 Episode of the enchanted head<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "After hearing the answer of the enchanted head, Sancho gets angry and don Quixote shouts him: \"Bestia [...], ¿qué quieres que te responda?\" (62:2). <br/>Sancho's gesture has been exaggerated. <br/>Don Antonio, his wife and friends observe the scene. <br/>Quite acceptable engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1769-London-04-004.jpg\r",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/31/1769-London-04-004.jpg%0D",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/31/1769-London-04-004.jpg%0D",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/31/1769-London-04-004.jpg%0D",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=31&image=1769-London-04-004.jpg%0D"
+   },
+   "fields": {
+    "Image": "1769-London-04-004",
+    "Illustration No.": "1",
+    "Illustrator": "Francis Hayman (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Sancho's Flagillation.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 71",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "Not available",
+    "Page Number": "Not available",
+    "Image Dimension": "Not available",
+    "Page Dimension": "Not available",
+    "Commentary": "Don Quixote prevents Sancho from continuing whipping himself; \"Acudió Don Quijote luego al son de la lastimada voz y del golpe del riguroso azote, y asiendo del torcido cabestro que le servía de corbacho a Sancho, le dijo: No permita la suerte, Sancho amigo, que por el gusto mío pierdas tú la vida\" (71:2).\nEngraving with little quality.",
+    "Notes": "1 - Turned copy after Hayman's illustration for London: Millar, 1755."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote prevents Sancho from continuing whipping himself; \"Acudió Don Quijote luego al son de la lastimada voz y del golpe del riguroso azote, y asiendo del torcido cabestro que le servía de corbacho a Sancho, le dijo: No permita la suerte, Sancho amigo, que por el gusto mío pierdas tú la vida\" (71:2). <br/>Engraving with little quality."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

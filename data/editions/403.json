@@ -1,0 +1,66 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=1&orderBy=1",
+  "listing_page": 1,
+  "listing_position": 13,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=403&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "403",
+ "fields": {
+  "Year": "1605-1615 (1976)",
+  "Place": "Madrid",
+  "Publisher": "Juan de la Cuesta",
+  "Title": "El ingenioso hidalgo don Qvixote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "2",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "P51914",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Facsimiles of first editions, Madrid 1605, 1615. This is a reprint using restored plates from the Real Academia Española's first edition (1917-23); vols. 2-3 (1976) of Obras completas."
+ },
+ "fields_html": {
+  "Year": "<b>1605-1615 (1976)</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/403/1605-1615-(1976)-Madrid-Cuesta-02-001-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo don Qvixote de la Mancha </i></a>",
+  "Description": "Facsimiles of first editions, Madrid 1605, 1615. This is a reprint using restored plates from the Real Academia Española's first edition (1917-23); vols. 2-3 (1976) of <i>Obras completas</i>."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/403/1605-1615-(1976)-Madrid-Cuesta-02-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=403&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/403.gif"
+ },
+ "edition_key": "403",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1605-1615-(1976)-Madrid-Cuesta-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/403/1605-1615-%281976%29-Madrid-Cuesta-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/403/1605-1615-%281976%29-Madrid-Cuesta-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/403/1605-1615-%281976%29-Madrid-Cuesta-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=403&image=1605-1615-%281976%29-Madrid-Cuesta-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1605-1615-(1976)-Madrid-Cuesta-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/403/1605-1615-%281976%29-Madrid-Cuesta-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/403/1605-1615-%281976%29-Madrid-Cuesta-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/403/1605-1615-%281976%29-Madrid-Cuesta-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=403&image=1605-1615-%281976%29-Madrid-Cuesta-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

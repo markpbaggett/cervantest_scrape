@@ -1,0 +1,412 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=16&orderBy=1",
+  "listing_page": 16,
+  "listing_position": 319,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=92&orderBy=1&page=1",
+  "gallery_image_count": 12
+ },
+ "edition_id": "92",
+ "fields": {
+  "Year": "1825",
+  "Place": "New York",
+  "Publisher": "E. Duyckinck",
+  "Title": "The Life and Exploits of the Ingenious Gentleman Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "Charles Jarvis",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "4",
+  "Size": "16mo",
+  "Index": "b. Editions",
+  "References": "LC403",
+  "Library": "TAMU",
+  "Illustrations": "Contains four frontispieces and four illustrations newly engraved by Ridley (only the frontis are signed) after five anonymous illustrations of London: Rivington, 1792, two by Thomas Stothard for London: William Miller, 1801 and one by Jones for idem.",
+  "Description": "Early American edition, fully restored."
+ },
+ "fields_html": {
+  "Year": "<b>1825</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New York-01-002-t.jpg\" target=\"_blank\">\n<i>The Life and Exploits of the Ingenious Gentleman Don Quixote de la Mancha </i></a>",
+  "Illustrations": "Contains four frontispieces and four illustrations newly engraved by Ridley (only the frontis are signed) after five anonymous illustrations of London: Rivington, 1792, two by Thomas Stothard for London: William Miller, 1801 and one by Jones for <i>idem</i>."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New York-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=92&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/92.gif"
+ },
+ "edition_key": "92",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1825-New York-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New%20York-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/92/1825-New%20York-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/92/1825-New%20York-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=92&image=1825-New%20York-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1825-New York-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Ridley (printer?) (William Ridley?)",
+    "Lithographer": "",
+    "Title Caption": "FRONTISPIECE. Don Quixote begging of his Landlord to Knight him.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Burin engraving\nStipple / Crayon manner",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "108 x 66",
+    "Page Dimension": "144 x 88",
+    "Commentary": "Don Quixote, knelt down, begs the innkeeper to knight him; the scene has been placed at the inn stable, accurate to Cervantes' text.\nNotice the use of stipple to shade the figures and faces (see the innkeeper).",
+    "Notes": "1 - Copy after the illustration designed by unknown designer for London: Rivington, 1792.\n2 - Ridley's signature as \"Ridley P.\" (in other illus. \"Ridley Pr.\") maybe refers not to the engraver, but to the printer."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Burin engraving<br/>Stipple / Crayon manner<br/>",
+    "Commentary": "Don Quixote, knelt down, begs the innkeeper to knight him; the scene has been placed at the inn stable, accurate to Cervantes' text. <br/>Notice the use of stipple to shade the figures and faces (see the innkeeper).",
+    "Notes": "1 - Copy after the illustration designed by unknown designer for London: Rivington, 1792. <br/>2 - Ridley's signature as \"Ridley P.\" (in other illus. \"Ridley Pr.\") maybe refers not to the engraver, but to the printer."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1825-New York-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New%20York-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/92/1825-New%20York-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/92/1825-New%20York-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=92&image=1825-New%20York-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1825-New York-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New%20York-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/92/1825-New%20York-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/92/1825-New%20York-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=92&image=1825-New%20York-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1825-New York-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Ridley (printer?) (William Ridley?)",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.3 Finding of suitcase\n23.5 Encounter with Cardenio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 169",
+    "Image Dimension": "106 x 67",
+    "Page Dimension": "144 x 88",
+    "Commentary": "In Sierra Morena, don Quixote, mounted on Rocinante, reads Cardenio's handbook while Sancho searchs the portmanteau.\nIn the background, mad Cardenio running among the rocks.\nDrawing, engraving and setting are quite acceptable.",
+    "Notes": "1 - Copy after the illustration designed by unknown designer for London: Rivington, 1792.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.3 Finding of suitcase<br/>23.5 Encounter with Cardenio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In Sierra Morena, don Quixote, mounted on Rocinante, reads Cardenio's handbook while Sancho searchs the portmanteau. <br/>In the background, mad Cardenio running among the rocks. <br/>Drawing, engraving and setting are quite acceptable.",
+    "Notes": "1 - Copy after the illustration designed by unknown designer for London: Rivington, 1792. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1825-New York-02-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New%20York-02-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/92/1825-New%20York-02-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/92/1825-New%20York-02-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=92&image=1825-New%20York-02-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1825-New York-02-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard (copied after)",
+    "Engraver": "Ridley (printer?) (William Ridley?)",
+    "Lithographer": "",
+    "Title Caption": "FRONTISPIECE. DON QUIXOTE.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f. title page",
+    "Image Dimension": "112 x 72",
+    "Page Dimension": "144 x 88",
+    "Commentary": "Basic and well-known composition; in the foreground, Dorotea, while she is washing her feet into a stream and \"combing\" her hair, is suprised by the barber, the priest and Cardenio (in the background).\nGood drawing and engraving.",
+    "Notes": "1 - Copy after the illustration designed by Stothard for London: William Miller, 1801.\n2 - Ridley's signature as \"Ridley Pr.\" (in other illus. \"Ridley P.\") maybe refers not to the engraver, but to the printer."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Basic and well-known composition; in the foreground, Dorotea, while she is washing her feet into a stream and \"combing\" her hair, is suprised by the barber, the priest and Cardenio (in the background). <br/>Good drawing and engraving.",
+    "Notes": "1 - Copy after the illustration designed by Stothard for London: William Miller, 1801. <br/>2 - Ridley's signature as \"Ridley Pr.\" (in other illus. \"Ridley P.\") maybe refers not to the engraver, but to the printer."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1825-New York-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New%20York-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/92/1825-New%20York-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/92/1825-New%20York-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=92&image=1825-New%20York-02-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1825-New York-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New%20York-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/92/1825-New%20York-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/92/1825-New%20York-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=92&image=1825-New%20York-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1825-New York-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Jones (copied after)",
+    "Engraver": "Ridley (printer?) (William Ridley?)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The captive and Zoraida arriving at the inn",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 37",
+    "Subject": "37.2 Arrival at inn of captive and Moorish woman (Zoraida)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 98",
+    "Image Dimension": "106 x 67",
+    "Page Dimension": "144 x 88",
+    "Commentary": "Scene of great tenderness; well-composed group: Zoraida on the donkey while the captive points to the inn.\nIllustration in keeping with early Romanticism taste for orientalism (see Zoraida's Moorish clothes).\nDrawing and engraving are quite acceptable.",
+    "Notes": "1 - Copy after the illustration designed by Jones for London: William Miller, 1801.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "37.2 Arrival at inn of captive and Moorish woman (Zoraida)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Scene of great tenderness; well-composed group: Zoraida on the donkey while the captive points to the inn. <br/>Illustration in keeping with early Romanticism taste for orientalism (see Zoraida's Moorish clothes). <br/>Drawing and engraving are quite acceptable.",
+    "Notes": "1 - Copy after the illustration designed by Jones for London: William Miller, 1801. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1825-New York-03-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New%20York-03-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/92/1825-New%20York-03-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/92/1825-New%20York-03-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=92&image=1825-New%20York-03-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1825-New York-03-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Ridley (printer?) (William Ridley?)",
+    "Lithographer": "",
+    "Title Caption": "FRONTISPIECE. DON QUIXOTE.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f. title page",
+    "Image Dimension": "100 x 68",
+    "Page Dimension": "144 x 88",
+    "Commentary": "At dawn, Sancho discovers the big and fake nose of the Knight of the Mirrors' squire (Tomé Cecial disguised), getting frightened.\nWell-known scene in the 18th and 19th centuries English editions (see London: Hurst, Robinson and Co., 1820).\nDrawing and engraving are very acceptable.",
+    "Notes": "1 - Copy after the illustration designed by unknown designer for London: Rivington, 1792.\n2 - Ridley's signature as \"Ridley Pr.\" (in other illus. \"Ridley P.\") maybe refers not to the engraver, but to the printer."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At dawn, Sancho discovers the big and fake nose of the Knight of the Mirrors' squire (Tomé Cecial disguised), getting frightened. <br/>Well-known scene in the 18th and 19th centuries English editions (see London: Hurst, Robinson and Co., 1820). <br/>Drawing and engraving are very acceptable.",
+    "Notes": "1 - Copy after the illustration designed by unknown designer for London: Rivington, 1792. <br/>2 - Ridley's signature as \"Ridley Pr.\" (in other illus. \"Ridley P.\") maybe refers not to the engraver, but to the printer."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1825-New York-03-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New%20York-03-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/92/1825-New%20York-03-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/92/1825-New%20York-03-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=92&image=1825-New%20York-03-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 9,
+   "filename": "1825-New York-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New%20York-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/92/1825-New%20York-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/92/1825-New%20York-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=92&image=1825-New%20York-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1825-New York-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Ridley (printer?) (William Ridley?)",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTTE",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 102",
+    "Image Dimension": "108 x 68",
+    "Page Dimension": "144 x 88",
+    "Commentary": "In the foreground, don Quixote and the Duchess in her castle; in the background Sancho with the Duke (?).\nGood architectonical setting (columns, classical sculpure, arches...).\nGood engraving as a whole.\nDon Quixote's figure is extremely stylized.",
+    "Notes": "1 - Copy after the illustration designed by unknown designer for London: Rivington, 1792.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote and the Duchess in her castle; in the background Sancho with the Duke (?). <br/>Good architectonical setting (columns, classical sculpure, arches...). <br/>Good engraving as a whole. <br/>Don Quixote's figure is extremely stylized.",
+    "Notes": "1 - Copy after the illustration designed by unknown designer for London: Rivington, 1792. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1825-New York-04-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New%20York-04-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/92/1825-New%20York-04-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/92/1825-New%20York-04-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=92&image=1825-New%20York-04-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1825-New York-04-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Thomas Stothard (copied after)",
+    "Engraver": "Ridley (printer?) (William Ridley?)",
+    "Lithographer": "",
+    "Title Caption": "FRONTISPIECE.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f. title page",
+    "Image Dimension": "118 x 78",
+    "Page Dimension": "144 x 88",
+    "Commentary": "Simple composition: Sancho sat at his table and surrounded by Pedro Recio (right), who points to the dishes that must be taken away, and other servants.\nThree little pages take the dishes away.\nPedro Recio's figure is remarkable too (as a 18th century English physician).\nDrawing and engraving are quite acceptable.",
+    "Notes": "1 - Copy after the illustration designed by Stothard for London: William Miller, 1801.\n2 - Ridley's signature as \"Ridley Pr.\" (in other illus. \"Ridley P.\") maybe refers not to the engraver, but to the printer."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Simple composition: Sancho sat at his table and surrounded by Pedro Recio (right), who points to the dishes that must be taken away, and other servants. <br/>Three little pages take the dishes away. <br/>Pedro Recio's figure is remarkable too (as a 18th century English physician). <br/>Drawing and engraving are quite acceptable.",
+    "Notes": "1 - Copy after the illustration designed by Stothard for London: William Miller, 1801. <br/>2 - Ridley's signature as \"Ridley Pr.\" (in other illus. \"Ridley P.\") maybe refers not to the engraver, but to the printer."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1825-New York-04-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New%20York-04-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/92/1825-New%20York-04-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/92/1825-New%20York-04-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=92&image=1825-New%20York-04-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 12,
+   "filename": "1825-New York-04-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/92/1825-New%20York-04-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/92/1825-New%20York-04-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/92/1825-New%20York-04-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=92&image=1825-New%20York-04-003.jpg"
+   },
+   "fields": {
+    "Image": "1825-New York-04-003",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Ridley (printer?) (William Ridley?)",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.1 DQ falls ill and recovers his sanity",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving\nStipple / Crayon manner",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 210",
+    "Image Dimension": "106 x 67",
+    "Page Dimension": "144 x 88",
+    "Commentary": "Don Quixote, in bed, talks to the barber and the priest; also Sancho (on the right), the housekeeper and the niece (on the left).\nDon Quixote's arms remain hanged on the wall.\nSetting resolved without many details.\nDrawing and engraving are acceptable, but poor.\nNotice the use of stipple for shading.",
+    "Notes": "1 - Copy after the illustration designed by unknown designer for London: Rivington, 1792.\n2 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.1 DQ falls ill and recovers his sanity<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>Stipple / Crayon manner<br/>",
+    "Commentary": "Don Quixote, in bed, talks to the barber and the priest; also Sancho (on the right), the housekeeper and the niece (on the left). <br/>Don Quixote's arms remain hanged on the wall. <br/>Setting resolved without many details. <br/>Drawing and engraving are acceptable, but poor. <br/>Notice the use of stipple for shading.",
+    "Notes": "1 - Copy after the illustration designed by unknown designer for London: Rivington, 1792. <br/>2 - Unsigned."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

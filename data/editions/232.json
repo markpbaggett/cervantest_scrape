@@ -1,0 +1,432 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=41&orderBy=1",
+  "listing_page": 41,
+  "listing_position": 809,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=232&orderBy=1&page=1",
+  "gallery_image_count": 11
+ },
+ "edition_id": "232",
+ "fields": {
+  "Year": "1926",
+  "Place": "New York",
+  "Publisher": "The Macmillan Company",
+  "Title": "The Adventures of Don Quixote",
+  "Author": "",
+  "Translator": "Dominick Daly",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "P52672; LC553",
+  "Library": "TAMU",
+  "Illustrations": "Eight chapter illustrations in color designed by Stephen Baghot de la Bere. Pictorial covers.\nIt has the same illustrations first published in New York: Th. Crowell & Co., c1905 (12 illustrations).",
+  "Description": "Adaptation for young readers by Daly."
+ },
+ "fields_html": {
+  "Year": "<b>1926</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/232/1926NewYorkMacmillan-01-002-t.jpg\" target=\"_blank\">\n<i>The Adventures of Don Quixote </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/232/1926NewYorkMacmillan-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=232&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/232.gif"
+ },
+ "edition_key": "232",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1926NewYorkMacmillan-01-000-e.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/232/1926NewYorkMacmillan-01-000-e.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/232/1926NewYorkMacmillan-01-000-e.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/232/1926NewYorkMacmillan-01-000-e.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=232&image=1926NewYorkMacmillan-01-000-e.jpg"
+   },
+   "fields": {
+    "Image": "1926NewYorkMacmillan-01-000-e",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho Panza",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "End papers",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "End papers",
+    "Image Dimension": "201 x 270",
+    "Page Dimension": "201 x 270",
+    "Commentary": "Silhouettes of don Quixote, Sancho taking Rocinante by the bridle, windmills and castles.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "End papers<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1926NewYorkMacmillan-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/232/1926NewYorkMacmillan-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/232/1926NewYorkMacmillan-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/232/1926NewYorkMacmillan-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=232&image=1926NewYorkMacmillan-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1926NewYorkMacmillan-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "He passed whole days and nights in perusing incredible adventures.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "136 x 107",
+    "Page Dimension": "201 x 135",
+    "Commentary": "Don Quixote reading chivalric books at his library; books, arms and armour all around the room.\nWell-known scene, but Baghot de la Bere's style of curves shapes is quite unique; notice don Quixote's figure like an old man immersed in reading, excellent.\nDetailed setting -quite baroque- and remarkable drawing and coloring.",
+    "Notes": "1 - Placed as frontispiece.\n2 - Same illustration first published in New York: Th. Crowell & Co., c1905."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote reading chivalric books at his library; books, arms and armour all around the room. <br/>Well-known scene, but Baghot de la Bere's style of curves shapes is quite unique; notice don Quixote's figure like an old man immersed in reading, excellent. <br/>Detailed setting -quite baroque- and remarkable drawing and coloring.",
+    "Notes": "1 - Placed as frontispiece. <br/>2 - Same illustration first published in New York: Th. Crowell &amp; Co., c1905."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1926NewYorkMacmillan-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/232/1926NewYorkMacmillan-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/232/1926NewYorkMacmillan-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/232/1926NewYorkMacmillan-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=232&image=1926NewYorkMacmillan-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1926NewYorkMacmillan-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/232/1926NewYorkMacmillan-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/232/1926NewYorkMacmillan-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/232/1926NewYorkMacmillan-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=232&image=1926NewYorkMacmillan-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1926NewYorkMacmillan-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/232/1926NewYorkMacmillan-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/232/1926NewYorkMacmillan-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/232/1926NewYorkMacmillan-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=232&image=1926NewYorkMacmillan-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1926NewYorkMacmillan-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote and his steed were dragged up with it.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 26",
+    "Image Dimension": "136 x 106",
+    "Page Dimension": "201 x 135",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacks a windmill, but the sail hits and \"defeats\" them.\nWell-known scene and composition, but resolved with Baghot de la Bere's characteristic style of curved shapes.\nGood drawing and coloring.",
+    "Notes": "1 - Same illustration first published in New York: Crowell & Co., c1905."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacks a windmill, but the sail hits and \"defeats\" them. <br/>Well-known scene and composition, but resolved with Baghot de la Bere's characteristic style of curved shapes. <br/>Good drawing and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1926NewYorkMacmillan-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/232/1926NewYorkMacmillan-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/232/1926NewYorkMacmillan-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/232/1926NewYorkMacmillan-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=232&image=1926NewYorkMacmillan-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1926NewYorkMacmillan-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Caught momentary glimpses of him in grotesque attitudes.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 42",
+    "Image Dimension": "136 x 106",
+    "Page Dimension": "201 x 135",
+    "Commentary": "Don Quixote, mounted on Rocinante, observes how Sancho is blanketed in Juan Palomeque's inn; the knight, out of the inn, is unable to help his squire.\nWell-known scene, but the composition has been resolved with certain novelty.\nRemarkable drawing of curved shapes and coloring.",
+    "Notes": "1 - Same illustration first published in New York: Crowell & Co., c1905."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, observes how Sancho is blanketed in Juan Palomeque's inn; the knight, out of the inn, is unable to help his squire. <br/>Well-known scene, but the composition has been resolved with certain novelty. <br/>Remarkable drawing of curved shapes and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1926NewYorkMacmillan-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/232/1926NewYorkMacmillan-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/232/1926NewYorkMacmillan-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/232/1926NewYorkMacmillan-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=232&image=1926NewYorkMacmillan-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1926NewYorkMacmillan-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "I helped her a little shifting the sacks.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 94",
+    "Image Dimension": "136 x 106",
+    "Page Dimension": "201 x 135",
+    "Commentary": "In El Toboso, Sancho helps Dulcinea to carry some sacks of wheat (as invented and told by the squire to don Quixote in Sierra Morena); \"... llegando a poner un costal de trigo sobre su jumento, llegamos tan juntos que eché de ver que me llevaba más de un gram palmo\" (31:1).\nOriginal scene, resolved with good drawing and coloring.",
+    "Notes": "1 - Same illustration first published in New York: Crowell & Co., c1905."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "In El Toboso, Sancho helps Dulcinea to carry some sacks of wheat (as invented and told by the squire to don Quixote in Sierra Morena); \"... llegando a poner un costal de trigo sobre su jumento, llegamos tan juntos que eché de ver que me llevaba más de un gram palmo\" (31:1). <br/>Original scene, resolved with good drawing and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1926NewYorkMacmillan-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/232/1926NewYorkMacmillan-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/232/1926NewYorkMacmillan-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/232/1926NewYorkMacmillan-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=232&image=1926NewYorkMacmillan-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1926NewYorkMacmillan-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "The trembling keeper opened wide the door of the cage.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 140",
+    "Image Dimension": "107 x 136",
+    "Page Dimension": "135 x 201",
+    "Commentary": "Don Quixote stays still before a cart with a lion inside while the lion keeper opens it.\nIn the background, observing the scene, Sancho and don Diego de Miranda.\nWell-known scene, but Baghot de la Bere has included one important novelty: we can't see the lion, only don Quixote's expression.\nGood drawing and coloring.",
+    "Notes": "1 - Same illustration first published in New York: Crowell & Co., c1905."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote stays still before a cart with a lion inside while the lion keeper opens it. <br/>In the background, observing the scene, Sancho and don Diego de Miranda. <br/>Well-known scene, but Baghot de la Bere has included one important novelty: we can't see the lion, only don Quixote's expression. <br/>Good drawing and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1926NewYorkMacmillan-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/232/1926NewYorkMacmillan-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/232/1926NewYorkMacmillan-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/232/1926NewYorkMacmillan-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=232&image=1926NewYorkMacmillan-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1926NewYorkMacmillan-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "He arrayed himself in the splendid clothes supplied him.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 158",
+    "Image Dimension": "136 x 107",
+    "Page Dimension": "201 x 135",
+    "Commentary": "Before having lunch with the Dukes, don Quixote puts on his baldric with his sword, his new scarlet mantle and his green montera; meanwhile, he reprimands Sancho because of his behavior with doña Rodríguez.\nRemarkable drawing and coloring and excellent setting; detailed room with gothic elements (furniture, carpets, stained-glass window...).",
+    "Notes": "1 - Same illustration first published in New York: Crowell & Co., c1905."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Before having lunch with the Dukes, don Quixote puts on his baldric with his sword, his new scarlet mantle and his green montera; meanwhile, he reprimands Sancho because of his behavior with doña Rodríguez. <br/>Remarkable drawing and coloring and excellent setting; detailed room with gothic elements (furniture, carpets, stained-glass window...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1926NewYorkMacmillan-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/232/1926NewYorkMacmillan-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/232/1926NewYorkMacmillan-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/232/1926NewYorkMacmillan-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=232&image=1926NewYorkMacmillan-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1926NewYorkMacmillan-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Sancho reluctantly consented to hear him, and the man began his story.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.2 A farmer asks SP money for his son",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 198",
+    "Image Dimension": "107 x 134",
+    "Page Dimension": "135 x 201",
+    "Commentary": "A farmer asks Sancho, dressed as a governor, some money for his son; aside, doctor Pedro Recio and the dishes that he does not allow Sancho to eat.\nOriginal choice; this judgement is one of the less represented.\nRemarkable drawing and coloring; good and comical image of Sancho.",
+    "Notes": "1 - Same illustration first published in New York: Crowell & Co., c1905."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.2 A farmer asks SP money for his son<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "A farmer asks Sancho, dressed as a governor, some money for his son; aside, doctor Pedro Recio and the dishes that he does not allow Sancho to eat. <br/>Original choice; this judgement is one of the less represented. <br/>Remarkable drawing and coloring; good and comical image of Sancho."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1926NewYorkMacmillan-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/232/1926NewYorkMacmillan-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/232/1926NewYorkMacmillan-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/232/1926NewYorkMacmillan-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=232&image=1926NewYorkMacmillan-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1926NewYorkMacmillan-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "In due course the supper was served.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 59",
+    "Subject": "59.1 DQ arrives at inn and learns about publication of false Quixote (Avellaneda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 232",
+    "Image Dimension": "110 x 136",
+    "Page Dimension": "135 x 201",
+    "Commentary": "Don Quixote and Sancho having dinner at an inn on their way to Barcelona.\nOriginal choice; the illustration has been resolved as a genre scene.\nRemarkable drawing and coloring.",
+    "Notes": "1 - Same illustration first published in New York: Crowell & Co., c1905."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "59.1 DQ arrives at inn and learns about publication of false Quixote (Avellaneda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho having dinner at an inn on their way to Barcelona. <br/>Original choice; the illustration has been resolved as a genre scene. <br/>Remarkable drawing and coloring."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

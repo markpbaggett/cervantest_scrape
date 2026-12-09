@@ -1,0 +1,831 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=5&orderBy=1",
+  "listing_page": 5,
+  "listing_position": 82,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=12&orderBy=1&page=1",
+  "gallery_image_count": 26
+ },
+ "edition_id": "12",
+ "fields": {
+  "Year": "1719",
+  "Place": "London",
+  "Publisher": "R. Knaplock, D. Midwinter, J. Tonson et al.",
+  "Title": "The History of the Renowned Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "Translated by several hands and published by Peter Motteux",
+  "Editor": "J. Ozell",
+  "Lang.": "ENG",
+  "Vol.": "4",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "S342; G190; RR445; P52472",
+  "Library": "TAMU",
+  "Illustrations": "Contains 16 unsigned illustrations (one per page) newly engraved after the ones present in London: Hodgkin, 1687 (two per page).\nRío y Rico only mentions 15.\nAlso has some ornamental headpieces, initials and tailpieces (woodcuts), including an image of Phaeton as emblem of Madness.",
+  "Description": "\"Adorned with New Sculptures. The fourth edition. Carefully revised, and compared with the best edition of the original, printed at Madrid. By J. Ozell;\" It is the first edition. The text is a reprint of the first edition of Motteux's translation, London 1700, as revised by Ozell."
+ },
+ "fields_html": {
+  "Year": "<b>1719</b>",
+  "Publisher": "R. Knaplock, D. Midwinter, J. Tonson <i>et al</i>.",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-01-001-t.jpg\" target=\"_blank\">\n<i>The History of the Renowned Don Quixote de la Mancha </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=12&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/12.gif"
+ },
+ "edition_key": "12",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1719-London-Knaplock-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1719-London-Knaplock-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1719-London-Knaplock-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot Dubb'd a Knight by the Innkeeper",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.4 DQ knighted at inn by innkeeper",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 18",
+    "Image Dimension": "130 x 80",
+    "Page Dimension": "165 x 95",
+    "Commentary": "Don Quixote, knelt down before the innkeeper, who holds a sword and one book, is knighted at the inn; doña Tolosa and doña Molinera fitting don Quixote with his sword and spurs; also a boy holding a candle and two more figures.\nBad night representation; only the candle suggests the night.\nDrawing and engraving are acceptable, but naive.",
+    "Notes": "1 - Inverted copy after London: Hodgkin, 1687 with a new vertical format.\n2 – Similar to Bouttats’ plate (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.4 DQ knighted at inn by innkeeper<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote, knelt down before the innkeeper, who holds a sword and one book, is knighted at the inn; doña Tolosa and doña Molinera fitting don Quixote with his sword and spurs; also a boy holding a candle and two more figures. <br/>Bad night representation; only the candle suggests the night. <br/>Drawing and engraving are acceptable, but naive.",
+    "Notes": "1 - Inverted copy after London: Hodgkin, 1687 with a new vertical format. <br/>2 – Similar to Bouttats’ plate (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1719-London-Knaplock-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot's Encounter with the Wind-mills",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)\n8.4 Adventure with the Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 59",
+    "Image Dimension": "130 x 79",
+    "Page Dimension": "165 x 95",
+    "Commentary": "In the foreground, don Quixote attacking the windmills and Sancho in attitude of praying.\nIn the background, don Quixote and Rocinante are thrown away by the windmill´s arm.\nIn the middle ground, don Quixote fighting with the Basque by the lady's carriage.\nVery archaic composition with don Quixote three times represented.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format and some light changes (two windmills have been eliminated in the background)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote attacking the windmills and Sancho in attitude of praying. <br/>In the background, don Quixote and Rocinante are thrown away by the windmill´s arm. <br/>In the middle ground, don Quixote fighting with the Basque by the lady's carriage. <br/>Very archaic composition with don Quixote three times represented."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1719-London-Knaplock-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot and the Carrier fighting for the Innkeepers Maid",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.2 Episode of Maritornes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 136",
+    "Image Dimension": "127 x 80",
+    "Page Dimension": "165 x 95",
+    "Commentary": "In the foreground, don Quixote lying over the broken bed.\nIn the background, the fighting among Sancho, Maritornes and the muleteer is discovered by the innkeeper, who holds a candle.\nToo much dark plate.\nDrawing and engraving are poor.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format.\n2 – After Savery’s plate (Dordrecht: Savery, 1657)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.2 Episode of Maritornes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote lying over the broken bed. <br/>In the background, the fighting among Sancho, Maritornes and the muleteer is discovered by the innkeeper, who holds a candle. <br/>Too much dark plate. <br/>Drawing and engraving are poor.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format. <br/>2 – After Savery’s plate (Dordrecht: Savery, 1657)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1719-London-Knaplock-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Sancho Panza toss'd in a Blanket",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 154",
+    "Image Dimension": "127 x 78",
+    "Page Dimension": "165 x 95",
+    "Commentary": "In the foreground, Sancho Panza is blanketed by several men, while don Quixote observes him from behind the inn wall.\nDrawing and engraving are acceptable; good shading.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format.\n2 – After Savery’s plate (Dordrecht: Savery, 1657), but without the scene of the flock of sheep."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, Sancho Panza is blanketed by several men, while don Quixote observes him from behind the inn wall. <br/>Drawing and engraving are acceptable; good shading.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format. <br/>2 – After Savery’s plate (Dordrecht: Savery, 1657), but without the scene of the flock of sheep."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1719-London-Knaplock-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot's Encounter with a Flock of Sheep",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 163",
+    "Image Dimension": "126 x 79",
+    "Page Dimension": "165 x 95",
+    "Commentary": "Two different scenes are included in the same illustration:\nIn the foreground, don Quixote attacks a flock of sheep, while several shepherds stone him.\nIn the background, the consequences of the adventure: don Quixote, defeated, is helped by Sancho, while the shepherds gather the sheeps.\nDrawing and engraving are acceptable; very marked.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Two different scenes are included in the same illustration: <br/>In the foreground, don Quixote attacks a flock of sheep, while several shepherds stone him. <br/>In the background, the consequences of the adventure: don Quixote, defeated, is helped by Sancho, while the shepherds gather the sheeps. <br/>Drawing and engraving are acceptable; very marked."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1719-London-Knaplock-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot releases the Gally Salves",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)\n22.4 Liberation of galeotes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 213",
+    "Image Dimension": "125 x 73",
+    "Page Dimension": "165 x 95",
+    "Commentary": "Two different scenes in the same illustration:\nIn the foreground, don Quixote defeats one of the slaves guards, while Sancho releases the galley slaves.\nIn the background, the consequence: don Quixote and Sancho Panza are stoned by the galley slaves.\nSmall figures with acceptable drawing and engraving.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format.\n2 – After Bouttats’ plate (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>22.4 Liberation of galeotes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Two different scenes in the same illustration: <br/>In the foreground, don Quixote defeats one of the slaves guards, while Sancho releases the galley slaves. <br/>In the background, the consequence: don Quixote and Sancho Panza are stoned by the galley slaves. <br/>Small figures with acceptable drawing and engraving.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format. <br/>2 – After Bouttats’ plate (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1719-London-Knaplock-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 10,
+   "filename": "1719-London-Knaplock-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1719-London-Knaplock-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot's Inchantment",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 43",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand\n43.3 Four travelers arrive at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 214",
+    "Image Dimension": "127 x 78",
+    "Page Dimension": "165 x 95",
+    "Commentary": "At dawn (accurate to Cervantes' text), don Quixote falls from Rocinante and remains hanged and tied by his hand to an inn window when four travelers (servants of don Luis' father) arrive to the inn.\nThe innkeeper appears to discover who is crying.\nMaritornes is ready to untie don Quixote, but the innkeeper's daughter should not appear in the window too.\nSmall figures with accetable drawing and engraving, but poor.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format.\n2 – After Bouttats’ plate (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "43.2 Maritornes and innkeeper’s daughter hang DQ from window by a hand<br/>43.3 Four travelers arrive at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At dawn (accurate to Cervantes' text), don Quixote falls from Rocinante and remains hanged and tied by his hand to an inn window when four travelers (servants of don Luis' father) arrive to the inn. <br/>The innkeeper appears to discover who is crying. <br/>Maritornes is ready to untie don Quixote, but the innkeeper's daughter should not appear in the window too. <br/>Small figures with accetable drawing and engraving, but poor.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format. <br/>2 – After Bouttats’ plate (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1719-London-Knaplock-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot Arested and carried home in a Cage",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.2 DQ being arrested",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 245",
+    "Image Dimension": "127 x 78",
+    "Page Dimension": "165 x 95",
+    "Commentary": "Two different scenes in the same illustration:\nIn the foreground, the officers of justice arrest don Quixote; one of them holds the document with don Quixote's description (45:2).\nIn the background, don Quixote, \"enchanted\" in an oxcart, and Sancho Panza, whith his donkey and Rocinante, leave the inn; two characters (the barber and the priest?) disguised as enchanters follow them (47:2).\nDrawing and engraving are acceptable.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.2 DQ being arrested<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Two different scenes in the same illustration: <br/>In the foreground, the officers of justice arrest don Quixote; one of them holds the document with don Quixote's description (45:2). <br/>In the background, don Quixote, \"enchanted\" in an oxcart, and Sancho Panza, whith his donkey and Rocinante, leave the inn; two characters (the barber and the priest?) disguised as enchanters follow them (47:2). <br/>Drawing and engraving are acceptable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1719-London-Knaplock-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-03-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 14,
+   "filename": "1719-London-Knaplock-03-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-03-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-03-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-03-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-03-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 15,
+   "filename": "1719-London-Knaplock-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Phaeton",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Tailpiece",
+    "Technique": "Woodcut",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "xii",
+    "Image Dimension": "43 x 66",
+    "Page Dimension": "165 x 95",
+    "Commentary": "Phaeton falling from the cart of the Sun was used as an emblem of Madness.\nSee Andrea Alciato's Emblematum libellus (or Book of the Emblems), emblems LV and LVI (“Temeritas” and “In Temerarios”).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Tailpiece<br/>",
+    "Technique": "Woodcut<br/>",
+    "Commentary": "Phaeton falling from the cart of the Sun was used as an emblem of Madness. <br/>See Andrea Alciato's <i>Emblematum libellus</i> (or <i>Book of the Emblems</i>), emblems LV and LVI (“Temeritas” and “In Temerarios”)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1719-London-Knaplock-03-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-03-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-03-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-03-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-03-004.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-03-004",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot's encounter with the Players",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 11",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 98",
+    "Image Dimension": "126 x 80",
+    "Page Dimension": "165 x 95",
+    "Commentary": "Don Quixote and Sancho encounter a cart with the players of Angulo el Malo's company for the Cortes de la Muerte (Devil, Cupid, Death, Angel, Emperor, Queen and Soldier); also the bojiganga with three blown bladders.\nDevil's figure is quite remarkable.\nSmall figures with acceptable drawing and engraving.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "11.1 Adventure of the cart of actors; “cortes de la muerte”<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho encounter a cart with the players of Angulo el Malo's company for the <i>Cortes de la Muerte</i> (Devil, Cupid, Death, Angel, Emperor, Queen and Soldier); also the <i>bojiganga</i> with three blown bladders. <br/>Devil's figure is quite remarkable. <br/>Small figures with acceptable drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1719-London-Knaplock-03-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-03-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-03-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-03-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-03-005.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-03-005",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot's Adventure of the Lyons",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 147",
+    "Image Dimension": "126 x 78",
+    "Page Dimension": "165 x 95",
+    "Commentary": "In the foreground, don Quixote ready to fight with the lion, still into the cage although the lionkeeper has opened the gate; also Rocinante.\nIn the background, Sancho, don Diego de Miranda and the carter running away.\nDrawing and engraving are poor and especially bad in some details (Rocinante, lion...).",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format.\n2 – After Savery’s composition (Dordrecht: Savery, 1657)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote ready to fight with the lion, still into the cage although the lionkeeper has opened the gate; also Rocinante. <br/>In the background, Sancho, don Diego de Miranda and the carter running away. <br/>Drawing and engraving are poor and especially bad in some details (Rocinante, lion...).",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format. <br/>2 – After Savery’s composition (Dordrecht: Savery, 1657)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1719-London-Knaplock-03-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-03-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-03-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-03-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-03-006.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-03-006",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot's adventure of the Enchanted Bark",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 167",
+    "Image Dimension": "127 x 80",
+    "Page Dimension": "165 x 95",
+    "Commentary": "Don Quixote and Sancho, in a boat, approach the watermill wheels dangerously and some millers try to prevent it.\nThe illustrator has choosen the most dramatic moment.\nRemarkable and detailed picturesque vision of the watermills.\nDrawing and engraving are acceptable.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format.\n2 – Wrongly-placed f.p. 167, it should be f.p. 267 (vol. III) according to its own reference."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote and Sancho, in a boat, approach the watermill wheels dangerously and some millers try to prevent it. <br/>The illustrator has choosen the most dramatic moment. <br/>Remarkable and detailed picturesque vision of the watermills. <br/>Drawing and engraving are acceptable.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format. <br/>2 – Wrongly-placed f.p. 167, it should be f.p. 267 (vol. III) according to its own reference."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1719-London-Knaplock-03-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-03-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-03-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-03-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-03-007.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-03-007",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot's encounter with the Puppits",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 240",
+    "Image Dimension": "125 x 76",
+    "Page Dimension": "165 x 95",
+    "Commentary": "Don Quixote attacks Maese Pedro's theater and puppets; Sancho, Maese Pedro(?) and others observe him.\nIllustration with good details (tapestry with Venus and Cupid in the theater, Maese Pedro's monkey on a beam, the boy with a stick, Melisendra and don Gaiferos' puppets...).\nDrawing and engraving are acceptable, but with disproportions.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format; notice the new upper curtain.\n2 – After Savery’s plate (Dordrecht: Savery, 1657)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote attacks Maese Pedro's theater and puppets; Sancho, Maese Pedro(?) and others observe him. <br/>Illustration with good details (tapestry with Venus and Cupid in the theater, Maese Pedro's monkey on a beam, the boy with a stick, Melisendra and don Gaiferos' puppets...). <br/>Drawing and engraving are acceptable, but with disproportions.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format; notice the new upper curtain. <br/>2 – After Savery’s plate (Dordrecht: Savery, 1657)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1719-London-Knaplock-03-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-03-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-03-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-03-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-03-008.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 21,
+   "filename": "1719-London-Knaplock-04-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-04-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-04-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-04-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-04-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 22,
+   "filename": "1719-London-Knaplock-04-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-04-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-04-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-04-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-04-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 23,
+   "filename": "1719-London-Knaplock-04-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-04-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-04-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-04-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-04-003.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-04-003",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "The Duke, Duchess and Don Quixot, hunting the wild Boar, Sancho Pancha falling out of a Tree is catch'd by the Breech",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Night procession and hunt",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 11",
+    "Image Dimension": "126 x 78",
+    "Page Dimension": "165 x 95",
+    "Commentary": "In the same illustration, there are two actions of different character:\nIn the foreground, a humorous situation: Sancho Panza falling from the tree (his image is ridiculous and deformed).\nIn the background, a heroic one: don Quixote hunting the wild boar with the Duke and Duchess.\nDrawing and engraving are poor and with notable disproportions.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format.\n2 – This basic composition influenced Charles Antoine Coypel (Paris: Surugue, 1724)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Night procession and hunt<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the same illustration, there are two actions of different character: <br/>In the foreground, a humorous situation: Sancho Panza falling from the tree (his image is ridiculous and deformed). <br/>In the background, a heroic one: don Quixote hunting the wild boar with the Duke and Duchess. <br/>Drawing and engraving are poor and with notable disproportions.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format. <br/>2 – This basic composition influenced Charles Antoine Coypel (Paris: Surugue, 1724)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1719-London-Knaplock-04-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-04-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-04-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-04-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-04-004.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-04-004",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot and Sancho Pancha ride blindfold through the Air upon a wooden Horse",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 62",
+    "Image Dimension": "127 x 77",
+    "Page Dimension": "165 x 95",
+    "Commentary": "In the foreground, don Quixote and Sancho mounted on Clavileño (like an unicorn due to the peg); several servants simulate its flight with bellows and fires; one of them is lighting its fuse.\nNotice the lance with a parchment that announces the end of the adventure (right).\nIn the background, the Duke and the Duchess observe the scene.\nDrawing and engraving are acceptable, but with light disproportions.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format; the night effect of the original is lost.\n2 – After Savery’s plate (Dordrecht: Savery, 1657)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote and Sancho mounted on Clavileño (like an unicorn due to the peg); several servants simulate its flight with bellows and fires; one of them is lighting its fuse. <br/>Notice the lance with a parchment that announces the end of the adventure (right). <br/>In the background, the Duke and the Duchess observe the scene. <br/>Drawing and engraving are acceptable, but with light disproportions.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format; the night effect of the original is lost. <br/>2 – After Savery’s plate (Dordrecht: Savery, 1657)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1719-London-Knaplock-04-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-04-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-04-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-04-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-04-005.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-04-005",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "The Adventure of the enchanted Head",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 62",
+    "Subject": "62.4 Episode of the enchanted head",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 263",
+    "Image Dimension": "127 x 78",
+    "Page Dimension": "165 x 95",
+    "Commentary": "Don Antonio Moreno shows the enchanted head to don Quixote and Sancho; don Antonio's wife and friends also appear.\nThe head as a Roman bust, accurate to Cervantes' text.\nDrawing and engraving are acceptable, but too much marked.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format.\n2 – After Bouttats’ plate (Amberes: Verdussen, 1672-73)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "62.4 Episode of the enchanted head<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Antonio Moreno shows the enchanted head to don Quixote and Sancho; don Antonio's wife and friends also appear. <br/>The head as a Roman bust, accurate to Cervantes' text. <br/>Drawing and engraving are acceptable, but too much marked.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format. <br/>2 – After Bouttats’ plate (Amberes: Verdussen, 1672-73)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1719-London-Knaplock-04-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/12/1719-London-Knaplock-04-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/12/1719-London-Knaplock-04-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/12/1719-London-Knaplock-04-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=12&image=1719-London-Knaplock-04-006.jpg"
+   },
+   "fields": {
+    "Image": "1719-London-Knaplock-04-006",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixot conquer´d by the Knight of the White Moon",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 283",
+    "Image Dimension": "137 x 79",
+    "Page Dimension": "165 x 95",
+    "Commentary": "In the foreground, don Quixote defeated by the Knight of the White Moon (Sansón Carrasco).\nIn the background, Sancho, don Antonio Moreno, the viceroy and others in Barcelona coast (galleys and port).\nGood drawing and engraving; this plate is the most remarkable of the whole edition.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format.\n2 – After Savery’s plate (Dordrecht: Savery, 1657)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote defeated by the Knight of the White Moon (Sansón Carrasco). <br/>In the background, Sancho, don Antonio Moreno, the viceroy and others in Barcelona coast (galleys and port). <br/>Good drawing and engraving; this plate is the most remarkable of the whole edition.",
+    "Notes": "1 - Copy after London: Hodgkin, 1687 with a new vertical format. <br/>2 – After Savery’s plate (Dordrecht: Savery, 1657)."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

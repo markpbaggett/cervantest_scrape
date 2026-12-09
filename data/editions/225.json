@@ -1,0 +1,269 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=39&orderBy=1",
+  "listing_page": 39,
+  "listing_position": 775,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=225&orderBy=1&page=1",
+  "gallery_image_count": 7
+ },
+ "edition_id": "225",
+ "fields": {
+  "Year": "1922",
+  "Place": "New York",
+  "Publisher": "The Hampton Publishing Company",
+  "Title": "The Story of Don Quixote",
+  "Author": "A. Paulson and Clayton Edwards",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "d. Children's Editions",
+  "References": "LC552",
+  "Library": "TAMU",
+  "Illustrations": "Illustrated front cover and four chapter illustrations in color designed by Florence Choate and Elizabeth Curtis.",
+  "Description": "Text abridged and adapted for young readers."
+ },
+ "fields_html": {
+  "Year": "<b>1922</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/225/1922-NewYork-Hampton-01-003-t.jpg\" target=\"_blank\">\n<i>The Story of Don Quixote </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/225/1922-NewYork-Hampton-01-003-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=225&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/225.gif"
+ },
+ "edition_key": "225",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1922-NewYork-Hampton-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/225/1922-NewYork-Hampton-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/225/1922-NewYork-Hampton-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/225/1922-NewYork-Hampton-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=225&image=1922-NewYork-Hampton-01-001-c.jpg"
+   },
+   "fields": {
+    "Image": "1922-NewYork-Hampton-01-001-c",
+    "Illustration No.": "1",
+    "Illustrator": "Elizabeth Curtis",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE STORY OF DON QUIXOTE",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ and SP enter Sierra Morena\n23.3 Finding of suitcase",
+    "Illustration Type": "Front cover",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Front cover",
+    "Image Dimension": "224 x 160",
+    "Page Dimension": "236 x 180",
+    "Commentary": "In Sierra Morena, don Quixote and Sancho find a suitcase (Cardenio's portmanteau); while don Quixote reads Cardenio's travel book, Sancho finds a bag with some coins.\nThe scene tries to be \"Spanish\" (notice Sancho's clothes), but the result is too folkloristic.\nThe illustration has been resolved with a pleasant style, with pastel coloring.\nAlso with a ornamental frame with chivalry books and arms (lances, helmets, shield...).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#320\">Elizabeth Curtis</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ and SP enter Sierra Morena<br/>23.3 Finding of suitcase<br/>",
+    "Illustration Type": "Front cover<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "In Sierra Morena, don Quixote and Sancho find a suitcase (Cardenio's portmanteau); while don Quixote reads Cardenio's travel book, Sancho finds a bag with some coins. <br/>The scene tries to be \"Spanish\" (notice Sancho's clothes), but the result is too folkloristic. <br/>The illustration has been resolved with a pleasant style, with pastel coloring. <br/>Also with a ornamental frame with chivalry books and arms (lances, helmets, shield...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1922-NewYork-Hampton-01-002-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/225/1922-NewYork-Hampton-01-002-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/225/1922-NewYork-Hampton-01-002-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/225/1922-NewYork-Hampton-01-002-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=225&image=1922-NewYork-Hampton-01-002-f.jpg"
+   },
+   "fields": {
+    "Image": "1922-NewYork-Hampton-01-002-f",
+    "Illustration No.": "1",
+    "Illustrator": "Elizabeth Curtis",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'DON QUIXOTE INSISTED THAT THE BOAT HAD BEEN SENT BY MAGIC TO FETCH HIM TO SOME GREAT KNIGHT.'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "157 x 120",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Don Quixote and Sancho in a boat in river Ebro; don Quixote stands while Sancho remains sat and upset.\nWell-known scene; resolved without too much expressivity.\nRemarkable coloring (sunset light).",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#320\">Elizabeth Curtis</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho in a boat in river Ebro; don Quixote stands while Sancho remains sat and upset. <br/>Well-known scene; resolved without too much expressivity. <br/>Remarkable coloring (sunset light)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1922-NewYork-Hampton-01-003-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/225/1922-NewYork-Hampton-01-003-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/225/1922-NewYork-Hampton-01-003-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/225/1922-NewYork-Hampton-01-003-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=225&image=1922-NewYork-Hampton-01-003-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1922-NewYork-Hampton-01-004-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/225/1922-NewYork-Hampton-01-004-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/225/1922-NewYork-Hampton-01-004-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/225/1922-NewYork-Hampton-01-004-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=225&image=1922-NewYork-Hampton-01-004-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1922-NewYork-Hampton-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/225/1922-NewYork-Hampton-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/225/1922-NewYork-Hampton-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/225/1922-NewYork-Hampton-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=225&image=1922-NewYork-Hampton-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1922-NewYork-Hampton-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Florence Choate (?) Elizabeth Curtis (?)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'SLASHING RIGHT AND LEFT, DREAMING THAT HE HAD ENCOUNTERED THE GIANT ENEMY.'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 94",
+    "Image Dimension": "164 x 120",
+    "Page Dimension": "236 x 180",
+    "Commentary": "At Juan Palomeque's inn, the innkeeper (and his wife?) discovers don Quixote attacking some wineskins with his sword; accurate to Cervantes' text, he is wearing only his shirt and has wrapped his arm in a blanket.\nWell-known scene, resolved without great novelty.\nRemarkable coloring, good use of light and shadow contrast.\nThe illustration tries to be \"Spanish\", but the result is folkloristic.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "At Juan Palomeque's inn, the innkeeper (and his wife?) discovers don Quixote attacking some wineskins with his sword; accurate to Cervantes' text, he is wearing only his shirt and has wrapped his arm in a blanket. <br/>Well-known scene, resolved without great novelty. <br/>Remarkable coloring, good use of light and shadow contrast. <br/>The illustration tries to be \"Spanish\", but the result is folkloristic."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1922-NewYork-Hampton-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/225/1922-NewYork-Hampton-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/225/1922-NewYork-Hampton-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/225/1922-NewYork-Hampton-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=225&image=1922-NewYork-Hampton-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1922-NewYork-Hampton-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Florence Choate",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'HE PRAYED THAT HE SHOULD NOT BE LEFT TO PERISH IN THE CAGE.'",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 46",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 132",
+    "Image Dimension": "160 x 118",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Don Quixote \"enchanted\" into a cage on an ox-cart; Sancho, after listening to his master's pray (not be left to perish in the cage before the fulfilment of the prophecy about Dulcinea's disenchantment) will kiss his hands.\nDon Quixote's figure lacks any kind of expression (faraway look; madness?); he is wearing the barber basin (Mambrino's helmet).\nSancho's figure is folkloristic.\nRemarkable coloring, quite impressionist.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#319\">Florence Choate</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "46.3 DQ “enchanted” in oxcart (carreta, jaula)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote \"enchanted\" into a cage on an ox-cart; Sancho, after listening to his master's pray (not be left to perish in the cage before the fulfilment of the prophecy about Dulcinea's disenchantment) will kiss his hands. <br/>Don Quixote's figure lacks any kind of expression (faraway look; madness?); he is wearing the barber basin (Mambrino's helmet). <br/>Sancho's figure is folkloristic. <br/>Remarkable coloring, quite impressionist."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1922-NewYork-Hampton-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/225/1922-NewYork-Hampton-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/225/1922-NewYork-Hampton-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/225/1922-NewYork-Hampton-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=225&image=1922-NewYork-Hampton-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1922-NewYork-Hampton-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Elizabeth Curtis",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'WITH EACH LASH HE GAVE OUT THE MOST HEARTRENDING CRIES.'",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 71",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 334",
+    "Image Dimension": "158 x 120",
+    "Page Dimension": "236 x 180",
+    "Commentary": "Sancho whipping himself hidden among some trees while don Quixote counts the lashes.\nWell-known scene, with little novelty.\nSancho's figure has not been resolved well, he lacks naturalism; folkloristic image.\nRemarkable coloring, quite impressionist.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#320\">Elizabeth Curtis</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "71.1 SP accepts to give himself lashes for money to disenchant Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho whipping himself hidden among some trees while don Quixote counts the lashes. <br/>Well-known scene, with little novelty. <br/>Sancho's figure has not been resolved well, he lacks naturalism; folkloristic image. <br/>Remarkable coloring, quite impressionist."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

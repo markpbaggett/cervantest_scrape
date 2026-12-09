@@ -1,0 +1,895 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=45&orderBy=1",
+  "listing_page": 45,
+  "listing_position": 893,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=514&orderBy=1&page=1",
+  "gallery_image_count": 22
+ },
+ "edition_id": "514",
+ "fields": {
+  "Year": "c1940",
+  "Place": "Barcelona",
+  "Publisher": "Biblioteca Central de la Diputación de Barcelona",
+  "Title": "Retratos de Cervantes",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "SPA",
+  "Vol.": "2",
+  "Size": "12mo",
+  "Index": "f. Albums and Engravings",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains two series of 10 black and white postcards, each with portraits of Cervantes by (series I) anonymous (1705), William Kent, Jacob Folkema, James Hulett, Alonso del Arco, José del Castillo, Gregorio Ferro, Louis Choquet, Achille Jacques Jean Devéria, and Diego de Velázquez (attributed), and (series II) anonymous (1868), Rossend Nobas i Ballbé, Ramón Puiggarí, G. Gómez, Bartolomé Maura y Montaner, anonymous (1854), Célestin François Nanteuil-Leboeuf, Luis Madrazo y Kuntz, Eusebio Zarza, and Cano (after Francisco Pacheco).",
+  "Description": "Each series has its own folded covers."
+ },
+ "fields_html": {
+  "Year": "<b>c1940</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-01-001-t.jpg\" target=\"_blank\">\n<i>Retratos de Cervantes</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=514&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/514.gif"
+ },
+ "edition_key": "514",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "c1940-Barcelona-Biblioteca-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-01-001-t.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-01-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "(reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie II",
+    "Page Number": "",
+    "Image Dimension": "125 x 83",
+    "Page Dimension": "145 x 96",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "c1940-Barcelona-Biblioteca-01-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-01-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-01-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-01-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-01-002.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-01-002",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Miguel de Cervantes Saavedra",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie I",
+    "Page Number": "1",
+    "Image Dimension": "118 x 62",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes writing seated at a table and inspired by the genie of Literature (giving Cervantes a quill).",
+    "Notes": "1 - Process reproduction of portrait published in Nouvelles edition Amsterdam: Marc-Antoine, 1705.\n2 - Cushing owns a copy of this original engraving in Nouvelles edition Amsterdam: Chez N. Etienne Lucas, 1720, and Nouvelles edition Paris: Pierre Witte, 1723."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Notes": "1 - Process reproduction of portrait published in <i>Nouvelles</i> edition Amsterdam: Marc-Antoine, 1705. <br/>2 - Cushing owns a copy of this original engraving in <i>Nouvelles</i> edition Amsterdam: Chez N. Etienne Lucas, 1720, and <i>Nouvelles</i> edition Paris: Pierre Witte, 1723."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "c1940-Barcelona-Biblioteca-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-01-003.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "William Kent",
+    "Engraver": "George Vertue (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "RETRATO DE CERVANTES DE SAAVEDRA POR EL MISMO.",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie I",
+    "Page Number": "2",
+    "Image Dimension": "125 x 90",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait as a writer (holding a quill, at his library...) and as a soldier (helmet and sword on the wall).\nIn the background, Don Quixote and Sancho Panza represented in an ambiguous way. Are they real? (in a window) or fictitious? (in a painting).",
+    "Notes": "1 - Process reproduction of portrait published in London: Tonson, 1738."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#109\">William Kent</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait as a writer (holding a quill, at his library...) and as a soldier (helmet and sword on the wall). <br/>In the background, Don Quixote and Sancho Panza represented in an ambiguous way. Are they real? (in a window) or fictitious? (in a painting)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "c1940-Barcelona-Biblioteca-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-01-004.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Jacob Folkema",
+    "Engraver": "Jacob Folkema (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "RETRATO DE CERVANTES DE SAAVEDRA POR EL MISMO.",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie I",
+    "Page Number": "3",
+    "Image Dimension": "125 x 80",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait sat at a table, holding a quill and writing.\nIn the background, a library with books behind a curtain.\nDrawing and engraving are quite acceptable, although the image results forced (notice the right hand, the face...).",
+    "Notes": "1 - Process reproduction of portrait published in Novelas Ejemplares edition Haya: Neaulme, 1739.\n2 - Cushing owns a copy of the original engraving."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#227\">Jacob Folkema</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait sat at a table, holding a quill and writing. <br/>In the background, a library with books behind a curtain. <br/>Drawing and engraving are quite acceptable, although the image results forced (notice the right hand, the face...).",
+    "Notes": "1 - Process reproduction of portrait published in <i>Novelas Ejemplares</i> edition Haya: Neaulme, 1739. <br/>2 - Cushing owns a copy of the original engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "c1940-Barcelona-Biblioteca-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-01-005.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "James Hulett (after Jacob Folkema)",
+    "Engraver": "James Hulett (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie I",
+    "Page Number": "4",
+    "Image Dimension": "123 x 80",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait sat at a table, holding a quill and writing.\nThe author has been represented completly one-handed.\nIn the background, a library with books behind a curtain.\nDrawing and engraving are quite acceptable, although the image results forced (notice the right hand, the face...).",
+    "Notes": "1 - Process reproduction of portrait published in Instructive and Intertailing Novels edition London: Nourse, 1742.\n2 - Jacob Folkema engraved this portrait in 1739 for an edition of the Novelas Ejemplares, but he represented Cervantes with both hands."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait sat at a table, holding a quill and writing. <br/>The author has been represented completly one-handed. <br/>In the background, a library with books behind a curtain. <br/>Drawing and engraving are quite acceptable, although the image results forced (notice the right hand, the face...).",
+    "Notes": "1 - Process reproduction of portrait published in <i>Instructive and Intertailing Novels</i> edition London: Nourse, 1742. <br/>2 - Jacob Folkema engraved this portrait in 1739 for an edition of the <i>Novelas Ejemplares</i>, but he represented Cervantes with both hands."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "c1940-Barcelona-Biblioteca-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-01-006.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Alonso del Arco",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie I",
+    "Page Number": "5",
+    "Image Dimension": "125 x 88",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Reproduction of painting attributed to Alonso del Arco (donated by the Count of Aguilar to the Spanish Royal Academy; maybe a copy of some painting done during Cervantes' life but probably a fake).",
+    "Notes": "1 - It was used for Cervantes' portrait by José del Castillo for Madrid: Ibarra, 1780."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "c1940-Barcelona-Biblioteca-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-01-007.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "José del Castillo",
+    "Engraver": "Manuel Salvador Carmona (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "MIGUEL DE CERVANTES SAAVEDRA",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie I",
+    "Page Number": "6",
+    "Image Dimension": "125 x 83",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait in an oval frame surrounded by garlands and a laurel wreath.\nUnderneath, usual iconographic elements: sword and shield (Cervantes as a soldier); comedy mask, lyre, flute, quill, Don Quixote, La Galatea, Persiles, Sonetos and Novelas ejemplares (Cervantes as a poet and a writer).\nPortrait based on an oil canvas attributed to Alonso del Arco (maybe a copy after the original by Jáuregui or Pacheco done during Cervantes' life).\nThe Spanish Royal Academy obtained this portrait from the honorific academician Count of Águila (Sevilla).\nIn \"Prólogo de la Academia\" (XIX and XX), it is described how this portrait was found and how it looks like the portrait designed by William Kent (London: Tonson, 1738).\nDrawing and engraving of great quality.\nDetailed portrait; image with dignity.",
+    "Notes": "1 - Process reproduction of portrait published in Madrid: Ibarra, 1780.\n2 - Cushing owns a copy of the original engraving."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#39\">José del Castillo</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait in an oval frame surrounded by garlands and a laurel wreath. <br/>Underneath, usual iconographic elements: sword and shield (Cervantes as a soldier); comedy mask, lyre, flute, quill, <i>Don Quixote</i>, <i>La Galatea</i>, <i>Persiles</i>, <i>Sonetos</i> and <i>Novelas ejemplares</i> (Cervantes as a poet and a writer). <br/>Portrait based on an oil canvas attributed to Alonso del Arco (maybe a copy after the original by Jáuregui or Pacheco done during Cervantes' life). <br/>The Spanish Royal Academy obtained this portrait from the honorific academician Count of Águila (Sevilla). <br/>In \"Prólogo de la Academia\" (XIX and XX), it is described how this portrait was found and how it looks like the portrait designed by William Kent (London: Tonson, 1738). <br/>Drawing and engraving of great quality. <br/>Detailed portrait; image with dignity.",
+    "Notes": "1 - Process reproduction of portrait published in Madrid: Ibarra, 1780. <br/>2 - Cushing owns a copy of the original engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "c1940-Barcelona-Biblioteca-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-01-008.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Gregorio Ferro",
+    "Engraver": "Fernando Selma (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie I",
+    "Page Number": "7",
+    "Image Dimension": "125 x 90",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait standing and leaning his right arm on an open book.\nBased on José del Castillo's portrait for Madrid: Ibarra, 1780.",
+    "Notes": "1 - Process reproduction of portrait published in Retratos de los Españoles Ilustres, con un epítome de sus vidas edition Madrid: Imprenta Real, 1791."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#70\">Gregorio Ferro</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait standing and leaning his right arm on an open book. <br/>Based on José del Castillo's portrait for Madrid: Ibarra, 1780.",
+    "Notes": "1 - Process reproduction of portrait published in <i>Retratos de los Españoles Ilustres, con un epítome de sus vidas</i> edition Madrid: Imprenta Real, 1791."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "c1940-Barcelona-Biblioteca-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-01-009.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Louis Choquet",
+    "Engraver": "Suxinot (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "CERVANTES",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie I",
+    "Page Number": "8",
+    "Image Dimension": "110 x 73",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait in a frame with several symbols about his life as a soldier (sword, lance, shield), about pastoral literature (crook, basket, syrinx) and about Don Quixote (Cupid holding a jester scepter and a barber basin, a windmill).\nGood drawing and engraving.",
+    "Notes": "1 - Process reproduction of portrait published in Paris: Delongchamps, 1824.\n2 - Cushing owns a copy of this original engraving in Paris: Ledoyen, 1830.\n3 - \"... Choquet, al dibujar la imagen del autor del Quijote, pinta, sin saberlo, bajo la influencia de un ambiente que está a mil leguas de la tradición clásica. Ese Cervantes suyo, mucho más joven que los anteriores, con el pelo negrísimo y medio ensortijado, los ojos grandes y melancólicos, la tez casi negra y el bigote y la barba ralos y lacios, no tiene nada de europeo: es un personaje africano\" (Givanel 35)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#241\">Louis Choquet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait in a frame with several symbols about his life as a soldier (sword, lance, shield), about pastoral literature (crook, basket, syrinx) and about <i>Don Quixote</i> (Cupid holding a jester scepter and a barber basin, a windmill). <br/>Good drawing and engraving.",
+    "Notes": "1 - Process reproduction of portrait published in Paris: Delongchamps, 1824. <br/>2 - Cushing owns a copy of this original engraving in Paris: Ledoyen, 1830. <br/>3 - \"... Choquet, al dibujar la imagen del autor del Quijote, pinta, sin saberlo, bajo la influencia de un ambiente que está a mil leguas de la tradición clásica. Ese Cervantes suyo, mucho más joven que los anteriores, con el pelo negrísimo y medio ensortijado, los ojos grandes y melancólicos, la tez casi negra y el bigote y la barba ralos y lacios, no tiene nada de europeo: es un personaje africano\" (Givanel 35)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "c1940-Barcelona-Biblioteca-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-01-010.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Achille Jacques Jean Devéria",
+    "Engraver": "Lefêvre Jne. (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "CERVANTES.",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie I",
+    "Page Number": "9",
+    "Image Dimension": "110 x 80",
+    "Page Dimension": "145 x 96",
+    "Commentary": "According to Givanel, Devéria bases his Cervantes' portrait on Choquet's (Paris: Delongchamps, 1824), \"un hombre nacido más arriba del Loira\"; however, this portrait is still after Castillo's design (Madrid: Ibarra, 1780), and does not look like Cochet's too much.\nEngraving of great quality; well-drawn and shaded face.",
+    "Notes": "1 - Process reproduction of portrait published in Paris: Delongchamps, 1825.\n2 - Cushing owns an original copy of this engraving."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#57\">Achille Jacques Jean Devéria</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "According to Givanel, Devéria bases his Cervantes' portrait on Choquet's (Paris: Delongchamps, 1824), \"un hombre nacido más arriba del Loira\"; however, this portrait is still after Castillo's design (Madrid: Ibarra, 1780), and does not look like Cochet's too much. <br/>Engraving of great quality; well-drawn and shaded face.",
+    "Notes": "1 - Process reproduction of portrait published in Paris: Delongchamps, 1825. <br/>2 - Cushing owns an original copy of this engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "c1940-Barcelona-Biblioteca-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-01-011.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Diego de Velázquez (attributed)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie I",
+    "Page Number": "10",
+    "Image Dimension": "125 x 90",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait.\nProcess reproduction of an original oil painting attributed to Velázquez (copied after an original lost by Francisco Pacheco)(private collection).\nThe painting appeared in Switzerland around 1850.",
+    "Notes": "1 - Also reproduced in New York: Appleton, 1898; and Barcelona: Tasso, 1905."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait. <br/>Process reproduction of an original oil painting attributed to Velázquez (copied after an original lost by Francisco Pacheco)(private collection). <br/>The painting appeared in Switzerland around 1850."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "c1940-Barcelona-Biblioteca-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-02-001-t.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-02-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "(reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie II",
+    "Page Number": "",
+    "Image Dimension": "125 x 83",
+    "Page Dimension": "145 x 96",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "c1940-Barcelona-Biblioteca-02-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-02-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-02-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-02-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-02-002.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-02-002",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "J. Phillibrown (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra.",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie II",
+    "Page Number": "1",
+    "Image Dimension": "94 x 73",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait.\nFirst new important model of Cervantes different to Kent's (London: Tonson, 1738) or Castillo's (Madrid: Ibarra, 1780).\nThe quality of drawing and engraving is more than remarkable, masterly.",
+    "Notes": "1 - Process reproduction of portrait published in Philadelphia: J. B. Lippincott & Cº., 1868.\n2 - Cushing owns a copy of this original engraving in London: Daly, 1830.\n3 - \"Los consabidos datos que de sí mismo diera Cervantes figuran también aquí: frente despejada, nariz aguileña, boca pequeña, tez blanca, bigotes grandes, etc. Pero es evidente que el conocimiento de tales rasgos, por precisos que parezcan, no basta a impedir que el pintor, al querer fijarlos, nos dé algo mucho más parecido a lo que él mismo lleva inconscientemente dentro de sí, que a lo que andaba buscando fuera.\nEse Cervantes no es español, ni siquiera un hombre de su tiempo. Es un anglosajón hecho y derecho, y tiene todo el aire y la indumentaria de un personaje elisabetiano, tal como podría encarnalo y caracterizarlo un buen actor inglés o yankee de a mediados del siglo XIX. Un erudito español, Pérez de Guzmán, ha dicho de ese retrato, que «de puro ridículo, se hace interesante». No es exactamente eso. Si por ridículo se entiende que no se parece a Cervantes, lo mismo podría decirse, con probabilidad, de casi todos sus retratos, aun los más celebrados. Interesante sí lo es, porque, por estrafalario que parezca, nos da una excelente imagen de cómo no han podido menos que representarse a nuestro escritor gentes de otras razas y latitudes\" (Givanel 53-54)."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait. <br/>First new important model of Cervantes different to Kent's (London: Tonson, 1738) or Castillo's (Madrid: Ibarra, 1780). <br/>The quality of drawing and engraving is more than remarkable, masterly.",
+    "Notes": "1 - Process reproduction of portrait published in Philadelphia: J. B. Lippincott &amp; Cº., 1868. <br/>2 - Cushing owns a copy of this original engraving in London: Daly, 1830. <br/>3 - \"Los consabidos datos que de sí mismo diera Cervantes figuran también aquí: frente despejada, nariz aguileña, boca pequeña, tez blanca, bigotes grandes, etc. Pero es evidente que el conocimiento de tales rasgos, por precisos que parezcan, no basta a impedir que el pintor, al querer fijarlos, nos dé algo mucho más parecido a lo que él mismo lleva inconscientemente dentro de sí, que a lo que andaba buscando fuera. <br/>Ese Cervantes no es español, ni siquiera un hombre de su tiempo. Es un anglosajón hecho y derecho, y tiene todo el aire y la indumentaria de un personaje elisabetiano, tal como podría encarnalo y caracterizarlo un buen actor inglés o yankee de a mediados del siglo XIX. Un erudito español, Pérez de Guzmán, ha dicho de ese retrato, que «de puro ridículo, se hace interesante». No es exactamente eso. Si por ridículo se entiende que no se parece a Cervantes, lo mismo podría decirse, con probabilidad, de casi todos sus retratos, aun los más celebrados. Interesante sí lo es, porque, por estrafalario que parezca, nos da una excelente imagen de cómo no han podido menos que representarse a nuestro escritor gentes de otras razas y latitudes\" (Givanel 53-54)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "c1940-Barcelona-Biblioteca-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-02-003.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Rossend Nobas i Ballbé (sculptor)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie II",
+    "Page Number": "2",
+    "Image Dimension": "125 x 90",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' bust. It was awarded at the Universal Exhibition in Vienna (1873).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "c1940-Barcelona-Biblioteca-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-02-004.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Ramón Puiggarí",
+    "Engraver": "Traver (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "CERVANTES",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie II",
+    "Page Number": "3",
+    "Image Dimension": "125 x 90",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Portrait of Cervantes following Castillo's model (Madrid: Ibarra, 1780) with light changes.\nIn an ornamental frame with an oil lamp above and several symbols underneath in reference to Cervantes as a writer (book, quill, laurel branch...), a soldier (sword) and his imprisonment (chains, jar of water and bread...); same symbols used by Johannot (Paris: Dubochet, 1836-37).\nDrawing and engraving acceptable, but with little quality; cold and lacking expression.",
+    "Notes": "1 - Process reproduction of portrait published in Barcelona: L. Obradors & P. Sulé, 1876.\n2 - Cushing owns a copy of this original engraving; also in Barcelona: Manero, 1882."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#427\">Ramón Puiggarí</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Portrait of Cervantes following Castillo's model (Madrid: Ibarra, 1780) with light changes. <br/>In an ornamental frame with an oil lamp above and several symbols underneath in reference to Cervantes as a writer (book, quill, laurel branch...), a soldier (sword) and his imprisonment (chains, jar of water and bread...); same symbols used by Johannot (Paris: Dubochet, 1836-37). <br/>Drawing and engraving acceptable, but with little quality; cold and lacking expression.",
+    "Notes": "1 - Process reproduction of portrait published in Barcelona: L. Obradors &amp; P. Sulé, 1876. <br/>2 - Cushing owns a copy of this original engraving; also in Barcelona: Manero, 1882."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "c1940-Barcelona-Biblioteca-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-02-005.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "G. Gómez",
+    "Engraver": "G. Gómez (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie II",
+    "Page Number": "4",
+    "Image Dimension": "125 x 83",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait.",
+    "Notes": "1 - Process reproduction of portrait published in Novelas Ejemplares edition Valencia: Terraza y Aliena, 1877."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Notes": "1 - Process reproduction of portrait published in <i>Novelas Ejemplares</i> edition Valencia: Terraza y Aliena, 1877."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "c1940-Barcelona-Biblioteca-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-02-006.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Bartolomé Maura y Montaner",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie II",
+    "Page Number": "5",
+    "Image Dimension": "125 x 90",
+    "Page Dimension": "145 x 96",
+    "Commentary": "This Cervantes' portrait, not only physiognomic but psychological too, was designed and etched by Maura in 1879.",
+    "Notes": "1 - Process reproduction of portrait published in Barcelona: Montaner y Simón, 1880.\n2 - Cushing owns a copy of this original illustration.\n3 - \"... este retrato de Bartolomé Maura, tan nuevo y tan desconcertante, representa eso: el descubrimiento de la melancolía de Cervantes, de la insondable ruina de su propia vida. Es un Cervantes que mira con esos ojos de piedad, con que le estaban ahora contemplando a él por primera vez [...]. El de Bartolomé Maura es el último de los retratos cervantinos interesantes, debidos a la interpretación personal de algún artista español, en el siglo XIX\" (GG64-66)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#131\">Bartolomé Maura y Montaner</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Notes": "1 - Process reproduction of portrait published in Barcelona: Montaner y Simón, 1880. <br/>2 - Cushing owns a copy of this original illustration. <br/>3 - \"... este retrato de Bartolomé Maura, tan nuevo y tan desconcertante, representa eso: el descubrimiento de la melancolía de Cervantes, de la insondable ruina de su propia vida. Es un Cervantes que mira con esos ojos de piedad, con que le estaban ahora contemplando a él por primera vez [...]. El de Bartolomé Maura es el último de los retratos cervantinos interesantes, debidos a la interpretación personal de algún artista español, en el siglo XIX\" (GG64-66)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "c1940-Barcelona-Biblioteca-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-02-007.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "MIGUEL DE CERVANTES SAAVEDRA",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie II",
+    "Page Number": "6",
+    "Image Dimension": "125 x 90 (complete title page)",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait in an oval frame.",
+    "Notes": "1 - Process reproduction of portrait published in The Wanderings of Persiles and Sigismunda edition London: Cundall, 1854."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Notes": "1 - Process reproduction of portrait published in <i>The Wanderings of Persiles and Sigismunda</i> edition London: Cundall, 1854."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "c1940-Barcelona-Biblioteca-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-02-008.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Célestin François Nanteuil-Leboeuf",
+    "Engraver": "",
+    "Lithographer": "Martínez (reproduced by process)",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie II",
+    "Page Number": "7",
+    "Image Dimension": "125 x 90",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait, standing, wearing a sword and holding the manuscript of Don Quixote; behind him, the winged allegory of Literature genie.",
+    "Notes": "1 - Process reproduction of portrait published in a portfolio (Madrid: Martínez, n/d)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#145\">Célestin François Nanteuil-Leboeuf</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait, standing, wearing a sword and holding the manuscript of <i>Don Quixote</i>; behind him, the winged allegory of Literature genie."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "c1940-Barcelona-Biblioteca-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-02-009.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-02-009",
+    "Illustration No.": "1",
+    "Illustrator": "Luis Madrazo y Kuntz",
+    "Engraver": "Pedro Hortigosa (reproduced by process)",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie II",
+    "Page Number": "8",
+    "Image Dimension": "120 x 92",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait originally designed by Madrazo, not based in previous models.",
+    "Notes": "1 - Process reproduction of portrait published in Barcelona: Gorchs, 1859.\n2 - Cushing owns an original copy of this engraving.\n3 - Also in Barcelona: Espasa, 1880; Zaragoza; Tipografía Comas, 1885; Barcelona: Centro Editorial Artístico de Miguel Segui, 1898; and Barcelona: Casa Editorial Maucci, 1901."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#124\">Luis Madrazo y Kuntz</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Notes": "1 - Process reproduction of portrait published in Barcelona: Gorchs, 1859. <br/>2 - Cushing owns an original copy of this engraving. <br/>3 - Also in Barcelona: Espasa, 1880; Zaragoza; Tipografía Comas, 1885; Barcelona: Centro Editorial Artístico de Miguel Segui, 1898; and Barcelona: Casa Editorial Maucci, 1901."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "c1940-Barcelona-Biblioteca-02-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-02-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-02-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-02-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-02-010.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-02-010",
+    "Illustration No.": "1",
+    "Illustrator": "Eusebio Zarza",
+    "Engraver": "",
+    "Lithographer": "Unknown (reproduced by process)",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie II",
+    "Page Number": "9",
+    "Image Dimension": "122 x 90",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait.\nAlthough it is an original design, it reminds previous portraits.",
+    "Notes": "1 - Process reproduction of original lithograph published in mid-19th century."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#410\">Eusebio Zarza</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait. <br/>Although it is an original design, it reminds previous portraits."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "c1940-Barcelona-Biblioteca-02-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/514/c1940-Barcelona-Biblioteca-02-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/514/c1940-Barcelona-Biblioteca-02-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/514/c1940-Barcelona-Biblioteca-02-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=514&image=c1940-Barcelona-Biblioteca-02-011.jpg"
+   },
+   "fields": {
+    "Image": "c1940-Barcelona-Biblioteca-02-011",
+    "Illustration No.": "1",
+    "Illustrator": "Cano (after Francisco Pacheco)",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Miguel de Cervantes Saavedra",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "Serie II",
+    "Page Number": "10",
+    "Image Dimension": "105 x 90",
+    "Page Dimension": "145 x 96",
+    "Commentary": "Cervantes' portrait as supposedly it appears in Francisco Pacheco's painting San Pedro Nolasco en uno de los pasos de su vida (detail of the boatman).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Cervantes' portrait as supposedly it appears in Francisco Pacheco's painting <i>San Pedro Nolasco en uno de los pasos de su vida</i> (detail of the boatman)."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

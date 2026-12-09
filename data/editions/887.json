@@ -1,0 +1,91 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=3&orderBy=1",
+  "listing_page": 3,
+  "listing_position": 50,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=887&orderBy=1&page=1",
+  "gallery_image_count": 4
+ },
+ "edition_id": "887",
+ "fields": {
+  "Year": "1677-1678",
+  "Place": "Paris",
+  "Publisher": "Claude Barbin",
+  "Title": "Histoire de l'admirable Don Quichotte de la Manche",
+  "Author": "",
+  "Translator": "Filleau de Saint-Martin",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "4",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "S523; P52703",
+  "Library": "TAMU",
+  "Illustrations": "This edition is not illustrated.",
+  "Description": "First edition of Filleau de St. Martin's translation. Eliminates Dedications, Prologues, and Preliminary poetry. Cushing has volumes II and III."
+ },
+ "fields_html": {
+  "Year": "<b>1677-1678</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/887/1678 Paris Barbin-02-001-t.jpg\" target=\"_blank\">\n<i>Histoire de l'admirable Don Quichotte de la Manche</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/887/1678 Paris Barbin-02-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=887&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/887.gif"
+ },
+ "edition_key": "887",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1678 Paris Barbin-02-001-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/887/1678%20Paris%20Barbin-02-001-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/887/1678%20Paris%20Barbin-02-001-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/887/1678%20Paris%20Barbin-02-001-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=887&image=1678%20Paris%20Barbin-02-001-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1678 Paris Barbin-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/887/1678%20Paris%20Barbin-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/887/1678%20Paris%20Barbin-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/887/1678%20Paris%20Barbin-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=887&image=1678%20Paris%20Barbin-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1678 Paris Barbin-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/887/1678%20Paris%20Barbin-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/887/1678%20Paris%20Barbin-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/887/1678%20Paris%20Barbin-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=887&image=1678%20Paris%20Barbin-03-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1678 Paris Barbin-03-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/887/1678%20Paris%20Barbin-03-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/887/1678%20Paris%20Barbin-03-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/887/1678%20Paris%20Barbin-03-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=887&image=1678%20Paris%20Barbin-03-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

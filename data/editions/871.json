@@ -1,0 +1,66 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=17&orderBy=1",
+  "listing_page": 17,
+  "listing_position": 331,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=871&orderBy=1&page=1",
+  "gallery_image_count": 2
+ },
+ "edition_id": "871",
+ "fields": {
+  "Year": "1827",
+  "Place": "Philadelphia",
+  "Publisher": "Freeman Scott",
+  "Title": "Paul and Virginia . . . to which is added Adventures of Don Quixote, and his humorous squire, Sancho Pancha [sic]",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "16mo",
+  "Index": "d. Children's Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "",
+  "Description": "Rare early American abridged juvenile version of Don Quixote after similar 1823 text published by W. Borradaile. Lacks last page."
+ },
+ "fields_html": {
+  "Year": "<b>1827</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/871/1827 Philadelphia Scott-01-001-t.jpg\" target=\"_blank\">\n<i>Paul and Virginia . . . to which is added Adventures of Don Quixote, and his humorous squire, Sancho Pancha [sic]</i></a>",
+  "Description": "Rare early American abridged juvenile version of <i>Don Quixote</i> after similar 1823 text published by W. Borradaile. Lacks last page."
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/871/1827 Philadelphia Scott-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=871&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/871.gif"
+ },
+ "edition_key": "871",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1827 Philadelphia Scott-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/871/1827%20Philadelphia%20Scott-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/871/1827%20Philadelphia%20Scott-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/871/1827%20Philadelphia%20Scott-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=871&image=1827%20Philadelphia%20Scott-01-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1827 Philadelphia Scott-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/871/1827%20Philadelphia%20Scott-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/871/1827%20Philadelphia%20Scott-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/871/1827%20Philadelphia%20Scott-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=871&image=1827%20Philadelphia%20Scott-01-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

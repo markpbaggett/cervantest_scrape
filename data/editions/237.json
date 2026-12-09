@@ -1,0 +1,2370 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=42&orderBy=1",
+  "listing_page": 42,
+  "listing_position": 833,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=237&orderBy=1&page=1",
+  "gallery_image_count": 59
+ },
+ "edition_id": "237",
+ "fields": {
+  "Year": "1930",
+  "Place": "Barcelona",
+  "Publisher": "Salvat y Cia.",
+  "Title": "El ingenioso hidalgo Don Quijote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "C. Vázquez",
+  "Lang.": "SPA",
+  "Vol.": "2",
+  "Size": "4to",
+  "Index": "b. Editions",
+  "References": "S315; P52333; BN379",
+  "Library": "TAMU",
+  "Illustrations": "Illustrated with a selection of 54 chapter illustrations by Daniel Urrabieta Vierge (first published in NY: Charles Scribner's Sons, 1906, and London: T. Fisher Unwin, 1906-07), and a frontispiece by Josep Triadó i Mayol. The prologue is by Carlos Vázquez.",
+  "Description": "This is the second edition; first published in 1916."
+ },
+ "fields_html": {
+  "Year": "<b>1930</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-002-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo Don Quijote de la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=237&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/237.gif"
+ },
+ "edition_key": "237",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1930-Barcelona-Salvat-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "Josep Triadó i Mayol",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Frontispiece in honor of Cervantes and Vierge",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "Prev. to title page",
+    "Image Dimension": "210 x 150",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Architectural frontispiece with Cervantes' portrait (by Jáuregui) and Vierge's photography.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#664\">Josep Triadó i Mayol</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1930-Barcelona-Salvat-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1930-Barcelona-Salvat-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1930-Barcelona-Salvat-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote se enfrascó tanto en su lectura, que se le pasaban las noches leyendo de claro en claro, y los días de turbio en turbio...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 26",
+    "Image Dimension": "155 x 110",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Alonso Quijano/don Quixote reading books of chivalry in his library at night by the light of an oil lamp.\nVierge's style is absolutely masterly; his figures are detailed and real, full of life; notice don Quixote's expression; also the setting, carefully-done with short and fine drawing lines that look like etching.\nNotice also the perfect use of light and shadow, halftones and shading. Usual in Vierge's illustrations, a black element creates a very remarkable contrast.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07.\n2 - \"Es una de las más bellas representaciones que jamás se hayan hecho de esta escena, tratada hasta la saciedad. El pobre hidalgo está como arrobado, realmente fuera del mundo, en medio de sus librotes; parecen éstos llenos de misteriosa vida, como un ajado tropel de murciélagos prestos a revolotear a la luz del velón, que proyecta sobre las apretadas ringleras la fantástica sombra del loco. El buril del artista, en su mariposeo leve sobre la plancha de acero, va asestando certeros toques, a centenares, a millares; y de ese cúmulo de febriles puntadas surge la imagen quijotesca, con un temblor de aparición. Desde los tiempos de Goya, Urrabieta es el primer español que rompe de nuevo con la tradición indígena. ¿Será porque el artista vivía expatriado?\" (Givanel 287-288)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Alonso Quijano/don Quixote reading books of chivalry in his library at night by the light of an oil lamp. <br/>Vierge's style is absolutely masterly; his figures are detailed and real, full of life; notice don Quixote's expression; also the setting, carefully-done with short and fine drawing lines that look like etching. <br/>Notice also the perfect use of light and shadow, halftones and shading. Usual in Vierge's illustrations, a black element creates a very remarkable contrast.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07. <br/>2 - \"Es una de las más bellas representaciones que jamás se hayan hecho de esta escena, tratada hasta la saciedad. El pobre hidalgo está como arrobado, realmente fuera del mundo, en medio de sus librotes; parecen éstos llenos de misteriosa vida, como un ajado tropel de murciélagos prestos a revolotear a la luz del velón, que proyecta sobre las apretadas ringleras la fantástica sombra del loco. El buril del artista, en su mariposeo leve sobre la plancha de acero, va asestando certeros toques, a centenares, a millares; y de ese cúmulo de febriles puntadas surge la imagen quijotesca, con un temblor de aparición. Desde los tiempos de Goya, Urrabieta es el primer español que rompe de nuevo con la tradición indígena. ¿Será porque el artista vivía expatriado?\" (Givanel 287-288)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1930-Barcelona-Salvat-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "El ventero, que vió a su húesped a sus pies, y oyó semejantes razones, estaba confuso mirándole...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 DQ at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 36",
+    "Image Dimension": "155 x 110",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote, knelt, asking the innkeeper to knight him.\nVierge's style is absolutely masterly; his figures are detailed and real; also the setting, carefully-done and based on real places from La Mancha.\nNotice also the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 DQ at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, knelt, asking the innkeeper to knight him. <br/>Vierge's style is absolutely masterly; his figures are detailed and real; also the setting, carefully-done and based on real places from La Mancha. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1930-Barcelona-Salvat-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "La del alba sería cuando don Quijote salió de la venta...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.1 DQ leaves inn; on the road in search of adventures",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 42",
+    "Image Dimension": "142 x 117",
+    "Page Dimension": "290 x 200",
+    "Commentary": "The innkeeper bids farewell to don Quixote, already mounted on Rocinante to leave the inn; inside the inn, the party girls.\nVierge's style is absolutely masterly; carefully-done and perfectly-drawn figures.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.1 DQ leaves inn; on the road in search of adventures<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The innkeeper bids farewell to don Quixote, already mounted on Rocinante to leave the inn; inside the inn, the party girls. <br/>Vierge's style is absolutely masterly; carefully-done and perfectly-drawn figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1930-Barcelona-Salvat-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "-Abran vuestras mercedes al señor Valdovinos y al señor marqués de Mantua...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 5",
+    "Subject": "5.2 DQ rescued by Pedro Alonso\n5.3 DQ returns home",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 50",
+    "Image Dimension": "156 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote returns to his house taken by Pedro Alonso on his donkey; Rocinante follows them carrying don Quixote's arms.\nVierge's style is absolutely masterly; his figures are detailed and real, but also comical, notice don Quixote; also the setting, carefully-done and based on real places from La Mancha.\nNotice also the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.2 DQ rescued by Pedro Alonso<br/>5.3 DQ returns home<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote returns to his house taken by Pedro Alonso on his donkey; Rocinante follows them carrying don Quixote's arms. <br/>Vierge's style is absolutely masterly; his figures are detailed and real, but also comical, notice don Quixote; also the setting, carefully-done and based on real places from La Mancha. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1930-Barcelona-Salvat-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "-Tome vuestra merced, señor licenciado; rocíe este aposento...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 6",
+    "Subject": "6.2 Scrutiny of DQ’s library",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 52",
+    "Image Dimension": "170 x 115",
+    "Page Dimension": "290 x 200",
+    "Commentary": "The housekeeper, holding a holy-water pot and a splinkler, asks the priest to exorcise don Quixote's library for fear of the enchanters of the books.\nAlso in the scene the niece and the barber.\nVierge's style is absolutely masterly; his figures are detailed and real, full of life; also the setting, carefully-done.\nNotice also the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "6.2 Scrutiny of DQ’s library<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The housekeeper, holding a holy-water pot and a splinkler, asks the priest to exorcise don Quixote's library for fear of the enchanters of the books. <br/>Also in the scene the niece and the barber. <br/>Vierge's style is absolutely masterly; his figures are detailed and real, full of life; also the setting, carefully-done. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1930-Barcelona-Salvat-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Hízolo el ama con mucho contento y el bueno de Esplandián fué volando al corral...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 6",
+    "Subject": "6.2 Scrutiny of DQ’s library",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 56",
+    "Image Dimension": "200 x 100",
+    "Page Dimension": "290 x 200",
+    "Commentary": "The housekeeper throwing some of don Quixote's chivalry books through the window to the courtyard to be burnt.\nVierge's style is absolutely masterly; his figures are detailed and real; also the setting and composition, carefully-done.\nNotice also the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "6.2 Scrutiny of DQ’s library<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The housekeeper throwing some of don Quixote's chivalry books through the window to the courtyard to be burnt. <br/>Vierge's style is absolutely masterly; his figures are detailed and real; also the setting and composition, carefully-done. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1930-Barcelona-Salvat-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Espantable aventura de los molinos de viento.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 70",
+    "Image Dimension": "170 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Attacking a windmill, don Quixote and Rocinante are hit and lifted by the sail; Sancho, afraid, observes the scene from the background.\nWell-known scene.\nThe illustration, with don Quixote and Rocinante lifted into the air by the sail, is exaggerated, but quite effective.\nVierge's style is absolutely masterly; carefully-done setting based on real places from La Mancha.\nNotice also the perfect use of shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Attacking a windmill, don Quixote and Rocinante are hit and lifted by the sail; Sancho, afraid, observes the scene from the background. <br/>Well-known scene. <br/>The illustration, with don Quixote and Rocinante lifted into the air by the sail, is exaggerated, but quite effective. <br/>Vierge's style is absolutely masterly; carefully-done setting based on real places from La Mancha. <br/>Notice also the perfect use of shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1930-Barcelona-Salvat-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Puestas y levantadas en alto las cortadoras espadas de los dos valerosos y enojados combatientes...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.4 Adventure with the Basque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 80",
+    "Image Dimension": "155 x 110",
+    "Page Dimension": "290 x 200",
+    "Commentary": "In the center of the composition, don Quixote fighting with a Basque (Biscayan); accurate to Cervantes' text, the Basque protects himself with a cushion.\nAround them, observing the scene, a pair of ladies in a coach, their lackeys and Sancho, knelt in the background (left).\nVierge's style is absolutely masterly; his figures are detailed and real, full of life; remarkable composition too.\nNotice also the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.4 Adventure with the Basque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In the center of the composition, don Quixote fighting with a Basque (Biscayan); accurate to Cervantes' text, the Basque protects himself with a cushion. <br/>Around them, observing the scene, a pair of ladies in a coach, their lackeys and Sancho, knelt in the background (left). <br/>Vierge's style is absolutely masterly; his figures are detailed and real, full of life; remarkable composition too. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1930-Barcelona-Salvat-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-012.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-012",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "-Señor, yo soy hombre pacífico, manso, sosegado...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.3 DQ and SP dialogue about adventures",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 122",
+    "Image Dimension": "160 x 112",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Sancho Panza with his donkey; excellent portrait of both; dialogue after the adventure with the Yangüeses.\nVierge's style is absolutely masterly; his figures are detailed and real, full of life.\nNotice also the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.3 DQ and SP dialogue about adventures<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho Panza with his donkey; excellent portrait of both; dialogue after the adventure with the Yangüeses. <br/>Vierge's style is absolutely masterly; his figures are detailed and real, full of life. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1930-Barcelona-Salvat-01-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-013.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-013",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "-¡Ténganse a la justicia! ¡Ténganse a la Santa Hermanda!",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 16",
+    "Subject": "16.2 Episode of Maritornes\n16.3 DQ fights with muleteer",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 134",
+    "Image Dimension": "160 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "At Juan Palomeque's inn, an officer of the Holy Brotherhood enters don Quixote's room and discovers Maritornes, a muleteer, the innkeeper and Sancho fighting among themselves.\nThe illustration is not quite accurate; the muleteer and the innkeeper should not appear beating don Quixote, but Sancho and Maritornes, and there should not be a second female figure.\nVierge's style is absolutely masterly; his figures are detailed and real, full of life; also the setting, based on real places from La Mancha.\nNotice also the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "16.2 Episode of Maritornes<br/>16.3 DQ fights with muleteer<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At Juan Palomeque's inn, an officer of the Holy Brotherhood enters don Quixote's room and discovers Maritornes, a muleteer, the innkeeper and Sancho fighting among themselves. <br/>The illustration is not quite accurate; the muleteer and the innkeeper should not appear beating don Quixote, but Sancho and Maritornes, and there should not be a second female figure. <br/>Vierge's style is absolutely masterly; his figures are detailed and real, full of life; also the setting, based on real places from La Mancha. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1930-Barcelona-Salvat-01-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-014.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-014",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Las voces que el mísero manteado daba fueron tantas, que llegaron a los oídos de su amo...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 142",
+    "Image Dimension": "143 x 111",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Sancho's blanketing in the courtyard of Juan Palomeque's inn observed by don Quixote from behind the inn wall.\nWell-known scene, but Vierge has resolved it as a very remarkable genre and picturesque scene; notice the characters in the foreground.\nVierge's style is absolutely masterly; his figures are detailed and real, full of life; also the setting, carefully-done and based on real places from La Mancha.\nNotice also the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho's blanketing in the courtyard of Juan Palomeque's inn observed by don Quixote from behind the inn wall. <br/>Well-known scene, but Vierge has resolved it as a very remarkable genre and picturesque scene; notice the characters in the foreground. <br/>Vierge's style is absolutely masterly; his figures are detailed and real, full of life; also the setting, carefully-done and based on real places from La Mancha. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1930-Barcelona-Salvat-01-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-015.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-015",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Llegáronse a él los pastores y creyeron que le habían muerto...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 18",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 150",
+    "Image Dimension": "160 x 111",
+    "Page Dimension": "290 x 200",
+    "Commentary": "The shepherds observe don Quixote, lying on the ground, believing that they have killed him with their slings.\nVierge's style is absolutely masterly; his figures are detailed and real.\nNotice the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "18.1 Adventure of the flock of sheep (rebaños)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The shepherds observe don Quixote, lying on the ground, believing that they have killed him with their slings. <br/>Vierge's style is absolutely masterly; his figures are detailed and real. <br/>Notice the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1930-Barcelona-Salvat-01-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-016.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-016",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Cuando don Quijote vió lo que era, enmudeció y pasmóse de arriba abajo.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 170",
+    "Image Dimension": "168 x 111",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote and Sancho discover the fulling mills; Sancho has not been represented, as usual and accurate to Cervantes' text, looking between Rocinante's legs.\nVierge's style is absolutely masterly; his figures are detailed and real; also the setting, carefully-done and based on real places from La Mancha.\nNotice also the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho discover the fulling mills; Sancho has not been represented, as usual and accurate to Cervantes' text, looking between Rocinante's legs. <br/>Vierge's style is absolutely masterly; his figures are detailed and real; also the setting, carefully-done and based on real places from La Mancha. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1930-Barcelona-Salvat-01-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-017.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-017",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "... Y entrará a deshora por la puerta de la sala un feo y pequeño enano, con una fermosa dueña...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.1 Discourse of DQ about ideal knight",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 182",
+    "Image Dimension": "165 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "A fair lady holding a parchment with a certain adventure accompanied by a dwarf and two giants; reference to don Quixote's speech about the deeds of an ideal knight.\nVierge's style is absolutely masterly; notable and detailed figures in keeping with romantic tradition.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.1 Discourse of DQ about ideal knight<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "A fair lady holding a parchment with a certain adventure accompanied by a dwarf and two giants; reference to don Quixote's speech about the deeds of an ideal knight. <br/>Vierge's style is absolutely masterly; notable and detailed figures in keeping with romantic tradition. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1930-Barcelona-Salvat-01-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-018.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-018",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Los galeotes habían despojado al comisario hasta dejarle en cueros...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)\n22.4 Liberation of galeotes",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 196",
+    "Image Dimension": "163 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote and Sancho observe the galley slaves taking their chains off; two of them are undressing one of the defeated guards; Ginés de Pasamonte draws a musket against the guards running away in the background.\nVierge's style is absolutely masterly; his figures are detailed and real, full of life.\nThe figure of the naked guard is remarkable, although not accurate.\nNotice also the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>22.4 Liberation of galeotes<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho observe the galley slaves taking their chains off; two of them are undressing one of the defeated guards; Ginés de Pasamonte draws a musket against the guards running away in the background. <br/>Vierge's style is absolutely masterly; his figures are detailed and real, full of life. <br/>The figure of the naked guard is remarkable, although not accurate. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 19,
+   "filename": "1930-Barcelona-Salvat-01-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-019.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-019",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Sancho, requiriendo las cinchas, en un punto armó a su señor...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 29",
+    "Subject": "29.2 Dorotea becomes princess Micomicona",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 278",
+    "Image Dimension": "140 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "In Sierra Morena, Sancho helps don Quixote to put his armor on; also in the scene, princess Micomicona (Dorotea) and the barber with a fake beard (ox tail).\nOriginal choice, not the well-known moment when Micomicona kneels before don Quixote.\nVierge's style is absolutely masterly; his figures are detailed and real; notice Micomicona's worth noting figure.\nNotice also the perfect use of light and shadow, halftones and shading.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.2 Dorotea becomes princess Micomicona<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "In Sierra Morena, Sancho helps don Quixote to put his armor on; also in the scene, princess Micomicona (Dorotea) and the barber with a fake beard (ox tail). <br/>Original choice, not the well-known moment when Micomicona kneels before don Quixote. <br/>Vierge's style is absolutely masterly; his figures are detailed and real; notice Micomicona's worth noting figure. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1930-Barcelona-Salvat-01-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-020.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-020",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Llegándole a ayudar a poner un costal de trigo sobre un jumento...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 294",
+    "Image Dimension": "168 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Reference to Sancho's embassy to El Toboso as told (and invented) by himself to don Quixote: Sancho helps Dulcinea to lift a sack of wheat up on a donkey.\nVierge's style is absolutely masterly; his figures are detailed and real, full of life; also the setting, carefully-done and based on real places from La Mancha.\nNotice also the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Reference to Sancho's embassy to El Toboso as told (and invented) by himself to don Quixote: Sancho helps Dulcinea to lift a sack of wheat up on a donkey. <br/>Vierge's style is absolutely masterly; his figures are detailed and real, full of life; also the setting, carefully-done and based on real places from La Mancha. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1930-Barcelona-Salvat-01-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-021.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-021",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "El ventero recibió a don Quijote con muestras de mucha alegría...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 32",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 302",
+    "Image Dimension": "168 x 112",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote returns to Juan Palomeque's inn.\nVierge's style is absolutely masterly; carefully-done setting based on real places from La Mancha.\nScene resolved with a good impressionist style; notice the perfect use of light and shadow, halftones and shading.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07.\n2 - Originally, this illustrations refers to chapter 2:1 (don Quixote at the first inn; aside, both party girls)."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.1 DQ returns to inn of Juan Palomeque<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote returns to Juan Palomeque's inn. <br/>Vierge's style is absolutely masterly; carefully-done setting based on real places from La Mancha. <br/>Scene resolved with a good impressionist style; notice the perfect use of light and shadow, halftones and shading.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07. <br/>2 - Originally, this illustrations refers to chapter 2:1 (don Quixote at the first inn; aside, both party girls)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1930-Barcelona-Salvat-01-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-022.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-022",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "...Que se está la otra señora debajo de unos naranjos abrazada con su caballero...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 32",
+    "Subject": "32.4 The innkeeper’s books",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 304",
+    "Image Dimension": "180 x 118",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Reference to the dialogue between Maritornes and the priest about chivalry books; Maritornes relates this romantic scene.\nVierge's style is absolutely masterly; detailed scene in keeping with 19th century romantic tradition.\nNotice the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.4 The innkeeper’s books<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Reference to the dialogue between Maritornes and the priest about chivalry books; Maritornes relates this romantic scene. <br/>Vierge's style is absolutely masterly; detailed scene in keeping with 19th century romantic tradition. <br/>Notice the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1930-Barcelona-Salvat-01-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-023.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-023",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Un día que los dos se andaban paseando fuera de la ciudad...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 33",
+    "Subject": "33.1 Reading at inn of the tale of El curioso impertinente (Anselmo, Lotario and Camila)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 314",
+    "Image Dimension": "166 x 115",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Anselmo talking to Lotario about his plan to prove Camila's fidelity.\nRemarkable setting; a detailed Italian forest of pine trees.\nVierge's style is absolutely masterly.\nNotice the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some elements in black create a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "33.1 Reading at inn of the tale of El curioso impertinente (Anselmo, Lotario and Camila)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Anselmo talking to Lotario about his plan to prove Camila's fidelity. <br/>Remarkable setting; a detailed Italian forest of pine trees. <br/>Vierge's style is absolutely masterly. <br/>Notice the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some elements in black create a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1930-Barcelona-Salvat-01-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-024.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-024",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "pero no los pudo quitar, que Lotario no le viese una vez salir, al romper del alba...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Reading of El curioso impertinente continues",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 336",
+    "Image Dimension": "175 x 115",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Lotario observes a man (Leonela's lover) leaving Camila's house.\nVierge's style is absolutely masterly; his figures are detailed and real, full of life; remarkable setting too.\nNotice the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Reading of El curioso impertinente continues<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Lotario observes a man (Leonela's lover) leaving Camila's house. <br/>Vierge's style is absolutely masterly; his figures are detailed and real, full of life; remarkable setting too. <br/>Notice the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 25,
+   "filename": "1930-Barcelona-Salvat-01-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-025.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-025",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "-Lotario, advierte lo que te digo: si a dicha te atrevieses a pasar desta raya que ves...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 34",
+    "Subject": "34.1 Reading of El curioso impertinente continues",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 342",
+    "Image Dimension": "173 x 110",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Camila, after tracing a line on the floor with her dagger, threatens Lotario to stab herself if he crosses the line.\nVierge's style is absolutely masterly; remarkable and detailed figures, notice Lotario's expression and gesture, and setting.\nNotice the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "34.1 Reading of El curioso impertinente continues<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Camila, after tracing a line on the floor with her dagger, threatens Lotario to stab herself if he crosses the line. <br/>Vierge's style is absolutely masterly; remarkable and detailed figures, notice Lotario's expression and gesture, and setting. <br/>Notice the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 26,
+   "filename": "1930-Barcelona-Salvat-01-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-026.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-026",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "-¡Tente, ladrón, malandrín, follón; que aquí te tengo, y no te ha de valer tu cimitarra!",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 348",
+    "Image Dimension": "150 x 114",
+    "Page Dimension": "290 x 200",
+    "Commentary": "At Juan Palomeque's inn, the innkeeper, Sancho, the priest, and others discover don Quixote, asleep, in shirt a with a night cap, attacking some wineskins with his sword.\nVierge's style is absolutely masterly; his figures are detailed and real; also the setting, carefully-done and based on real places from La Mancha.\nNotice the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast (wine/blood).\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At Juan Palomeque's inn, the innkeeper, Sancho, the priest, and others discover don Quixote, asleep, in shirt a with a night cap, attacking some wineskins with his sword. <br/>Vierge's style is absolutely masterly; his figures are detailed and real; also the setting, carefully-done and based on real places from La Mancha. <br/>Notice the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast (wine/blood). <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 27,
+   "filename": "1930-Barcelona-Salvat-01-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-027.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-027",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote, creyendo que se hallaba delante de la princesa Micomicona, se hincó de rodillas...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 350",
+    "Image Dimension": "152 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote, taking the priest for the princess Micomicona, kneels before him after his adventure with the giant (wineskins).\nVierge's style is absolutely masterly; his figures are detailed and real; notice the priest, serious, and the contrast with don Quixote, comical.\nNotice also the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, taking the priest for the princess Micomicona, kneels before him after his adventure with the giant (wineskins). <br/>Vierge's style is absolutely masterly; his figures are detailed and real; notice the priest, serious, and the contrast with don Quixote, comical. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 28,
+   "filename": "1930-Barcelona-Salvat-01-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-028.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-028",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "El padre de Zoraida llegó corriendo adonde estábamos...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 404",
+    "Image Dimension": "180 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Zoraida pretends to faint when her father, Agi Morato, discovers her with the captive, Ruy Pérez de Viedma.\nVierge's style is absolutely masterly; his figures are detailed and real; very remarkable detailed setting too.\nNotice the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Captive’s tale continues: Agi Morato<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Zoraida pretends to faint when her father, Agi Morato, discovers her with the captive, Ruy Pérez de Viedma. <br/>Vierge's style is absolutely masterly; his figures are detailed and real; very remarkable detailed setting too. <br/>Notice the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 29,
+   "filename": "1930-Barcelona-Salvat-01-029.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-029.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-029.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-029.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-029.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-029",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote iba sentado en la jaula, las manos atadas, tendidos los pies, y arrimado a las verjas...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 462",
+    "Image Dimension": "160 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Well-known image of don Quixote returning home \"enchanted\" into a cage on an ox cart, led by the carter, escorted by some officers of the Holy Brotherhood and followed by Sancho, the priest, and the barber.\nVierge's style is absolutely masterly; his figures are detailed and real.\nNotice also the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Well-known image of don Quixote returning home \"enchanted\" into a cage on an ox cart, led by the carter, escorted by some officers of the Holy Brotherhood and followed by Sancho, the priest, and the barber. <br/>Vierge's style is absolutely masterly; his figures are detailed and real. <br/>Notice also the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 30,
+   "filename": "1930-Barcelona-Salvat-01-030.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-030.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-030.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-030.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-030.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-030",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Las doncellas ponen al caballero una camisa de cendal delgadísimo, después de bañarle con templadas aguas...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 50",
+    "Subject": "50.1 DQ’s tale of the knight of the lake in defense of chivalric fiction",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 486",
+    "Image Dimension": "145 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "The Knight of the Lake served by a pair of maidens.\nVierge's style is absolutely masterly.\nUsual in his illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "50.1 DQ’s tale of the knight of the lake in defense of chivalric fiction<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The Knight of the Lake served by a pair of maidens. <br/>Vierge's style is absolutely masterly. <br/>Usual in his illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 31,
+   "filename": "1930-Barcelona-Salvat-01-031.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-01-031.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-01-031.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-01-031.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-01-031.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-01-031",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Uno de los que llevaban las andas salió al encuentro de don Quijote enarbolando una horquilla...",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 502",
+    "Image Dimension": "161 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote, on Rocinante, charges against the penitents of a procession carrying an image of the Virgin Mary; one of the penitents is ready to receive him with a wooden fork; in the background, the priest, Sancho, and others.\nVierge's style is absolutely masterly; scene resolved with remarkable realism.\nNotice the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.2 Encounter with penitents (disciplinantes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, on Rocinante, charges against the penitents of a procession carrying an image of the Virgin Mary; one of the penitents is ready to receive him with a wooden fork; in the background, the priest, Sancho, and others. <br/>Vierge's style is absolutely masterly; scene resolved with remarkable realism. <br/>Notice the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 32,
+   "filename": "1930-Barcelona-Salvat-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "290 x 200",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#1\"></a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 33,
+   "filename": "1930-Barcelona-Salvat-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-002-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 34,
+   "filename": "1930-Barcelona-Salvat-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Sancho pugnaba por entrar a ver a don Quijote, y ellas le defendían la puerta.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 2",
+    "Subject": "2.1 SP fights with housekeeper and niece",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 22",
+    "Image Dimension": "138 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Sancho wrestling with the housekeeper and the niece since they don't allow him to visit don Quixote.\nWell-known scene, resolved with Vierge's masterly style; his figures are detailed and real; also the setting, carefully-done.\nNotice the perfect use of shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "2.1 SP fights with housekeeper and niece<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho wrestling with the housekeeper and the niece since they don't allow him to visit don Quixote. <br/>Well-known scene, resolved with Vierge's masterly style; his figures are detailed and real; also the setting, carefully-done. <br/>Notice the perfect use of shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 35,
+   "filename": "1930-Barcelona-Salvat-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Quienquiera que fué, tuvo lugar de suspenderme sobre cuatro estacas que puso a los cuatro lados de la albarda...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 SP explains the robbery of his donkey",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 36",
+    "Image Dimension": "168 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote and Sancho sleeping in Sierra Morena; don Quixote on Rocinante and Sancho on his packsaddle on four stakes; in the foreground, Ginés de Pasamonte running away with Sancho's donkey.\nWell-known scene.\nVierge's style is absolutely masterly; his figures are detailed and real; also the setting.\nNotice the perfect use of light and shadow and shading.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 SP explains the robbery of his donkey<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho sleeping in Sierra Morena; don Quixote on Rocinante and Sancho on his packsaddle on four stakes; in the foreground, Ginés de Pasamonte running away with Sancho's donkey. <br/>Well-known scene. <br/>Vierge's style is absolutely masterly; his figures are detailed and real; also the setting. <br/>Notice the perfect use of light and shadow and shading. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 36,
+   "filename": "1930-Barcelona-Salvat-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Teresa Cascajo, mujer de Sancho Panza.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 46",
+    "Image Dimension": "195 x 94",
+    "Page Dimension": "290 x 200",
+    "Commentary": "The illustration has been resolved as a small genre scene; Teresa Panza fixing the packsaddle.\nVierge's style is absolutely masterly; his figures are detailed and real, full of life; also the setting, carefully-done and based on real places from La Mancha.\nNotice the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The illustration has been resolved as a small genre scene; Teresa Panza fixing the packsaddle. <br/>Vierge's style is absolutely masterly; his figures are detailed and real, full of life; also the setting, carefully-done and based on real places from La Mancha. <br/>Notice the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 37,
+   "filename": "1930-Barcelona-Salvat-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "-Ea, señor don Quijote mío, -dijo Sansón Carrasco,- antes hoy que mañana se ponga vuestra merced en camino...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 7",
+    "Subject": "7.2 Sansón Carrasco proposes DQ to be his squire",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 58",
+    "Image Dimension": "165 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "The bachelor Sansón Carrasco offers don Quixote to be his squire; also in the scene, Sancho, the housekeeper, and the niece.\nVierge's style is absolutely masterly; his figures are detailed and real; also the setting and the composition, carefully-done.\nNotice the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "7.2 Sansón Carrasco proposes DQ to be his squire<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The bachelor Sansón Carrasco offers don Quixote to be his squire; also in the scene, Sancho, the housekeeper, and the niece. <br/>Vierge's style is absolutely masterly; his figures are detailed and real; also the setting and the composition, carefully-done. <br/>Notice the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 38,
+   "filename": "1930-Barcelona-Salvat-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote y Sancho en el camino del Toboso.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 8",
+    "Subject": "8.3 DQ and SP on the road to El Toboso to visit Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 64",
+    "Image Dimension": "118 x 180",
+    "Page Dimension": "200 x 290",
+    "Commentary": "Don Quixote and Sancho approaching El Toboso.\nCarefully-drawn and resolved image.\nVierge's short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.3 DQ and SP on the road to El Toboso to visit Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho approaching El Toboso. <br/>Carefully-drawn and resolved image. <br/>Vierge's short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 39,
+   "filename": "1930-Barcelona-Salvat-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Llegada al Toboso.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 9",
+    "Subject": "9.1 DQ and SP arrive to El Toboso",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 76",
+    "Image Dimension": "175 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "At dusk, don Quixote and Sancho enter El Toboso.\nVierge's style is absolutely masterly; both figures are remarkable; see Sancho's gesture and expression.\nNotice the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "9.1 DQ and SP arrive to El Toboso<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At dusk, don Quixote and Sancho enter El Toboso. <br/>Vierge's style is absolutely masterly; both figures are remarkable; see Sancho's gesture and expression. <br/>Notice the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 40,
+   "filename": "1930-Barcelona-Salvat-02-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-009.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-009",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote y el león",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 132",
+    "Image Dimension": "155 x 110",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote staying still ready to fight with a lion, but the animal remains into its cage although the lionkeeper has opened it.\nWell-known scene and composition.\nVierge's style is absolutely masterly; his figures are detailed and real.\nNotice the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote staying still ready to fight with a lion, but the animal remains into its cage although the lionkeeper has opened it. <br/>Well-known scene and composition. <br/>Vierge's style is absolutely masterly; his figures are detailed and real. <br/>Notice the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 41,
+   "filename": "1930-Barcelona-Salvat-02-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-010.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-010",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Las bodas de Camacho.Llegada de los novios.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 21",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 162",
+    "Image Dimension": "165 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Arrival of Camacho and Quiteria (in the background); around them, people cheering and waving.\nOriginal composition where the main character is not Camacho or Quiteria, but the guests; see the variety of Spanish characters, with good gestures and expressions.\nVierge's style is absolutely masterly; his figures are detailed and real, full of life.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Arrival of Camacho and Quiteria (in the background); around them, people cheering and waving. <br/>Original composition where the main character is not Camacho or Quiteria, but the guests; see the variety of Spanish characters, with good gestures and expressions. <br/>Vierge's style is absolutely masterly; his figures are detailed and real, full of life. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 42,
+   "filename": "1930-Barcelona-Salvat-02-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-011.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-011",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote acuchillando a los cuervos en la cueva de Montesinos.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 22",
+    "Subject": "22.2 Adventure of the cave of Montesinos",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 174",
+    "Image Dimension": "170 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote surprised by a flock of birds (and bats) at the mouth of Montesinos' cave; Sancho and the bachelor's cousin hold the rope to which don Quixote is tied.\nWell-known scene, but resolved with Vierge's masterly style; well-resolved action and movement.\nNotice the perfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.2 Adventure of the cave of Montesinos<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote surprised by a flock of birds (and bats) at the mouth of Montesinos' cave; Sancho and the bachelor's cousin hold the rope to which don Quixote is tied. <br/>Well-known scene, but resolved with Vierge's masterly style; well-resolved action and movement. <br/>Notice the perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 43,
+   "filename": "1930-Barcelona-Salvat-02-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-012.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-012",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "-Ya, señor Durandarte, carísimo primo mío, ya hice lo que me mandasteis...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ’s tale of his experience in the cave",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 180",
+    "Image Dimension": "185 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Montesinos, knelt before Durandarte's tomb, tells his story to don Quixote.\nVierge's style is masterly; detailed figures and excellent setting.\nPerfect use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ’s tale of his experience in the cave<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Montesinos, knelt before Durandarte's tomb, tells his story to don Quixote. <br/>Vierge's style is masterly; detailed figures and excellent setting. <br/>Perfect use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 44,
+   "filename": "1930-Barcelona-Salvat-02-013.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-013.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-013.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-013.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-013.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-013",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Y sucedió que los dos regidores casi a un mesmo tiempo rebuznaron...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 Story of the braying mayors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 194",
+    "Image Dimension": "175 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Both mayors braying, looking for the lost donkey.\nVierge's style is masterly; detailed figures and landscape.\nNotice the perfect use of light and shadow and shading\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 Story of the braying mayors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Both mayors braying, looking for the lost donkey. <br/>Vierge's style is masterly; detailed figures and landscape. <br/>Notice the perfect use of light and shadow and shading <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 45,
+   "filename": "1930-Barcelona-Salvat-02-014.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-014.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-014.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-014.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-014.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-014",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "...Melisendra está pendiente en el aire sin poder llegar al suelo.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.2 Representation of Melisendra’s puppet show",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 204",
+    "Image Dimension": "200 x 98",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Original and accurate illustration with two of Maese Pedro's puppets (don Gayferos and Melisendra).\nWell-drawn and detailed figures and setting (theater); Vierge's short and fine drawing lines imitate etching.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.2 Representation of Melisendra’s puppet show<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Original and accurate illustration with two of Maese Pedro's puppets (don Gayferos and Melisendra). <br/>Well-drawn and detailed figures and setting (theater); Vierge's short and fine drawing lines imitate etching. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 46,
+   "filename": "1930-Barcelona-Salvat-02-015.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-015.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-015.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-015.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-015.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-015",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "De un brinco se puso don Quijote junto al retablo, y con acelerada y nunca vista furia comenzó a llover cuchilladas sobre la titerera morisma...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro\n26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 206",
+    "Image Dimension": "160 x 115",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote attacking Maese Pedro's theater and puppets; his servant, who was telling Melisendra's story, crouches down to protect himself while other inn guests run away alarmed.\nWell-known scene, but resolved with Vierge's masterly style; detailed figures, gestures and expressions.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote attacking Maese Pedro's theater and puppets; his servant, who was telling Melisendra's story, crouches down to protect himself while other inn guests run away alarmed. <br/>Well-known scene, but resolved with Vierge's masterly style; detailed figures, gestures and expressions. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 47,
+   "filename": "1930-Barcelona-Salvat-02-016.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-016.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-016.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-016.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-016.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-016",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote volvió las riendas a Rocinante, y a todo lo que su galope pudo se salió de entre ellos...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 27",
+    "Subject": "27.2 Episode of braying mayors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 216",
+    "Image Dimension": "163 x 118",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote, seeing the members of the braying mayors squadron armed with muskets, decides to run away.\nVierge's style is masterly; detailed and good variety of figures.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "27.2 Episode of braying mayors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, seeing the members of the braying mayors squadron armed with muskets, decides to run away. <br/>Vierge's style is masterly; detailed and good variety of figures. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 48,
+   "filename": "1930-Barcelona-Salvat-02-017.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-017.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-017.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-017.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-017.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-017",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Sancho llegó donde la bella cazadora estaba, y, puesto ante ella de hinojos, le dijo...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 30",
+    "Subject": "30.1 DQ and SP meet the Duchess",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 230",
+    "Image Dimension": "118 x 143",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Sancho knelt before the Duchess, on horseback and holding a hawk, asking for her permission to let don Quixote meet her.\nWell-known scene, but now the composition is quite original; the main scene is in the background, almost secondary, while several servants and the Duke appear in the foreground; remarkable and detailed figures.\nVierge's style is masterly; his short and fine drawing lines imitate etching.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "30.1 DQ and SP meet the Duchess<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Sancho knelt before the Duchess, on horseback and holding a hawk, asking for her permission to let don Quixote meet her. <br/>Well-known scene, but now the composition is quite original; the main scene is in the background, almost secondary, while several servants and the Duke appear in the foreground; remarkable and detailed figures. <br/>Vierge's style is masterly; his short and fine drawing lines imitate etching. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 49,
+   "filename": "1930-Barcelona-Salvat-02-018.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-018.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-018.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-018.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-018.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-018",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "La doncella barbera, cuando tuvo a don Quijote con un palmo de jabonadura...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 32",
+    "Subject": "32.3 Washing of beards episode",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 248",
+    "Image Dimension": "165 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "The Duchess' maidens soaping don Quixote's beard and hair.\nVierge's style is masterly; detailed and very remarkable figures and setting; see the maidens, their dresses, don Quixote's gesture and expression...\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "32.3 Washing of beards episode<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The Duchess' maidens soaping don Quixote's beard and hair. <br/>Vierge's style is masterly; detailed and very remarkable figures and setting; see the maidens, their dresses, don Quixote's gesture and expression... <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 50,
+   "filename": "1930-Barcelona-Salvat-02-019.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-019.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-019.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-019.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-019.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-019",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "La dueña Dolorida.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 37",
+    "Subject": "37.1 Episode of Dueña Dolorida continues",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 286",
+    "Image Dimension": "153 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Reference to the dialogue between Sancho and doña Rodríguez about dueñas.\nVierge's style is masterly; very remarkable figure.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "37.1 Episode of Dueña Dolorida continues<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Reference to the dialogue between Sancho and doña Rodríguez about dueñas. <br/>Vierge's style is masterly; very remarkable figure. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 51,
+   "filename": "1930-Barcelona-Salvat-02-020.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-020.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-020.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-020.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-020.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-020",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "-Desta manera nos castigó aquel follón y mal intencionado de Malambruno...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 39",
+    "Subject": "39.1 Trifaldi’s story continues\n39.2 The “dueñas” showing their beards",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 298",
+    "Image Dimension": "156 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote and Sancho amazed by Countess Trifaldi's dueñas, all lifting their veils and showing the beards; the Duke and the Duchess observe them amused.\nVierge's style is masterly; detailed figures with good gestures and expressions; notice the contrast between the figures in the foreground, well-drawn, and the dueñas in the background, almost like ghosts.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "39.1 Trifaldi’s story continues<br/>39.2 The “dueñas” showing their beards<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho amazed by Countess Trifaldi's dueñas, all lifting their veils and showing the beards; the Duke and the Duchess observe them amused. <br/>Vierge's style is masterly; detailed figures with good gestures and expressions; notice the contrast between the figures in the foreground, well-drawn, and the dueñas in the background, almost like ghosts. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 52,
+   "filename": "1930-Barcelona-Salvat-02-021.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-021.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-021.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-021.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-021.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-021",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Clavileño el Alígero.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 40",
+    "Subject": "40.1 Arrival of Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 302",
+    "Image Dimension": "170 x 118",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Reference to the dialogue between Countess Trifaldi and don Quixote about Clavileño: Pierres and the fair Magalona mounted on the wooden horse and flying through the air.\nVierge's short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "40.1 Arrival of Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Reference to the dialogue between Countess Trifaldi and don Quixote about Clavileño: Pierres and the fair Magalona mounted on the wooden horse and flying through the air. <br/>Vierge's short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 53,
+   "filename": "1930-Barcelona-Salvat-02-022.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-022.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-022.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-022.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-022.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-022",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "...y alzando el uno la cola al rucio, y el otro la de Rocinante, les pusieron y encajaron sendos manojos de aliagas.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 61",
+    "Subject": "61.1 DQ arrives in Barcelona",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 466",
+    "Image Dimension": "132 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "At the entry of Barcelona, some children put under the tails of Rocinante and Sancho's donkey a handful of nettles; the animals begin to kick and don Quixote and Sancho fall to the ground; also in the scene don Antonio Moreno on horseback.\nVierge's style is masterly; detailed and real figures and well-resolved movements; scene with good action.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "61.1 DQ arrives in Barcelona<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "At the entry of Barcelona, some children put under the tails of Rocinante and Sancho's donkey a handful of nettles; the animals begin to kick and don Quixote and Sancho fall to the ground; also in the scene don Antonio Moreno on horseback. <br/>Vierge's style is masterly; detailed and real figures and well-resolved movements; scene with good action. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 54,
+   "filename": "1930-Barcelona-Salvat-02-023.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-023.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-023.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-023.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-023.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-023",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "El pobre Sancho perdió la vista de los ojos, y sin duda pensó que los mismos demonios le llevaban...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 63",
+    "Subject": "63.1 Episode of galleys at sea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 484",
+    "Image Dimension": "175 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "The galley slaves lift Sancho up and pass him one to another; don Quixote and don Antonio Moreno observe the scene.\nVierge's style is masterly; detailed figures and setting and excellent use of shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "63.1 Episode of galleys at sea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "The galley slaves lift Sancho up and pass him one to another; don Quixote and don Antonio Moreno observe the scene. <br/>Vierge's style is masterly; detailed figures and setting and excellent use of shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 55,
+   "filename": "1930-Barcelona-Salvat-02-024.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-024.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-024.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-024.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-024.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-024",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "-Insigne caballero y jamás como se debe alabado don Quijote de la Mancha, yo soy el caballero de la Blanca Luna...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 494",
+    "Image Dimension": "161 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote's encounter with the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona; in the background Sancho with his donkey.\nVierge's has prefered to represent this previous moment, he has not represented don Quixote defeated.\nVierge's style is masterly; detailed figures and good setting.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote's encounter with the Knight of the White Moon (Sansón Carrasco) on the beach of Barcelona; in the background Sancho with his donkey. <br/>Vierge's has prefered to represent this previous moment, he has not represented don Quixote defeated. <br/>Vierge's style is masterly; detailed figures and good setting. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 56,
+   "filename": "1930-Barcelona-Salvat-02-025.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-025.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-025.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-025.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-025.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-025",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Don Quijote al salir de Barcelona, desarmado y de camino; Sancho a pie, por ir el rucio cargado con las armas.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 65",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 500",
+    "Image Dimension": "152 x 114",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote, unarmed, leaves Barcelona to return to his village; Sancho follows him with his donkey, carrying don Quixote's armor.\nRemarkable image of don Quixote, sad, melancholic, defeated.\nNotice that Vierge has chosen a very austere landscape to focus the viewer's attention only on don Quixote.\nVierge's style is masterly; his short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, unarmed, leaves Barcelona to return to his village; Sancho follows him with his donkey, carrying don Quixote's armor. <br/>Remarkable image of don Quixote, sad, melancholic, defeated. <br/>Notice that Vierge has chosen a very austere landscape to focus the viewer's attention only on don Quixote. <br/>Vierge's style is masterly; his short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 57,
+   "filename": "1930-Barcelona-Salvat-02-026.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-026.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-026.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-026.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-026.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-026",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "-Yo, señor don Quijote, soy Tosilos, el lacayo del duque mi señor...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 66",
+    "Subject": "66.1 DQ meets Tosilos again",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 506",
+    "Image Dimension": "166 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote, mounted on Rocinante, encounters and salutes Tosilos; aside Sancho.\nVierge's style is masterly; detailed, real and accurate figures and setting and excellent use of light and shadow, halftones and shading.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "66.1 DQ meets Tosilos again<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, encounters and salutes Tosilos; aside Sancho. <br/>Vierge's style is masterly; detailed, real and accurate figures and setting and excellent use of light and shadow, halftones and shading. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 58,
+   "filename": "1930-Barcelona-Salvat-02-027.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-027.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-027.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-027.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-027.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-027",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Sancho había echado sobre el rucio, y sobre el lío de las armas, la túnica de bocací que le vistieron en el castillo del duque...",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 73",
+    "Subject": "73.3 DQ and SP returns to their houses",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 548",
+    "Image Dimension": "178 x 120",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote and Sancho enter their village; Sancho's donkey with the clothes from Altisidora's episode; aside the priest and the bachelor Sansón Carrasco.\nVierge's style is masterly; detailed and carefully-drawn figures and setting and excellent use of light and shadow, halftones and shading.\nNotice the small genre scene in the lower left corner (a man cutting melons).\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "73.3 DQ and SP returns to their houses<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote and Sancho enter their village; Sancho's donkey with the clothes from Altisidora's episode; aside the priest and the bachelor Sansón Carrasco. <br/>Vierge's style is masterly; detailed and carefully-drawn figures and setting and excellent use of light and shadow, halftones and shading. <br/>Notice the small genre scene in the lower left corner (a man cutting melons). <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 59,
+   "filename": "1930-Barcelona-Salvat-02-028.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/237/1930-Barcelona-Salvat-02-028.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/237/1930-Barcelona-Salvat-02-028.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/237/1930-Barcelona-Salvat-02-028.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=237&image=1930-Barcelona-Salvat-02-028.jpg"
+   },
+   "fields": {
+    "Image": "1930-Barcelona-Salvat-02-028",
+    "Illustration No.": "1",
+    "Illustrator": "Daniel Urrabieta Vierge",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "Entre compasiones y lágrimas de los que allí se hallaron, dió su espíritu don Quijote.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.3 DQ dies as Alonso Quijano",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 556",
+    "Image Dimension": "167 x 115",
+    "Page Dimension": "290 x 200",
+    "Commentary": "Don Quixote dead in his bed, with a crucifix on his chest (sane and christian death), surrounded by the housekeeper, Sansón Carrasco, the barber, the priest, Sancho, and the niece.\nVierge's style is masterly; detailed and well-drawn figures and setting and good composition.\nRemarkable use of light and shadow, shading and halftones.\nUsual in Vierge's illustrations, some element in black creates a worth noting contrast.\nHis short and fine drawing lines imitate etching.",
+    "Notes": "1 - Reproduced after NY: Charles Scribner's Sons, 1906, or London: T. Fisher Unwin, 1906-07."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#352\">Daniel Urrabieta Vierge</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.3 DQ dies as Alonso Quijano<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>",
+    "Commentary": "Don Quixote dead in his bed, with a crucifix on his chest (sane and christian death), surrounded by the housekeeper, Sansón Carrasco, the barber, the priest, Sancho, and the niece. <br/>Vierge's style is masterly; detailed and well-drawn figures and setting and good composition. <br/>Remarkable use of light and shadow, shading and halftones. <br/>Usual in Vierge's illustrations, some element in black creates a worth noting contrast. <br/>His short and fine drawing lines imitate etching."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

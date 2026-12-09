@@ -1,0 +1,609 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=35&orderBy=1",
+  "listing_page": 35,
+  "listing_position": 682,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=190&orderBy=1&page=1",
+  "gallery_image_count": 16
+ },
+ "edition_id": "190",
+ "fields": {
+  "Year": "c1905",
+  "Place": "New York",
+  "Publisher": "T. Y. Crowell and Co.",
+  "Title": "Don Quixote of La Mancha",
+  "Author": "",
+  "Translator": "John Ormsby",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "P52608; RR554",
+  "Library": "TAMU",
+  "Illustrations": "Contains 12 illustrations in color by Stephen Baghot de la Bere and one black and white map.",
+  "Description": "Two volumes with different pagination in one tome. Cushing has two copies."
+ },
+ "fields_html": {
+  "Year": "<b>c1905</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-01-002-t.jpg\" target=\"_blank\">\n<i>Don Quixote of La Mancha </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=190&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/190.gif"
+ },
+ "edition_key": "190",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1905-NewYork-Crowell-01-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-01-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-01-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-01-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-01-001.jpg"
+   },
+   "fields": {
+    "Image": "1905-NewYork-Crowell-01-001",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "HE GAVE HIMSELF UP TO READING BOOKS OF CHIVALRY.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "136 x 107",
+    "Page Dimension": "201 x 135",
+    "Commentary": "Don Quixote reading chivalric books at his library; books, arms and armour all around the room.\nWell-known scene, but Baghot de la Bere's style of curves shapes is quite unique; notice don Quixote's figure like an old man immersed in reading, excellent.\nDetailed setting -quite baroque- and remarkable drawing and coloring.",
+    "Notes": "1 - Placed as frontispiece."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote reading chivalric books at his library; books, arms and armour all around the room. <br/>Well-known scene, but Baghot de la Bere's style of curves shapes is quite unique; notice don Quixote's figure like an old man immersed in reading, excellent. <br/>Detailed setting -quite baroque- and remarkable drawing and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1905-NewYork-Crowell-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1905-NewYork-Crowell-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1905-NewYork-Crowell-01-004-m.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-01-004-m.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-01-004-m.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-01-004-m.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-01-004-m.jpg"
+   },
+   "fields": {
+    "Image": "1905-NewYork-Crowell-01-004-m",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "CASTILLA LA MANCHA & ANDALUSIA",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Process / Photomechanical technique",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "xci",
+    "Image Dimension": "134 x 91",
+    "Page Dimension": "201 x 135",
+    "Commentary": "Map of Castilla-La Mancha and Andalucía; it does not include don Quixote's route.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Process / Photomechanical technique<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1905-NewYork-Crowell-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1905-NewYork-Crowell-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "MEANWHILE ONE OF THE CARRIERS THOUGHT FIT TO WATER HIS TEAM.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.2 Vigil of arms",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 16",
+    "Image Dimension": "136 x 108",
+    "Page Dimension": "201 x 135",
+    "Commentary": "During don Quixote's night vigil of arms (placed on a water trough beside a well), a muleteer arrives to water his mules.\nNotice Baghot de la Bere's characteristic style of curved shapes.\nGood setting, quite prosaic, and coloring.",
+    "Notes": "1 - In the introduction of this edition, John Ormsby critizes those illustrations that do not follow the prosaic spirit of Cervantes' text, using as an example Doré's illustration for this same episode: \"Gustave Doré makes it an elaborate fountain such as no arriero ever watered his mules at in the corral of any venta in Spain, and thereby entirely misses the point aimed at by Cervantes. It is the mean, prosaic, commonplace character of all the surroundings and circumstances that gives a significance to Don Quixote's vigil and the ceremony that follows\" (John Ormsby: \"Introduction\", p. lxix).\nIn comparison with Doré's illustration (see Paris: Hachette, 1863), Baghot de la Bere's is quite more prosaic."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.2 Vigil of arms<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "During don Quixote's night vigil of arms (placed on a water trough beside a well), a muleteer arrives to water his mules. <br/>Notice Baghot de la Bere's characteristic style of curved shapes. <br/>Good setting, quite prosaic, and coloring.",
+    "Notes": "1 - In the introduction of this edition, John Ormsby critizes those illustrations that do not follow the prosaic spirit of Cervantes' text, using as an example Doré's illustration for this same episode: \"Gustave Doré makes it an elaborate fountain such as no arriero ever watered his mules at in the corral of any venta in Spain, and thereby entirely misses the point aimed at by Cervantes. It is the mean, prosaic, commonplace character of all the surroundings and circumstances that gives a significance to Don Quixote's vigil and the ceremony that follows\" (John Ormsby: \"Introduction\", p. lxix). <br/>In comparison with Doré's illustration (see Paris: Hachette, 1863), Baghot de la Bere's is quite more prosaic."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1905-NewYork-Crowell-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1905-NewYork-Crowell-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "IT SHIVERED THE LANCE TO PIECES, SWEEPING WITH IT HORSE AND RIDER.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 46",
+    "Image Dimension": "136 x 106",
+    "Page Dimension": "201 x 135",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacks a windmill, but the sail hits and \"defeats\" them.\nWell-known scene and composition, but resolved with Baghot de la Bere's characteristic style of curved shapes.\nGood drawing and coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, attacks a windmill, but the sail hits and \"defeats\" them. <br/>Well-known scene and composition, but resolved with Baghot de la Bere's characteristic style of curved shapes. <br/>Good drawing and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1905-NewYork-Crowell-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1905-NewYork-Crowell-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "HE SAW HIM RISING AND FALLING IN THE AIR WITH GRACE AND NIMBLENESS.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 116",
+    "Image Dimension": "136 x 106",
+    "Page Dimension": "201 x 135",
+    "Commentary": "Don Quixote, mounted on Rocinante, observes how Sancho is blanketed in Juan Palomeque's inn; the knight, out of the inn, is unable to help his squire.\nWell-known scene, but the composition has been resolved with certain novelty.\nRemarkable drawing of curved shapes and coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, mounted on Rocinante, observes how Sancho is blanketed in Juan Palomeque's inn; the knight, out of the inn, is unable to help his squire. <br/>Well-known scene, but the composition has been resolved with certain novelty. <br/>Remarkable drawing of curved shapes and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1905-NewYork-Crowell-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1905-NewYork-Crowell-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "I FOUND HER WINNOWING TWO BUSHELS OF WHEAT IN THE YARD.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "I",
+    "Page Number": "f.p. 256",
+    "Image Dimension": "136 x 106",
+    "Page Dimension": "201 x 135",
+    "Commentary": "In El Toboso, Sancho helps Dulcinea to carry some sacks of wheat (as invented and told by the squire to don Quixote in Sierra Morena); \"... llegando a poner un costal de trigo sobre su jumento, llegamos tan juntos que eché de ver que me llevaba más de un gram palmo\" (31:1).\nOriginal scene, resolved with good drawing and coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 SP’s tale of embassy to Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "In El Toboso, Sancho helps Dulcinea to carry some sacks of wheat (as invented and told by the squire to don Quixote in Sierra Morena); \"... llegando a poner un costal de trigo sobre su jumento, llegamos tan juntos que eché de ver que me llevaba más de un gram palmo\" (31:1). <br/>Original scene, resolved with good drawing and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1905-NewYork-Crowell-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 10,
+   "filename": "1905-NewYork-Crowell-02-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-02-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-02-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-02-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-02-002.jpg"
+   },
+   "fields": {
+    "Image": "1905-NewYork-Crowell-02-002",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "WHAT HAVE YOU GOT, SANCHO FRIEND, THAT YOU ARE SO GLAD?",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 5",
+    "Subject": "5.1 SP speaks with his wife Teresa",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 30",
+    "Image Dimension": "136 x 106",
+    "Page Dimension": "201 x 135",
+    "Commentary": "Sancho talking with his wife, Teresa Panza, about his new sally.\nIllustration resolved as an English picturesque and genre scene.\nRemarkable drawing, setting and coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "5.1 SP speaks with his wife Teresa<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Sancho talking with his wife, Teresa Panza, about his new sally. <br/>Illustration resolved as an English picturesque and genre scene. <br/>Remarkable drawing, setting and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1905-NewYork-Crowell-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1905-NewYork-Crowell-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE WHEELED ROCINANTE ROUND IN ORDER TO TAKE A PROPER DISTANCE.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 92",
+    "Image Dimension": "106 x 136",
+    "Page Dimension": "135 x 201",
+    "Commentary": "Don Quixote, accompanied by Sancho, gets ready to fight against the Knight of the Mirrors (Sansón Carrasco).\nThis setting (beach, a city in the background...) reminds the one for \"Don Quixote and the Knight of the White Moon\" (64:2); now, the scene should be set in a forest.\nRemarkable drawing and coloring; notice the contrast between blue and deep yellow.",
+    "Notes": "1 - Signed and dated in 1904."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote, accompanied by Sancho, gets ready to fight against the Knight of the Mirrors (Sansón Carrasco). <br/>This setting (beach, a city in the background...) reminds the one for \"Don Quixote and the Knight of the White Moon\" (64:2); now, the scene should be set in a forest. <br/>Remarkable drawing and coloring; notice the contrast between blue and deep yellow."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1905-NewYork-Crowell-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1905-NewYork-Crowell-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE KEEPER FLUNG OPEN THE DOOR OF THE FIRST CAGE.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 114",
+    "Image Dimension": "108 x 137",
+    "Page Dimension": "135 x 201",
+    "Commentary": "Don Quixote stays still before a cart with a lion inside while the lion keeper opens it.\nIn the background, observing the scene, Sancho and don Diego de Miranda.\nWell-known scene, but Baghot de la Bere has included one important novelty: we can't see the lion, only don Quixote's expression.\nGood drawing and coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote stays still before a cart with a lion inside while the lion keeper opens it. <br/>In the background, observing the scene, Sancho and don Diego de Miranda. <br/>Well-known scene, but Baghot de la Bere has included one important novelty: we can't see the lion, only don Quixote's expression. <br/>Good drawing and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1905-NewYork-Crowell-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1905-NewYork-Crowell-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "AS THEY WERE PROCEEDING, THEY DISCOVERED A SMALL BOAT.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 202",
+    "Image Dimension": "136 x 106",
+    "Page Dimension": "201 x 135",
+    "Commentary": "Don Quixote and Sancho find a boat at the bank of the Ebro river.\nOriginal choice; traditionally, it is represented the moment when both characters are in the boat.\nRemarkable drawing and coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho find a boat at the bank of the Ebro river. <br/>Original choice; traditionally, it is represented the moment when both characters are in the boat. <br/>Remarkable drawing and coloring."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1905-NewYork-Crowell-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1905-NewYork-Crowell-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE DRESSED HIMSELF AND THREW THE SCARLET MANTLE OVER HIS SHOULDERS.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 216",
+    "Image Dimension": "136 x 107",
+    "Page Dimension": "201 x 135",
+    "Commentary": "Before having lunch with the Dukes, don Quixote puts on his baldric with his sword, his new scarlet mantle and his green montera; meanwhile, he reprimands Sancho because of his behavior with doña Rodríguez.\nRemarkable drawing and coloring and excellent setting; detailed room with gothic elements (furniture, carpets, stained-glass window...).",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Before having lunch with the Dukes, don Quixote puts on his baldric with his sword, his new scarlet mantle and his green montera; meanwhile, he reprimands Sancho because of his behavior with doña Rodríguez. <br/>Remarkable drawing and coloring and excellent setting; detailed room with gothic elements (furniture, carpets, stained-glass window...)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1905-NewYork-Crowell-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1905-NewYork-Crowell-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "'SAY ON, BROTHER,' SAID SANCHO.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.2 A farmer asks SP money for his son",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 322",
+    "Image Dimension": "107 x 134",
+    "Page Dimension": "135 x 201",
+    "Commentary": "A farmer asks Sancho, dressed as a governor, some money for his son; aside, doctor Pedro Recio and the dishes that he does not allow Sancho to eat.\nOriginal choice; this judgement is one of the less represented.\nRemarkable drawing and coloring; good and comical image of Sancho.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.2 A farmer asks SP money for his son<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "A farmer asks Sancho, dressed as a governor, some money for his son; aside, doctor Pedro Recio and the dishes that he does not allow Sancho to eat. <br/>Original choice; this judgement is one of the less represented. <br/>Remarkable drawing and coloring; good and comical image of Sancho."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1905-NewYork-Crowell-02-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/190/1905-NewYork-Crowell-02-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/190/1905-NewYork-Crowell-02-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/190/1905-NewYork-Crowell-02-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=190&image=1905-NewYork-Crowell-02-008.jpg"
+   },
+   "fields": {
+    "Image": "1905-NewYork-Crowell-02-008",
+    "Illustration No.": "1",
+    "Illustrator": "Stephen Baghot de la Bere",
+    "Engraver": "",
+    "Lithographer": "",
+    "Title Caption": "THE LANDLORD BROUGHT THE STEW-PAN JUST AS IT WAS.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 59",
+    "Subject": "59.1 DQ arrives at inn and learns about publication of false Quixote (Avellaneda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Offset",
+    "Color": "In color",
+    "Volume": "II",
+    "Page Number": "f.p. 408",
+    "Image Dimension": "110 x 136",
+    "Page Dimension": "135 x 201",
+    "Commentary": "Don Quixote and Sancho having dinner at an inn on their way to Barcelona.\nOriginal choice; the illustration has been resolved as a genre scene.\nRemarkable drawing and coloring.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#462\">Stephen Baghot de la Bere</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#1\"></a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "59.1 DQ arrives at inn and learns about publication of false Quixote (Avellaneda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Offset<br/>",
+    "Commentary": "Don Quixote and Sancho having dinner at an inn on their way to Barcelona. <br/>Original choice; the illustration has been resolved as a genre scene. <br/>Remarkable drawing and coloring."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

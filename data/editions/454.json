@@ -1,0 +1,446 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=21&orderBy=1",
+  "listing_page": 21,
+  "listing_position": 403,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=454&orderBy=1&page=1",
+  "gallery_image_count": 12
+ },
+ "edition_id": "454",
+ "fields": {
+  "Year": "c1847",
+  "Place": "London",
+  "Publisher": "Edward Lumley",
+  "Title": "The History of Don Quixote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "",
+  "Library": "TAMU",
+  "Illustrations": "Contains a frontispiece and an illustrated title page designed by Henry Warren and engraved by William James Linton (frontis) and George Dalziel (titlepage). It also has seven chapter illustrations designed by Tony Johannot and engraved by Andrew, Best & Leloir, C. D. Laing, Chevauchet, M. V. Sears (2), Antoine Alphée Piaud and Henri Pottin (Paris: Dubochet, 1836-37).",
+  "Description": "Decorated covers and gilded pages. Not in Palau."
+ },
+ "fields_html": {
+  "Year": "<b>c1847</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-002-t.jpg\" target=\"_blank\">\n<i>The History of Don Quixote de la Mancha</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=454&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/454.gif"
+ },
+ "edition_key": "454",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1847-London-Lumley-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/454/1847-London-Lumley-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/454/1847-London-Lumley-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=454&image=1847-London-Lumley-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1847-London-Lumley-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Henry Warren",
+    "Engraver": "William James Linton",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 DQ at his library reading chivalric novels",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. illustrated title page",
+    "Image Dimension": "137 x 87",
+    "Page Dimension": "170 x 108",
+    "Commentary": "Don Quixote reading chivalric books at his library.\nAlthough the illustration is a well-known scene, this is quite remarkable; detailed setting, good expression.\nExcellent drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#528\">Henry Warren</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#527\">William James Linton</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 DQ at his library reading chivalric novels<br/>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote reading chivalric books at his library. <br/>Although the illustration is a well-known scene, this is quite remarkable; detailed setting, good expression. <br/>Excellent drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1847-London-Lumley-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/454/1847-London-Lumley-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/454/1847-London-Lumley-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=454&image=1847-London-Lumley-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1847-London-Lumley-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Henry Warren",
+    "Engraver": "George Dalziel",
+    "Lithographer": "",
+    "Title Caption": "The History of Don Quixote de la Mancha",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.4 Encounter with cabrero\n23.5 Encounter with Cardenio",
+    "Illustration Type": "Title page",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "vii",
+    "Image Dimension": "138 x 88",
+    "Page Dimension": "170 x 108",
+    "Commentary": "In Sierra Morena, mad Cardenio telling his story to don Quixote and Sancho; also the goatherd.\nExcellent drawing and engraving.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#528\">Henry Warren</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#526\">George Dalziel</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.4 Encounter with cabrero<br/>23.5 Encounter with Cardenio<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "In Sierra Morena, mad Cardenio telling his story to don Quixote and Sancho; also the goatherd. <br/>Excellent drawing and engraving."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1847-London-Lumley-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/454/1847-London-Lumley-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/454/1847-London-Lumley-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=454&image=1847-London-Lumley-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1847-London-Lumley-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/454/1847-London-Lumley-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/454/1847-London-Lumley-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=454&image=1847-London-Lumley-01-004.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1847-London-Lumley-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/454/1847-London-Lumley-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/454/1847-London-Lumley-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=454&image=1847-London-Lumley-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1847-London-Lumley-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Andrew, Best & Leloir",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho arrives to help don Quixote, defeated by the windmill",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 27",
+    "Image Dimension": "80 x 105",
+    "Page Dimension": "108 x 170",
+    "Commentary": "Well-known scene; this one of the most represented episodes. Johannot has chosen the last moment of the adventure, when Sancho arrives to help don Quixote, already defeated by the windmill.\nSancho has been represented carrying a sword, as he appears since the earliest illustrated editions (Lisboa: Jorge Rodríguez, 1605; Paris: Denis Moreau, 1618; London: Blount, 1620).",
+    "Notes": "1 - Same illustration first published in Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#364\">Andrew, Best &amp; Leloir</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Well-known scene; this one of the most represented episodes. Johannot has chosen the last moment of the adventure, when Sancho arrives to help don Quixote, already defeated by the windmill. <br/>Sancho has been represented carrying a sword, as he appears since the earliest illustrated editions (Lisboa: Jorge Rodríguez, 1605; Paris: Denis Moreau, 1618; London: Blount, 1620)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1847-London-Lumley-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/454/1847-London-Lumley-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/454/1847-London-Lumley-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=454&image=1847-London-Lumley-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1847-London-Lumley-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Chevauchet",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "The priest calming down Dorotea",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 28",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 96",
+    "Image Dimension": "75 x 90",
+    "Page Dimension": "108 x 170",
+    "Commentary": "After beeing surprized, Dorotea tries to run away, but she falls down and the priest arrives calming her down; also in the scene, Cardenio and the barber.\nThe scene is very well resolved; Dorotea and the priest's gestures are especially remarkable.",
+    "Notes": "1 - Same illustration first published in Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#50\">Chevauchet</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "28.1 Priest, barber and Cardenio encounter Dorotea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "After beeing surprized, Dorotea tries to run away, but she falls down and the priest arrives calming her down; also in the scene, Cardenio and the barber. <br/>The scene is very well resolved; Dorotea and the priest's gestures are especially remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1847-London-Lumley-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/454/1847-London-Lumley-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/454/1847-London-Lumley-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=454&image=1847-London-Lumley-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1847-London-Lumley-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "C. D. Laing",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho talking to don Quixote about the true Micomicona",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 37",
+    "Subject": "37.1 Princess Micomicona",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 133",
+    "Image Dimension": "80 x 100",
+    "Page Dimension": "108 x 170",
+    "Commentary": "When don Quixote wakes up, Sancho informs him about his fight with the wineskins and the truth of Princess Micomicona (Dorotea).\nThe scene is resolved with remarkable realism.",
+    "Notes": "1 - Same illustration first published in Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#367\">C. D. Laing</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "37.1 Princess Micomicona<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "When don Quixote wakes up, Sancho informs him about his fight with the wineskins and the truth of Princess Micomicona (Dorotea). <br/>The scene is resolved with remarkable realism."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1847-London-Lumley-01-008.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-008.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/454/1847-London-Lumley-01-008.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/454/1847-London-Lumley-01-008.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=454&image=1847-London-Lumley-01-008.jpg"
+   },
+   "fields": {
+    "Image": "1847-London-Lumley-01-008",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Antoine Alphée Piaud",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho discover the real identity of the Knight of the Mirrors",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 218",
+    "Image Dimension": "96 x 90",
+    "Page Dimension": "170 x 108",
+    "Commentary": "Don Quixote and Sancho observe the face of the Knight of the Mirrors (lying defeated) and recognize him as Sansón Carrasco; from the background, his squire (Tomé Cecial) arrives to help his master.\nDon Quixote and Sancho's gestures are specially remarkable.",
+    "Notes": "1 - Same illustration first published in Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#157\">Antoine Alphée Piaud</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.2 DQ defeats the knight of the Mirrors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote and Sancho observe the face of the Knight of the Mirrors (lying defeated) and recognize him as Sansón Carrasco; from the background, his squire (Tomé Cecial) arrives to help his master. <br/>Don Quixote and Sancho's gestures are specially remarkable."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1847-London-Lumley-01-009.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-009.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/454/1847-London-Lumley-01-009.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/454/1847-London-Lumley-01-009.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=454&image=1847-London-Lumley-01-009.jpg"
+   },
+   "fields": {
+    "Image": "1847-London-Lumley-01-009",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "M. V. Sears",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "A cook offers Sancho a spoon with hens and geese",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Wedding of Camacho",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 242",
+    "Image Dimension": "102 x 80",
+    "Page Dimension": "170 x 108",
+    "Commentary": "During Camacho's wedding, a cook offers Sancho a spoon with three hens and a couple of geese.\nBoth figures are well resolved, but the one of the cook is much more better (Sancho's figure looks artificial).",
+    "Notes": "1 - Same illustration first published in Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#187\">M. V. Sears</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Wedding of Camacho<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "During Camacho's wedding, a cook offers Sancho a spoon with three hens and a couple of geese. <br/>Both figures are well resolved, but the one of the cook is much more better (Sancho's figure looks artificial)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1847-London-Lumley-01-010.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-010.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/454/1847-London-Lumley-01-010.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/454/1847-London-Lumley-01-010.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=454&image=1847-London-Lumley-01-010.jpg"
+   },
+   "fields": {
+    "Image": "1847-London-Lumley-01-010",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "M. V. Sears",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote and Sancho find a lance with a parchment",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 317",
+    "Image Dimension": "100 x 75",
+    "Page Dimension": "170 x 108",
+    "Commentary": "After their \"flight\" with Clavileño, don Quixote and Sancho perceive a lance planted in the ground with a parchment; in it, it is announced the end of Countess Trifaldi's adventure; several servants pretend to be fainted on the ground.",
+    "Notes": "1 - Same illustration first published in Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#187\">M. V. Sears</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1847-London-Lumley-01-011.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-011.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/454/1847-London-Lumley-01-011.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/454/1847-London-Lumley-01-011.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=454&image=1847-London-Lumley-01-011.jpg"
+   },
+   "fields": {
+    "Image": "1847-London-Lumley-01-011",
+    "Illustration No.": "1",
+    "Illustrator": "Tony Johannot",
+    "Engraver": "Henri Pottin",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Don Quixote hearing Sancho's voice from a pit",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 55",
+    "Subject": "55.2 SP is rescued by DQ",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 370",
+    "Image Dimension": "100 x 75",
+    "Page Dimension": "170 x 108",
+    "Commentary": "Passing by the mouth of a pit, don Quixote, mounted upon Rocinante, hears Sancho's voice.\nDrawing and engraving are excellent (notice don Quixote's gesture, looking into the pit).",
+    "Notes": "1 - Same illustration first published in Paris: Dubochet, 1836-37."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#106\">Tony Johannot</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#163\">Henri Pottin</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "55.2 SP is rescued by DQ<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Passing by the mouth of a pit, don Quixote, mounted upon Rocinante, hears Sancho's voice. <br/>Drawing and engraving are excellent (notice don Quixote's gesture, looking into the pit)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1847-London-Lumley-01-012.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/454/1847-London-Lumley-01-012.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/454/1847-London-Lumley-01-012.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/454/1847-London-Lumley-01-012.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=454&image=1847-London-Lumley-01-012.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  }
+ ]
+}

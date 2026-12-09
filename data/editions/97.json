@@ -1,0 +1,606 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=18&orderBy=1",
+  "listing_page": 18,
+  "listing_position": 346,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=97&orderBy=1&page=1",
+  "gallery_image_count": 14
+ },
+ "edition_id": "97",
+ "fields": {
+  "Year": "1832",
+  "Place": "Paris",
+  "Publisher": "Julio Didot Mayor",
+  "Title": "El ingenioso hidalgo Don Quijote de la Mancha",
+  "Author": "",
+  "Translator": "",
+  "Editor": "Joaquín María de Ferrer",
+  "Lang.": "SPA",
+  "Vol.": "2",
+  "Size": "32mo",
+  "Index": "b. Editions",
+  "References": "A167; S86; G645; P52059; RR105,111; BN93",
+  "Library": "TAMU",
+  "Illustrations": "Portrait of Cervantes engraved by E. Stalker after José del Castillo's design (Madrid: Ibarra, 1780) and Blas Ametller's frame (Madrid: Imprenta Real, 1819); two engraved title pages unsigned (used for both volumes); ten chapter illustrations engraved by E. Stalker (8) (two are unsigned) copied after Antonio Rodríguez' illustrations. (9; Madrid: Imprenta Real, 1797-98) and Achille Jacques Jean Devéria's (1; Paris: Delongchamp, 1825); and one map \"CARTA GEOGRAFICA de los Viages de Dn. Quijote y sitios de sus Aventuras\".\nSame portrait, title page, eight illustrations and a map first engraved for Paris: Julio Didot Mayor, 1827.\nThe two unsigned illus. (\"Agramant's camp\" and \"DQ with Montesinos\") didn't appear in 1827. \"Very pretty set\" (Ashbee).",
+  "Description": "Second miniature edition; it improves on 1827 first edition by Didot. Cushing's copy bound in vellum."
+ },
+ "fields_html": {
+  "Year": "<b>1832</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-01-002-t.jpg\" target=\"_blank\">\n<i>El ingenioso hidalgo Don Quijote de la Mancha </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=97&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/97.gif"
+ },
+ "edition_key": "97",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1832-Paris-01-001-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-01-001-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-01-001-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-01-001-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-01-001-p.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-01-001-p",
+    "Illustration No.": "1",
+    "Illustrator": "José del Castillo / Blas Ametller (copied after)",
+    "Engraver": "E. Stalker",
+    "Lithographer": "",
+    "Title Caption": "MIGUEL DE CERVANTES SAAVEDRA",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Portrait",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. illustrated title page",
+    "Image Dimension": "97 x 57",
+    "Page Dimension": "120 x 77",
+    "Commentary": "Cervantes' portrait in an oval frame.\nUnderneath, a pedestal with an ouroboros (snake forming a circle), bifront Janus (Roman god that could see past and future), a laurel wreath and the inscription \"VIVET ET A NULLO TENEBRIS DAMNABITUR AEVO. Lucano\" (It [the poem] will live and it won’t be condemned to darkness by no generation; Lucan’s Pharsalia, IX. 986); all symbols about fame and inmortality.\nGood engraving.",
+    "Notes": "1 - The portrait has been copied after Castillo's design for Madrid: Ibarra, 1780.\n2 - The allegorical frame has been copied after Ametller's engraving for Madrid: Imprenta Real, 1819.\n3 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#251\">E. Stalker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Cervantes' portrait in an oval frame. <br/>Underneath, a pedestal with an ouroboros (snake forming a circle), bifront Janus (Roman god that could see past and future), a laurel wreath and the inscription \"VIVET ET A NULLO TENEBRIS DAMNABITUR AEVO. Lucano\" (It [the poem] will live and it won’t be condemned to darkness by no generation; Lucan’s <i>Pharsalia</i>, IX. 986); all symbols about fame and inmortality. <br/>Good engraving.",
+    "Notes": "1 - The portrait has been copied after Castillo's design for Madrid: Ibarra, 1780. <br/>2 - The allegorical frame has been copied after Ametller's engraving for Madrid: Imprenta Real, 1819. <br/>3 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1832-Paris-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-01-002-t.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-01-002-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "EL INGENIOSO HIDALGO DON QUIJOTE de la Mancha [...] PARTE PRIMERA. TOMO 1º.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Engraved title page",
+    "Illustration Type": "Title page",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Illustrated title page",
+    "Image Dimension": "100 x 57",
+    "Page Dimension": "120 x 77",
+    "Commentary": "Frame with an architectural neo-gothic design.\nAbove, a bust (Cervantes?); on the left pedestal, Sancho holding a pan with a chicken; on the right pedestal, don Quixote with a shield.\nTitle page with a good decorative effect.\nInfluenced by the designs of the French architect Eugène Emmanuel Viollet-le-Duc (1814-1879).",
+    "Notes": "1 - Also used for vol. II.\n2 - Re-printed after Paris: Julio Didot Mayor, 1827."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Engraved title page<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Frame with an architectural neo-gothic design. <br/>Above, a bust (Cervantes?); on the left pedestal, Sancho holding a pan with a chicken; on the right pedestal, don Quixote with a shield. <br/>Title page with a good decorative effect. <br/>Influenced by the designs of the French architect Eugène Emmanuel Viollet-le-Duc (1814-1879).",
+    "Notes": "1 - Also used for vol. II. <br/>2 - Re-printed after Paris: Julio Didot Mayor, 1827."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1832-Paris-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Stalker",
+    "Lithographer": "",
+    "Title Caption": "Prueba D. Quijote la resistencia de su celada.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 1",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 3",
+    "Image Dimension": "77 x 51",
+    "Page Dimension": "120 x 77",
+    "Commentary": "At his library, don Quixote begins to test the resistance of his helmet.\nBooks and arms all around the room.\nSmall size illustration with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98.\n2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#251\">E. Stalker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.2 Alonso Quixano (AQ) becomes the knight Don Quixote de la Mancha (DQ)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At his library, don Quixote begins to test the resistance of his helmet. <br/>Books and arms all around the room. <br/>Small size illustration with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98. <br/>2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1832-Paris-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Stalker",
+    "Lithographer": "",
+    "Title Caption": "Fruto que lograron D. Quijote y Sancho de haber librado á los galeotes.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 22",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 114",
+    "Image Dimension": "77 x 51",
+    "Page Dimension": "120 x 77",
+    "Commentary": "After having released some galley slaves (Ginés de Pasamonte among them), don Quixote and Sancho are stoned and beaten by the same slaves; they also steal Sancho's robes and don Quixote's barber basin (Mambrino's helmet).\nSmall size illustration with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98.\n2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#251\">E. Stalker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "22.1 Adventure of the galley slaves (galeotes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "After having released some galley slaves (Ginés de Pasamonte among them), don Quixote and Sancho are stoned and beaten by the same slaves; they also steal Sancho's robes and don Quixote's barber basin (Mambrino's helmet). <br/>Small size illustration with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98. <br/>2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1832-Paris-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Stalker",
+    "Lithographer": "",
+    "Title Caption": "Pelea dormido D. Quijote con unos cueros de vino.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 221",
+    "Image Dimension": "77 x 51",
+    "Page Dimension": "120 x 77",
+    "Commentary": "At the inn, the innkeeper discovers don Quixote attacking the wineskins (accurate to Cervantes' text; asleep, holding his sword and his arm wrapped with a blanket) and Sancho looking for giant Pandafilando's head.\nBehind the innkeeper, other figures (priest, barber, Cardenio...).\nSmall size vignette with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98.\n2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#251\">E. Stalker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At the inn, the innkeeper discovers don Quixote attacking the wineskins (accurate to Cervantes' text; asleep, holding his sword and his arm wrapped with a blanket) and Sancho looking for giant Pandafilando's head. <br/>Behind the innkeeper, other figures (priest, barber, Cardenio...). <br/>Small size vignette with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98. <br/>2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1832-Paris-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Renuevase en la Venta la discordia del Campo de Agramante.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 45",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 291",
+    "Image Dimension": "75 x 49",
+    "Page Dimension": "120 x 77",
+    "Commentary": "At the inn, great fight with don Quixote, the officers of justice, don Fernando and his companions, don Luis and his servants, the innkeeper and others because of the dispute about the barber basin (Mambrino's helmet) and the packsaddle (Agramant's camp).\nThe priest and some female figures (Dorotea, Luscinda, the innkeeper's wife and daughter or Maritornes) observe the scene (right).\nIn the foreground, Sancho fighting with the barber.\nSmall size illustration with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98.\n2 - This illustration did not appear in Paris: Julio Didot Mayor, 1827.\n3 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "45.1 Dispute at inn about the Mambrino’s helmet and packsaddle (albarda)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At the inn, great fight with don Quixote, the officers of justice, don Fernando and his companions, don Luis and his servants, the innkeeper and others because of the dispute about the barber basin (Mambrino's helmet) and the packsaddle (Agramant's camp). <br/>The priest and some female figures (Dorotea, Luscinda, the innkeeper's wife and daughter or Maritornes) observe the scene (right). <br/>In the foreground, Sancho fighting with the barber. <br/>Small size illustration with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98. <br/>2 - This illustration did not appear in Paris: Julio Didot Mayor, 1827. <br/>3 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1832-Paris-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Stalker",
+    "Lithographer": "",
+    "Title Caption": "Sacan á D. Quijote de la jaula y le entran en su casa.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 52",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village\n52.4 Reunion of SP and wife",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 329",
+    "Image Dimension": "77 x 51",
+    "Page Dimension": "120 x 77",
+    "Commentary": "Don Quixote is taken back home \"enchanted\" into a cage on an ox-cart by the priest and barber; the niece and housekeeper welcome him.\nIn the foreground (left), Sancho with his wife Teresa.\nA pair of children observe the scene.\nSmall size vignette with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98.\n2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#251\">E. Stalker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "52.3 Arrival of DQ and Sancho to their village<br/>52.4 Reunion of SP and wife<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote is taken back home \"enchanted\" into a cage on an ox-cart by the priest and barber; the niece and housekeeper welcome him. <br/>In the foreground (left), Sancho with his wife Teresa. <br/>A pair of children observe the scene. <br/>Small size vignette with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98. <br/>2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1832-Paris-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-02-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-02-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "EL INGENIOSO HIDALGO DON QUIJOTE de la Mancha [...] PARTE SEGUNDA. Tomo 2º.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "01. Title page",
+    "Subject": "01.1 Title page engraving",
+    "Illustration Type": "Title page",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "Illustrated title page",
+    "Image Dimension": "100 x 58",
+    "Page Dimension": "120 x 77",
+    "Commentary": "Frame with an architectural neo-gothic design.\nAbove, a bust (Cervantes?); on the left pedestal, Sancho holding a pan with a chicken; on the right pedestal, don Quixote with a shield.\nTitle page with a good decorative effect.\nInfluenced by the designs of the French architect Eugène Emmanuel Viollet-le-Duc (1814-1879).",
+    "Notes": "1 - Also used for vol. I.\n2 - Re-printed after Paris: Julio Didot Mayor, 1827."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "01.1 Title page engraving<br/>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Frame with an architectural neo-gothic design. <br/>Above, a bust (Cervantes?); on the left pedestal, Sancho holding a pan with a chicken; on the right pedestal, don Quixote with a shield. <br/>Title page with a good decorative effect. <br/>Influenced by the designs of the French architect Eugène Emmanuel Viollet-le-Duc (1814-1879).",
+    "Notes": "1 - Also used for vol. I. <br/>2 - Re-printed after Paris: Julio Didot Mayor, 1827."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1832-Paris-02-002.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-02-002.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-02-002.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-02-002.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-02-002.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-02-002",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Stalker",
+    "Lithographer": "",
+    "Title Caption": "Desafia D. Quijote á la fiereza de los leones.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 79",
+    "Image Dimension": "77 x 51",
+    "Page Dimension": "120 x 77",
+    "Commentary": "In the foreground, don Quixote with his sword and shield ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it.\nIn the background, Sancho, don Diego de Miranda and the carter.\nWell-known composition and scene.\nSmall size vignette with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98.\n2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#251\">E. Stalker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote with his sword and shield ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it. <br/>In the background, Sancho, don Diego de Miranda and the carter. <br/>Well-known composition and scene. <br/>Small size vignette with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98. <br/>2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1832-Paris-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "Achille Jacques Jean Devéria (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Ve Don Quijote en la Cueva de Montesinos pasar en procesion a Belerma con sus doncellas.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 23",
+    "Subject": "23.1 DQ’s tale of his experience in the cave",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 112",
+    "Image Dimension": "75 x 48",
+    "Page Dimension": "120 x 77",
+    "Commentary": "In the foreground, according to don Quixote's own tale, Montesinos shows him Durandarte's tomb (we can see just his feet) and Belerma's procession, sketched in the background along a corridor.\nGood architectural setting.\nSmall size illustration with fine drawing and engraving.",
+    "Notes": "1 – Copy after Devéria's illustration for Paris: Delongchamp, 1825.\n2 - This illustration did not appear in Paris: Julio Didot Mayor, 1827.\n3 - Unsigned."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.1 DQ’s tale of his experience in the cave<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, according to don Quixote's own tale, Montesinos shows him Durandarte's tomb (we can see just his feet) and Belerma's procession, sketched in the background along a corridor. <br/>Good architectural setting. <br/>Small size illustration with fine drawing and engraving.",
+    "Notes": "1 – Copy after Devéria's illustration for Paris: Delongchamp, 1825. <br/>2 - This illustration did not appear in Paris: Julio Didot Mayor, 1827. <br/>3 - Unsigned."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 11,
+   "filename": "1832-Paris-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Stalker",
+    "Lithographer": "",
+    "Title Caption": "Destrozo que hizo D. Quijote en el retablo de Maese Pedro.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.3 DQ attacks and destroys the puppets",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 130",
+    "Image Dimension": "77 x 51",
+    "Page Dimension": "120 x 77",
+    "Commentary": "Don Quixote attacking and destroying with his sword Maese Pedro's theater and puppets.\nMaese Pedro appears from inside the theater and his servant (holding a wand) running away in the foreground.\nSancho and others observe the scene; also Maese Pedro's ape.\nSmall size illustration with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98.\n2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#251\">E. Stalker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.3 DQ attacks and destroys the puppets<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote attacking and destroying with his sword Maese Pedro's theater and puppets. <br/>Maese Pedro appears from inside the theater and his servant (holding a wand) running away in the foreground. <br/>Sancho and others observe the scene; also Maese Pedro's ape. <br/>Small size illustration with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98. <br/>2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1832-Paris-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Stalker",
+    "Lithographer": "",
+    "Title Caption": "Espantase Doña Rodriguez al ver la ridicula figura de D. Quijote.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 229",
+    "Image Dimension": "77 x 51",
+    "Page Dimension": "120 x 77",
+    "Commentary": "At night, doña Rodríguez visits don Quixote in his room.\nBoth characters scare each other believing that they are ghosts; don Quixote, on his bed, wrapped with a blanket and bandaged, and doña Rodríguez wearing glasses and holding a candle.\nSmall size illustration with very fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98.\n2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#251\">E. Stalker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At night, doña Rodríguez visits don Quixote in his room. <br/>Both characters scare each other believing that they are ghosts; don Quixote, on his bed, wrapped with a blanket and bandaged, and doña Rodríguez wearing glasses and holding a candle. <br/>Small size illustration with very fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98. <br/>2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1832-Paris-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "Antonio Rodríguez (copied after)",
+    "Engraver": "E. Stalker",
+    "Lithographer": "",
+    "Title Caption": "Queda vencido D. Quijote por el Caballero de la blanca luna.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 64",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 318",
+    "Image Dimension": "77 x 51",
+    "Page Dimension": "120 x 77",
+    "Commentary": "In Barcelona beach, don Quixote is defeated by the Knight of the White Moon (Sansón Carrasco).\nIn the background, Sancho, don Antonio Moreno and the viceroy.\nWell-known scene and composition.\nSmall size illustration with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98.\n2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "fields_html": {
+    "Engraver": "<a href=\"Biographies.jsp?role=2#251\">E. Stalker</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "64.1 DQ is defeated by the Knight of the White Moon (Sansón Carrasco)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In Barcelona beach, don Quixote is defeated by the Knight of the White Moon (Sansón Carrasco). <br/>In the background, Sancho, don Antonio Moreno and the viceroy. <br/>Well-known scene and composition. <br/>Small size illustration with fine drawing and engraving.",
+    "Notes": "1 – Copy after Antonio Rodríguez’ illustration for Madrid: Imprenta Real, 1797-98. <br/>2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1832-Paris-02-007-m.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/97/1832-Paris-02-007-m.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/97/1832-Paris-02-007-m.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/97/1832-Paris-02-007-m.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=97&image=1832-Paris-02-007-m.jpg"
+   },
+   "fields": {
+    "Image": "1832-Paris-02-007-m",
+    "Illustration No.": "1",
+    "Illustrator": "Manuel Antonio Rodríguez (copied after)",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "CARTA GEOGRAFICA de los Viages de Dn. Quijote y sitios de sus Aventuras",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Map",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "Last page",
+    "Image Dimension": "103 x 137",
+    "Page Dimension": "120 x 164",
+    "Commentary": "Map of Spain with don Quixote's route: first sally: 1 - 4; second sally: 5 - 16; third sally: 17 - 35.",
+    "Notes": "1 – Copy after the map for Madrid: Imprenta Real, 1797-98.\n2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Map<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Notes": "1 – Copy after the map for Madrid: Imprenta Real, 1797-98. <br/>2 - Same plate first used for Paris: Julio Didot Mayor, 1827."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

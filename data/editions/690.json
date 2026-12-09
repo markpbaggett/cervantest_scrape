@@ -1,0 +1,79 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=6&orderBy=1",
+  "listing_page": 6,
+  "listing_position": 102,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=690&orderBy=1&page=1",
+  "gallery_image_count": 1
+ },
+ "edition_id": "690",
+ "fields": {
+  "Year": "s1733",
+  "Place": "Paris",
+  "Publisher": "n.p.",
+  "Title": "Sancho's blanketing",
+  "Author": "Pierre-Charles Trémolières",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "FRE",
+  "Vol.": "1",
+  "Size": "F",
+  "Index": "f. Albums and Engravings",
+  "References": "A25",
+  "Library": "TAMU",
+  "Illustrations": "Illustration designed by Pierre-Charles Trémolières and executed by unknown engraver, probably G. van der Gutch, according to Ashbee.",
+  "Description": "This edition appeared later in the set published in the La Haye 1746 edition by Pierre de Hondt. It is often included in the s1725 English set of Coypel's designs produced by van der Gutch as illustration number 25, as in Cushing´s copy, and also in the copy at the British Library."
+ },
+ "fields_html": {
+  "Year": "<b>s1733</b>",
+  "Title": "<i>Sancho's blanketing</i>"
+ },
+ "links": {
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=690&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/690.gif"
+ },
+ "edition_key": "690",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "s1733-ParisLondon-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/690/s1733-ParisLondon-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/690/s1733-ParisLondon-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/690/s1733-ParisLondon-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=690&image=s1733-ParisLondon-001.jpg"
+   },
+   "fields": {
+    "Image": "s1733-ParisLondon-001",
+    "Illustration No.": "1",
+    "Illustrator": "Pierre-Charles Trémolières",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "Sancho Panza's blanketing",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 116",
+    "Image Dimension": "268 x 327",
+    "Page Dimension": "303 x 352",
+    "Commentary": "Conventional composition.\nIn the foreground, Sancho's blanketing, while, from the background, don Quixote observes him.\nThe quality of this illustration is due to the richness of details (see saint Jacob´s image, pilgrim's patron) and the diversity of gestures.\nDrawing and engraving are excellent (see Sancho's figue); more realistic than Coypel's designs.\nTrémolières' style is very close to Vanderbank or Van der Gucht's English styles.\nThe figure of Maritornes (in the foreground with a bucket) has been copied from Coypel´s illustration \"Don Quichotte attaché a une fenestre par la malice de Maritorme\" (included in this copy).",
+    "Notes": "1 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781).\n2 - Wrongly included in chapter 16:1; it belongs to 17:1.\n3 - The plate has no indications. It may be a copy after Aubert's engraving (Paris: chez Dupuis, c. 1733-39).\n4 - Ashbee (art. 25) considers it as part of Gerard van der Gucht's set (London: since 1725).\n4 - Schley engraved it again in a vertical format for La Haye: Hondt, 1746."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#266\">Pierre-Charles Trémolières</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Conventional composition. <br/>In the foreground, Sancho's blanketing, while, from the background, don Quixote observes him. <br/>The quality of this illustration is due to the richness of details (see saint Jacob´s image, pilgrim's patron) and the diversity of gestures. <br/>Drawing and engraving are excellent (see Sancho's figue); more realistic than Coypel's designs. <br/>Trémolières' style is very close to Vanderbank or Van der Gucht's English styles. <br/>The figure of Maritornes (in the foreground with a bucket) has been copied from Coypel´s illustration \"Don Quichotte attaché a une fenestre par la malice de Maritorme\" (included in this copy).",
+    "Notes": "1 - Print included in Cushing's extra-illustrated copy of John Bowle's edition (Salisbury: 1781). <br/>2 - Wrongly included in chapter 16:1; it belongs to 17:1. <br/>3 - The plate has no indications. It may be a copy after Aubert's engraving (Paris: chez Dupuis, c. 1733-39). <br/>4 - Ashbee (art. 25) considers it as part of Gerard van der Gucht's set (London: since 1725). <br/>4 - Schley engraved it again in a vertical format for La Haye: Hondt, 1746."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

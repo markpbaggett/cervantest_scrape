@@ -1,0 +1,620 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=11&orderBy=1",
+  "listing_page": 11,
+  "listing_position": 217,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=50&orderBy=1&page=1",
+  "gallery_image_count": 20
+ },
+ "edition_id": "50",
+ "fields": {
+  "Year": "1792",
+  "Place": "London",
+  "Publisher": "F. and C. Rivington, et al",
+  "Title": "The History and Adventures of the Renowned Don Quixote",
+  "Author": "",
+  "Translator": "Tobias Smollett",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "4",
+  "Size": "12mo",
+  "Index": "b. Editions",
+  "References": "A86; S377; G426; RR471; P52502",
+  "Library": "TAMU",
+  "Illustrations": "Contains 12 anonymous illustrations (copper engravings). \"Illustrated with Twelve new Copper-Plates, elegantly engraved\" (title page).\n\"The designs are original and very English; the engraving unequal\" (Ashbee).\n\"Aunque su autor era un buen dibujante, desconocía enteramente la época en que Cervantes hizo vivir a los personajes de su novela\" (Río y Rico).",
+  "Description": "Text after London 1782 edition."
+ },
+ "fields_html": {
+  "Year": "<b>1792</b>",
+  "Publisher": "F. and C. Rivington, <i>et al</i>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-01-002-t.jpg\" target=\"_blank\">\n<i>The History and Adventures of the Renowned Don Quixote </i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-01-002-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=50&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/50.gif"
+ },
+ "edition_key": "50",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1792-London-Rivington-01-001.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-01-001.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-01-001.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-01-001.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-01-001.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Rivington-01-001",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote begging of his Landlord to knight him",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 3",
+    "Subject": "3.1 DQ at inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "118 x 82",
+    "Page Dimension": "174 x 101",
+    "Commentary": "Don Quixote, knelt down, begs the innkeeper to knight him; the scene has been placed at the inn stable, accurate to Cervantes' text.\nNotice the short burin lines to shade the figures with good quality; also the use of stipple for the faces (see the innkeeper).",
+    "Notes": "1 - The illustration has been placed as a frontispiece.\n2 - It is dated on September 1, 1792.\n3 - This illustration was newly engraved for New York: E. Duyckinck, 1825."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "3.1 DQ at inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote, knelt down, begs the innkeeper to knight him; the scene has been placed at the inn stable, accurate to Cervantes' text. <br/>Notice the short burin lines to shade the figures with good quality; also the use of stipple for the faces (see the innkeeper).",
+    "Notes": "1 - The illustration has been placed as a frontispiece. <br/>2 - It is dated on September 1, 1792. <br/>3 - This illustration was newly engraved for New York: E. Duyckinck, 1825."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1792-London-Rivington-01-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-01-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-01-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-01-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-01-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 3,
+   "filename": "1792-London-Rivington-01-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-01-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-01-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-01-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-01-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 4,
+   "filename": "1792-London-Rivington-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Rivington-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote's first adventure releasing a Boy who was being scourg'd by his Master",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 Adventure of Andrés",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 28",
+    "Image Dimension": "120 x 77",
+    "Page Dimension": "174 x 101",
+    "Commentary": "Don Quixote, on Rocinante, talking with Juan Haldudo and urging him to free Andrés.\nDon Quixote's figure is quite remarkable, elegant and serious; Juan Haldudo's figure is clearly English.\nGood and detailed engraving; notice the short and curved burin lines used to shade the tree and to represent the leaves (maybe, it has been used etching too).",
+    "Notes": "The illustration is dated on September 1, 1792."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 Adventure of Andrés<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote, on Rocinante, talking with Juan Haldudo and urging him to free Andrés. <br/>Don Quixote's figure is quite remarkable, elegant and serious; Juan Haldudo's figure is clearly English. <br/>Good and detailed engraving; notice the short and curved burin lines used to shade the tree and to represent the leaves (maybe, it has been used etching too)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1792-London-Rivington-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Rivington-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote after fighting with the Yanguesian Carriers",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 15",
+    "Subject": "15.2 Episode of yangüeses (Galicians)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 123",
+    "Image Dimension": "118 x 79",
+    "Page Dimension": "174 x 101",
+    "Commentary": "After having been beaten by the yangüeses, Sancho helps don Quixote to stand up; in the background, the yangüeses move away.\nGood engraving of short and curved burin lines to shade the figures.",
+    "Notes": "The illustration is dated on September 1, 1792."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "15.2 Episode of yangüeses (Galicians)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "After having been beaten by the yangüeses, Sancho helps don Quixote to stand up; in the background, the yangüeses move away. <br/>Good engraving of short and curved burin lines to shade the figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1792-London-Rivington-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Rivington-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote finding Mambrino's Helmet",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 21",
+    "Subject": "21.3 Adventure of the helmet of Mambrino",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 191",
+    "Image Dimension": "120 x 79",
+    "Page Dimension": "174 x 101",
+    "Commentary": "Don Quixote puts on his head a basin barber (Mambrino's helmet) while Sancho observes him laughing; in the background, the barber flees away.\nThe most of the illustrations in this edition are resolved with a similar composition; not many characters in the foreground framed by a big tree.\nGood picturesque details; see Rocinante and the donkey.\nIt reminds Coyple's illustration (Paris: Surugue, 1724).",
+    "Notes": "The illustration is dated on September 1, 1792."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "21.3 Adventure of the helmet of Mambrino<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote puts on his head a basin barber (Mambrino's helmet) while Sancho observes him laughing; in the background, the barber flees away. <br/>The most of the illustrations in this edition are resolved with a similar composition; not many characters in the foreground framed by a big tree. <br/>Good picturesque details; see Rocinante and the donkey. <br/>It reminds Coyple's illustration (Paris: Surugue, 1724)."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1792-London-Rivington-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Rivington-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Sancho finding the Portmanteau in the Brown Mountain",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 23",
+    "Subject": "23.3 Finding of suitcase\n23.5 Encounter with Cardenio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 220",
+    "Image Dimension": "120 x 77",
+    "Page Dimension": "174 x 101",
+    "Commentary": "In Sierra Morena, don Quixote, mounted on Rocinante, reads Cardenio's handbook while Sancho ransacks the portmanteau.\nIn the background, mad Cardenio running among the rocks.\nThe figures of don Quixote and Rocinante have been drawn and engraved quite well; notice the naturalism of the horse; don Quixote looks like a real errant knight.\nRemarkable setting; the landscape has been engraved with high detail.\nThis can be considered the best illustration in this edition.",
+    "Notes": "1 - The illustration is dated on September 1, 1792.\n2 - This illustration was newly engraved for New York: E. Duyckinck, 1825."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "23.3 Finding of suitcase<br/>23.5 Encounter with Cardenio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In Sierra Morena, don Quixote, mounted on Rocinante, reads Cardenio's handbook while Sancho ransacks the portmanteau. <br/>In the background, mad Cardenio running among the rocks. <br/>The figures of don Quixote and Rocinante have been drawn and engraved quite well; notice the naturalism of the horse; don Quixote looks like a real errant knight. <br/>Remarkable setting; the landscape has been engraved with high detail. <br/>This can be considered the best illustration in this edition.",
+    "Notes": "1 - The illustration is dated on September 1, 1792. <br/>2 - This illustration was newly engraved for New York: E. Duyckinck, 1825."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1792-London-Rivington-02-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-02-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-02-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-02-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-02-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Rivington-02-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote harangueing the Men of Braywick",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 27",
+    "Subject": "27.2 Episode of braying mayors",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f. title page",
+    "Image Dimension": "117 x 76",
+    "Page Dimension": "174 x 101",
+    "Commentary": "Don Quixote dialogues with the members of the braying mayors squadron while Sancho remains in the background.\nScene represented in England since Vanderbank (London: Tonson, 1738; in this case, Sancho appears braying).\nIllustration in keeping with 18th century English liking for scenes about dialogue, without violence.\nDrawing and engraving have little quality.",
+    "Notes": "The illustration is dated on September 1, 1792.\nIt has been place as frontispiece in volume II, but this scene belongs to chapter 27:2 (or chapter X in vol. III of this edition).\nThis illustration is a copy (newly engraved with quite less quality) after the one designed by Thomas Stothard and engraved by Angus for London: Harrison, 1782 (and 1792).\nNotice that don Quixote's image is different compared to the other illustrations in this edition."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "27.2 Episode of braying mayors<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote dialogues with the members of the braying mayors squadron while Sancho remains in the background. <br/>Scene represented in England since Vanderbank (London: Tonson, 1738; in this case, Sancho appears braying). <br/>Illustration in keeping with 18th century English liking for scenes about dialogue, without violence. <br/>Drawing and engraving have little quality.",
+    "Notes": "The illustration is dated on September 1, 1792. <br/>It has been place as frontispiece in volume II, but this scene belongs to chapter 27:2 (or chapter X in vol. III of this edition). <br/>This illustration is a copy (newly engraved with quite less quality) after the one designed by Thomas Stothard and engraved by Angus for London: Harrison, 1782 (and 1792). <br/>Notice that don Quixote's image is different compared to the other illustrations in this edition."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1792-London-Rivington-02-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-02-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-02-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-02-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-02-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 10,
+   "filename": "1792-London-Rivington-02-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-02-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-02-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-02-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-02-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1792-London-Rivington-03-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-03-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-03-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-03-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-03-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Rivington-03-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "The Curate and Barber conversing with Don Quixote to discover whither or not he was cured of his madness",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 1",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f. title page",
+    "Image Dimension": "117 x 76",
+    "Page Dimension": "174 x 101",
+    "Commentary": "In the foreground, the priest and the barber talking with don Quixote to discover whether or not he is still mad.\nIn the background, the housekeeper and the niece; also don Quixote's arms hanged on the wall.\nGood drawing and engraving; very clean print.\nTheatrical setting with a great curtain on the right.\nThe priest's figure, resolved with good naturalism, is quite remarkable.",
+    "Notes": "The illustration is dated on September 1, 1792.\nIt is placed as frontispiece."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "1.1 Priest and barber visit DQ to check if he is cured of his madness<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, the priest and the barber talking with don Quixote to discover whether or not he is still mad. <br/>In the background, the housekeeper and the niece; also don Quixote's arms hanged on the wall. <br/>Good drawing and engraving; very clean print. <br/>Theatrical setting with a great curtain on the right. <br/>The priest's figure, resolved with good naturalism, is quite remarkable.",
+    "Notes": "The illustration is dated on September 1, 1792. <br/>It is placed as frontispiece."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1792-London-Rivington-03-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-03-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-03-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-03-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-03-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 13,
+   "filename": "1792-London-Rivington-03-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-03-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-03-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-03-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-03-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 14,
+   "filename": "1792-London-Rivington-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Rivington-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Sancho frightened at the Man with the Pasteboard Nose",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 112",
+    "Image Dimension": "119 x 79",
+    "Page Dimension": "174 x 101",
+    "Commentary": "At dawn, Sancho discovers the big and fake nose of the Knight of the Mirrors' squire (Tomé Cecial disguised), getting frightened.\nOne of the first representations of this scene, which became well-known in the 18th and 19th centuries English editions (see London: Hurst, Robinson and Co., 1820).\nGood engraving; short and curved burin lines have been used to shade the figures and create details.",
+    "Notes": "1 - The illustration is dated on September 1, 1792.\n2 - This illustration was newly engraved for New York: E. Duyckinck, 1825."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "At dawn, Sancho discovers the big and fake nose of the Knight of the Mirrors' squire (Tomé Cecial disguised), getting frightened. <br/>One of the first representations of this scene, which became well-known in the 18th and 19th centuries English editions (see London: Hurst, Robinson and Co., 1820). <br/>Good engraving; short and curved burin lines have been used to shade the figures and create details.",
+    "Notes": "1 - The illustration is dated on September 1, 1792. <br/>2 - This illustration was newly engraved for New York: E. Duyckinck, 1825."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1792-London-Rivington-03-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-03-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-03-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-03-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-03-004.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Rivington-03-004",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "The Puppet show man valuing his puppets which Don Quixote had demolished",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 26",
+    "Subject": "26.1 Episode of Maese Pedro",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 235",
+    "Image Dimension": "118 x 78",
+    "Page Dimension": "174 x 101",
+    "Commentary": "Maese Pedro holds one of his puppets and shows it to don Quixote and the innkeeper to set its price; meanwhile, Sancho picks up other puppets from the floor.\nIn the background, the broken theater.\nOriginal choice; it has not been represented don Quixote attacking the theater, but this later scene.",
+    "Notes": "The illustration is dated on September 1, 1792.\nDon Quixote has been represented here according to a third different model (without beard and aquiline nose); the illustrations may be designed by different illustrators."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "26.1 Episode of Maese Pedro<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Maese Pedro holds one of his puppets and shows it to don Quixote and the innkeeper to set its price; meanwhile, Sancho picks up other puppets from the floor. <br/>In the background, the broken theater. <br/>Original choice; it has not been represented don Quixote attacking the theater, but this later scene.",
+    "Notes": "The illustration is dated on September 1, 1792. <br/>Don Quixote has been represented here according to a third different model (without beard and aquiline nose); the illustrations may be designed by different illustrators."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1792-London-Rivington-03-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-03-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-03-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-03-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-03-005.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Rivington-03-005",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "The Duchess introducing Don Quixote to her Castle",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 31",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 267",
+    "Image Dimension": "121 x 80",
+    "Page Dimension": "174 x 101",
+    "Commentary": "In the foreground, don Quixote and the Duchess in her castle; in the background Sancho with the Duke (?).\nGood architectonical setting (columns, classical sculpure, arches...).\nGood engraving in some details (stipple to shade the faces, fine burin lines for the Duchess' dress...).\nDon Quixote's figure is extremely stylized.",
+    "Notes": "1 - This illustration was newly engraved for New York: E. Duyckinck, 1825."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "31.1 DQ and SP at the Dukes´ palace<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "In the foreground, don Quixote and the Duchess in her castle; in the background Sancho with the Duke (?). <br/>Good architectonical setting (columns, classical sculpure, arches...). <br/>Good engraving in some details (stipple to shade the faces, fine burin lines for the Duchess' dress...). <br/>Don Quixote's figure is extremely stylized."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1792-London-Rivington-04-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-04-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-04-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-04-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-04-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Rivington-04-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "The last adventure before Sancho quitted his Government",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 53",
+    "Subject": "53.1 Invasion of Barataria",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f. title page",
+    "Image Dimension": "117 x 77",
+    "Page Dimension": "174 x 101",
+    "Commentary": "During the invasion of Barataria Island, Sancho is armed and tied between two shields, but he falls on the ground and remains unable to move as a tortoise; some soldiers appear trampling him.\nThis representation is exaggerated (Sancho is completely trapped between two shields as a mussel), but funny.\nTwo figures of soldiers are remarkable: the one laughing on the left and the one sat on Sancho.\nSancho´s frightened expression is remarkable too.\nThe setting has been resolved with little care.",
+    "Notes": "The illustration is dated on September 1, 1792.\nIt is placed as frontispiece."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "53.1 Invasion of Barataria<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "During the invasion of Barataria Island, Sancho is armed and tied between two shields, but he falls on the ground and remains unable to move as a tortoise; some soldiers appear trampling him. <br/>This representation is exaggerated (Sancho is completely trapped between two shields as a mussel), but funny. <br/>Two figures of soldiers are remarkable: the one laughing on the left and the one sat on Sancho. <br/>Sancho´s frightened expression is remarkable too. <br/>The setting has been resolved with little care.",
+    "Notes": "The illustration is dated on September 1, 1792. <br/>It is placed as frontispiece."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1792-London-Rivington-04-002-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-04-002-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-04-002-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-04-002-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-04-002-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 19,
+   "filename": "1792-London-Rivington-04-003-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-04-003-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-04-003-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-04-003-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-04-003-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 20,
+   "filename": "1792-London-Rivington-04-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/50/1792-London-Rivington-04-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/50/1792-London-Rivington-04-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/50/1792-London-Rivington-04-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=50&image=1792-London-Rivington-04-004.jpg"
+   },
+   "fields": {
+    "Image": "1792-London-Rivington-04-004",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote on his Death Bed",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 74",
+    "Subject": "74.1 DQ falls ill and recovers his sanity",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Burin engraving",
+    "Color": "Black and white",
+    "Volume": "IV",
+    "Page Number": "f.p. 315",
+    "Image Dimension": "116 x 79",
+    "Page Dimension": "174 x 101",
+    "Commentary": "Don Quixote, in bed, talks to the barber and the priest; also Sancho (on the right), the housekeeper and the niece (on the left).\nDon Quixote's arms remain hanged on the wall.\nSetting resolved with little care and not many details.\nThe quality of drawing and engraving is not too much good.",
+    "Notes": "1 - The illustration is dated on September 1, 1792.\n2 - This illustration was newly engraved for New York: E. Duyckinck, 1825."
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "74.1 DQ falls ill and recovers his sanity<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Burin engraving<br/>",
+    "Commentary": "Don Quixote, in bed, talks to the barber and the priest; also Sancho (on the right), the housekeeper and the niece (on the left). <br/>Don Quixote's arms remain hanged on the wall. <br/>Setting resolved with little care and not many details. <br/>The quality of drawing and engraving is not too much good.",
+    "Notes": "1 - The illustration is dated on September 1, 1792. <br/>2 - This illustration was newly engraved for New York: E. Duyckinck, 1825."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

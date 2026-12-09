@@ -1,0 +1,230 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=28&orderBy=1",
+  "listing_page": 28,
+  "listing_position": 543,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=293&orderBy=1&page=1",
+  "gallery_image_count": 7
+ },
+ "edition_id": "293",
+ "fields": {
+  "Year": "1882",
+  "Place": "Boston",
+  "Publisher": "Roberts Brothers",
+  "Title": "Wit and Wisdom of Don Quixote",
+  "Author": "Emma Thompson",
+  "Translator": "",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "1",
+  "Size": "8vo small",
+  "Index": "g. Other",
+  "References": "S463",
+  "Library": "TAMU",
+  "Illustrations": "Contains a portrait of Cervantes, a frontispiece and two chapter illustrations. All are unsigned.",
+  "Description": "This is a compilation with a biographical sketch of Cervantes."
+ },
+ "fields_html": {
+  "Year": "<b>1882</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/293/1882-Boston-Roberts-01-004-t.jpg\" target=\"_blank\">\n<i>Wit and Wisdom of Don Quixote</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/293/1882-Boston-Roberts-01-004-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=293&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/293.gif"
+ },
+ "edition_key": "293",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1882-Boston-Roberts-01-001-c.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/293/1882-Boston-Roberts-01-001-c.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/293/1882-Boston-Roberts-01-001-c.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/293/1882-Boston-Roberts-01-001-c.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=293&image=1882-Boston-Roberts-01-001-c.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 2,
+   "filename": "1882-Boston-Roberts-01-002-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/293/1882-Boston-Roberts-01-002-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/293/1882-Boston-Roberts-01-002-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/293/1882-Boston-Roberts-01-002-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=293&image=1882-Boston-Roberts-01-002-p.jpg"
+   },
+   "fields": {
+    "Image": "1882-Boston-Roberts-01-002-p",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "CERVANTES.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Portrait",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. frontispiece",
+    "Image Dimension": "75 x 43",
+    "Page Dimension": "146 x 104",
+    "Commentary": "Cervantes' portrait as a bust.\nWell-drawn and engraved.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Portrait<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Cervantes' portrait as a bust. <br/>Well-drawn and engraved."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1882-Boston-Roberts-01-003-p.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/293/1882-Boston-Roberts-01-003-p.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/293/1882-Boston-Roberts-01-003-p.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/293/1882-Boston-Roberts-01-003-p.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=293&image=1882-Boston-Roberts-01-003-p.jpg"
+   },
+   "fields": {
+    "Image": "1882-Boston-Roberts-01-003-p",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "CERVANTES.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.1 Portrait of Cervantes",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "Prev. to title page",
+    "Image Dimension": "114 x 84",
+    "Page Dimension": "146 x 104",
+    "Commentary": "Monument to Cervantes based on that by Antonio Solá (1835) at the Plaza de las Cortes (Madrid); Cervantes' statute is lightly different and the pedestal (with the canonical images of don Quixote on Rocinante and Sancho on his donkey) new.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.1 Portrait of Cervantes<br/>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Wood engraving or Xylography<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1882-Boston-Roberts-01-004-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/293/1882-Boston-Roberts-01-004-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/293/1882-Boston-Roberts-01-004-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/293/1882-Boston-Roberts-01-004-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=293&image=1882-Boston-Roberts-01-004-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 5,
+   "filename": "1882-Boston-Roberts-01-005-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/293/1882-Boston-Roberts-01-005-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/293/1882-Boston-Roberts-01-005-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/293/1882-Boston-Roberts-01-005-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=293&image=1882-Boston-Roberts-01-005-t-2.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 6,
+   "filename": "1882-Boston-Roberts-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/293/1882-Boston-Roberts-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/293/1882-Boston-Roberts-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/293/1882-Boston-Roberts-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=293&image=1882-Boston-Roberts-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1882-Boston-Roberts-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "DON QUIXOTE.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. xxi",
+    "Image Dimension": "97 x 82",
+    "Page Dimension": "146 x 104",
+    "Commentary": "Canonical image of don Quixote mounted on Rocinante and wearing Mambrino's helmet; in the background, a windmill.\nWell-drawn and engraved.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Canonical image of don Quixote mounted on Rocinante and wearing Mambrino's helmet; in the background, a windmill. <br/>Well-drawn and engraved."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1882-Boston-Roberts-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/293/1882-Boston-Roberts-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/293/1882-Boston-Roberts-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/293/1882-Boston-Roberts-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=293&image=1882-Boston-Roberts-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1882-Boston-Roberts-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "Unknown",
+    "Engraver": "Unknown",
+    "Lithographer": "",
+    "Title Caption": "SANCHO PANZA.",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 1",
+    "Image Dimension": "85 x 83",
+    "Page Dimension": "146 x 104",
+    "Commentary": "Canonical image of Sancho mounted on his donkey.\nWell-drawn and engraved.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Canonical image of Sancho mounted on his donkey. <br/>Well-drawn and engraved."
+   },
+   "has_detail_table": true
+  }
+ ]
+}

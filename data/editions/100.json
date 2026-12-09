@@ -1,0 +1,954 @@
+{
+ "source": {
+  "listing_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchEditions.jsp?ftMode=phrase&ftFields=publisher&freeText=&year1=1500&year2=2100&places=All&languages=All&volumes=all&sizes=all&libraries=all&page=18&orderBy=1",
+  "listing_page": 18,
+  "listing_position": 349,
+  "gallery_url": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=100&orderBy=1&page=1",
+  "gallery_image_count": 24
+ },
+ "edition_id": "100",
+ "fields": {
+  "Year": "1833",
+  "Place": "London",
+  "Publisher": "E. Wilson",
+  "Title": "The History and Adventures of the Renowned Don Quixote: from the Spanish of Miguel de Cervantes Saavedra",
+  "Author": "",
+  "Translator": "Tobias Smollett",
+  "Editor": "",
+  "Lang.": "ENG",
+  "Vol.": "3",
+  "Size": "8vo",
+  "Index": "b. Editions",
+  "References": "S410; P52532; A170; RR497; GG198",
+  "Library": "TAMU",
+  "Illustrations": "3 frontispieces with portraits of Don Quixote, Sancho and Dulcinea designed by Joseph Kenny Meadows and engraved by J. Smith (maybe, John Orrin Smith) and 15 chapter illustrations designed and engraved by George Cruikshank. \"Ambos artistas [Cruikshank and Meadows] demuestran que no habían sabido entender la inmortal novela\" (Río y Rico). \"Cruikshank es, indudablemente, un gran dibujante de los nuevos tiempos\" (Givanel).",
+  "Description": "Same as the first edition and published in London 1824 with a memoir of the author by Thomas Roscoe."
+ },
+ "fields_html": {
+  "Year": "<b>1833</b>",
+  "Title": "<a href=\"https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-01-001-t.jpg\" target=\"_blank\">\n<i>The History and Adventures of the Renowned Don Quixote: from the Spanish of Miguel de Cervantes Saavedra</i></a>"
+ },
+ "links": {
+  "Title": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-01-001-t.jpg",
+  "Browse Images": "https://cervantes.library.tamu.edu/dqiDisplayInterface/doSearchImages.jsp?id=100&page=1&orderBy=1",
+  "Browse Images thumbnail": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/index/100.gif"
+ },
+ "edition_key": "100",
+ "images": [
+  {
+   "sequence": 1,
+   "filename": "1833-London-Wilson-01-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-01-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-01-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-01-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-01-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-01-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Joseph Kenny Meadows",
+    "Engraver": "J. Smith (John Orrin Smith?)",
+    "Lithographer": "",
+    "Title Caption": "PORTRAIT OF DON QUIXOTE.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "02.2 Quixote illustration",
+    "Illustration Type": "",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f. title page",
+    "Image Dimension": "85 x 70",
+    "Page Dimension": "162 x 100",
+    "Commentary": "Don Quixote's portrait.\nInteresting caricature style; don Quixote's expression is very remarkable, comical but also with great personality.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#254\">Joseph Kenny Meadows</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "02.2 Quixote illustration<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Don Quixote's portrait. <br/>Interesting caricature style; don Quixote's expression is very remarkable, comical but also with great personality."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 2,
+   "filename": "1833-London-Wilson-01-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-01-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-01-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-01-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-01-001-t.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-01-001-t",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "162 x 100",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 3,
+   "filename": "1833-London-Wilson-01-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-01-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-01-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-01-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-01-002-t-2.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-01-002-t-2",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "162 x 100",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Technique": "Etching (acquaforte)<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 4,
+   "filename": "1833-London-Wilson-01-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-01-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-01-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-01-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-01-003.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-01-003",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "The Don attacking the Wind Mills.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 8",
+    "Subject": "8.2 Adventure of the windmills (giants)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 52",
+    "Image Dimension": "96 x 80",
+    "Page Dimension": "162 x 100",
+    "Commentary": "Don Quixote on Rocinante at a gallop to attack the windmills (foreground).\nSancho remains mounted on his donkey in the foreground gesticulating.\nComposition with little novelty.\nDutch windmills.\nNotice Cruikshank's personal style of free, short and quick etching lines.",
+    "Notes": "1 - Compare with another illus. by the same illustrator about the same episode for London: Knight & Lacey, 1824."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "8.2 Adventure of the windmills (giants)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote on Rocinante at a gallop to attack the windmills (foreground). <br/>Sancho remains mounted on his donkey in the foreground gesticulating. <br/>Composition with little novelty. <br/>Dutch windmills. <br/>Notice Cruikshank's personal style of free, short and quick etching lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 5,
+   "filename": "1833-London-Wilson-01-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-01-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-01-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-01-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-01-004.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-01-004",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "Tossing Sancho in a blanket.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 17",
+    "Subject": "17.3 SP’s blanketing",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 132",
+    "Image Dimension": "100 x 80",
+    "Page Dimension": "162 x 100",
+    "Commentary": "At the inn courtyard, Sancho is blanketed by the innkeeper, Juan Palomeque el Zurdo, and others.\nDon Quixote observes the scene mounted on Rocinante from behind the inn wall (background).\nComposition with quite little novelty.\nRemarkable caricature style; notice Cruikshank's personal style of quick and short etching lines.",
+    "Notes": "1 - Compare with another illus. by the same illustrator about the same episode for London: Knight & Lacey, 1824."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.3 SP’s blanketing<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "At the inn courtyard, Sancho is blanketed by the innkeeper, Juan Palomeque el Zurdo, and others. <br/>Don Quixote observes the scene mounted on Rocinante from behind the inn wall (background). <br/>Composition with quite little novelty. <br/>Remarkable caricature style; notice Cruikshank's personal style of quick and short etching lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 6,
+   "filename": "1833-London-Wilson-01-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-01-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-01-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-01-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-01-005.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-01-005",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "The adventure of the Fulling Mills.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 20",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 164",
+    "Image Dimension": "100 x 76",
+    "Page Dimension": "162 x 100",
+    "Commentary": "When don Quixote and Sancho discover that the sound that had scared them during the previous night is produced by fulling mills, Sancho begins to laugh aloud, angering don Quixote.\nThe fulling mills have not been represented.\nCruikshank's caricature style is very remarkable; notice the expressions of both figures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "20.1 Adventure of the fulling mills (batanes)<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "When don Quixote and Sancho discover that the sound that had scared them during the previous night is produced by fulling mills, Sancho begins to laugh aloud, angering don Quixote. <br/>The fulling mills have not been represented. <br/>Cruikshank's caricature style is very remarkable; notice the expressions of both figures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 7,
+   "filename": "1833-London-Wilson-01-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-01-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-01-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-01-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-01-006.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-01-006",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "The Don playing his Mad pranks in the Sable Mountain.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 25",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea\n25.4 SP’s embassy to Dulcinea;\n25.5 DQ performs mad acts",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 235",
+    "Image Dimension": "100 x 78",
+    "Page Dimension": "162 x 100",
+    "Commentary": "In the foreground, Sancho, mounted on Rocinante and holding a broom bunch, leaves for El Toboso.\nIn the background, don Quixote remains in Sierra Morena performing his love penance (doing some somersaults half naked).\nDon Quixote's arms hung on a tree.\nWell-known scene, but with a remarkable personal drawing style.\nNotice Cruikshank's caricature style with short and quick etching lines.",
+    "Notes": "1 - Compare with another illus. by the same illustrator about the same episode for London: Knight & Lacey, 1824."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "25.1 DQ as Beltenebros proposes to do penance for Dulcinea<br/>25.4 SP’s embassy to Dulcinea;<br/>25.5 DQ performs mad acts<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "In the foreground, Sancho, mounted on Rocinante and holding a broom bunch, leaves for El Toboso. <br/>In the background, don Quixote remains in Sierra Morena performing his love penance (doing some somersaults half naked). <br/>Don Quixote's arms hung on a tree. <br/>Well-known scene, but with a remarkable personal drawing style. <br/>Notice Cruikshank's caricature style with short and quick etching lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 8,
+   "filename": "1833-London-Wilson-01-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-01-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-01-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-01-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-01-007.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-01-007",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "The Don Battleing with the Wine Skins.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 35",
+    "Subject": "35.2 Adventure of wineskins",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "I",
+    "Page Number": "f.p. 362",
+    "Image Dimension": "98 x 80",
+    "Page Dimension": "162 x 100",
+    "Commentary": "The innkeeper seizing don Quixote to prevent him from attacking the wineskins.\nAccurate to Cervantes' text, don Quixote appears asleep, holding his sword and his arm wrapped with a blanket.\nSancho, astonished, the priest, barber, Dorotea and other observe the scene.\nWell-known scene, but Cruikshank's personal drawing style is very remarkable; notice the expressions of the innkeeper and Sancho; also don Quixote's gesture and figure.",
+    "Notes": "1 - Compare with another illus. by the same illustrator about the same episode for London: Knight & Lacey, 1824.\n2 - Print with quite foxing."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "35.2 Adventure of wineskins<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "The innkeeper seizing don Quixote to prevent him from attacking the wineskins. <br/>Accurate to Cervantes' text, don Quixote appears asleep, holding his sword and his arm wrapped with a blanket. <br/>Sancho, astonished, the priest, barber, Dorotea and other observe the scene. <br/>Well-known scene, but Cruikshank's personal drawing style is very remarkable; notice the expressions of the innkeeper and Sancho; also don Quixote's gesture and figure.",
+    "Notes": "1 - Compare with another illus. by the same illustrator about the same episode for London: Knight &amp; Lacey, 1824. <br/>2 - Print with quite foxing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 9,
+   "filename": "1833-London-Wilson-02-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-02-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-02-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-02-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-02-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-02-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Joseph Kenny Meadows",
+    "Engraver": "J. Smith (John Orrin Smith?)",
+    "Lithographer": "",
+    "Title Caption": "PORTRAIT OF SANCHO PANZA.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "02. Frontispiece",
+    "Subject": "",
+    "Illustration Type": "Frontispiece",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f. title page",
+    "Image Dimension": "80 x 68",
+    "Page Dimension": "162 x 100",
+    "Commentary": "Sancho's portrait holding some food and a bota of wine and accompanied by his donkey.\nGood caricature style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#254\">Joseph Kenny Meadows</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Frontispiece<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Sancho's portrait holding some food and a <i>bota</i> of wine and accompanied by his donkey. <br/>Good caricature style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 10,
+   "filename": "1833-London-Wilson-02-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-02-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-02-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-02-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-02-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 11,
+   "filename": "1833-London-Wilson-02-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-02-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-02-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-02-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-02-002-t-2.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-02-002-t-2",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "162 x 100",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Technique": "Etching (acquaforte)<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 12,
+   "filename": "1833-London-Wilson-02-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-02-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-02-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-02-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-02-003.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-02-003",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "The Don Enchanted in the Cage.",
+    "Title Supplied": "",
+    "Part": "Part I, Madrid 1605",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 Departure from inn",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 113",
+    "Image Dimension": "100 x 80",
+    "Page Dimension": "162 x 100",
+    "Commentary": "The innkeeper's wife, her daughter and Maritornes pretend to be very afflicted when don Quixote leaves the inn \"enchanted\" into a cage on an ox-cart.\nAlso Sancho, officers of justice and others.\nVery remarkable illustration; notice Cruikshank's personal caricature style with quick and free etching lines; the expressions of the main characters are very worth noting.",
+    "Notes": "1 - Although the illus. has been placed in chapter 46:1, it refers to chapter 47:1.\n2 - Print with some foxing."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 Departure from inn<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "The innkeeper's wife, her daughter and Maritornes pretend to be very afflicted when don Quixote leaves the inn \"enchanted\" into a cage on an ox-cart. <br/>Also Sancho, officers of justice and others. <br/>Very remarkable illustration; notice Cruikshank's personal caricature style with quick and free etching lines; the expressions of the main characters are very worth noting.",
+    "Notes": "1 - Although the illus. has been placed in chapter 46:1, it refers to chapter 47:1. <br/>2 - Print with some foxing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 13,
+   "filename": "1833-London-Wilson-02-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-02-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-02-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-02-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-02-004.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-02-004",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "Gines de Passamonte Stealing Dapple.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 4",
+    "Subject": "4.2 SP explains the robbery of his donkey",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 193",
+    "Image Dimension": "104 x 78",
+    "Page Dimension": "162 x 100",
+    "Commentary": "During the night in Sierra Morena, Ginés de Pasamonte steals Sancho's donkey (he appears running away in the background), leaving Sancho asleep on the packsaddle on four stakes.\nAlso don Quixote appears sleeping mounted on Rocinante.\nCruikshank's personal caricature style is quite remarkable; notice the use of quick and short etching lines.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "4.2 SP explains the robbery of his donkey<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "During the night in Sierra Morena, Ginés de Pasamonte steals Sancho's donkey (he appears running away in the background), leaving Sancho asleep on the packsaddle on four stakes. <br/>Also don Quixote appears sleeping mounted on Rocinante. <br/>Cruikshank's personal caricature style is quite remarkable; notice the use of quick and short etching lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 14,
+   "filename": "1833-London-Wilson-02-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-02-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-02-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-02-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-02-005.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-02-005",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "Sancho introducing the Don to the Lady Dulcinea.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 10",
+    "Subject": "10.2 The three labradoras\n10.3 SP presents to DQ the enchanted Dulcinea",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 236",
+    "Image Dimension": "103 x 78",
+    "Page Dimension": "162 x 100",
+    "Commentary": "Don Quixote and Sancho knelt before three peasant girls mounted on donkeys while Sancho introduces one of them to don Quixote as the enchanted Dulcinea.\nIn the background, a view of El Toboso.\nWell-known composition; with little novelty.\nCruikshank's personal caricature style is quite remarkable; notice the use of short and quick etching lines.",
+    "Notes": "1 - Print with light foxing."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "10.2 The three labradoras<br/>10.3 SP presents to DQ the enchanted Dulcinea<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote and Sancho knelt before three peasant girls mounted on donkeys while Sancho introduces one of them to don Quixote as the enchanted Dulcinea. <br/>In the background, a view of El Toboso. <br/>Well-known composition; with little novelty. <br/>Cruikshank's personal caricature style is quite remarkable; notice the use of short and quick etching lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 15,
+   "filename": "1833-London-Wilson-02-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-02-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-02-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-02-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-02-006.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-02-006",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "The Squire of the Woods Nose.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 14",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 267",
+    "Image Dimension": "103 x 82",
+    "Page Dimension": "162 x 100",
+    "Commentary": "Before the duel between don Quixote and the Knight of the Mirrors (Sansón Carrasco), Sancho, scared by the big nose of the Knight of the Mirrors' squire (Tomé Cecial), decides to climb onto a tree.\nScene with good composition and depth.\nCruikshank's personal style is very remarkable; notice the use of quick, free and short etching lines.",
+    "Notes": "1 - Print with light foxing."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "14.1 SP discovers Tomé Cecial’s nose<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Before the duel between don Quixote and the Knight of the Mirrors (Sansón Carrasco), Sancho, scared by the big nose of the Knight of the Mirrors' squire (Tomé Cecial), decides to climb onto a tree. <br/>Scene with good composition and depth. <br/>Cruikshank's personal style is very remarkable; notice the use of quick, free and short etching lines."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 16,
+   "filename": "1833-London-Wilson-02-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-02-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-02-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-02-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-02-007.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-02-007",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "Quixotte braving the Lion.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 17",
+    "Subject": "17.2 Adventure of the lion",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "II",
+    "Page Number": "f.p. 290",
+    "Image Dimension": "95 x 75",
+    "Page Dimension": "162 x 100",
+    "Commentary": "In the foreground, don Quixote wielding his sword ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it.\nIn the background, Sancho and don Diego de Miranda running away.\nWell-known composition, with little novelty.\nCruikshank's personal caricature style is remarkable; notice don Quixote's figure and the lionkeeper's expression.",
+    "Notes": "1 - Compare with another illus. by the same illustrator about the same episode for London: Knight & Lacey, 1824.\n2 - Print with light foxing."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "17.2 Adventure of the lion<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "In the foreground, don Quixote wielding his sword ready to fight against a lion, but the animal remains into its cage although the lionkeeper has opened it. <br/>In the background, Sancho and don Diego de Miranda running away. <br/>Well-known composition, with little novelty. <br/>Cruikshank's personal caricature style is remarkable; notice don Quixote's figure and the lionkeeper's expression.",
+    "Notes": "1 - Compare with another illus. by the same illustrator about the same episode for London: Knight &amp; Lacey, 1824. <br/>2 - Print with light foxing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 17,
+   "filename": "1833-London-Wilson-03-001-f.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-03-001-f.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-03-001-f.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-03-001-f.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-03-001-f.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-03-001-f",
+    "Illustration No.": "1",
+    "Illustrator": "Joseph Kenny Meadows",
+    "Engraver": "J. Smith (John Orrin Smith?)",
+    "Lithographer": "",
+    "Title Caption": "PORTRAIT OF DULCINEA.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "02. Frontispiece",
+    "Subject": "",
+    "Illustration Type": "Frontispiece\nPortrait",
+    "Technique": "Wood engraving or Xylography",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f. title page",
+    "Image Dimension": "94 x 70",
+    "Page Dimension": "162 x 100",
+    "Commentary": "Dulcinea's portrait.\nExcellent illustration; portrait full of irony; very remarkable caricature style.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#254\">Joseph Kenny Meadows</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Frontispiece<br/>Portrait<br/>",
+    "Technique": "Wood engraving or Xylography<br/>",
+    "Commentary": "Dulcinea's portrait. <br/>Excellent illustration; portrait full of irony; very remarkable caricature style."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 18,
+   "filename": "1833-London-Wilson-03-001-t.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-03-001-t.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-03-001-t.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-03-001-t.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-03-001-t.jpg"
+   },
+   "fields": {},
+   "fields_html": {},
+   "has_detail_table": false
+  },
+  {
+   "sequence": 19,
+   "filename": "1833-London-Wilson-03-002-t-2.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-03-002-t-2.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-03-002-t-2.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-03-002-t-2.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-03-002-t-2.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-03-002-t-2",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "",
+    "Title Supplied": "",
+    "Part": "",
+    "Chapter": "",
+    "Subject": "",
+    "Illustration Type": "Title page",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "",
+    "Image Dimension": "",
+    "Page Dimension": "162 x 100",
+    "Commentary": "",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Title page<br/>",
+    "Technique": "Etching (acquaforte)<br/>"
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 20,
+   "filename": "1833-London-Wilson-03-003.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-03-003.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-03-003.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-03-003.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-03-003.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-03-003",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "The Enchanted Bark.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 29",
+    "Subject": "29.1 Adventure of the enchanted boat",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 39",
+    "Image Dimension": "100 x 77",
+    "Page Dimension": "162 x 100",
+    "Commentary": "Some millers try to prevent don Quixote and Sancho from crashing with their boat into the mill wheel.\nDon Quixote, believing that they are ghosts, wields his sword against them, while Sancho remains scared.\nCruikshank's personal caricature style is very remarkable; excellent expressions and gestures.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "29.1 Adventure of the enchanted boat<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Some millers try to prevent don Quixote and Sancho from crashing with their boat into the mill wheel. <br/>Don Quixote, believing that they are ghosts, wields his sword against them, while Sancho remains scared. <br/>Cruikshank's personal caricature style is very remarkable; excellent expressions and gestures."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 21,
+   "filename": "1833-London-Wilson-03-004.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-03-004.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-03-004.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-03-004.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-03-004.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-03-004",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "The Adventure of the Wooden Horse Clavileno.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 41",
+    "Subject": "41.1 Adventure of Clavileño\n41.2 DQ and SP fly on Clavileño",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 124",
+    "Image Dimension": "100 x 80",
+    "Page Dimension": "162 x 100",
+    "Commentary": "Don Quixote and Sancho both blindfolded and mounted on Clavileño (notice the peg on Clavileño's forehead; accurate to Cervantes' text) while some Duke's servants simulate its flight with pairs of bellows and torches.\nThe bearded dueñas, the Duke and others observe the scene.\nCruikshank's personal style is very remarkable; notice the use of quick and short etching lines.",
+    "Notes": "1 - Compare with another illus. by the same illustrator about the same episode for London: Knight & Lacey, 1824.\n2 - Print with light foxing."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "41.1 Adventure of Clavileño<br/>41.2 DQ and SP fly on Clavileño<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote and Sancho both blindfolded and mounted on Clavileño (notice the peg on Clavileño's forehead; accurate to Cervantes' text) while some Duke's servants simulate its flight with pairs of bellows and torches. <br/>The bearded dueñas, the Duke and others observe the scene. <br/>Cruikshank's personal style is very remarkable; notice the use of quick and short etching lines.",
+    "Notes": "1 - Compare with another illus. by the same illustrator about the same episode for London: Knight &amp; Lacey, 1824. <br/>2 - Print with light foxing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 22,
+   "filename": "1833-London-Wilson-03-005.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-03-005.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-03-005.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-03-005.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-03-005.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-03-005",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "Sancho in his Governoship.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 47",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 164",
+    "Image Dimension": "98 x 76",
+    "Page Dimension": "162 x 100",
+    "Commentary": "At Barataria Island, governor Sancho is not allowed to eat by doctor Pedro Recio who points with his wand to the dishes that a servant must take away.\nThe majordomo, secretary and other figure observe the scene laughing.\nCruikshank's personal caricature style is very remarkable; notice the expressions of the figures.",
+    "Notes": "1 - Compare with another illus. by the same illustrator about the same episode for London: Knight & Lacey, 1824.\n2 - Print with light foxing."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "47.1 SP not allowed to eat by Pedro Recio<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "At Barataria Island, governor Sancho is not allowed to eat by doctor Pedro Recio who points with his wand to the dishes that a servant must take away. <br/>The majordomo, secretary and other figure observe the scene laughing. <br/>Cruikshank's personal caricature style is very remarkable; notice the expressions of the figures.",
+    "Notes": "1 - Compare with another illus. by the same illustrator about the same episode for London: Knight &amp; Lacey, 1824. <br/>2 - Print with light foxing."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 23,
+   "filename": "1833-London-Wilson-03-006.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-03-006.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-03-006.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-03-006.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-03-006.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-03-006",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "The Don & The Duenna.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 48",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 176",
+    "Image Dimension": "96 x 76",
+    "Page Dimension": "162 x 100",
+    "Commentary": "Doña Rodríguez, wearing a pair of spectacles and holding a candle, visits don Quixote in his room at night; when she discovers him standing up on his bed, wrapped in his blanket and bandaged, they scare each other believing they are ghosts.\nCruikshank's personal caricature style is absolutely remarkable; notice the expressions of both figures, full of fine humour.",
+    "Notes": ""
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Subject": "48.1 Doña Rodríguez visits DQ at night in his room<br/>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Doña Rodríguez, wearing a pair of spectacles and holding a candle, visits don Quixote in his room at night; when she discovers him standing up on his bed, wrapped in his blanket and bandaged, they scare each other believing they are ghosts. <br/>Cruikshank's personal caricature style is absolutely remarkable; notice the expressions of both figures, full of fine humour."
+   },
+   "has_detail_table": true
+  },
+  {
+   "sequence": 24,
+   "filename": "1833-London-Wilson-03-007.jpg",
+   "urls": {
+    "largeimages": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/largeimages/100/1833-London-Wilson-03-007.jpg",
+    "images": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/images/100/1833-London-Wilson-03-007.jpg",
+    "thumbnails": "https://cervantes.library.tamu.edu//cervantes/DQIIMAGES/thumbnails/100/1833-London-Wilson-03-007.jpg",
+    "detail_page": "https://cervantes.library.tamu.edu/dqiDisplayInterface/displayMidImage.jsp?edition=100&image=1833-London-Wilson-03-007.jpg"
+   },
+   "fields": {
+    "Image": "1833-London-Wilson-03-007",
+    "Illustration No.": "1",
+    "Illustrator": "George Cruikshank",
+    "Engraver": "George Cruikshank",
+    "Lithographer": "",
+    "Title Caption": "Don Quixote & Sancho returning home.",
+    "Title Supplied": "",
+    "Part": "Part II, Madrid 1615",
+    "Chapter": "Chapter 66",
+    "Subject": "",
+    "Illustration Type": "Chapter illustration",
+    "Technique": "Etching (acquaforte)",
+    "Color": "Black and white",
+    "Volume": "III",
+    "Page Number": "f.p. 331",
+    "Image Dimension": "98 x 76",
+    "Page Dimension": "162 x 100",
+    "Commentary": "Don Quixote and Sancho on their road from Barcelona to home.\nDon Quixote, mounted on Rocinante, is not wearing his armour any longer; Sancho's donkey carries his armour and arms.\nCruikshank's personal caricature style is very remarkable; notice don Quixote's figure and sad expression.",
+    "Notes": "1 - Print with deficient preservation."
+   },
+   "fields_html": {
+    "Illustrator": "<a href=\"Biographies.jsp?role=1#47\">George Cruikshank</a>",
+    "Engraver": "<a href=\"Biographies.jsp?role=2#47\">George Cruikshank</a>",
+    "Lithographer": "<a href=\"Biographies.jsp?role=3#1\"></a>",
+    "Illustration Type": "Chapter illustration<br/>",
+    "Technique": "Etching (acquaforte)<br/>",
+    "Commentary": "Don Quixote and Sancho on their road from Barcelona to home. <br/>Don Quixote, mounted on Rocinante, is not wearing his armour any longer; Sancho's donkey carries his armour and arms. <br/>Cruikshank's personal caricature style is very remarkable; notice don Quixote's figure and sad expression."
+   },
+   "has_detail_table": true
+  }
+ ]
+}
